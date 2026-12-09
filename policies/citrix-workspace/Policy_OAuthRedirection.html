@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OAuth Redirection | Citrix WorkSpace policy | ADMX Guide</title>
+<meta name="description" content="OAuth Redirection allows configuring URL patterns to allow OAuth logins to be redirected over Bidirectional Content Redirection. -OAuth Pattern : This ind…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/citrix-workspace/Policy_OAuthRedirection.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="OAuth Redirection | Citrix WorkSpace policy | ADMX Guide">
+<meta property="og:description" content="OAuth Redirection allows configuring URL patterns to allow OAuth logins to be redirected over Bidirectional Content Redirection. -OAuth Pattern : This ind…">
+<meta property="og:url" content="https://admxguide.com/policies/citrix-workspace/Policy_OAuthRedirection.html">
+<meta property="og:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OAuth Redirection | Citrix WorkSpace policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta name="twitter:image:alt" content="OAuth Redirection | Citrix WorkSpace policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "OAuth Redirection", "description": "OAuth Redirection allows configuring URL patterns to allow OAuth logins to be redirected over Bidirectional Content Redirection. -OAuth Pattern : This ind…", "url": "https://admxguide.com/policies/citrix-workspace/Policy_OAuthRedirection.html", "about": "Citrix WorkSpace", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Citrix WorkSpace", "item": "https://admxguide.com/browse/citrix-workspace/index.html"}, {"@type": "ListItem", "position": 3, "name": "Citrix Components", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components.html"}, {"@type": "ListItem", "position": 4, "name": "Citrix Workspace", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace.html"}, {"@type": "ListItem", "position": 5, "name": "User experience", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace--user-experience.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a> › <a href="../../browse/citrix-workspace/citrix-components.html">Citrix Components</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace.html">Citrix Workspace</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--user-experience.html">User experience</a></div>
+<h1>OAuth Redirection</h1>
+
+<p><a class="open-link" href="../../apps/citrix-workspace.html#Policy_OAuthRedirection">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>Policy_OAuthRedirection</code></td></tr><tr><th>Category</th><td><a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--user-experience.html">Citrix Components › Citrix Workspace › User experience</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Citrix Components › Citrix Workspace › User experience</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>All Citrix Workspace supported platforms</td></tr><tr><th>Source</th><td><code>receiver.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Citrix\ICA Client\OAuth Redirection</code></td></tr><tr><th>Value name</th><td><code>AllowOAuthRedirection</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr><tr><th>When enabled, also writes</th><td><code>Software\Classes\citrix-oauth-redir</code> → <code></code> = <code>&quot;URL:Citrix OAuth2 Redirection Helper&quot;</code></td></tr><tr><th>When enabled, also writes</th><td><code>Software\Classes\citrix-oauth-redir</code> → <code>URL Protocol</code> = <code>&quot;&quot;</code></td></tr><tr><th>When enabled, also writes</th><td><code>Software\Classes\citrix-oauth-redir\shell\open\command</code> → <code></code> = <code>&quot;&quot;c:\Program Files (x86)\Citrix\ICA Client\redirector.exe&quot; /launch &quot;%1&quot;&quot;</code></td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Pattern:</td><td><code>Pattern</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr><tr><td>Scheme:</td><td><code>Scheme</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr></tbody></table>
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Policies\Citrix\ICA Client\OAuth Redirection]
+&quot;AllowOAuthRedirection&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Policies\Citrix\ICA Client\OAuth Redirection]
+&quot;AllowOAuthRedirection&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\OAuth Redirection&#x27; -ValueName &#x27;AllowOAuthRedirection&#x27; -Type DWord -Value 1
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Classes\citrix-oauth-redir&#x27; -ValueName &#x27;&#x27; -Type String -Value &#x27;URL:Citrix OAuth2 Redirection Helper&#x27;
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Classes\citrix-oauth-redir&#x27; -ValueName &#x27;URL Protocol&#x27; -Type String -Value &#x27;&#x27;
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Classes\citrix-oauth-redir\shell\open\command&#x27; -ValueName &#x27;&#x27; -Type String -Value &#x27;&quot;c:\Program Files (x86)\Citrix\ICA Client\redirector.exe&quot; /launch &quot;%1&quot;&#x27;
+# Pattern: (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\OAuth Redirection&#x27; -ValueName &#x27;Pattern&#x27; -Type String -Value &#x27;your value&#x27;
+# Scheme: (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\OAuth Redirection&#x27; -ValueName &#x27;Scheme&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\OAuth Redirection&#x27; -ValueName &#x27;AllowOAuthRedirection&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\OAuth Redirection&#x27; -ValueName &#x27;AllowOAuthRedirection&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Classes\citrix-oauth-redir&#x27; -ValueName &#x27;&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Classes\citrix-oauth-redir&#x27; -ValueName &#x27;URL Protocol&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Classes\citrix-oauth-redir\shell\open\command&#x27; -ValueName &#x27;&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\OAuth Redirection&#x27; -ValueName &#x27;Pattern&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\OAuth Redirection&#x27; -ValueName &#x27;Scheme&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\OAuth Redirection&#x27; -Force | Out-Null
+New-Item -Path &#x27;HKCU:\Software\Classes\citrix-oauth-redir&#x27; -Force | Out-Null
+New-Item -Path &#x27;HKCU:\Software\Classes\citrix-oauth-redir\shell\open\command&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\OAuth Redirection&#x27; -Name &#x27;AllowOAuthRedirection&#x27; -Type DWord -Value 1
+Set-ItemProperty -Path &#x27;HKCU:\Software\Classes\citrix-oauth-redir&#x27; -Name &#x27;&#x27; -Type String -Value &#x27;URL:Citrix OAuth2 Redirection Helper&#x27;
+Set-ItemProperty -Path &#x27;HKCU:\Software\Classes\citrix-oauth-redir&#x27; -Name &#x27;URL Protocol&#x27; -Type String -Value &#x27;&#x27;
+Set-ItemProperty -Path &#x27;HKCU:\Software\Classes\citrix-oauth-redir\shell\open\command&#x27; -Name &#x27;&#x27; -Type String -Value &#x27;&quot;c:\Program Files (x86)\Citrix\ICA Client\redirector.exe&quot; /launch &quot;%1&quot;&#x27;
+# Pattern: (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\OAuth Redirection&#x27; -Name &#x27;Pattern&#x27; -Type String -Value &#x27;your value&#x27;
+# Scheme: (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\OAuth Redirection&#x27; -Name &#x27;Scheme&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\OAuth Redirection&#x27; -Name &#x27;AllowOAuthRedirection&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>OAuth Redirection allows configuring URL patterns to allow OAuth logins to be redirected over Bidirectional Content Redirection.</p>
+<p>-OAuth Pattern : This indicates the list of URL regular expressions that, when redirected to the client via Host-to-Client URL redirection, will be tracked as if an OAuth authentication flow has begun, and when the flow completes that resulting URL will be redirected back into the Host VDA that initiated that flow.. Semi Colon &quot;;&quot; acts as a delimeter.</p>
+<p>-OAuth Scheme : This indicates the scheme of URLs .If a Scheme is specified, the terminating URL is expected to be of the form: scheme://something.  If Scheme is not specified (empty), then the original resulting URL pattern is extracted from the Pattern via a regular expression capture group (must be specified in the Pattern). Semi Colon &quot;;&quot; acts as a delimeter.</p>
+<p>Note:<br>1)Number of Patterns and scheme entries should match .If no scheme is specified for pattern just porvide &#x27;;&#x27; for empty scheme<br>2)OAuth Redirection works only if BidirectionalContentRedirection is enabled</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="Policy_LocalAppAccess.html">Local App Access settings</a><div class="snip">Use this policy to control how the client presents local applications inside a hosted desktop. Local App Acce…</div></li><li><a href="Policy_LocalAppAccess_1.html">Local App Access settings</a><div class="snip">Use this policy to control how the client presents local applications inside a hosted desktop. Local App Acce…</div></li><li><a href="Policy_ManageCsiNotifications.html">Manage Connection Strength Indicator Notifications</a><div class="snip">Admins can enable or disable Connection Strength Indicator (CSI) notifications for users on managed devices.…</div></li><li><a href="Policy_EnableNewSettingsUI.html">New settings user interface</a><div class="snip">When enabled, end users have a redesigned settings experience with modernized navigation, built-in search, an…</div></li><li><a href="Policy_SleepInhibit.html">Power management</a><div class="snip">Use this policy to configure the whether the client system and its display are allowed to enter power-saving…</div></li><li><a href="Policy_SleepInhibit_1.html">Power management</a><div class="snip">Use this policy to configure the whether the client system and its display are allowed to enter power-saving…</div></li><li><a href="Policy_PublishedApplications.html">Remote applications</a><div class="snip">Use this policy to configure the client&#x27;s handling of remote applications. When enabled, this policy uses the…</div></li><li><a href="Policy_PublishedApplications_1.html">Remote applications</a><div class="snip">Use this policy to configure the client&#x27;s handling of remote applications. When enabled, this policy uses the…</div></li></ul><p>All 33 policies in <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--user-experience.html">User experience</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

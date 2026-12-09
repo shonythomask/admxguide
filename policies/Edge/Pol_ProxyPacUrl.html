@@ -1,52 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>URL to a proxy .pac file | ADMX Guide</title>
-
-<meta name="description" content="URL to a proxy .pac file ADMX policy reference including registry key, values, and configuration details.">
-
+<title>URL to a proxy .pac file | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Allows you to specify a URL for a proxy auto-config (PAC) file. If you enable this policy, you can specify a URL for a PAC file to automate how Microsoft…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/Pol_ProxyPacUrl.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="URL to a proxy .pac file | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Allows you to specify a URL for a proxy auto-config (PAC) file. If you enable this policy, you can specify a URL for a PAC file to automate how Microsoft…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/Pol_ProxyPacUrl.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="URL to a proxy .pac file | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="URL to a proxy .pac file | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "URL to a proxy .pac file", "description": "Allows you to specify a URL for a proxy auto-config (PAC) file. If you enable this policy, you can specify a URL for a PAC file to automate how Microsoft…", "url": "https://admxguide.com/policies/edge/Pol_ProxyPacUrl.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Edge Update", "item": "https://admxguide.com/browse/edge/microsoft-edge-update.html"}, {"@type": "ListItem", "position": 4, "name": "Proxy Server", "item": "https://admxguide.com/browse/edge/microsoft-edge-update--proxy-server.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge-update.html">Microsoft Edge Update</a> › <a href="../../browse/edge/microsoft-edge-update--proxy-server.html">Proxy Server</a></div>
 <h1>URL to a proxy .pac file</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#Pol_ProxyPacUrl">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>Pol_ProxyPacUrl</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge-update--proxy-server.html">Microsoft Edge Update › Proxy Server</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge Update › Proxy Server</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge Update 1.3.21.81 and later</td></tr><tr><th>Source</th><td><code>msedgeupdate.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\EdgeUpdate</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>URL to proxy .pac file</td><td><code>ProxyPacUrl</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge Update > Proxy Server</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# URL to proxy .pac file (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\EdgeUpdate&#x27; -ValueName &#x27;ProxyPacUrl&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>Machine</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\EdgeUpdate&#x27; -ValueName &#x27;ProxyPacUrl&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\EdgeUpdate&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
-
-<p>HKLM\Software\Policies\Microsoft\EdgeUpdate</p>
-
-<h3>Description</h3>
-
-<p>Allows you to specify a URL for a proxy auto-config (PAC) file.
-
-  If you enable this policy, you can specify a URL for a PAC file to automate how Microsoft Edge Update selects the appropriate proxy server for fetching a particular website.
-
-  This policy is applied only if you have specified manual proxy settings in the 'Choose how to specify a proxy server settings' policy.
-
-  Don't configure this policy if you have selected a proxy setting other than manual in the 'Choose how to specify a proxy server settings' policy.</p>
-
-</div>
-
+# Set the option(s)
+# URL to proxy .pac file (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\EdgeUpdate&#x27; -Name &#x27;ProxyPacUrl&#x27; -Type String -Value &#x27;your value&#x27;
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Allows you to specify a URL for a proxy auto-config (PAC) file.</p>
+<p>  If you enable this policy, you can specify a URL for a PAC file to automate how Microsoft Edge Update selects the appropriate proxy server for fetching a particular website.</p>
+<p>  This policy is applied only if you have specified manual proxy settings in the &#x27;Choose how to specify a proxy server settings&#x27; policy.</p>
+<p>  Don&#x27;t configure this policy if you have selected a proxy setting other than manual in the &#x27;Choose how to specify a proxy server settings&#x27; policy.</p></div>
+<h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/Pol_ProxyPacUrl.html">URL to a proxy .pac file</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\EdgeUpdate</td><td>HKLM\Software\Policies\Google\Update</td></tr><tr class=""><th>Value name</th><td>ProxyPacUrl</td><td>ProxyPacUrl</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: text box</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge Update 1.3.21.81 and later</td><td>At least Google Update 1.3.21.81</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="Pol_ProxyServer.html">Address or URL of proxy server</a><div class="snip">Allows you to specify the URL of the proxy server for Microsoft Edge Update to use. If you enable this policy…</div></li><li><a href="Pol_ProxyMode.html">Choose how to specify proxy server settings</a><div class="snip">Allows you to specify the proxy server settings that are used by Microsoft Edge Update. If you enable this po…</div></li></ul><p>All 3 policies in <a href="../../browse/edge/microsoft-edge-update--proxy-server.html">Proxy Server</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

@@ -1,0 +1,11 @@
+{
+  "appId": "visual-studio",
+  "displayName": "Visual Studio",
+  "vendor": "Microsoft",
+  "policyCount": 34,
+  "sourceVersion": null,
+  "sourceFiles": [
+    "VisualStudio.admx"
+  ],
+  "lastUpdated": "2026-12-09"
+}

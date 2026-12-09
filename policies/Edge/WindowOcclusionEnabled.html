@@ -1,52 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Enable Window Occlusion | ADMX Guide</title>
-
-<meta name="description" content="Enable Window Occlusion ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Enable Window Occlusion | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Enables window occlusion in Microsoft Edge. If you enable this setting, to reduce CPU and power consumption, Microsoft Edge detects when a window is cover…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/WindowOcclusionEnabled.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Enable Window Occlusion | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Enables window occlusion in Microsoft Edge. If you enable this setting, to reduce CPU and power consumption, Microsoft Edge detects when a window is cover…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/WindowOcclusionEnabled.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Enable Window Occlusion | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Enable Window Occlusion | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Enable Window Occlusion", "description": "Enables window occlusion in Microsoft Edge. If you enable this setting, to reduce CPU and power consumption, Microsoft Edge detects when a window is cover…", "url": "https://admxguide.com/policies/edge/WindowOcclusionEnabled.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Enable Window Occlusion</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#WindowOcclusionEnabled">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>WindowOcclusionEnabled</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 89, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value name</th><td><code>WindowOcclusionEnabled</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Scope</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;WindowOcclusionEnabled&quot;=dword:00000001
 
-<p>Both</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;WindowOcclusionEnabled&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Registry Key</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;WindowOcclusionEnabled&quot;=dword:00000000
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;WindowOcclusionEnabled&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Description</h3>
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;WindowOcclusionEnabled&#x27; -Type DWord -Value 1
 
-<p>Enables window occlusion in Microsoft Edge.
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;WindowOcclusionEnabled&#x27; -Type DWord -Value 0
 
-If you enable this setting, to reduce CPU and power consumption Microsoft Edge will detect when a window is covered by other windows, and will suspend work painting pixels.
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;WindowOcclusionEnabled&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-If you disable this setting Microsoft Edge will not detect when a window is covered by other windows.
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;WindowOcclusionEnabled&#x27; -Type DWord -Value 1
 
-If this policy is left not set, window hiding detection will be enabled.</p>
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;WindowOcclusionEnabled&#x27; -Type DWord -Value 0
 
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Enables window occlusion in Microsoft Edge.</p>
+<p>If you enable this setting, to reduce CPU and power consumption, Microsoft Edge detects when a window is covered by other windows, and suspends work painting pixels.</p>
+<p>If you disable this setting, Microsoft Edge doesn&#x27;t detect when a window is covered by other windows.</p>
+<p>If you don&#x27;t configure this policy, window hiding detection is enabled.</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/WindowOcclusionEnabled.html">Enable Window Occlusion</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>WindowOcclusionEnabled</td><td>WindowOcclusionEnabled</td></tr><tr class=""><th>Kind of setting</th><td>On/off switch</td><td>On/off switch</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 89, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/WindowOcclusionEnabled.html">Enable Window Occlusion</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>WindowOcclusionEnabled</td><td>WindowOcclusionEnabled</td></tr><tr class=""><th>Kind of setting</th><td>On/off switch</td><td>On/off switch</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 89, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="WebAppInstallByUserEnabled.html">Enable User Web App Install From Browser</a><div class="snip">This policy controls whether users can install web apps through Microsoft Edge. If you enable or don’t config…</div></li><li><a href="RoamingProfileSupportEnabled.html">Enable using roaming copies for Microsoft Edge profile data</a><div class="snip">Enable this policy to use roaming profiles on Windows. The settings stored in Microsoft Edge profiles (favori…</div></li><li><a href="EdgeWalletCheckoutEnabled.html">Enable Wallet Checkout feature (deprecated)</a><div class="snip">DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release…</div></li><li><a href="InsecureFormsWarningsEnabled.html">Enable warnings for insecure forms (deprecated)</a><div class="snip">DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release…</div></li><li><a href="LocalBrowserDataShareEnabled.html">Enable Windows to search local Microsoft Edge browsing data</a><div class="snip">Enables Windows to index Microsoft Edge browsing data stored locally on the user&#x27;s device and allows users to…</div></li><li><a href="AddressBarWorkSearchResultsEnabled.html">Enable Work Search suggestions in the address bar</a><div class="snip">Enables the display of relevant workplace suggestions in the address bar’s suggestion dropdown when users typ…</div></li><li><a href="BackgroundTemplateListUpdatesEnabled.html">Enables background updates to the list of available templates for Collections and other features that use templates (deprecated)</a><div class="snip">DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release…</div></li><li><a href="AIGenThemesEnabled.html">Enables DALL-E themes generation</a><div class="snip">This policy lets you generate browser themes using DALL-E and apply them to Microsoft Edge. If you enable or…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

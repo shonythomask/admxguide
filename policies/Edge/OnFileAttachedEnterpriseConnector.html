@@ -1,108 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Configuration policy for files attached for Microsoft Edge for Business Data Loss Prevention Connectors | ADMX Guide</title>
-
-<meta name="description" content="Configuration policy for files attached for Microsoft Edge for Business Data Loss Prevention Connectors ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Configuration policy for files attached for Microsoft Edge for Business Data Loss Prevention Connectors | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Specifies the list of Microsoft Edge for Business Data Loss Prevention Connectors service settings that apply when users attach files in Microsoft Edge. C…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/OnFileAttachedEnterpriseConnector.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configuration policy for files attached for Microsoft Edge for Business Data Loss Prevention Connectors | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Specifies the list of Microsoft Edge for Business Data Loss Prevention Connectors service settings that apply when users attach files in Microsoft Edge. C…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/OnFileAttachedEnterpriseConnector.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configuration policy for files attached for Microsoft Edge for Business Data Loss Prevention Connectors | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Configuration policy for files attached for Microsoft Edge for Business Data Loss Prevention Connectors | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configuration policy for files attached for Microsoft Edge for Business Data Loss Prevention Connectors", "description": "Specifies the list of Microsoft Edge for Business Data Loss Prevention Connectors service settings that apply when users attach files in Microsoft Edge. C…", "url": "https://admxguide.com/policies/edge/OnFileAttachedEnterpriseConnector.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Configuration policy for files attached for Microsoft Edge for Business Data Loss Prevention Connectors</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#OnFileAttachedEnterpriseConnector">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>OnFileAttachedEnterpriseConnector</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 137, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Configuration policy for files attached for Microsoft Edge for Business Data Loss Prevention Connectors</td><td><code>OnFileAttachedEnterpriseConnector</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 1000000</td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Configuration policy for files attached for Microsoft Edge for Business Data Loss Prevention Connectors (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;OnFileAttachedEnterpriseConnector&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;OnFileAttachedEnterpriseConnector&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Configuration policy for files attached for Microsoft Edge for Business Data Loss Prevention Connectors (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;OnFileAttachedEnterpriseConnector&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Specifies the list of Microsoft Edge for Business Data Loss Prevention Connectors service settings that apply when users attach files in Microsoft Edge.</p>
+<p>Connector Fields</p>
+<p>1. url_list,<br>tags,<br>enable,<br>disable<br>These fields determine whether the connector sends data for analysis when content is entered on a specific page, and which tags to include in the analysis request.<br>A tag associated with an enable pattern is included in the request if the page URL matches the pattern—unless a corresponding disable pattern also matches.<br>Analysis is triggered if at least one tag is included in the request.</p>
+<p>2. service_provider<br>Identifies the analysis service provider the configuration applies to.</p>
+<p>3. block_until_verdict<br>If set to 1, Microsoft Edge waits for a response from the analysis service before giving the page access to the data.<br>Any other integer value allows the page to access the data immediately.</p>
+<p>4. default_action<br>If set to block, Microsoft Edge denies page access to the data if an error occurs while contacting the analysis service.<br>Any other value permits the page to access the data.</p>
+<p>This policy requires additional setup to take effect. For configuration guidance, see https://go.microsoft.com/fwlink/?linkid=2320413.</p>
+<p>Example value:</p>
+<p>[<br>  {<br>    &quot;block_until_verdict&quot;: 0,<br>    &quot;default_action&quot;: &quot;allow&quot;,<br>    &quot;disable&quot;: [<br>      {<br>        &quot;tags&quot;: [<br>          &quot;malware&quot;<br>        ],<br>        &quot;url_list&quot;: [<br>          &quot;*.us.com&quot;<br>        ]<br>      }<br>    ],<br>    &quot;enable&quot;: [<br>      {<br>        &quot;tags&quot;: [<br>          &quot;malware&quot;<br>        ],<br>        &quot;url_list&quot;: [<br>          &quot;*&quot;<br>        ]<br>      },<br>      {<br>        &quot;tags&quot;: [<br>          &quot;dlp&quot;<br>        ],<br>        &quot;url_list&quot;: [<br>          &quot;*.them.com&quot;,<br>          &quot;*.others.com&quot;<br>        ]<br>      }<br>    ],<br>    &quot;service_provider&quot;: &quot;local_system_agent&quot;<br>  }<br>]</p></div>
 
-<h3>Description</h3>
-
-<p>List of Microsoft Edge for Business Data Loss Prevention Connectors services settings to be applied when a file is attached to Microsoft Edge.
-
-Connector Fields
-
-1. url_list,
-tags,
-enable,
-disable
-These fields determine whether the connector sends data for analysis when content is entered on a specific page, and which tags to include in the analysis request.
-A tag associated with an enable pattern is included in the request if the page URL matches the pattern—unless a corresponding disable pattern also matches.
-Analysis is triggered if at least one tag is included in the request.
-
-2. service_provider
-Identifies the analysis service provider the configuration applies to.
-
-3. block_until_verdict
-If set to 1, Microsoft Edge waits for a response from the analysis service before giving the page access to the data.
-Any other integer value allows the page to access the data immediately.
-
-4. default_action
-If set to block, Microsoft Edge denies page access to the data if an error occurs while contacting the analysis service.
-Any other value permits the page to access the data.
-
-This policy requires additional setup to take effect. For configuration guidance, see https://go.microsoft.com/fwlink/?linkid=2320413.
-
-Example value:
-
-[
-  {
-    "block_until_verdict": 0,
-    "default_action": "allow",
-    "disable": [
-      {
-        "tags": [
-          "malware"
-        ],
-        "url_list": [
-          "*.us.com"
-        ]
-      }
-    ],
-    "enable": [
-      {
-        "tags": [
-          "malware"
-        ],
-        "url_list": [
-          "*"
-        ]
-      },
-      {
-        "tags": [
-          "dlp"
-        ],
-        "url_list": [
-          "*.them.com",
-          "*.others.com"
-        ]
-      }
-    ],
-    "service_provider": "local_system_agent"
-  }
-]</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="ClearBrowsingDataOnExit.html">Clear browsing data when Microsoft Edge closes</a><div class="snip">Microsoft Edge doesn&#x27;t clear the browsing data by default when it closes. Browsing data includes information…</div></li><li><a href="ClearCachedImagesAndFilesOnExit.html">Clear cached images and files when Microsoft Edge closes</a><div class="snip">Microsoft Edge doesn&#x27;t clear cached images and files by default when it closes. If you enable this policy, ca…</div></li><li><a href="InternetExplorerModeClearDataOnExitEnabled.html">Clear history for IE and IE mode every time you exit</a><div class="snip">This policy controls whether browsing history is deleted from Internet Explorer and Internet Explorer mode ev…</div></li><li><a href="OnBulkDataEntryEnterpriseConnector.html">Configuration policy for bulk data entry for Microsoft Edge for Business Data Loss Prevention Connectors</a><div class="snip">Specifies the list of Microsoft Edge for Business Data Loss Prevention Connector service settings that apply…</div></li><li><a href="OnSecurityEventEnterpriseConnector.html">Configuration policy for Microsoft Edge for Business Reporting Connectors</a><div class="snip">Defines the Microsoft Edge for Business Reporting Connectors service settings that apply when a security even…</div></li><li><a href="OnPrintEnterpriseConnector.html">Configuration policy for print for Microsoft Edge for Business Data Loss Prevention Connectors</a><div class="snip">Specifies the list of Microsoft Edge for Business Data Loss Prevention Connectors service settings that apply…</div></li><li><a href="AddressBarEditingEnabled.html">Configure address bar editing</a><div class="snip">If you enable or don&#x27;t configure this policy, users can change the URL in the address bar. If you disable thi…</div></li><li><a href="AutomaticHttpsDefault.html">Configure Automatic HTTPS (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 139. This policy lets you manage sett…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

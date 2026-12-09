@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Font Visibility | FSLogix policy | ADMX Guide</title>
+<meta name="description" content="NOTE: Once this policy is Enabled or Disabled, setting it back to Not Configured has NO EFFECT. Enables logging of the Font visibility setting. Registry E…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/fslogix/LoggingFontVisibility.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Font Visibility | FSLogix policy | ADMX Guide">
+<meta property="og:description" content="NOTE: Once this policy is Enabled or Disabled, setting it back to Not Configured has NO EFFECT. Enables logging of the Font visibility setting. Registry E…">
+<meta property="og:url" content="https://admxguide.com/policies/fslogix/LoggingFontVisibility.html">
+<meta property="og:image" content="https://admxguide.com/social/fslogix.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Font Visibility | FSLogix policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/fslogix.png">
+<meta name="twitter:image:alt" content="Font Visibility | FSLogix policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Font Visibility", "description": "NOTE: Once this policy is Enabled or Disabled, setting it back to Not Configured has NO EFFECT. Enables logging of the Font visibility setting. Registry E…", "url": "https://admxguide.com/policies/fslogix/LoggingFontVisibility.html", "about": "FSLogix", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "FSLogix", "item": "https://admxguide.com/browse/fslogix/index.html"}, {"@type": "ListItem", "position": 3, "name": "Logging", "item": "https://admxguide.com/browse/fslogix/fslogix--logging.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/fslogix/index.html">FSLogix</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/fslogix/index.html">FSLogix</a> › <a href="../../browse/fslogix/fslogix--logging.html">Logging</a></div>
+<h1>Font Visibility</h1>
+
+<p><a class="open-link" href="../../apps/fslogix.html#LoggingFontVisibility">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>LoggingFontVisibility</code></td></tr><tr><th>Category</th><td><a href="../../browse/fslogix/fslogix--logging.html">FSLogix › Logging</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › FSLogix › Logging</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>v2105 or later</td></tr><tr><th>Source</th><td><code>fslogix.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\FSLogix\Logging</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>LoggingFontVisibility</td><td><code>Font</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Disabled</li><li><code>1</code> — Enabled</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# LoggingFontVisibility
+#   0 = Disabled
+#   1 = Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\FSLogix\Logging&#x27; -ValueName &#x27;Font&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\FSLogix\Logging&#x27; -ValueName &#x27;Font&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\FSLogix\Logging&#x27; -Force | Out-Null
+
+# Set the option(s)
+# LoggingFontVisibility
+#   0 = Disabled
+#   1 = Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\FSLogix\Logging&#x27; -Name &#x27;Font&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>NOTE:  Once this policy is Enabled or Disabled, setting it back to Not Configured has NO EFFECT.</p>
+<p>Enables logging of the Font visibility setting.</p>
+<p>Registry Entry:  HKLM\SOFTWARE\FSLogix\Logging\Font<br>Type:  DWORD<br>Values:  0 = Disabled, 1 = Enabled</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="LoggingADComputerGroupProcess.html">AD Computer Group Process</a><div class="snip">NOTE: Once this policy is Enabled or Disabled, setting it back to Not Configured has NO EFFECT. Enables loggi…</div></li><li><a href="LoggingDriverInterface.html">Driver Interface</a><div class="snip">NOTE: Once this policy is Enabled or Disabled, setting it back to Not Configured has NO EFFECT. Enables loggi…</div></li><li><a href="LoggingEnabled.html">Enabled</a><div class="snip">NOTE: Once this policy is Enabled, only Disable will remove the registry value. Enabled to Not Configured wil…</div></li><li><a href="LoggingLogDirectory.html">Log Directory</a><div class="snip">NOTE: Once this policy is Enabled, only Disable will remove the registry value. Enabled to Not Configured wil…</div></li><li><a href="LoggingLogKeepingPeriod.html">Log Keeping Period</a><div class="snip">NOTE: Once this policy is Enabled, only Disable will remove the registry value. Enabled to Not Configured wil…</div></li><li><a href="LoggingNetwork.html">Network</a><div class="snip">NOTE: Once this policy is Enabled or Disabled, setting it back to Not Configured has NO EFFECT. Enables loggi…</div></li><li><a href="LoggingODFCContainer.html">ODFC Container</a><div class="snip">NOTE: Once this policy is Enabled or Disabled, setting it back to Not Configured has NO EFFECT. Enables loggi…</div></li></ul><p>All 16 policies in <a href="../../browse/fslogix/fslogix--logging.html">Logging</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

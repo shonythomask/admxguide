@@ -1,58 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Configure reporting of IE Mode user list entries to the M365 Admin Center Site Lists app | ADMX Guide</title>
-
-<meta name="description" content="Configure reporting of IE Mode user list entries to the M365 Admin Center Site Lists app ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Configure reporting of IE Mode user list entries to the M365 Admin Center Site Lists app | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="This setting lets you enable reporting of sites that Microsoft Edge users add to their local IE Mode site list. The user must be signed in to Microsoft Ed…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/InternetExplorerIntegrationCloudUserSitesReporting.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configure reporting of IE Mode user list entries to the M365 Admin Center Site Lists app | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="This setting lets you enable reporting of sites that Microsoft Edge users add to their local IE Mode site list. The user must be signed in to Microsoft Ed…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/InternetExplorerIntegrationCloudUserSitesReporting.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configure reporting of IE Mode user list entries to the M365 Admin Center Site Lists app | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Configure reporting of IE Mode user list entries to the M365 Admin Center Site Lists app | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configure reporting of IE Mode user list entries to the M365 Admin Center Site Lists app", "description": "This setting lets you enable reporting of sites that Microsoft Edge users add to their local IE Mode site list. The user must be signed in to Microsoft Ed…", "url": "https://admxguide.com/policies/edge/InternetExplorerIntegrationCloudUserSitesReporting.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Configure reporting of IE Mode user list entries to the M365 Admin Center Site Lists app</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#InternetExplorerIntegrationCloudUserSitesReporting">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>InternetExplorerIntegrationCloudUserSitesReporting</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 99, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Configure reporting of IE Mode user list entries to the M365 Admin Center Site Lists app</td><td><code>InternetExplorerIntegrationCloudUserSitesReporting</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 1000000</td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Configure reporting of IE Mode user list entries to the M365 Admin Center Site Lists app (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;InternetExplorerIntegrationCloudUserSitesReporting&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;InternetExplorerIntegrationCloudUserSitesReporting&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Configure reporting of IE Mode user list entries to the M365 Admin Center Site Lists app (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;InternetExplorerIntegrationCloudUserSitesReporting&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This setting lets you enable reporting of sites that Microsoft Edge users add to their local IE Mode site list. The user must be signed in to Microsoft Edge with a valid work or school account for reports to be sent, and the user&#x27;s account tenant must match the tenant that the policy specifies.</p>
+<p>If you configure this policy, Microsoft Edge sends a report to the Microsoft 365 Admin Center Site Lists app when a user adds a site to their local IE mode site list. The report shows the URL of the site the user added, minus any query string or fragment. The user&#x27;s identity isn&#x27;t reported.</p>
+<p>For this reporting to work correctly, you must successfully visit the Microsoft Edge Site Lists app in the Microsoft 365 Admin Center at least once. This visit activates a per-tenant storage account used to store these reports. Microsoft Edge still attempts to send reports if this step isn&#x27;t completed. However, the reports aren&#x27;t stored in the Site Lists app.</p>
+<p>If you enable this policy, you must specify your O365 tenant ID. To learn more about finding your O365 tenant ID, see https://go.microsoft.com/fwlink/?linkid=2185668.</p>
+<p>If you disable or don&#x27;t configure this policy, Microsoft Edge never sends reports about URLs added to a user&#x27;s local site list to the Site Lists app.</p>
+<p>To learn more about Internet Explorer mode, see https://go.microsoft.com/fwlink/?linkid=2165707.</p>
+<p>Example value: aba95e58-070f-4784-8dcd-e5fd46c2c6d6</p></div>
 
-<h3>Description</h3>
-
-<p>This setting lets you enable reporting of sites that Microsoft Edge users add to their local IE Mode site list. The user must be signed into Microsoft Edge with a valid work or school account for reports to be sent, and the user's account tenant must match the tenant specified by the policy.
-
-If you configure this policy, Microsoft Edge will send a report to the M365 Admin Center Site Lists app when a user adds a site to their local IE mode site list. The report will show the URL of the site the user added, minus any query string or fragment. The user's identity isn't reported.
-
-For this reporting to work correctly, you must have successfully visited the Microsoft Edge Site Lists app in the M365 Admin Center at least once. This activates a per-tenant storage account used to store these reports. Microsoft Edge will still attempt to send reports if this step hasn't been completed. However, the reports will not be stored in the Site Lists app.
-
-When enabling this policy, you must specify your O365 tenant ID. To learn more about finding your O365 tenant ID, see https://go.microsoft.com/fwlink/?linkid=2185668
-
-If you disable or don't configure this policy, Microsoft Edge will never send reports about URLs added to a user's local site list to the Site Lists app.
-
-To learn more about Internet Explorer mode, see https://go.microsoft.com/fwlink/?linkid=2165707
-
-Example value: aba95e58-070f-4784-8dcd-e5fd46c2c6d6</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="InternetExplorerIntegrationLevel.html">Configure Internet Explorer integration</a><div class="snip">For guidance about configuring the optimal experience for Internet Explorer mode see https://go.microsoft.com…</div></li><li><a href="WebAppInstallForceList.html">Configure list of force-installed Web Apps</a><div class="snip">Setting the policy specifies a list of web apps that install silently, without user interaction. Users can&#x27;t…</div></li><li><a href="ConfigureOnlineTextToSpeech.html">Configure Online Text To Speech</a><div class="snip">Set whether the browser can apply Online Text to Speech voice fonts, part of Azure Cognitive Services. These…</div></li><li><a href="RelatedMatchesCloudServiceEnabled.html">Configure Related Matches in Find on Page (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 134. Specifies how the user receives…</div></li><li><a href="InternetExplorerIntegrationCloudNeutralSitesReporting.html">Configure reporting of potentially misconfigured neutral site URLs to the M365 Admin Center Site Lists app</a><div class="snip">This setting lets you enable reporting of sites that need to be configured as a neutral site on the Enterpris…</div></li><li><a href="ShadowStackCrashRollbackBehavior.html">Configure ShadowStack crash rollback behavior (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 109. This policy is deprecated as it…</div></li><li><a href="SpeechRecognitionEnabled.html">Configure Speech Recognition</a><div class="snip">Set whether websites can use the W3C Web Speech API to recognize speech from the user. The Microsoft Edge imp…</div></li><li><a href="ConfigureFriendlyURLFormat.html">Configure the default paste format of URLs copied from Microsoft Edge, and determine if additional formats will be available to users</a><div class="snip">If FriendlyURLs are enabled, Microsoft Edge computes more representations of the URL and places them on the c…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

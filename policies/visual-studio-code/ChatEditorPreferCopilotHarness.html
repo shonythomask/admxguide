@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ChatEditorPreferCopilotHarness | Visual Studio Code policy | ADMX Guide</title>
+<meta name="description" content="Configure whether VS Code uses the Agent Host Copilot SDK instead of the local harness for new editor chat sessions.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/visual-studio-code/ChatEditorPreferCopilotHarness.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="ChatEditorPreferCopilotHarness | Visual Studio Code policy | ADMX Guide">
+<meta property="og:description" content="Configure whether VS Code uses the Agent Host Copilot SDK instead of the local harness for new editor chat sessions.">
+<meta property="og:url" content="https://admxguide.com/policies/visual-studio-code/ChatEditorPreferCopilotHarness.html">
+<meta property="og:image" content="https://admxguide.com/social/visual-studio-code.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ChatEditorPreferCopilotHarness | Visual Studio Code policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/visual-studio-code.png">
+<meta name="twitter:image:alt" content="ChatEditorPreferCopilotHarness | Visual Studio Code policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "ChatEditorPreferCopilotHarness", "description": "Configure whether VS Code uses the Agent Host Copilot SDK instead of the local harness for new editor chat sessions.", "url": "https://admxguide.com/policies/visual-studio-code/ChatEditorPreferCopilotHarness.html", "about": "Visual Studio Code", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Visual Studio Code", "item": "https://admxguide.com/browse/visual-studio-code/index.html"}, {"@type": "ListItem", "position": 3, "name": "Chat", "item": "https://admxguide.com/browse/visual-studio-code/visual-studio-code--chat.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/visual-studio-code/index.html">Visual Studio Code</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/visual-studio-code/index.html">Visual Studio Code</a> › <a href="../../browse/visual-studio-code/visual-studio-code--chat.html">Chat</a></div>
+<h1>ChatEditorPreferCopilotHarness</h1>
+
+<p><a class="open-link" href="../../apps/visual-studio-code.html#ChatEditorPreferCopilotHarness">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>ChatEditorPreferCopilotHarness</code></td></tr><tr><th>Category</th><td><a href="../../browse/visual-studio-code/visual-studio-code--chat.html">Visual Studio Code › Chat</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Visual Studio Code › Chat</code><br><code>User Configuration › Policies › Administrative Templates › Visual Studio Code › Chat</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Visual Studio Code &gt;= 1.134</td></tr><tr><th>Source</th><td><code>VSCode.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\VSCode</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\VSCode</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>ChatEditorPreferCopilotHarness</td><td><code>ChatEditorPreferCopilotHarness</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# ChatEditorPreferCopilotHarness (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\VSCode&#x27; -ValueName &#x27;ChatEditorPreferCopilotHarness&#x27; -Type DWord -Value 1
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\VSCode&#x27; -ValueName &#x27;ChatEditorPreferCopilotHarness&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\VSCode&#x27; -Force | Out-Null
+
+# Set the option(s)
+# ChatEditorPreferCopilotHarness (checked)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\VSCode&#x27; -Name &#x27;ChatEditorPreferCopilotHarness&#x27; -Type DWord -Value 1
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Configure whether VS Code uses the Agent Host Copilot SDK instead of the local harness for new editor chat sessions.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="ChatCustomizationMarketplace.html">ChatCustomizationMarketplace</a><div class="snip">Shows Browse instead of Overview when a customization marketplace source is enabled. When disabled, marketpla…</div></li><li><a href="ChatDefaultConfiguration.html">ChatDefaultConfiguration</a><div class="snip">Sets the default configuration for new agent sessions, as a JSON object with an optional &quot;mode&quot; (&quot;interactive…</div></li><li><a href="ChatDefaultModel.html">ChatDefaultModel</a><div class="snip">Sets the default chat model for new conversations. Accepts &quot;auto&quot;, a model family name (such as &quot;opus&quot; or &quot;ge…</div></li><li><a href="ChatDeniedMcpServers.html">ChatDeniedMcpServers</a><div class="snip">Denylist of Model Context Protocol servers. Servers matching any entry are blocked from being installed or ru…</div></li><li><a href="ChatEnabledPlugins.html">ChatEnabledPlugins</a><div class="snip">Plugin enablement. Keys are plugin IDs in `{plugin}@{marketplace}` form; values enable or disable the plugin.</div></li><li><a href="ChatExtraMarketplaces.html">ChatExtraMarketplaces</a><div class="snip">Additional plugin marketplaces to query. Keys are marketplace names; values are GitHub shorthand (`owner/repo…</div></li><li><a href="ChatHooks.html">ChatHooks</a><div class="snip">Controls whether chat hooks are executed at strategic points during an agent&#x27;s workflow. Hooks are loaded fro…</div></li><li><a href="ChatMCP.html">ChatMCP</a><div class="snip">Controls access to installed Model Context Protocol servers.</div></li></ul><p>All 51 policies in <a href="../../browse/visual-studio-code/visual-studio-code--chat.html">Chat</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

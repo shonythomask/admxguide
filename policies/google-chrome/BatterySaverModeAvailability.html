@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enable Battery Saver Mode (BatterySaverModeAvailability) | Google Chrome policy | ADMX Guide</title>
+<meta name="description" content="This policy enables or disables the Battery Saver Mode setting. On Chrome, this setting makes it so that frame rate is throttled to lower power consumptio…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/google-chrome/BatterySaverModeAvailability.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Enable Battery Saver Mode (BatterySaverModeAvailability) | Google Chrome policy | ADMX Guide">
+<meta property="og:description" content="This policy enables or disables the Battery Saver Mode setting. On Chrome, this setting makes it so that frame rate is throttled to lower power consumptio…">
+<meta property="og:url" content="https://admxguide.com/policies/google-chrome/BatterySaverModeAvailability.html">
+<meta property="og:image" content="https://admxguide.com/social/google-chrome.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Enable Battery Saver Mode (BatterySaverModeAvailability) | Google Chrome policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/google-chrome.png">
+<meta name="twitter:image:alt" content="Enable Battery Saver Mode (BatterySaverModeAvailability) | Google Chrome policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Enable Battery Saver Mode", "description": "This policy enables or disables the Battery Saver Mode setting. On Chrome, this setting makes it so that frame rate is throttled to lower power consumptio…", "url": "https://admxguide.com/policies/google-chrome/BatterySaverModeAvailability.html", "about": "Google Chrome", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/index.html"}, {"@type": "ListItem", "position": 3, "name": "Google", "item": "https://admxguide.com/browse/google-chrome/google.html"}, {"@type": "ListItem", "position": 4, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/google--google-chrome.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/google-chrome/index.html">Google Chrome</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/google-chrome/index.html">Google Chrome</a> › <a href="../../browse/google-chrome/google.html">Google</a> › <a href="../../browse/google-chrome/google--google-chrome.html">Google Chrome</a></div>
+<h1>Enable Battery Saver Mode</h1>
+
+<p><a class="open-link" href="../../apps/google-chrome.html#BatterySaverModeAvailability">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>BatterySaverModeAvailability</code></td></tr><tr><th>Category</th><td><a href="../../browse/google-chrome/google--google-chrome.html">Google › Google Chrome</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Google › Google Chrome</code><br><code>User Configuration › Policies › Administrative Templates › Google › Google Chrome</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>chrome.admx</code> (template version 158.0.8127.89)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Google\Chrome</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Google\Chrome</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Enable Battery Saver Mode</td><td><code>BatterySaverModeAvailability</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Battery Saver Mode will be disabled.</li><li><code>1</code> — Battery Saver Mode will be enabled when the device is on battery power and battery level is low.</li><li><code>2</code> — This value is deprecated as of M121. In M121 and after, values will be treated as EnabledBelowThreshold.</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Enable Battery Saver Mode
+#   0 = Battery Saver Mode will be disabled.
+#   1 = Battery Saver Mode will be enabled when the device is on battery power and battery level is low.
+#   2 = This value is deprecated as of M121. In M121 and after, values will be treated as EnabledBelowThreshold.
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome&#x27; -ValueName &#x27;BatterySaverModeAvailability&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome&#x27; -ValueName &#x27;BatterySaverModeAvailability&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Google\Chrome&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Enable Battery Saver Mode
+#   0 = Battery Saver Mode will be disabled.
+#   1 = Battery Saver Mode will be enabled when the device is on battery power and battery level is low.
+#   2 = This value is deprecated as of M121. In M121 and after, values will be treated as EnabledBelowThreshold.
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Google\Chrome&#x27; -Name &#x27;BatterySaverModeAvailability&#x27; -Type DWord -Value 0
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy enables or disables the Battery Saver Mode setting.<br>On Chrome, this setting makes it so that frame rate is throttled to lower power consumption. If this policy is unset, the end user can control this setting in chrome://settings/performance.<br>On ChromeOS, this setting makes it so that frame rate and CPU frequency are throttled, backlights are dimmed, and Android is put in Battery Saver Mode. On devices with multiple CPUs, some CPUs will be turned off.<br>The different levels are:<br>Disabled (0): Battery Saver Mode will be disabled.<br>EnabledBelowThreshold (1): Battery Saver Mode will be enabled when the device is on battery power and battery level is low.<br>EnabledOnBattery (2): This value is deprecated as of M121. From M121 onwards, values will be      treated as EnabledBelowThreshold.</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/BatterySaverModeAvailability.html">Enable Battery Saver Mode</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Google Chrome</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Google\Chrome</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>BatterySaverModeAvailability</td><td>BatterySaverModeAvailability</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>0 (Battery Saver Mode will be disabled.), 1 (Battery Saver Mode will be enabled when the device is on battery power and battery level is low.), 2 (This value is deprecated as of M121. In M121 and after, values will be treated as EnabledBelowThreshold.)</td><td>0 (Battery Saver Mode will be disabled.), 1 (Battery Saver Mode will be enabled when the device is on battery power and battery level is low.), 2 (This value is deprecated as of M121. In M121 and after, values will be treated as EnabledBelowThreshold.)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="AmbientAuthenticationInPrivateModesEnabled.html">Enable Ambient Authentication for profile types.</a><div class="snip">Configuring this policy will allow/disallow ambient authentication for Incognito and Guest profiles in Google…</div></li><li><a href="ApplicationBoundEncryptionEnabled.html">Enable Application Bound Encryption</a><div class="snip">Setting the policy to Enabled or leaving it unset binds encryption keys used for local data storage to Google…</div></li><li><a href="HttpsUpgradesEnabled.html">Enable automatic HTTPS upgrades</a><div class="snip">Google Chrome attempts to upgrade some navigations from HTTP to HTTPS, when possible. This policy can be used…</div></li><li><a href="BackgroundTabFreezingEnabled.html">Enable background tab freezing</a><div class="snip">Controls whether Google Chrome freezes inactive background tabs to save CPU and memory. When background tab f…</div></li><li><a href="BookmarkBarEnabled.html">Enable Bookmark Bar</a><div class="snip">Setting the policy to True displays a bookmark bar in Google Chrome. Setting the policy to False means users…</div></li><li><a href="ComponentUpdatesEnabled.html">Enable component updates in Google Chrome</a><div class="snip">Enables component updates for all components in Google Chrome when not set or set to enabled. If set to disab…</div></li><li><a href="AllowDeletingBrowserHistory.html">Enable deleting browser and download history</a><div class="snip">Setting the policy to Enabled or leaving it unset means browser history and download history can be deleted i…</div></li><li><a href="DesktopSharingHubEnabled.html">Enable desktop sharing in the omnibox and 3-dot menu</a><div class="snip">Setting the policy to True or leaving it unset lets users share or save the current webpage using actions pro…</div></li></ul><p>All 233 policies in <a href="../../browse/google-chrome/google--google-chrome.html">Google Chrome</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

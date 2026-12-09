@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enable Site Isolation for specified origins | Brave policy | ADMX Guide</title>
+<meta name="description" content="Specify a list of origins that run in a dedicated process. On Android, this policy only works on devices with sufficient memory (strictly more than 3.2GB…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/brave/IsolateOrigins.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Enable Site Isolation for specified origins | Brave policy | ADMX Guide">
+<meta property="og:description" content="Specify a list of origins that run in a dedicated process. On Android, this policy only works on devices with sufficient memory (strictly more than 3.2GB…">
+<meta property="og:url" content="https://admxguide.com/policies/brave/IsolateOrigins.html">
+<meta property="og:image" content="https://admxguide.com/social/brave.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Enable Site Isolation for specified origins | Brave policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/brave.png">
+<meta name="twitter:image:alt" content="Enable Site Isolation for specified origins | Brave policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Enable Site Isolation for specified origins", "description": "Specify a list of origins that run in a dedicated process. On Android, this policy only works on devices with sufficient memory (strictly more than 3.2GB…", "url": "https://admxguide.com/policies/brave/IsolateOrigins.html", "about": "Brave", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Brave", "item": "https://admxguide.com/browse/brave/index.html"}, {"@type": "ListItem", "position": 3, "name": "Brave Software", "item": "https://admxguide.com/browse/brave/brave-software.html"}, {"@type": "ListItem", "position": 4, "name": "Brave", "item": "https://admxguide.com/browse/brave/brave-software--brave.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/brave/index.html">Brave</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/brave/index.html">Brave</a> › <a href="../../browse/brave/brave-software.html">Brave Software</a> › <a href="../../browse/brave/brave-software--brave.html">Brave</a></div>
+<h1>Enable Site Isolation for specified origins</h1>
+
+<p><a class="open-link" href="../../apps/brave.html#IsolateOrigins">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>IsolateOrigins</code></td></tr><tr><th>Category</th><td><a href="../../browse/brave/brave-software--brave.html">Brave Software › Brave</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Brave Software › Brave</code><br><code>User Configuration › Policies › Administrative Templates › Brave Software › Brave</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>brave.admx</code> (template version 159.1.103.7)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Enable Site Isolation for specified origins</td><td><code>IsolateOrigins</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 1000000</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Enable Site Isolation for specified origins (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave&#x27; -ValueName &#x27;IsolateOrigins&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave&#x27; -ValueName &#x27;IsolateOrigins&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Enable Site Isolation for specified origins (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave&#x27; -Name &#x27;IsolateOrigins&#x27; -Type String -Value &#x27;your value&#x27;
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Specify a list of origins that run in a dedicated process.</p>
+<p>On Android, this policy only works on devices with sufficient memory (strictly more than 3.2GB RAM), as isolating too many sites on resource-constrained devices may cause performance problems. For resource-constrained Android devices, please use IsolateOriginsShortlist instead.</p>
+<p>Devices with less than 1GB memory are not recommended to configure any process isolation specifically.</p>
+<p>Each named origin&#x27;s process will only be allowed to contain documents from that origin and its subdomains. For example, specifying https://a1.example.com/ allows https://a2.a1.example.com/ in the same process, but not https://example.com or https://b.example.com.</p>
+<p>Since Brave 77, you can also specify a range of origins to isolate using a wildcard. For example, specifying https://[*.]corp.example.com will give every origin underneath https://corp.example.com its own dedicated process, including https://corp.example.com itself, https://a1.corp.example.com, and https://a2.a1.corp.example.com.</p>
+<p>Note that all sites (i.e., scheme plus eTLD+1, such as https://example.com) are already isolated by default on Desktop platforms, as noted in the SitePerProcess policy. This IsolateOrigins policy is useful to isolate specific origins at a finer granularity (e.g., https://a.example.com).</p>
+<p>Note that Android isolates certain sensitive sites by default starting in Brave version 77, and this policy extends that mode to isolate specific additional origins.</p>
+<p>Also note that origins isolated by this policy will be unable to script other origins in the same site, which is otherwise possible if two same-site documents modify their document.domain values to match. Administrators should confirm this uncommon behavior is not used on an origin before isolating it.</p>
+<p>Setting the policy to an empty string or leaving it unset means site isolation won&#x27;t be required for any specific origins. Users can still turn on process isolation manually, through the command line flag.</p>
+<p>Example value: https://a.example.com/,https://othersite.org/,https://[*.]corp.example.com</p></div>
+<h2>Also in Microsoft Edge</h2><p>This policy exists under the same name in Microsoft Edge: <a href="../edge/IsolateOrigins.html">Enable site isolation for specific origins</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Brave</th><th>Microsoft Edge</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Enable Site Isolation for specified origins</td><td>Enable site isolation for specific origins</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\BraveSoftware\Brave</td><td>HKLM\Software\Policies\Microsoft\Edge</td></tr><tr class=""><th>Value name</th><td>IsolateOrigins</td><td>IsolateOrigins</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: text box</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Edge version 77, Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/IsolateOrigins.html">Enable Site Isolation for specified origins</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Brave</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\BraveSoftware\Brave</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>IsolateOrigins</td><td>IsolateOrigins</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: text box</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="PromotionsEnabled.html">Enable showing promotional content</a><div class="snip">Setting the policy to True or leaving it unset lets Brave show users product promotional content. Setting the…</div></li><li><a href="SignedHTTPExchangeEnabled.html">Enable Signed HTTP Exchange (SXG) support</a><div class="snip">Setting the policy to True or leaving it unset means Brave will accept web contents served as Signed HTTP Exc…</div></li><li><a href="SigninInterceptionEnabled.html">Enable signin interception</a><div class="snip">This settings enables or disables signin interception. When this policy not set or is enabled, the signin int…</div></li><li><a href="SilentPrintingEnabled.html">Enable Silent Printing</a><div class="snip">Setting this policy to true enables silent printing, which immediately closes print preview window when opene…</div></li><li><a href="SpellcheckEnabled.html">Enable spellcheck</a><div class="snip">Setting the policy to Enabled turns spellcheck on, and users can&#x27;t turn it off. On Microsoft® Windows®, Googl…</div></li><li><a href="StandardizedBrowserZoomEnabled.html">Enable Standardized Browser Zoom Behavior</a><div class="snip">This policy enables conformance to the newly-adopted specification of CSS zoom. When this policy is Enabled o…</div></li><li><a href="StrictMimetypeCheckForWorkerScriptsEnabled.html">Enable strict MIME type checking for worker scripts</a><div class="snip">This policy enables strict MIME type checking for worker scripts. When enabled or unset, then worker scripts…</div></li><li><a href="NetworkServiceSandboxEnabled.html">Enable the network service sandbox</a><div class="snip">This policy controls whether or not the network service process runs sandboxed. If this policy is enabled, th…</div></li></ul><p>All 233 policies in <a href="../../browse/brave/brave-software--brave.html">Brave</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

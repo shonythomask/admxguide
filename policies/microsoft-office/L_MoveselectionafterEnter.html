@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Move selection after Enter | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="Enabling this policy selects the Advanced (Editing Options) user option to &quot;After pressing Enter, move selection&quot;.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_MoveselectionafterEnter.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Move selection after Enter | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="Enabling this policy selects the Advanced (Editing Options) user option to &quot;After pressing Enter, move selection&quot;.">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_MoveselectionafterEnter.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Move selection after Enter | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Move selection after Enter | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Move selection after Enter", "description": "Enabling this policy selects the Advanced (Editing Options) user option to \"After pressing Enter, move selection\".", "url": "https://admxguide.com/policies/microsoft-office/L_MoveselectionafterEnter.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Excel 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-excel-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Excel Options", "item": "https://admxguide.com/browse/microsoft-office/microsoft-excel-2016--excel-options.html"}, {"@type": "ListItem", "position": 5, "name": "Advanced", "item": "https://admxguide.com/browse/microsoft-office/microsoft-excel-2016--excel-options--advanced.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-excel-2016.html">Microsoft Excel 2016</a> › <a href="../../browse/microsoft-office/microsoft-excel-2016--excel-options.html">Excel Options</a> › <a href="../../browse/microsoft-office/microsoft-excel-2016--excel-options--advanced.html">Advanced</a></div>
+<h1>Move selection after Enter</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_MoveselectionafterEnter">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_MoveselectionafterEnter</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-excel-2016--excel-options--advanced.html">Microsoft Excel 2016 › Excel Options › Advanced</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Excel 2016 › Excel Options › Advanced</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>excel16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\excel\options\binaryoptions</code></td></tr><tr><th>Value name</th><td><code>fentermove_75_1</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>0</code></td></tr><tr><th>Disabled value</th><td><code>1</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\excel\options\binaryoptions]
+&quot;fentermove_75_1&quot;=dword:00000000
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\excel\options\binaryoptions]
+&quot;fentermove_75_1&quot;=dword:00000001
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\excel\options\binaryoptions&#x27; -ValueName &#x27;fentermove_75_1&#x27; -Type DWord -Value 0
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\excel\options\binaryoptions&#x27; -ValueName &#x27;fentermove_75_1&#x27; -Type DWord -Value 1
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\excel\options\binaryoptions&#x27; -ValueName &#x27;fentermove_75_1&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\excel\options\binaryoptions&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\excel\options\binaryoptions&#x27; -Name &#x27;fentermove_75_1&#x27; -Type DWord -Value 0
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\excel\options\binaryoptions&#x27; -Name &#x27;fentermove_75_1&#x27; -Type DWord -Value 1
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Enabling this policy selects the Advanced (Editing Options) user option to &quot;After pressing Enter, move selection&quot;.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_ExcelForceSupportForUnicodeSurrogates.html">Force support for Unicode surrogates in Excel 2021 and Excel 2024</a><div class="snip">Warning: this setting alters how your app calculates LEN, MID, SEARCH, FIND and REPLACE and forces files to C…</div></li><li><a href="L_Functiontooltips.html">Function tooltips</a><div class="snip">Enabling this setting selects the Advanced (Display) user option to &quot;Show function ScreenTips&quot;.</div></li><li><a href="L_Ignoreotherapplications.html">Ignore other applications</a><div class="snip">This policy setting controls whether Excel can exchange data with other applications that use Dynamic Data Ex…</div></li><li><a href="L_MicrosoftExcelmenuorHelpkey.html">Microsoft Excel menu or Help key</a><div class="snip">This policy setting allows you to set the ASCII value for the key of choice (e.g. &#x27;/&#x27;=47).</div></li><li><a href="L_MoveselectionafterEnterdirection.html">Move selection after Enter direction</a><div class="snip">Specifies the direction that the selection is moved after the Enter key is pressed.</div></li><li><a href="L_SetNumberOfPlacesInTheRecentPlacesList__excel16.html">Number of folders in the Recent Folders list</a><div class="snip">This policy setting specifies the number of unpinned entries displayed in the Recent Folders list that appear…</div></li><li><a href="L_Recentlyusedfilelist__excel16.html">Number of workbooks in the Recent Workbooks list</a><div class="snip">This policy setting specifies the number of entries displayed in the Recent Workbooks list that appears when…</div></li><li><a href="L_ShowAlertIfNotDefault.html">Show Alert if Excel is not the default for its associated file types</a><div class="snip">This policy setting controls the &quot;Tell me if Microsoft Excel isn&#x27;t the default progam for viewing and editing…</div></li></ul><p>All 33 policies in <a href="../../browse/microsoft-office/microsoft-excel-2016--excel-options--advanced.html">Advanced</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

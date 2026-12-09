@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Set the IPv6 route-probe address for PAC scripts | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="This policy sets the IPv6 destination that Microsoft Edge uses to determine the local network address or addresses returned to PAC scripts by the myIpAddr…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/PacMyIpAddressIPv6ProbeAddress.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Set the IPv6 route-probe address for PAC scripts | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="This policy sets the IPv6 destination that Microsoft Edge uses to determine the local network address or addresses returned to PAC scripts by the myIpAddr…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/PacMyIpAddressIPv6ProbeAddress.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Set the IPv6 route-probe address for PAC scripts | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Set the IPv6 route-probe address for PAC scripts | Microsoft Edge policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Set the IPv6 route-probe address for PAC scripts", "description": "This policy sets the IPv6 destination that Microsoft Edge uses to determine the local network address or addresses returned to PAC scripts by the myIpAddr…", "url": "https://admxguide.com/policies/edge/PacMyIpAddressIPv6ProbeAddress.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Proxy server", "item": "https://admxguide.com/browse/edge/microsoft-edge--proxy-server.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--proxy-server.html">Proxy server</a></div>
+<h1>Set the IPv6 route-probe address for PAC scripts</h1>
+
+<p><a class="open-link" href="../../apps/edge.html#PacMyIpAddressIPv6ProbeAddress">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>PacMyIpAddressIPv6ProbeAddress</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--proxy-server.html">Microsoft Edge › Proxy server</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › Proxy server</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › Proxy server</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 153, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Set the IPv6 route-probe address for PAC scripts</td><td><code>PacMyIpAddressIPv6ProbeAddress</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 1000000</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Set the IPv6 route-probe address for PAC scripts (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;PacMyIpAddressIPv6ProbeAddress&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;PacMyIpAddressIPv6ProbeAddress&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Set the IPv6 route-probe address for PAC scripts (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;PacMyIpAddressIPv6ProbeAddress&#x27; -Type String -Value &#x27;your value&#x27;
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy sets the IPv6 destination that Microsoft Edge uses to determine the local network address or addresses returned to PAC scripts by the myIpAddress() and myIpAddressEx() helper functions. The route probe sends no application data.</p>
+<p>This policy applies only when Microsoft Edge uses its built-in proxy resolver to evaluate PAC scripts. It doesn&#x27;t apply when a native or system resolver is used.</p>
+<p>If you configure this policy, set it to a valid IPv6 address literal. Host names, malformed values, IPv4 addresses, loopback addresses, link-local addresses, and multicast addresses are rejected. IPv4-mapped IPv6 addresses and the unspecified address are also rejected. Private addresses are supported.</p>
+<p>If you don&#x27;t configure this policy or configure it with an empty string, Microsoft Edge uses its built-in default IPv6 destination. The built-in destination can change between versions.</p>
+<p>A browser restart is required for changes to take effect.</p>
+<p>Example value: 2001:db8::1</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="ProxyBypassList.html">Configure proxy bypass rules (deprecated)</a><div class="snip">DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release…</div></li><li><a href="ProxyMode.html">Configure proxy server settings (deprecated)</a><div class="snip">DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release…</div></li><li><a href="ProxySettings.html">Proxy settings</a><div class="snip">Configures the proxy settings for Microsoft Edge. If you enable this policy, Microsoft Edge ignores all proxy…</div></li><li><a href="PacMyIpAddressIPv4ProbeAddress.html">Set the IPv4 route-probe address for PAC scripts</a><div class="snip">This policy sets the IPv4 destination that Microsoft Edge uses to determine the local network address or addr…</div></li><li><a href="ProxyPacUrl.html">Set the proxy .pac file URL (deprecated)</a><div class="snip">DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release…</div></li></ul><p>All 7 policies in <a href="../../browse/edge/microsoft-edge--proxy-server.html">Proxy server</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

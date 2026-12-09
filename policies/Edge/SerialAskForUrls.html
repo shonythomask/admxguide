@@ -1,65 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Allow the Serial API on specific sites | ADMX Guide</title>
-
-<meta name="description" content="Allow the Serial API on specific sites ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Allow the Serial API on specific sites | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Specifies URL patterns for sites that are allowed to request access to a serial port. If not configured, Microsoft Edge uses the value from the DefaultSer…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/SerialAskForUrls.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Allow the Serial API on specific sites | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Specifies URL patterns for sites that are allowed to request access to a serial port. If not configured, Microsoft Edge uses the value from the DefaultSer…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/SerialAskForUrls.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Allow the Serial API on specific sites | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Allow the Serial API on specific sites | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Allow the Serial API on specific sites", "description": "Specifies URL patterns for sites that are allowed to request access to a serial port. If not configured, Microsoft Edge uses the value from the DefaultSer…", "url": "https://admxguide.com/policies/edge/SerialAskForUrls.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Allow the Serial API on specific sites</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#SerialAskForUrls">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>SerialAskForUrls</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 86, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Allow the Serial API on specific sites</td><td>—<div class="sub">Key: <code>Software\Policies\Microsoft\Edge\SerialAskForUrls</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Allow the Serial API on specific sites
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\SerialAskForUrls&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\SerialAskForUrls&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\SerialAskForUrls&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Allow the Serial API on specific sites
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\SerialAskForUrls&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>Specifies URL patterns for sites that are allowed to request access to a serial port.
-
-If not configured, Microsoft Edge uses the value from the DefaultSerialGuardSetting policy (if set), or the user's settings.
-
-For unmatched sites, the following order applies:
-
-1. 'SerialBlockedForUrls' (Block the Serial API on specific sites) (if matched).
-
-2. DefaultSerialGuardSetting (if set).
-
-3. User's settings.
-
-If URL patterns in this policy conflict with those in 'SerialBlockedForUrls', they will be ignored.
-
-For detailed information about valid url patterns, please see https://go.microsoft.com/fwlink/?linkid=2095322.
-
-Example value:
-
-https://www.contoso.com
-[*.]contoso.edu</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Specifies URL patterns for sites that are allowed to request access to a serial port.</p>
+<p>If not configured, Microsoft Edge uses the value from the DefaultSerialGuardSetting policy (if set), or the user&#x27;s settings.</p>
+<p>For unmatched sites, the following order applies:</p>
+<p>1. &#x27;SerialBlockedForUrls&#x27; (Block the Serial API on specific sites) (if matched).</p>
+<p>2. DefaultSerialGuardSetting (if set).</p>
+<p>3. User&#x27;s settings.</p>
+<p>If URL patterns in this policy conflict with those in &#x27;SerialBlockedForUrls&#x27;, they&#x27;re ignored.</p>
+<p>For detailed information about valid URL patterns, please see https://go.microsoft.com/fwlink/?linkid=2095322.</p>
+<p>Example value:</p>
+<p>https://www.contoso.com<br>[*.]contoso.edu</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/SerialAskForUrls.html">Allow the Serial API on these sites</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Allow the Serial API on specific sites</td><td>Allow the Serial API on these sites</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 86, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/SerialAskForUrls.html">Allow the Serial API on these sites</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Allow the Serial API on specific sites</td><td>Allow the Serial API on these sites</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 86, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="AudioProcessHighPriorityEnabled.html">Allow the audio process to run with priority above normal on Windows</a><div class="snip">This policy controls the priority of the audio process on Windows. If you enable this policy, the audio proce…</div></li><li><a href="AudioSandboxEnabled.html">Allow the audio sandbox to run</a><div class="snip">This policy controls the audio process sandbox. If you enable this policy, the audio process runs sandboxed.…</div></li><li><a href="SearchbarIsEnabledOnStartup.html">Allow the Search bar at Windows startup</a><div class="snip">Allows the Search bar to start running at Windows startup. If you enable: The Search bar starts running at Wi…</div></li><li><a href="WebWidgetIsEnabledOnStartup.html">Allow the Search bar at Windows startup (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 119. This policy is obsolete due to t…</div></li><li><a href="InternetExplorerIntegrationReloadInIEModeAllowed.html">Allow unconfigured sites to be reloaded in Internet Explorer mode</a><div class="snip">This policy allows users to reload unconfigured sites (ones that aren&#x27;t configured in the Enterprise Mode Sit…</div></li><li><a href="UserFeedbackAllowed.html">Allow user feedback</a><div class="snip">Microsoft Edge uses the Edge Feedback feature (enabled by default) to allow users to send feedback, suggestio…</div></li><li><a href="AllowGamesMenu.html">Allow users to access the games menu (deprecated)</a><div class="snip">DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release…</div></li><li><a href="MicrosoftOfficeMenuEnabled.html">Allow users to access the Microsoft Office menu (deprecated)</a><div class="snip">DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dynamic Code Settings | Google Chrome policy | ADMX Guide</title>
+<meta name="description" content="This policy controls the dynamic code settings for Google Chrome. Disabling dynamic code improves the security of Google Chrome by preventing potentially…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/google-chrome/DynamicCodeSettings.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Dynamic Code Settings | Google Chrome policy | ADMX Guide">
+<meta property="og:description" content="This policy controls the dynamic code settings for Google Chrome. Disabling dynamic code improves the security of Google Chrome by preventing potentially…">
+<meta property="og:url" content="https://admxguide.com/policies/google-chrome/DynamicCodeSettings.html">
+<meta property="og:image" content="https://admxguide.com/social/google-chrome.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dynamic Code Settings | Google Chrome policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/google-chrome.png">
+<meta name="twitter:image:alt" content="Dynamic Code Settings | Google Chrome policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Dynamic Code Settings", "description": "This policy controls the dynamic code settings for Google Chrome. Disabling dynamic code improves the security of Google Chrome by preventing potentially…", "url": "https://admxguide.com/policies/google-chrome/DynamicCodeSettings.html", "about": "Google Chrome", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/index.html"}, {"@type": "ListItem", "position": 3, "name": "Google", "item": "https://admxguide.com/browse/google-chrome/google.html"}, {"@type": "ListItem", "position": 4, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/google--google-chrome.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/google-chrome/index.html">Google Chrome</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/google-chrome/index.html">Google Chrome</a> › <a href="../../browse/google-chrome/google.html">Google</a> › <a href="../../browse/google-chrome/google--google-chrome.html">Google Chrome</a></div>
+<h1>Dynamic Code Settings</h1>
+
+<p><a class="open-link" href="../../apps/google-chrome.html#DynamicCodeSettings">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>DynamicCodeSettings</code></td></tr><tr><th>Category</th><td><a href="../../browse/google-chrome/google--google-chrome.html">Google › Google Chrome</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Google › Google Chrome</code><br><code>User Configuration › Policies › Administrative Templates › Google › Google Chrome</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>chrome.admx</code> (template version 158.0.8127.89)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Google\Chrome</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Google\Chrome</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Dynamic Code Settings</td><td><code>DynamicCodeSettings</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Default dynamic code settings</li><li><code>1</code> — Prevent the browser process from creating dynamic code</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Dynamic Code Settings
+#   0 = Default dynamic code settings
+#   1 = Prevent the browser process from creating dynamic code
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome&#x27; -ValueName &#x27;DynamicCodeSettings&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome&#x27; -ValueName &#x27;DynamicCodeSettings&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Google\Chrome&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Dynamic Code Settings
+#   0 = Default dynamic code settings
+#   1 = Prevent the browser process from creating dynamic code
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Google\Chrome&#x27; -Name &#x27;DynamicCodeSettings&#x27; -Type DWord -Value 0
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy controls the dynamic code settings for Google Chrome.</p>
+<p>Disabling dynamic code improves the security of Google Chrome by preventing potentially hostile dynamic code and third-party code from making changes to Google Chrome&#x27;s behavior, but might cause compatibility issues with third-party software (e.g. certain printer drivers) that must run inside the browser process.</p>
+<p>If the policy is set to 0 - Default or left unset then Google Chrome will use the default settings.</p>
+<p>If the policy is set to 1 - DisabledForBrowser then the Google Chrome browser process will be prevented from creating dynamic code.</p>
+<p>Note: Read more about process mitigation policies ( https://chromium.googlesource.com/chromium/src/+/HEAD/docs/design/sandbox.md#Process-mitigation-policies ).</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/DynamicCodeSettings.html">Dynamic Code Settings</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Google Chrome</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Google\Chrome</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>DynamicCodeSettings</td><td>DynamicCodeSettings</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>0 (Default dynamic code settings), 1 (Prevent the browser process from creating dynamic code)</td><td>0 (Default dynamic code settings), 1 (Prevent the browser process from creating dynamic code)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Microsoft Edge</h2><p>This policy exists under the same name in Microsoft Edge: <a href="../edge/DynamicCodeSettings.html">Dynamic Code Settings</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Google Chrome</th><th>Microsoft Edge</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Google\Chrome</td><td>HKLM\Software\Policies\Microsoft\Edge</td></tr><tr class=""><th>Value name</th><td>DynamicCodeSettings</td><td>DynamicCodeSettings</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>0 (Default dynamic code settings), 1 (Prevent the browser process from creating dynamic code)</td><td>0 (Default dynamic code settings), 1 (Prevent the browser process from creating dynamic code)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Edge version 128, Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="Disable3DAPIs.html">Disable support for 3D graphics APIs</a><div class="snip">Setting the policy to True (or setting HardwareAccelerationModeEnabled to False) prevents webpages from acces…</div></li><li><a href="SyncDisabled.html">Disable synchronization of data with Google</a><div class="snip">Setting the policy to Enabled turns off data synchronization in Google Chrome using Google-hosted synchroniza…</div></li><li><a href="DisableScreenshots.html">Disable taking screenshots</a><div class="snip">Setting the policy to Enabled disallows screenshots taken with keyboard shortcuts or extension APIs. Setting…</div></li><li><a href="DNSInterceptionChecksEnabled.html">DNS interception checks enabled</a><div class="snip">This policy configures a local switch that can be used to disable DNS interception checks. The checks attempt…</div></li><li><a href="WebAudioOutputBufferingEnabled.html">Enable adaptive buffering for Web Audio</a><div class="snip">This policy controls whether the browser uses adaptive buffering for Web Audio, which may decrease audio glit…</div></li><li><a href="BrowserAddPersonEnabled.html">Enable add person in user manager</a><div class="snip">If this policy is set to true or not configured, Google Chrome and Lacros will allow to add a new person from…</div></li><li><a href="AdvancedProtectionAllowed.html">Enable additional protections for users enrolled in the Advanced Protection program</a><div class="snip">This policy controls whether users enrolled in the Advanced Protection program receive extra protections. Som…</div></li><li><a href="AlternateErrorPagesEnabled.html">Enable alternate error pages</a><div class="snip">Setting the policy to True means Google Chrome uses alternate error pages built into (such as &quot;page not found…</div></li></ul><p>All 233 policies in <a href="../../browse/google-chrome/google--google-chrome.html">Google Chrome</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Turn off all user customizations | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting can prevent users from making any Quick Access Toolbar and the Ribbon customizations. This includes customizations made through user i…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_NoUserCustomizationPolicy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Turn off all user customizations | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting can prevent users from making any Quick Access Toolbar and the Ribbon customizations. This includes customizations made through user i…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_NoUserCustomizationPolicy.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Turn off all user customizations | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Turn off all user customizations | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Turn off all user customizations", "description": "This policy setting can prevent users from making any Quick Access Toolbar and the Ribbon customizations. This includes customizations made through user i…", "url": "https://admxguide.com/policies/microsoft-office/L_NoUserCustomizationPolicy.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Global Options", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--global-options.html"}, {"@type": "ListItem", "position": 5, "name": "Customize", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--global-options--customize.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016.html">Microsoft Office 2016</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--global-options.html">Global Options</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--global-options--customize.html">Customize</a></div>
+<h1>Turn off all user customizations</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_NoUserCustomizationPolicy">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_NoUserCustomizationPolicy</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016--global-options--customize.html">Microsoft Office 2016 › Global Options › Customize</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Office 2016 › Global Options › Customize</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\common\toolbars</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Disallow in Word</td><td><code>nousercustomization</code><div class="sub">Key: <code>software\policies\microsoft\office\16.0\common\toolbars\word</code></div></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>Disallow in Excel</td><td><code>nousercustomization</code><div class="sub">Key: <code>software\policies\microsoft\office\16.0\common\toolbars\excel</code></div></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>Disallow in PowerPoint</td><td><code>nousercustomization</code><div class="sub">Key: <code>software\policies\microsoft\office\16.0\common\toolbars\powerpoint</code></div></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>Disallow in Access</td><td><code>nousercustomization</code><div class="sub">Key: <code>software\policies\microsoft\office\16.0\common\toolbars\access</code></div></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>Disallow in Outlook</td><td><code>nousercustomization</code><div class="sub">Key: <code>software\policies\microsoft\office\16.0\common\toolbars\outlook</code></div></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>Disallow in SharePoint Designer</td><td><code>nousercustomization</code><div class="sub">Key: <code>software\policies\microsoft\office\sharepoint designer</code></div></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>Disallow in Publisher</td><td><code>nousercustomization</code><div class="sub">Key: <code>software\policies\microsoft\office\16.0\common\toolbars\publisher</code></div></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>Disallow in Project</td><td><code>nousercustomization</code><div class="sub">Key: <code>software\policies\microsoft\office\16.0\common\toolbars\project</code></div></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>Disallow in Visio</td><td><code>nousercustomization</code><div class="sub">Key: <code>software\policies\microsoft\office\16.0\common\toolbars\visio</code></div></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>Disallow in OneNote</td><td><code>nousercustomization</code><div class="sub">Key: <code>software\policies\microsoft\office\16.0\common\toolbars\onenote</code></div></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>Disallow in InfoPath</td><td><code>nousercustomization</code><div class="sub">Key: <code>software\policies\microsoft\office\16.0\common\toolbars\infopath</code></div></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>Disallow in SharePoint Workspace</td><td><code>nousercustomization</code><div class="sub">Key: <code>software\policies\microsoft\office\16.0\common\toolbars\groove</code></div></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Disallow in Word (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\word&#x27; -ValueName &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in Excel (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\excel&#x27; -ValueName &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in PowerPoint (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\powerpoint&#x27; -ValueName &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in Access (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\access&#x27; -ValueName &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in Outlook (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\outlook&#x27; -ValueName &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in SharePoint Designer (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\sharepoint designer&#x27; -ValueName &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in Publisher (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\publisher&#x27; -ValueName &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in Project (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\project&#x27; -ValueName &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in Visio (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\visio&#x27; -ValueName &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in OneNote (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\onenote&#x27; -ValueName &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in InfoPath (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\infopath&#x27; -ValueName &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in SharePoint Workspace (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\groove&#x27; -ValueName &#x27;nousercustomization&#x27; -Type DWord -Value 1
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\word&#x27; -ValueName &#x27;nousercustomization&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\excel&#x27; -ValueName &#x27;nousercustomization&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\powerpoint&#x27; -ValueName &#x27;nousercustomization&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\access&#x27; -ValueName &#x27;nousercustomization&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\outlook&#x27; -ValueName &#x27;nousercustomization&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\sharepoint designer&#x27; -ValueName &#x27;nousercustomization&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\publisher&#x27; -ValueName &#x27;nousercustomization&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\project&#x27; -ValueName &#x27;nousercustomization&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\visio&#x27; -ValueName &#x27;nousercustomization&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\onenote&#x27; -ValueName &#x27;nousercustomization&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\infopath&#x27; -ValueName &#x27;nousercustomization&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\toolbars\groove&#x27; -ValueName &#x27;nousercustomization&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\word&#x27; -Force | Out-Null
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\excel&#x27; -Force | Out-Null
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\powerpoint&#x27; -Force | Out-Null
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\access&#x27; -Force | Out-Null
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\outlook&#x27; -Force | Out-Null
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\sharepoint designer&#x27; -Force | Out-Null
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\publisher&#x27; -Force | Out-Null
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\project&#x27; -Force | Out-Null
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\visio&#x27; -Force | Out-Null
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\onenote&#x27; -Force | Out-Null
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\infopath&#x27; -Force | Out-Null
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\groove&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Disallow in Word (checked)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\word&#x27; -Name &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in Excel (checked)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\excel&#x27; -Name &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in PowerPoint (checked)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\powerpoint&#x27; -Name &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in Access (checked)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\access&#x27; -Name &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in Outlook (checked)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\outlook&#x27; -Name &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in SharePoint Designer (checked)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\sharepoint designer&#x27; -Name &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in Publisher (checked)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\publisher&#x27; -Name &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in Project (checked)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\project&#x27; -Name &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in Visio (checked)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\visio&#x27; -Name &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in OneNote (checked)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\onenote&#x27; -Name &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in InfoPath (checked)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\infopath&#x27; -Name &#x27;nousercustomization&#x27; -Type DWord -Value 1
+# Disallow in SharePoint Workspace (checked)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\toolbars\groove&#x27; -Name &#x27;nousercustomization&#x27; -Type DWord -Value 1
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting can prevent users from making any Quick Access Toolbar and the Ribbon customizations.  This includes customizations made through user interface (UI) entry points, or loaded from documents or templates.</p>
+<p>If you enable this policy setting, users will not be able to customize the Quick Access Toolbar and Ribbon through either the Quick Access Toolbar and Ribbon tabs in the application&#x27;s Office Center dialog box, or the right-click menu on the Ribbon.  In addition, Quick Access Toolbar and Ribbon customizations originating from documents or templates will not be loaded when these documents are opened.</p>
+<p>If you disable or do not configure this policy setting, users can make Quick Access Toolbar and Ribbon customizations through the UI, as well as load them from documents and templates.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_Largeicons.html">Large icons</a><div class="snip">Checks/Unchecks the corresponding UI option. This option only applies to CommandBars UI.</div></li><li><a href="L_Listfontnamesintheirfont.html">List font names in their font</a><div class="snip">Checks/Unchecks the corresponding UI option. This option only applies to CommandBars UI.</div></li><li><a href="L_Menuanimations.html">Menu animations</a><div class="snip">Checks/Unchecks the corresponding UI option. This option only applies to CommandBars UI.</div></li><li><a href="L_ShowshortcutkeysinScreenTips.html">Show shortcut keys in ScreenTips</a><div class="snip">Checks/Unchecks the corresponding UI option.</div></li><li><a href="L_DisableToolbarCustomizationUIPolicy.html">Turn off user customizations via UI</a><div class="snip">This policy setting can prevent users from customizing both the Quick Access Toolbar and Ribbon through the u…</div></li></ul><p>All 10 policies in <a href="../../browse/microsoft-office/microsoft-office-2016--global-options--customize.html">Customize</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

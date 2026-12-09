@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allowed Origins for Proxied WebAuthn Requests from Remote Desktop Applications. | Brave policy | ADMX Guide</title>
+<meta name="description" content="A list of origins of remote desktop client apps that may execute WebAuthn API requests that originate from a browsing session on a remote host. Any origin…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/brave/WebAuthenticationRemoteDesktopAllowedOrigins.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Allowed Origins for Proxied WebAuthn Requests from Remote Desktop Applications. | Brave policy | ADMX Guide">
+<meta property="og:description" content="A list of origins of remote desktop client apps that may execute WebAuthn API requests that originate from a browsing session on a remote host. Any origin…">
+<meta property="og:url" content="https://admxguide.com/policies/brave/WebAuthenticationRemoteDesktopAllowedOrigins.html">
+<meta property="og:image" content="https://admxguide.com/social/brave.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Allowed Origins for Proxied WebAuthn Requests from Remote Desktop Applications. | Brave policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/brave.png">
+<meta name="twitter:image:alt" content="Allowed Origins for Proxied WebAuthn Requests from Remote Desktop Applications. | Brave policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Allowed Origins for Proxied WebAuthn Requests from Remote Desktop Applications.", "description": "A list of origins of remote desktop client apps that may execute WebAuthn API requests that originate from a browsing session on a remote host. Any origin…", "url": "https://admxguide.com/policies/brave/WebAuthenticationRemoteDesktopAllowedOrigins.html", "about": "Brave", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Brave", "item": "https://admxguide.com/browse/brave/index.html"}, {"@type": "ListItem", "position": 3, "name": "Brave Software", "item": "https://admxguide.com/browse/brave/brave-software.html"}, {"@type": "ListItem", "position": 4, "name": "Brave", "item": "https://admxguide.com/browse/brave/brave-software--brave.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/brave/index.html">Brave</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/brave/index.html">Brave</a> › <a href="../../browse/brave/brave-software.html">Brave Software</a> › <a href="../../browse/brave/brave-software--brave.html">Brave</a></div>
+<h1>Allowed Origins for Proxied WebAuthn Requests from Remote Desktop Applications.</h1>
+
+<p><a class="open-link" href="../../apps/brave.html#WebAuthenticationRemoteDesktopAllowedOrigins">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>WebAuthenticationRemoteDesktopAllowedOrigins</code></td></tr><tr><th>Category</th><td><a href="../../browse/brave/brave-software--brave.html">Brave Software › Brave</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Brave Software › Brave</code><br><code>User Configuration › Policies › Administrative Templates › Brave Software › Brave</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>brave.admx</code> (template version 159.1.103.7)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Allowed Origins for Proxied WebAuthn Requests from Remote Desktop Applications.</td><td>—<div class="sub">Key: <code>Software\Policies\BraveSoftware\Brave\WebAuthenticationRemoteDesktopAllowedOrigins</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Allowed Origins for Proxied WebAuthn Requests from Remote Desktop Applications.
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave\WebAuthenticationRemoteDesktopAllowedOrigins&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave\WebAuthenticationRemoteDesktopAllowedOrigins&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave\WebAuthenticationRemoteDesktopAllowedOrigins&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Allowed Origins for Proxied WebAuthn Requests from Remote Desktop Applications.
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave\WebAuthenticationRemoteDesktopAllowedOrigins&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>A list of origins of remote desktop client apps that may execute WebAuthn API<br>requests that originate from a browsing session on a remote host.</p>
+<p>Any origin configured in this policy can make WebAuthn requests for Relying<br>Party IDs (RP IDs) that it would normally not allowed to be able to claim.</p>
+<p>Only valid HTTPS origins are allowed. Wildcards are not supported.<br>Any invalid entries are ignored.</p>
+<p>This policy only applies to affiliated users.</p>
+<p>Example value:</p>
+<p>https://remotedesktop.google.com<br>https://vdi.corp.example<br>https://server:8080/</p></div>
+<h2>Also in Microsoft Edge</h2><p>This policy exists under the same name in Microsoft Edge: <a href="../edge/WebAuthenticationRemoteDesktopAllowedOrigins.html">Allowed Origins for Proxied WebAuthn Requests from Remote Desktop Applications.</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Brave</th><th>Microsoft Edge</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\BraveSoftware\Brave</td><td>HKLM\Software\Policies\Microsoft\Edge</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Edge version 137, Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/WebAuthenticationRemoteDesktopAllowedOrigins.html">Allowed Origins for Proxied WebAuthn Requests from Remote Desktop Applications.</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Brave</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\BraveSoftware\Brave</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="NTPCustomBackgroundEnabled.html">Allow users to customize the background on the New Tab page</a><div class="snip">If the policy is set to false, the New Tab page won&#x27;t allow users to customize the background. Any existing c…</div></li><li><a href="AllowWebAuthnWithBrokenTlsCerts.html">Allow Web Authentication requests on sites with broken TLS certificates.</a><div class="snip">If set to Enabled, Brave will allow Web Authentication requests on websites that have TLS certificates with e…</div></li><li><a href="WebRtcTextLogCollectionAllowed.html">Allow WebRTC text logs collection from Google Services</a><div class="snip">Setting the policy to enabled means Brave can collect WebRTC text logs from Google services such as Google Me…</div></li><li><a href="PaymentMethodQueryEnabled.html">Allow websites to query for available payment methods.</a><div class="snip">Allows you to set whether websites are allowed to check if the user has payment methods saved. If this policy…</div></li><li><a href="OriginAgentClusterDefaultEnabled.html">Allows origin-keyed agent clustering by default.</a><div class="snip">This policy allows origin-keyed agent clustering by default. The Origin-Agent-Cluster HTTP header controls wh…</div></li><li><a href="AlwaysOpenPdfExternally.html">Always Open PDF files externally</a><div class="snip">Setting the policy to Enabled turns the internal PDF viewer off in Brave, treats PDF files as a download, and…</div></li><li><a href="ApplicationLocaleValue.html">Application locale</a><div class="snip">Setting the policy specifies the locale Brave uses. Turning it off or leaving it unset means the locale will…</div></li><li><a href="PromptForDownloadLocation.html">Ask where to save each file before downloading</a><div class="snip">Setting the policy to Enabled means users are asked where to save each file before downloading. Setting the p…</div></li></ul><p>All 233 policies in <a href="../../browse/brave/brave-software--brave.html">Brave</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

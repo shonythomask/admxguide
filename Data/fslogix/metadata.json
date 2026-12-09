@@ -1,0 +1,11 @@
+{
+  "appId": "fslogix",
+  "displayName": "FSLogix",
+  "vendor": "Microsoft",
+  "policyCount": 115,
+  "sourceVersion": null,
+  "sourceFiles": [
+    "fslogix.admx"
+  ],
+  "lastUpdated": "2026-12-09"
+}

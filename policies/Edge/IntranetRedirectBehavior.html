@@ -1,64 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Intranet Redirection Behavior | ADMX Guide</title>
-
-<meta name="description" content="Intranet Redirection Behavior ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Intranet Redirection Behavior | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="This policy configures behavior for intranet redirection via DNS interception checks. The checks attempt to discover whether the browser is behind a proxy…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/IntranetRedirectBehavior.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Intranet Redirection Behavior | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="This policy configures behavior for intranet redirection via DNS interception checks. The checks attempt to discover whether the browser is behind a proxy…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/IntranetRedirectBehavior.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Intranet Redirection Behavior | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Intranet Redirection Behavior | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Intranet Redirection Behavior", "description": "This policy configures behavior for intranet redirection via DNS interception checks. The checks attempt to discover whether the browser is behind a proxy…", "url": "https://admxguide.com/policies/edge/IntranetRedirectBehavior.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Intranet Redirection Behavior</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#IntranetRedirectBehavior">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>IntranetRedirectBehavior</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 88, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Intranet Redirection Behavior</td><td><code>IntranetRedirectBehavior</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Use default browser behavior.</li><li><code>1</code> — Disable DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.</li><li><code>2</code> — Disable DNS interception checks; allow did-you-mean &quot;http://intranetsite/&quot; infobars.</li><li><code>3</code> — Allow DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.</li></ul></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Intranet Redirection Behavior
+#   0 = Use default browser behavior.
+#   1 = Disable DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.
+#   2 = Disable DNS interception checks; allow did-you-mean &quot;http://intranetsite/&quot; infobars.
+#   3 = Allow DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;IntranetRedirectBehavior&#x27; -Type DWord -Value 0
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;IntranetRedirectBehavior&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Intranet Redirection Behavior
+#   0 = Use default browser behavior.
+#   1 = Disable DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.
+#   2 = Disable DNS interception checks; allow did-you-mean &quot;http://intranetsite/&quot; infobars.
+#   3 = Allow DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;IntranetRedirectBehavior&#x27; -Type DWord -Value 0
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>This policy configures behavior for intranet redirection via DNS interception checks. The checks attempt to discover whether the browser is behind a proxy that redirects unknown host names.
-
-If this policy isn't configured, the browser will use the default behavior of DNS interception checks and intranet redirect suggestions. In M88, they are enabled by default but will be disabled by default in the future release.
-
-'DNSInterceptionChecksEnabled' (DNS interception checks enabled) is a related policy that might also disable DNS interception checks. However, this policy is a more flexible version which might separately control intranet redirection infobars and might be expanded in the future.
-If either 'DNSInterceptionChecksEnabled' or this policy make a request to disable interception checks, the checks will be disabled.
-If DNS interception checks are disabled by this policy but 'GoToIntranetSiteForSingleWordEntryInAddressBar' (Force direct intranet site navigation instead of searching on single word entries in the Address Bar) is enabled, single word queries will still result in intranet navigations.
-
-Policy options mapping:
-
-* Default (0) = Use default browser behavior.
-
-* DisableInterceptionChecksDisableInfobar (1) = Disable DNS interception checks and did-you-mean "http://intranetsite/" infobars.
-
-* DisableInterceptionChecksEnableInfobar (2) = Disable DNS interception checks; allow did-you-mean "http://intranetsite/" infobars.
-
-* EnableInterceptionChecksEnableInfobar (3) = Allow DNS interception checks and did-you-mean "http://intranetsite/" infobars.
-
-Use the preceding information when configuring this policy.</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy configures behavior for intranet redirection via DNS interception checks. The checks attempt to discover whether the browser is behind a proxy that redirects unknown host names.</p>
+<p>If this policy isn&#x27;t configured, the browser uses the default behavior of DNS interception checks and intranet redirect suggestions. In M88, they&#x27;re enabled by default but will be disabled by default in the future release.</p>
+<p>&#x27;DNSInterceptionChecksEnabled&#x27; (DNS interception checks enabled) is a related policy that might also disable DNS interception checks. However, this policy is a more flexible version which might separately control intranet redirection infobars and might be expanded in the future.<br>If either &#x27;DNSInterceptionChecksEnabled&#x27; or this policy make a request to disable interception checks, the checks will be disabled.<br>If DNS interception checks are disabled by this policy but &#x27;GoToIntranetSiteForSingleWordEntryInAddressBar&#x27; (Force direct intranet site navigation instead of searching on single word entries in the Address Bar) is enabled, single word queries still result in intranet navigations.</p>
+<p>Policy options mapping:</p>
+<p>* Default (0) = Use default browser behavior.</p>
+<p>* DisableInterceptionChecksDisableInfobar (1) = Disable DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.</p>
+<p>* DisableInterceptionChecksEnableInfobar (2) = Disable DNS interception checks; allow did-you-mean &quot;http://intranetsite/&quot; infobars.</p>
+<p>* EnableInterceptionChecksEnableInfobar (3) = Allow DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.</p>
+<p>Use the preceding information when configuring this policy.</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/IntranetRedirectBehavior.html">Intranet Redirection Behavior</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>IntranetRedirectBehavior</td><td>IntranetRedirectBehavior</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>0 (Use default browser behavior.), 1 (Disable DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.), 2 (Disable DNS interception checks; allow did-you-mean &quot;http://intranetsite/&quot; infobars.), 3 (Allow DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.)</td><td>0 (Use default browser behavior.), 1 (Disable DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.), 2 (Disable DNS interception checks; allow did-you-mean &quot;http://intranetsite/&quot; infobars.), 3 (Allow DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 88, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/IntranetRedirectBehavior.html">Intranet Redirection Behavior</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>IntranetRedirectBehavior</td><td>IntranetRedirectBehavior</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>0 (Use default browser behavior.), 1 (Disable DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.), 2 (Disable DNS interception checks; allow did-you-mean &quot;http://intranetsite/&quot; infobars.), 3 (Allow DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.)</td><td>0 (Use default browser behavior.), 1 (Disable DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.), 2 (Disable DNS interception checks; allow did-you-mean &quot;http://intranetsite/&quot; infobars.), 3 (Allow DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 88, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="HideFirstRunExperience.html">Hide the First-run experience and splash screen</a><div class="snip">If you enable this policy, the First-run experience and the splash screen won&#x27;t be shown to users when they r…</div></li><li><a href="HideInternetExplorerRedirectUXForIncompatibleSitesEnabled.html">Hide the one-time redirection dialog and the banner on Microsoft Edge</a><div class="snip">This policy gives an option to disable one-time redirection dialog and the banner. If you enable this policy,…</div></li><li><a href="HttpAllowlist__msedge.html">HTTP Allowlist</a><div class="snip">Setting the policy specifies a list of hostnames or hostname patterns (such as &#x27;[*.]example.com&#x27;) that won&#x27;t…</div></li><li><a href="InAppSupportEnabled.html">In-app support Enabled</a><div class="snip">Microsoft Edge uses the in-app support feature (enabled by default) to allow users to contact our support age…</div></li><li><a href="UnthrottledNestedTimeoutEnabled.html">JavaScript setTimeout will not be clamped until a higher nesting threshold is set (deprecated)</a><div class="snip">DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release…</div></li><li><a href="InternetExplorerSetForegroundWhenActive.html">Keep the active Microsoft Edge window with an Internet Explorer mode tab always in the foreground.</a><div class="snip">This policy controls whether to always keep the active Microsoft Edge window with an Internet Explorer mode t…</div></li><li><a href="LaunchEdgeOnWindowsStartupEnabled.html">Launch Microsoft Edge on Windows startup</a><div class="snip">Setting the policy lets you control whether Microsoft Edge automatically launches visibly when Windows starts…</div></li><li><a href="AccessibilityImageLabelsEnabled.html">Let screen reader users get image descriptions from Microsoft</a><div class="snip">Lets screen reader users get descriptions of unlabeled images on the web. If you enable or don&#x27;t configure th…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

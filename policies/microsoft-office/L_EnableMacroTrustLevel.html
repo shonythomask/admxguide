@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enable macro trust levels | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting controls whether macro trust levels are enabled, which classifies VBA macros into four security levels based on file location and digi…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_EnableMacroTrustLevel.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Enable macro trust levels | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting controls whether macro trust levels are enabled, which classifies VBA macros into four security levels based on file location and digi…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_EnableMacroTrustLevel.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Enable macro trust levels | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Enable macro trust levels | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Enable macro trust levels", "description": "This policy setting controls whether macro trust levels are enabled, which classifies VBA macros into four security levels based on file location and digi…", "url": "https://admxguide.com/policies/microsoft-office/L_EnableMacroTrustLevel.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Security Settings", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--security-settings.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016.html">Microsoft Office 2016</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--security-settings.html">Security Settings</a></div>
+<h1>Enable macro trust levels</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_EnableMacroTrustLevel">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_EnableMacroTrustLevel</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016--security-settings.html">Microsoft Office 2016 › Security Settings</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Office 2016 › Security Settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows 10 0</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\common\security</code></td></tr><tr><th>Value name</th><td><code>enablemacrotrustlevel</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\common\security]
+&quot;enablemacrotrustlevel&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\common\security]
+&quot;enablemacrotrustlevel&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\security&#x27; -ValueName &#x27;enablemacrotrustlevel&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\security&#x27; -ValueName &#x27;enablemacrotrustlevel&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\security&#x27; -ValueName &#x27;enablemacrotrustlevel&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\security&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\security&#x27; -Name &#x27;enablemacrotrustlevel&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\security&#x27; -Name &#x27;enablemacrotrustlevel&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting controls whether macro trust levels are enabled, which classifies VBA macros into four security levels based on file location and digital signature status.</p>
+<p>If you enable this policy setting, VBA macros will be classified into the following trust levels with corresponding user experiences:</p>
+<p>- Lowest (Most Trusted): Files signed by a trusted publisher, saved to a trusted location, or unsaved files.<br>      - User Experience: No Message Bar displayed, macros load normally.</p>
+<p>- Lower: Files opened from a connected personal or business OneDrive account, connected SharePoint location, or local OneDrive folders.<br>      - User Experience: Yellow Message Bar with Enable Content option.</p>
+<p>- Moderate: Files opened from intranet locations, or signed with an extended validation (EV) certificate but not by a trusted publisher.<br>      - User Experience: Yellow Message Bar with a Learn More option. This encourages security awareness by requiring additional steps before enabling macros.</p>
+<p>- Highest (Least Trusted): All other files.<br>      - User Experience: Red Message Bar with macros blocked.</p>
+<p>When enabled, unsaved files containing macros will display a warning dialog when users attempt to save the file to local disk, informing them that saving locally may block macro execution when the file is reopened.</p>
+<p>If you disable or don&#x27;t configure this policy setting, macro trust levels are not enabled and the standard macro security behavior applies.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_DisableallTrustBarnotificationsfor.html">Disable all Trust Bar notifications for security issues</a><div class="snip">This policy setting controls whether Office 2016 applications notify users when potentially unsafe features o…</div></li><li><a href="L_DisablepasswordtoopenUI.html">Disable password to open UI</a><div class="snip">This policy setting controls whether Office 2016 users can add password encryption to documents. (Users would…</div></li><li><a href="L_disablevbaforofficeapplications319.html">Disable VBA for Office applications</a><div class="snip">This policy setting will prevent Office applications from using Visual Basic for Applications (VBA). If you e…</div></li><li><a href="L_DisableVSTOLegacy1Or2.html">Disable VSTO 2003 and 2005 document-level customizations</a><div class="snip">This policy setting allows you to configure the load behavior of Visual Studio Tools for Office (VSTO) 2003 a…</div></li><li><a href="L_EnableMinimizeVbaResigning.html">Enable Minimizing VBA Project Digital Signature Invalidation</a><div class="snip">This policy setting allows you to reduce the number of actions in Office that will result in a document&#x27;s VBA…</div></li><li><a href="L_EncryptDocumentProperties.html">Encrypt document properties</a><div class="snip">This policy setting allows you configure if the document properties are encrypted. This applies to OLE docume…</div></li><li><a href="L_Encryptiontypeforirm.html">Encryption mode for Information Rights Management (IRM)</a><div class="snip">If you enable this policy setting, you can choose from two options for controlling the encryption mode that E…</div></li><li><a href="L_Encryptiontypeforpasswordprotectedoffice972003.html">Encryption type for password protected Office 97-2003 files</a><div class="snip">This policy setting enables you to specify an encryption type for password-protected Office 97-2003 files. If…</div></li></ul><p>All 50 policies in <a href="../../browse/microsoft-office/microsoft-office-2016--security-settings.html">Security Settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

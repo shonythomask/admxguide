@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why a Group Policy setting stops applying: a troubleshooting checklist | ADMX Guide</title>
+<meta name="description" content="Eight common reasons an Administrative Template setting seems to be ignored, and how to check each one.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/blog/why-a-group-policy-setting-does-not-apply.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Why a Group Policy setting stops applying: a troubleshooting checklist | ADMX Guide">
+<meta property="og:description" content="Eight common reasons an Administrative Template setting seems to be ignored, and how to check each one.">
+<meta property="og:url" content="https://admxguide.com/blog/why-a-group-policy-setting-does-not-apply.html">
+<meta property="og:image" content="https://admxguide.com/social/blog.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Why a Group Policy setting stops applying: a troubleshooting checklist | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/blog.png">
+<meta name="twitter:image:alt" content="Why a Group Policy setting stops applying: a troubleshooting checklist | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Why a Group Policy setting stops applying: a troubleshooting checklist", "description": "Eight common reasons an Administrative Template setting seems to be ignored, and how to check each one.", "url": "https://admxguide.com/blog/why-a-group-policy-setting-does-not-apply.html", "mainEntityOfPage": "https://admxguide.com/blog/why-a-group-policy-setting-does-not-apply.html", "datePublished": "2026-11-24", "dateModified": "2026-11-24", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://admxguide.com/blog/index.html"}, {"@type": "ListItem", "position": 3, "name": "Why a Group Policy setting stops applying: a troubleshooting checklist", "item": "https://admxguide.com/blog/why-a-group-policy-setting-does-not-apply.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Blog</a></div>
+<article class="article">
+<h1>Why a Group Policy setting stops applying: a troubleshooting checklist</h1>
+<p class="article-meta">Published 24 November 2026 · Troubleshooting · 2 min read</p>
+<div class="article-body">
+<p>You configured a setting, but the application behaves as if nothing happened. In most cases the cause is one of the eight things below. Work through them in order; the first ones are the most common.</p>
+<h2 id="1-the-setting-is-in-the-wrong-scope">1. The setting is in the wrong scope</h2>
+<p>Computer settings apply to the computer and user settings apply to the person signing in. If you set a user policy in a Group Policy object that is linked to computers only, it will not apply, and the other way round. Many browser policies exist in both places, so check that you configured the one you meant. When a user policy must follow the computer, look at <em>loopback processing</em>.</p>
+<h2 id="2-the-group-policy-object-does-not-reach-the-target">2. The Group Policy object does not reach the target</h2>
+<p>Check that the object is linked to the right container, that the link is enabled, and that the computer or user is in that container. Look at the object&#x27;s <em>Security Filtering</em> (the target needs permission to read and apply it) and at any WMI filter.</p>
+<h2 id="3-policy-has-not-been-refreshed">3. Policy has not been refreshed</h2>
+<p>Run <code>gpupdate /force</code> on the target. Some settings need a restart or a sign-out before they apply.</p>
+<h2 id="4-another-group-policy-object-wins">4. Another Group Policy object wins</h2>
+<p>When several objects set the same value, precedence decides: local policy first, then site, domain and organizational units, with the object closest to the target applied last and winning, unless a higher link is <em>Enforced</em>. The <code>gpresult /h report.html</code> report shows which object supplied each setting.</p>
+<h2 id="5-the-template-is-too-old">5. The template is too old</h2>
+<p>A new setting only exists in new template releases. If the editor lacks the setting, update your ADMX files. If the editor has it but the browser ignores it, the browser itself may be too old; <code>edge://policy</code> and <code>chrome://policy</code> flag policies they do not recognise.</p>
+<h2 id="6-mandatory-versus-recommended">6. Mandatory versus recommended</h2>
+<p>Some browsers offer a <strong>recommended</strong> variant of a policy, which sets a default that users can change, next to the <strong>mandatory</strong> one that they cannot. Make sure you set the one you intended.</p>
+<h2 id="7-enabled-disabled-and-not-configured-mean-something-different">7. Enabled, Disabled and Not configured mean something different</h2>
+<p>Read the description. For a policy named &quot;Disable the thing&quot;, Enabled turns the feature off. Also remember that Disabled is not the same as Not configured: many applications change behaviour only when a value is present.</p>
+<h2 id="8-the-value-is-there-but-the-application-has-not-noticed">8. The value is there but the application has not noticed</h2>
+<p>Check the registry key shown on the policy page. If the value is present with the right data, restart the application, because many applications read policy once at startup.</p>
+<h2 id="still-stuck">Still stuck?</h2>
+<p>Follow <a href="../kb/check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a> to see exactly what the machine received, and use the <strong>Registry</strong> section of the policy page to compare it with what you expect.</p>
+</div>
+</article>
+<h2>More from the blog</h2><ul class="plist"><li><a href="how-group-policy-turns-a-setting-into-a-registry-value.html">How a Group Policy setting becomes a registry value</a><div class="snip">What actually happens between choosing Enabled in the Group Policy editor and the registry value that an application reads.</div></li><li><a href="edge-and-chrome-policies-compared.html">Edge and Chrome policies compared: what they share and where they differ</a><div class="snip">We compared the Group Policy settings of Microsoft Edge and Google Chrome by name: 325 are shared, 289 exist only in Edge and 158 only in C…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

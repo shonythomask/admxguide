@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Control where Chrome DevTools can be used | Brave policy | ADMX Guide</title>
+<meta name="description" content="Setting the policy to 0 (the default) means you can access Chrome DevTools and the JavaScript console, but not in the context of extensions installed by e…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/brave/DeveloperToolsAvailability.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Control where Chrome DevTools can be used | Brave policy | ADMX Guide">
+<meta property="og:description" content="Setting the policy to 0 (the default) means you can access Chrome DevTools and the JavaScript console, but not in the context of extensions installed by e…">
+<meta property="og:url" content="https://admxguide.com/policies/brave/DeveloperToolsAvailability.html">
+<meta property="og:image" content="https://admxguide.com/social/brave.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Control where Chrome DevTools can be used | Brave policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/brave.png">
+<meta name="twitter:image:alt" content="Control where Chrome DevTools can be used | Brave policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Control where Chrome DevTools can be used", "description": "Setting the policy to 0 (the default) means you can access Chrome DevTools and the JavaScript console, but not in the context of extensions installed by e…", "url": "https://admxguide.com/policies/brave/DeveloperToolsAvailability.html", "about": "Brave", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Brave", "item": "https://admxguide.com/browse/brave/index.html"}, {"@type": "ListItem", "position": 3, "name": "Brave Software", "item": "https://admxguide.com/browse/brave/brave-software.html"}, {"@type": "ListItem", "position": 4, "name": "Brave", "item": "https://admxguide.com/browse/brave/brave-software--brave.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/brave/index.html">Brave</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/brave/index.html">Brave</a> › <a href="../../browse/brave/brave-software.html">Brave Software</a> › <a href="../../browse/brave/brave-software--brave.html">Brave</a></div>
+<h1>Control where Chrome DevTools can be used</h1>
+
+<p><a class="open-link" href="../../apps/brave.html#DeveloperToolsAvailability">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>DeveloperToolsAvailability</code></td></tr><tr><th>Category</th><td><a href="../../browse/brave/brave-software--brave.html">Brave Software › Brave</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Brave Software › Brave</code><br><code>User Configuration › Policies › Administrative Templates › Brave Software › Brave</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>brave.admx</code> (template version 159.1.103.7)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Control where Chrome DevTools can be used</td><td><code>DeveloperToolsAvailability</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Disallow usage of Chrome DevTools on apps and extensions installed by enterprise policy or, since version 114 and if this is a managed user, extensions built into the browser. Allow usage of Chrome DevTools in other contexts</li><li><code>1</code> — Allow usage of Chrome DevTools</li><li><code>2</code> — Disallow usage of Chrome DevTools</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Control where Chrome DevTools can be used
+#   0 = Disallow usage of Chrome DevTools on apps and extensions installed by enterprise policy or, since version 114 and if this is a managed user, extensions built into the browser. Allow usage of Chrome DevTools in other contexts
+#   1 = Allow usage of Chrome DevTools
+#   2 = Disallow usage of Chrome DevTools
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave&#x27; -ValueName &#x27;DeveloperToolsAvailability&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave&#x27; -ValueName &#x27;DeveloperToolsAvailability&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Control where Chrome DevTools can be used
+#   0 = Disallow usage of Chrome DevTools on apps and extensions installed by enterprise policy or, since version 114 and if this is a managed user, extensions built into the browser. Allow usage of Chrome DevTools in other contexts
+#   1 = Allow usage of Chrome DevTools
+#   2 = Disallow usage of Chrome DevTools
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave&#x27; -Name &#x27;DeveloperToolsAvailability&#x27; -Type DWord -Value 0
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Setting the policy to 0 (the default) means you can access Chrome DevTools and the JavaScript console, but not in the context of extensions installed by enterprise policy or, since version 114 and if this is a managed user, extensions built into the browser. Setting the policy to 1 means you can access Chrome DevTools and the JavaScript console in all contexts, including that of extensions installed by enterprise policy. Setting the policy to 2 means you can&#x27;t access Chrome DevTools, and you can&#x27;t inspect website elements.</p>
+<p>This setting also turns off keyboard shortcuts and menu or context menu entries to open Chrome DevTools or the JavaScript console.</p>
+<p>As of Brave version 99, this setting also controls entry points for the &#x27;View page source&#x27; feature. If you set this policy to &#x27;DeveloperToolsDisallowed&#x27; (value 2), users cannot access source viewing via keyboard shortcut or the context menu. To fully block source viewing, you must also add &#x27;view-source:*&#x27; to the URLBlocklist policy.</p>
+<p>As of Brave version 119, this setting also controls whether developer mode for Isolated Web Apps can be activated and used.</p>
+<p>As of Brave version 128, this setting will not control developer mode on extensions page if ExtensionDeveloperModeSettings policy is set.</p>
+<p>This policy affects Chrome DevTools, direct Chrome DevTools Protocol (CDP) access (for instance, when launched with --remote-debugging-port or --remote-debugging-pipe), and Chrome DevTools Protocol (CDP) access via chrome.debugger APIs. Both this policy and the RemoteDebuggingAllowed policy apply: RemoteDebuggingAllowed controls whether remote debugging can start, while this policy restricts whether individual targets can be inspected even when remote debugging is running.</p>
+<p>The DeveloperToolsAvailabilityAllowlist and DeveloperToolsAvailabilityBlocklist policies take precedence over this policy. The availability of Chrome DevTools is determined in the following order of precedence:</p>
+<p>1. If a URL matches a pattern in the DeveloperToolsAvailabilityAllowlist policy, Chrome DevTools are allowed.<br>2. If the DeveloperToolsAvailabilityAllowlist is set and the DeveloperToolsAvailabilityBlocklist is not, any URL not on the allowlist is blocked.<br>3. If a URL matches a pattern in the DeveloperToolsAvailabilityBlocklist policy, Chrome DevTools are blocked.<br>4. If neither policy is set, or if a URL matches neither list, this policy (DeveloperToolsAvailability) is used as the fallback mechanism.</p></div>
+<h2>Also in Microsoft Edge</h2><p>This policy exists under the same name in Microsoft Edge: <a href="../edge/DeveloperToolsAvailability.html">Control where developer tools can be used</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Brave</th><th>Microsoft Edge</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Control where Chrome DevTools can be used</td><td>Control where developer tools can be used</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\BraveSoftware\Brave</td><td>HKLM\Software\Policies\Microsoft\Edge</td></tr><tr class=""><th>Value name</th><td>DeveloperToolsAvailability</td><td>DeveloperToolsAvailability</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>0 (Disallow usage of Chrome DevTools on apps and extensions installed by enterprise policy or, since version 114 and if this is a managed user, extensions built into the browser. Allow usage of Chrome DevTools in other contexts), 1 (Allow usage of Chrome DevTools), 2 (Disallow usage of Chrome DevTools)</td><td>0 (Block Edge DevTools on extensions installed by enterprise policy, allow in other contexts), 1 (Allow using Edge DevTools), 2 (Don&#x27;t allow using Edge DevTools)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Edge version 77, Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/DeveloperToolsAvailability.html">Control where Chrome DevTools can be used</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Brave</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\BraveSoftware\Brave</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>DeveloperToolsAvailability</td><td>DeveloperToolsAvailability</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>0 (Disallow usage of Chrome DevTools on apps and extensions installed by enterprise policy or, since version 114 and if this is a managed user, extensions built into the browser. Allow usage of Chrome DevTools in other contexts), 1 (Allow usage of Chrome DevTools), 2 (Disallow usage of Chrome DevTools)</td><td>0 (Disallow usage of Chrome DevTools on apps and extensions installed by enterprise policy or, since version 114 and if this is a managed user, extensions built into the browser. Allow usage of Chrome DevTools in other contexts), 1 (Allow usage of Chrome DevTools), 2 (Disallow usage of Chrome DevTools)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="IntensiveWakeUpThrottlingEnabled.html">Control the IntensiveWakeUpThrottling feature.</a><div class="snip">When enabled the IntensiveWakeUpThrottling feature causes JavaScript timers in background tabs to be aggressi…</div></li><li><a href="NTPFooterExtensionAttributionEnabled.html">Control the visibility of the extension attribution on the New Tab page</a><div class="snip">This policy determines whether an attribution to the extension modifying the New Tab Page (NTP) is displayed…</div></li><li><a href="NTPFooterManagementNoticeEnabled.html">Control the visibility of the management notice on the New Tab Page for managed browsers</a><div class="snip">This policy controls the visibility of the management notice within the footer of the New Tab Page (NTP). By…</div></li><li><a href="HeadlessMode.html">Control use of the Headless Mode</a><div class="snip">Setting this policy to Enabled or leaving the policy unset allows use of the headless mode. Setting this poli…</div></li><li><a href="StaticStorageQuotaEnabled.html">Control whether storage quota APIs will return static values</a><div class="snip">When enabled, the storage quota APIs will return a static value equal to usage + min(10 GiB, disk rounded up…</div></li><li><a href="DnsOverHttpsMode.html">Controls the mode of DNS-over-HTTPS</a><div class="snip">Controls the mode of the DNS-over-HTTPS resolver. Please note that this policy will only set the default mode…</div></li><li><a href="EnterpriseProfileBadgeToolbarSettings.html">Controls visibility of enterprise profile badge in the toolbar</a><div class="snip">For work and school profiles, the toolbar will show a &quot;Work&quot; or &quot;School&quot; label by default next to the toolbar…</div></li><li><a href="ForcePermissionPolicyUnloadDefaultEnabled.html">Controls whether unload event handlers can be disabled.</a><div class="snip">unload event handlers are being deprecated. Whether they fire depends on the unload Permissions-Policy. Curre…</div></li></ul><p>All 233 policies in <a href="../../browse/brave/brave-software--brave.html">Brave</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

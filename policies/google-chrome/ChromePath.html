@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chrome Path | Google Chrome policy | ADMX Guide</title>
+<meta name="description" content="Allows you to specify the executable of Chrome to be lauched when returning from the alternative browser(*). When the policy is enabled you can either spe…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/google-chrome/ChromePath.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Chrome Path | Google Chrome policy | ADMX Guide">
+<meta property="og:description" content="Allows you to specify the executable of Chrome to be lauched when returning from the alternative browser(*). When the policy is enabled you can either spe…">
+<meta property="og:url" content="https://admxguide.com/policies/google-chrome/ChromePath.html">
+<meta property="og:image" content="https://admxguide.com/social/google-chrome.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chrome Path | Google Chrome policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/google-chrome.png">
+<meta name="twitter:image:alt" content="Chrome Path | Google Chrome policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Chrome Path", "description": "Allows you to specify the executable of Chrome to be lauched when returning from the alternative browser(*). When the policy is enabled you can either spe…", "url": "https://admxguide.com/policies/google-chrome/ChromePath.html", "about": "Google Chrome", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/index.html"}, {"@type": "ListItem", "position": 3, "name": "Google", "item": "https://admxguide.com/browse/google-chrome/google.html"}, {"@type": "ListItem", "position": 4, "name": "Legacy Browser Support", "item": "https://admxguide.com/browse/google-chrome/google--legacy-browser-support.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/google-chrome/index.html">Google Chrome</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/google-chrome/index.html">Google Chrome</a> › <a href="../../browse/google-chrome/google.html">Google</a> › <a href="../../browse/google-chrome/google--legacy-browser-support.html">Legacy Browser Support</a></div>
+<h1>Chrome Path</h1>
+
+<p><a class="open-link" href="../../apps/google-chrome.html#ChromePath">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>ChromePath</code></td></tr><tr><th>Category</th><td><a href="../../browse/google-chrome/google--legacy-browser-support.html">Google › Legacy Browser Support</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Google › Legacy Browser Support</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows XP SP2 or later</td></tr><tr><th>Source</th><td><code>LegacyBrowserSupport.admx</code> (template version 158.0.8127.89)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Google\Chrome\3rdparty\Extensions\heildphpnddilhkemkielfhnkaagiabh\policy</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Chrome Path</td><td><code>chrome_path</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Chrome Path (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome\3rdparty\Extensions\heildphpnddilhkemkielfhnkaagiabh\policy&#x27; -ValueName &#x27;chrome_path&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome\3rdparty\Extensions\heildphpnddilhkemkielfhnkaagiabh\policy&#x27; -ValueName &#x27;chrome_path&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Google\Chrome\3rdparty\Extensions\heildphpnddilhkemkielfhnkaagiabh\policy&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Chrome Path (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Google\Chrome\3rdparty\Extensions\heildphpnddilhkemkielfhnkaagiabh\policy&#x27; -Name &#x27;chrome_path&#x27; -Type String -Value &#x27;your value&#x27;
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Allows you to specify the executable of Chrome to be lauched when returning from the alternative browser(*).</p>
+<p>When the policy is enabled you can either specify an absolute path in the policy or use the following variable:</p>
+<p>${chrome} - The default install location for Chrome<br>HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\App Paths\Chrome.EXE is used to pick the location of the browser in this case.</p>
+<p>If the policy is disabled or left empty the default installation of Chrome will be used as if the ${chrome} value has been used.</p>
+<p>*: Presently only Internet Explorer supports returning to Chrome automatically.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="AlternativeBrowserArguments.html">Alternative Browser Arguments</a><div class="snip">Allows you to specify the arguments to be passed to the executable of the alternative browser. If the policy…</div></li><li><a href="AlternativeBrowserPath__legacybrowsersupport.html">Alternative Browser Path</a><div class="snip">Specify the executable of the alternative browser. Allows you to specify the program to be used as an alterna…</div></li><li><a href="ChromeArguments.html">Chrome Arguments</a><div class="snip">Allows you to specify the arguments to be passed to the Chrome when it is executed. If the policy is enabled…</div></li><li><a href="URLGreyList_Policy.html">Hosts that Should Not Trigger a Transition in Either Browser</a><div class="snip">Allows you to specify a list of host domain names to be opened in either browser. When this policy is enabled…</div></li><li><a href="URLList_Policy.html">Hosts to Open In the Alternative Browser</a><div class="snip">Allows you to specify a list of host domain names to be opened in the Alternative browser. If the policy is e…</div></li><li><a href="KeepLastChromeTab_Policy.html">Keep Last Chrome Tab On Transition</a><div class="snip">Allows you to specify what happens when the last open tab in Chrome is being redirected to the alternative br…</div></li><li><a href="ShowTransitionScreen_Policy.html">Show Transition Screen in Chrome For Some Time</a><div class="snip">Allows you to specify how long the transition message in the tab will be visible in Chrome before transitioni…</div></li></ul><p>All 9 policies in <a href="../../browse/google-chrome/google--legacy-browser-support.html">Legacy Browser Support</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

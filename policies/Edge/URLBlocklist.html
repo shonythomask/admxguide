@@ -1,68 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Block access to a list of URLs | ADMX Guide</title>
-
-<meta name="description" content="Block access to a list of URLs ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Block access to a list of URLs | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Defines a list of sites, based on URL patterns, that are blocked (your users can&#x27;t load them). Format the URL pattern according to https://go.microsoft.co…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/URLBlocklist.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Block access to a list of URLs | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Defines a list of sites, based on URL patterns, that are blocked (your users can&#x27;t load them). Format the URL pattern according to https://go.microsoft.co…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/URLBlocklist.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Block access to a list of URLs | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Block access to a list of URLs | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Block access to a list of URLs", "description": "Defines a list of sites, based on URL patterns, that are blocked (your users can't load them). Format the URL pattern according to https://go.microsoft.co…", "url": "https://admxguide.com/policies/edge/URLBlocklist.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Block access to a list of URLs</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#URLBlocklist">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>URLBlocklist</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Block access to a list of URLs</td><td>—<div class="sub">Key: <code>Software\Policies\Microsoft\Edge\URLBlocklist</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Block access to a list of URLs
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\URLBlocklist&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\URLBlocklist&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\URLBlocklist&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Block access to a list of URLs
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\URLBlocklist&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>Define a list of sites, based on URL patterns, that are blocked (your users can't load them).
-
-Format the URL pattern according to https://go.microsoft.com/fwlink/?linkid=2095322.
-
-You can define exceptions in the 'URLAllowlist' (Define a list of allowed URLs) policy. These policies are limited to 1000 entries; subsequent entries are ignored.
-
-Note that blocking internal 'edge://*' URLs isn't recommended - this may lead to unexpected errors.
-
-This policy doesn't prevent the page from updating dynamically through JavaScript. For example, if you block 'contoso.com/abc', users might still be able to visit 'contoso.com' and click on a link to visit 'contoso.com/abc', as long as the page doesn't refresh.
-
-If you don't configure this policy, no URLs are blocked.
-
-This policy does not work as expected with file://* wildcards.
-
-Example value:
-
-contoso.com
-https://ssl.server.com
-hosting.com/bad_path
-https://server:8080/path
-.exact.hostname.com
-custom_scheme:*
-*</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Defines a list of sites, based on URL patterns, that are blocked (your users can&#x27;t load them).</p>
+<p>Format the URL pattern according to https://go.microsoft.com/fwlink/?linkid=2095322.</p>
+<p>You can define exceptions in the &#x27;URLAllowlist&#x27; (Define a list of allowed URLs) policy. These policies are limited to 1000 entries; subsequent entries are ignored.</p>
+<p>Blocking internal &#x27;edge://*&#x27; and &#x27;chrome-untrusted://*&#x27; URLs isn&#x27;t recommended - this may lead to unexpected errors.</p>
+<p>This policy doesn&#x27;t prevent the page from updating dynamically through JavaScript. For example, if you block &#x27;contoso.com/abc&#x27;, users can visit &#x27;contoso.com&#x27; and select on a link to visit &#x27;contoso.com/abc&#x27;, as long as the page doesn&#x27;t refresh.</p>
+<p>If you don&#x27;t configure this policy, no URLs are blocked.</p>
+<p>This policy doesn&#x27;t work as expected with file://* wildcards.</p>
+<p>Example value:</p>
+<p>contoso.com<br>https://ssl.server.com<br>hosting.com/bad_path<br>https://server:8080/path<br>.exact.hostname.com<br>custom_scheme:*<br>*</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/URLBlocklist.html">Block access to a list of URLs</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/URLBlocklist.html">Block access to a list of URLs</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="AutoLaunchProtocolsComponentEnabled.html">AutoLaunch Protocols Component Enabled</a><div class="snip">Specifies whether the AutoLaunch Protocols component should be enabled. This component allows Microsoft to pr…</div></li><li><a href="AutoImportAtFirstRun.html">Automatically import another browser&#x27;s data and settings at first run</a><div class="snip">If you enable this policy, all supported datatypes and settings from the specified browser are silently and a…</div></li><li><a href="M365LinksAutoOpenCopilotEnabled.html">Automatically open Copilot side pane with contextual insights for links opened from Outlook</a><div class="snip">This policy controls whether Microsoft Edge automatically opens the Microsoft Copilot side pane when users op…</div></li><li><a href="InternetExplorerIntegrationZoneIdentifierMhtFileAllowed.html">Automatically open downloaded MHT or MHTML files from the web in Internet Explorer mode</a><div class="snip">This policy controls whether MHT or MHTML files that are downloaded from the web are automatically opened in…</div></li><li><a href="InPrivateModeUrlBlocklist.html">Block access to a list of URLs in InPrivate mode.</a><div class="snip">This policy controls which URLs are blocked from loading in InPrivate mode in Microsoft Edge. Administrators…</div></li><li><a href="CollectionsServicesAndExportsBlockList.html">Block access to a specified list of services and export targets in Collections (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 152. Starting in Microsoft Edge versi…</div></li><li><a href="SensorsBlockedForUrls.html">Block access to sensors on specific sites</a><div class="snip">Define a list of sites, based on URL patterns, that can&#x27;t access sensors such as motion and light sensors. If…</div></li><li><a href="BingAdsSuppression.html">Block all ads on Bing search results</a><div class="snip">Enables an ad-free search experience on Bing.com If you enable this policy, then a user can search on bing.co…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

@@ -1,0 +1,11 @@
+{
+  "appId": "brave",
+  "displayName": "Brave",
+  "vendor": "Brave Software Inc",
+  "policyCount": 775,
+  "sourceVersion": "159.1.103.7",
+  "sourceFiles": [
+    "brave.admx"
+  ],
+  "lastUpdated": "2026-12-09"
+}

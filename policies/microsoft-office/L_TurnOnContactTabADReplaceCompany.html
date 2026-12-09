@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Replace AD - Company | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting allows you to customize the 12th value of the Contact Tab. If you enable this policy setting, you can change or remove the default val…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_TurnOnContactTabADReplaceCompany.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Replace AD - Company | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting allows you to customize the 12th value of the Contact Tab. If you enable this policy setting, you can change or remove the default val…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_TurnOnContactTabADReplaceCompany.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Replace AD - Company | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Replace AD - Company | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Replace AD - Company", "description": "This policy setting allows you to customize the 12th value of the Contact Tab. If you enable this policy setting, you can change or remove the default val…", "url": "https://admxguide.com/policies/microsoft-office/L_TurnOnContactTabADReplaceCompany.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Contact Card", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--contact-card.html"}, {"@type": "ListItem", "position": 5, "name": "Contact Tab", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--contact-card--contact-tab.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016.html">Microsoft Office 2016</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--contact-card.html">Contact Card</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--contact-card--contact-tab.html">Contact Tab</a></div>
+<h1>Replace AD - Company</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_TurnOnContactTabADReplaceCompany">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_TurnOnContactTabADReplaceCompany</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016--contact-card--contact-tab.html">Microsoft Office 2016 › Contact Card › Contact Tab</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Office 2016 › Contact Card › Contact Tab</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\common\contactcard</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>AD Attribute:</td><td><code>turnoncontacttabadreplace12</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# AD Attribute: (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\contactcard&#x27; -ValueName &#x27;turnoncontacttabadreplace12&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\contactcard&#x27; -ValueName &#x27;turnoncontacttabadreplace12&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\contactcard&#x27; -Force | Out-Null
+
+# Set the option(s)
+# AD Attribute: (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\contactcard&#x27; -Name &#x27;turnoncontacttabadreplace12&#x27; -Type String -Value &#x27;your value&#x27;
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting allows you to customize the 12th value of the Contact Tab.</p>
+<p>If you enable this policy setting, you can change or remove the default value - &quot;company&quot; of line 12.</p>
+<p>If you disable or do not configure this policy setting, the default value for line 12 is displayed.</p>
+<p>Important:<br>It is recommended that you specify a Messaging Application Programming Interface (MAPI) property and a corresponding Active Directory attribute (AD attribute).  The MAPI property should always be specified, unless Outlook is not installed, in which case only the AD attribute needs to be specified.  It must be entered in this format: ADAttribute.  Any properties entered which are binary or list box, cannot be displayed and are ignored.</p>
+<p>Example:<br>To display the Assistant on the Contact Card, enter the AD attribute: Ms-exch-assistant-name.</p>
+<p>To remove the value, enter: null.</p>
+<p>Note: <br>The Location and Calendar values for a default Contact Card are not MAPI Properties or AD Attributes.  </p>
+<p>Related policy settings:  <br>Replace MAPI property n, Turn On Contact Tab Calendar Line Move, Turn On Contact Tab Location Line Move.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_TurnOffContactTabCalendar.html">Remove Calendar Line</a><div class="snip">This policy setting enables you to remove the Calendar line on the Contact Tab, which is on the Contact Card.…</div></li><li><a href="L_TurnOffContactTabLocation.html">Remove Location Line</a><div class="snip">This policy setting enables you to remove the Location line on the Contact Tab, which is on the Contact Card.…</div></li><li><a href="L_TurnOnContactTabADReplaceBirthday.html">Replace AD - Birthday</a><div class="snip">This policy setting allows you to customize the 16th value of the Contact Tab. If you enable this policy sett…</div></li><li><a href="L_TurnOnContactTabADReplaceEmail.html">Replace AD - E-mail</a><div class="snip">This policy setting allows you to customize the 1st value of the Contact Tab. If you enable this policy setti…</div></li><li><a href="L_TurnOnContactTabADReplaceHome.html">Replace AD - Home</a><div class="snip">This policy setting allows you to customize the 6th value of the Contact Tab. If you enable this policy setti…</div></li><li><a href="L_TurnOnContactTabADReplaceHomeAdd.html">Replace AD - Home Address</a><div class="snip">This policy setting allows you to customize the 14th value of the Contact Tab. If you enable this policy sett…</div></li><li><a href="L_TurnOnContactTabADReplaceHome2.html">Replace AD - Home2</a><div class="snip">This policy setting allows you to customize the 7th value of the Contact Tab. If you enable this policy setti…</div></li></ul><p>All 50 policies in <a href="../../browse/microsoft-office/microsoft-office-2016--contact-card--contact-tab.html">Contact Tab</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

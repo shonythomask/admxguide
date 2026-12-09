@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disable Certificate Transparency enforcement for a list of subjectPublicKeyInfo hashes | Google Chrome policy | ADMX Guide</title>
+<meta name="description" content="Setting the policy turns off enforcement of Certificate Transparency disclosure requirements for a list of subjectPublicKeyInfo hashes. Enterprise hosts c…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/google-chrome/CertificateTransparencyEnforcementDisabledForCas.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Disable Certificate Transparency enforcement for a list of subjectPublicKeyInfo hashes | Google Chrome policy | ADMX Guide">
+<meta property="og:description" content="Setting the policy turns off enforcement of Certificate Transparency disclosure requirements for a list of subjectPublicKeyInfo hashes. Enterprise hosts c…">
+<meta property="og:url" content="https://admxguide.com/policies/google-chrome/CertificateTransparencyEnforcementDisabledForCas.html">
+<meta property="og:image" content="https://admxguide.com/social/google-chrome.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Disable Certificate Transparency enforcement for a list of subjectPublicKeyInfo hashes | Google Chrome policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/google-chrome.png">
+<meta name="twitter:image:alt" content="Disable Certificate Transparency enforcement for a list of subjectPublicKeyInfo hashes | Google Chrome policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Disable Certificate Transparency enforcement for a list of subjectPublicKeyInfo hashes", "description": "Setting the policy turns off enforcement of Certificate Transparency disclosure requirements for a list of subjectPublicKeyInfo hashes. Enterprise hosts c…", "url": "https://admxguide.com/policies/google-chrome/CertificateTransparencyEnforcementDisabledForCas.html", "about": "Google Chrome", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/index.html"}, {"@type": "ListItem", "position": 3, "name": "Google", "item": "https://admxguide.com/browse/google-chrome/google.html"}, {"@type": "ListItem", "position": 4, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/google--google-chrome.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/google-chrome/index.html">Google Chrome</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/google-chrome/index.html">Google Chrome</a> › <a href="../../browse/google-chrome/google.html">Google</a> › <a href="../../browse/google-chrome/google--google-chrome.html">Google Chrome</a></div>
+<h1>Disable Certificate Transparency enforcement for a list of subjectPublicKeyInfo hashes</h1>
+
+<p><a class="open-link" href="../../apps/google-chrome.html#CertificateTransparencyEnforcementDisabledForCas">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>CertificateTransparencyEnforcementDisabledForCas</code></td></tr><tr><th>Category</th><td><a href="../../browse/google-chrome/google--google-chrome.html">Google › Google Chrome</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Google › Google Chrome</code><br><code>User Configuration › Policies › Administrative Templates › Google › Google Chrome</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>chrome.admx</code> (template version 158.0.8127.89)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Google\Chrome</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Google\Chrome</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Disable Certificate Transparency enforcement for a list of subjectPublicKeyInfo hashes</td><td>—<div class="sub">Key: <code>Software\Policies\Google\Chrome\CertificateTransparencyEnforcementDisabledForCas</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Disable Certificate Transparency enforcement for a list of subjectPublicKeyInfo hashes
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome\CertificateTransparencyEnforcementDisabledForCas&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome\CertificateTransparencyEnforcementDisabledForCas&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Google\Chrome\CertificateTransparencyEnforcementDisabledForCas&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Disable Certificate Transparency enforcement for a list of subjectPublicKeyInfo hashes
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Google\Chrome\CertificateTransparencyEnforcementDisabledForCas&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Setting the policy turns off enforcement of Certificate Transparency disclosure requirements for a list of subjectPublicKeyInfo hashes. Enterprise hosts can keep using certificates that otherwise wouldn&#x27;t be trusted (because they weren&#x27;t properly publicly disclosed). To turn off enforcement, the hash must meet one of these conditions:</p>
+<p>* It&#x27;s of the server certificate&#x27;s subjectPublicKeyInfo.</p>
+<p>* It&#x27;s of a subjectPublicKeyInfo that appears in a Certificate Authority (CA) certificate in the certificate chain. That CA certificate is constrained through the X.509v3 nameConstraints extension, one or more directoryName nameConstraints are present in the permittedSubtrees, and the directoryName has an organizationName attribute.</p>
+<p>* It&#x27;s of a subjectPublicKeyInfo that appears in a CA certificate in the certificate chain, the CA certificate has one or more organizationName attributes in the certificate Subject, and the server&#x27;s certificate has the same number of organizationName attributes, in the same order, and with byte-for-byte identical values.</p>
+<p>Specify a subjectPublicKeyInfo hash by linking the hash algorithm name, a slash, and the Base64 encoding of that hash algorithm applied to the DER-encoded subjectPublicKeyInfo of the specified certificate. Base64 encoding format matches that of an SPKI Fingerprint. The only recognized hash algorithm is sha256; others are ignored.</p>
+<p>Leaving the policy unset means that if certificates requiring disclosure through Certificate Transparency aren&#x27;t disclosed, then Google Chrome doesn&#x27;t trust those certificates.</p>
+<p>Example value:</p>
+<p>sha256/AAAAAAAAAAAAAAAAAAAAAA==<br>sha256//////////////////////w==</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/CertificateTransparencyEnforcementDisabledForCas.html">Disable Certificate Transparency enforcement for a list of subjectPublicKeyInfo hashes</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Google Chrome</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Google\Chrome</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Microsoft Edge</h2><p>This policy exists under the same name in Microsoft Edge: <a href="../edge/CertificateTransparencyEnforcementDisabledForCas.html">Disable Certificate Transparency enforcement for a list of subjectPublicKeyInfo hashes</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Google Chrome</th><th>Microsoft Edge</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Google\Chrome</td><td>HKLM\Software\Policies\Microsoft\Edge</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Edge version 77, Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="CORSNonWildcardRequestHeadersSupport.html">CORS non-wildcard request headers support</a><div class="snip">Configures support of CORS non-wildcard request headers. Google Chrome version 97 introduces support for CORS…</div></li><li><a href="AutoLaunchProtocolsFromOrigins.html">Define a list of protocols that can launch an external application from listed origins without prompting the user</a><div class="snip">Allows you to set a list of protocols, and for each protocol an associated list of allowed origin patterns, t…</div></li><li><a href="AllowedDomainsForApps.html">Define domains allowed to access Google Workspace</a><div class="snip">Setting the policy turns on Chrome&#x27;s restricted sign-in feature in Google Workspace and prevents users from c…</div></li><li><a href="ChromeVariations.html">Determine the availability of variations</a><div class="snip">Configuring this policy allows to specify which variations are allowed to be applied in Google Chrome. Variat…</div></li><li><a href="CertificateTransparencyEnforcementDisabledForUrls.html">Disable Certificate Transparency enforcement for a list of URLs</a><div class="snip">Setting the policy turns off Certificate Transparency disclosure requirements for the hostnames in the specif…</div></li><li><a href="ExemptDomainFileTypePairsFromFileTypeDownloadWarnings.html">Disable download file type extension-based warnings for specified file types on domains</a><div class="snip">You can enable this policy to create a dictionary of file type extensions with a corresponding list of domain…</div></li><li><a href="SavingBrowserHistoryDisabled.html">Disable saving browser history</a><div class="snip">Setting the policy to Enabled means browsing history is not saved, tab syncing is off and users can&#x27;t change…</div></li><li><a href="Disable3DAPIs.html">Disable support for 3D graphics APIs</a><div class="snip">Setting the policy to True (or setting HardwareAccelerationModeEnabled to False) prevents webpages from acces…</div></li></ul><p>All 233 policies in <a href="../../browse/google-chrome/google--google-chrome.html">Google Chrome</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

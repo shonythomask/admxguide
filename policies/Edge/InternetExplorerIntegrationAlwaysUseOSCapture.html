@@ -1,56 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Always use the OS capture engine to avoid issues with capturing Internet Explorer mode tabs | ADMX Guide</title>
-
-<meta name="description" content="Always use the OS capture engine to avoid issues with capturing Internet Explorer mode tabs ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Always use the OS capture engine to avoid issues with capturing Internet Explorer mode tabs | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Configure this policy to control whether Microsoft Edge will use the &quot;OS capture engine&quot; or the &quot;Browser capture engine&quot; when capturing browser windows in…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/InternetExplorerIntegrationAlwaysUseOSCapture.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Always use the OS capture engine to avoid issues with capturing Internet Explorer mode tabs | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Configure this policy to control whether Microsoft Edge will use the &quot;OS capture engine&quot; or the &quot;Browser capture engine&quot; when capturing browser windows in…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/InternetExplorerIntegrationAlwaysUseOSCapture.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Always use the OS capture engine to avoid issues with capturing Internet Explorer mode tabs | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Always use the OS capture engine to avoid issues with capturing Internet Explorer mode tabs | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Always use the OS capture engine to avoid issues with capturing Internet Explorer mode tabs", "description": "Configure this policy to control whether Microsoft Edge will use the \"OS capture engine\" or the \"Browser capture engine\" when capturing browser windows in…", "url": "https://admxguide.com/policies/edge/InternetExplorerIntegrationAlwaysUseOSCapture.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Always use the OS capture engine to avoid issues with capturing Internet Explorer mode tabs</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#InternetExplorerIntegrationAlwaysUseOSCapture">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>InternetExplorerIntegrationAlwaysUseOSCapture</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 106, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value name</th><td><code>InternetExplorerIntegrationAlwaysUseOSCapture</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Scope</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;InternetExplorerIntegrationAlwaysUseOSCapture&quot;=dword:00000001
 
-<p>Both</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;InternetExplorerIntegrationAlwaysUseOSCapture&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Registry Key</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;InternetExplorerIntegrationAlwaysUseOSCapture&quot;=dword:00000000
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;InternetExplorerIntegrationAlwaysUseOSCapture&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Description</h3>
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;InternetExplorerIntegrationAlwaysUseOSCapture&#x27; -Type DWord -Value 1
 
-<p>Configure this policy to control whether Microsoft Edge will use the "OS capture engine" or the "Browser capture engine" when capturing browser windows in the same process using the screen-share APIs.
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;InternetExplorerIntegrationAlwaysUseOSCapture&#x27; -Type DWord -Value 0
 
-You should configure this policy if you want to capture the contents of Internet Explorer mode tabs. However, enabling this policy may negatively impact performance when capturing browser windows in the same process.
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;InternetExplorerIntegrationAlwaysUseOSCapture&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-This policy only affects window capture, not tab capture. The contents of Internet Explorer mode tabs will not be captured when you choose to capture only a single tab, even if you configure this policy.
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;InternetExplorerIntegrationAlwaysUseOSCapture&#x27; -Type DWord -Value 1
 
-If you enable this policy, Microsoft Edge will always use the OS capture engine for window capture. Internet Explorer mode tabs will have their contents captured.
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;InternetExplorerIntegrationAlwaysUseOSCapture&#x27; -Type DWord -Value 0
 
-If you disable or don't configure this policy, Microsoft Edge will use the Browser capture engine for browser windows in the same process. Internet Explorer mode tabs in these windows will not have their contents captured.
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Configure this policy to control whether Microsoft Edge will use the &quot;OS capture engine&quot; or the &quot;Browser capture engine&quot; when capturing browser windows in the same process using the screen-share APIs.</p>
+<p>You should configure this policy if you want to capture the contents of Internet Explorer mode tabs. However, enabling this policy may negatively impact performance when capturing browser windows in the same process.</p>
+<p>This policy only affects window capture, not tab capture. The contents of Internet Explorer mode tabs won&#x27;t be captured when you choose to capture only a single tab, even if you configure this policy.</p>
+<p>If you enable this policy, Microsoft Edge always uses the OS capture engine for window capture. Internet Explorer mode tabs will have their contents captured.</p>
+<p>If you disable or don&#x27;t configure this policy, Microsoft Edge uses the Browser capture engine for browser windows in the same process. Internet Explorer mode tabs in these windows won&#x27;t have their contents captured.</p>
+<p>To learn more about Internet Explorer mode, see https://go.microsoft.com/fwlink/?linkid=2174004</p></div>
 
-To learn more about Internet Explorer mode, see https://go.microsoft.com/fwlink/?linkid=2174004</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="AppCacheForceEnabled.html">Allows the AppCache feature to be re-enabled, even if it&#x27;s turned off by default (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 96. Support for AppCache and this pol…</div></li><li><a href="EditFavoritesEnabled.html">Allows users to edit favorites</a><div class="snip">Enable this policy to let users add, remove, and modify favorites. This is the default behavior if you don&#x27;t…</div></li><li><a href="LiveVideoTranslationEnabled.html">Allows users to translate videos to different languages.</a><div class="snip">This policy configures the on-device real-time video translation feature in Microsoft Edge. With this feature…</div></li><li><a href="AlwaysOpenPdfExternally.html">Always open PDF files externally</a><div class="snip">Disables the internal PDF viewer in Microsoft Edge. If you enable this policy Microsoft Edge treats PDF files…</div></li><li><a href="PromptForDownloadLocation.html">Ask where to save downloaded files</a><div class="snip">Set whether to ask where to save a file before downloading it. If you enable this policy, the user is asked w…</div></li><li><a href="AutoLaunchProtocolsComponentEnabled.html">AutoLaunch Protocols Component Enabled</a><div class="snip">Specifies whether the AutoLaunch Protocols component should be enabled. This component allows Microsoft to pr…</div></li><li><a href="AutoImportAtFirstRun.html">Automatically import another browser&#x27;s data and settings at first run</a><div class="snip">If you enable this policy, all supported datatypes and settings from the specified browser are silently and a…</div></li><li><a href="M365LinksAutoOpenCopilotEnabled.html">Automatically open Copilot side pane with contextual insights for links opened from Outlook</a><div class="snip">This policy controls whether Microsoft Edge automatically opens the Microsoft Copilot side pane when users op…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

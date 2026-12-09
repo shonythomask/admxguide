@@ -1,50 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Wallet Donation Enabled | ADMX Guide</title>
-
-<meta name="description" content="Wallet Donation Enabled ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Wallet Donation Enabled (deprecated) (WalletDonationEnabled) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release. The Wallet Donation feature in Microsoft Ed…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/WalletDonationEnabled.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Wallet Donation Enabled (deprecated) (WalletDonationEnabled) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release. The Wallet Donation feature in Microsoft Ed…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/WalletDonationEnabled.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Wallet Donation Enabled (deprecated) (WalletDonationEnabled) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Wallet Donation Enabled (deprecated) (WalletDonationEnabled) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Wallet Donation Enabled (deprecated)", "description": "DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release. The Wallet Donation feature in Microsoft Ed…", "url": "https://admxguide.com/policies/edge/WalletDonationEnabled.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
+<h1>Wallet Donation Enabled (deprecated)</h1>
 
-<div style="padding:40px;max-width:900px;margin:auto">
+<p><a class="open-link" href="../../apps/edge.html#WalletDonationEnabled">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>WalletDonationEnabled</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 115, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value name</th><td><code>WalletDonationEnabled</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
 
-<h1>Wallet Donation Enabled</h1>
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Category</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;WalletDonationEnabled&quot;=dword:00000001
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;WalletDonationEnabled&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Scope</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;WalletDonationEnabled&quot;=dword:00000000
 
-<p>Both</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;WalletDonationEnabled&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Registry Key</h3>
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;WalletDonationEnabled&#x27; -Type DWord -Value 1
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;WalletDonationEnabled&#x27; -Type DWord -Value 0
 
-<h3>Description</h3>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;WalletDonationEnabled&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<p>The Wallet Donation feature in Microsoft Edge allows users to view their donation summary, explore Nonprofit organizations (NPOs), donate to an NPO, manage their monthly donations, and view their donation history.
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;WalletDonationEnabled&#x27; -Type DWord -Value 1
 
-If you enable or don't configure this policy, users can use the Wallet Donation feature.
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;WalletDonationEnabled&#x27; -Type DWord -Value 0
 
-If you disable this policy, users can't use the Wallet Donation feature.</p>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release.</p>
+<p>The Wallet Donation feature in Microsoft Edge allows users to view their donation summary, explore Nonprofit organizations (NPOs), donate to an NPO, manage their monthly donations, and view their donation history.</p>
+<p>If you enable or don&#x27;t configure this policy, users can use the Wallet Donation feature.</p>
+<p>If you disable this policy, users can&#x27;t use the Wallet Donation feature.</p>
+<p>This policy is deprecated because the Wallet Donation feature has been removed from Microsoft Edge.</p></div>
 
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="PdfViewerOutOfProcessIframeEnabled.html">Use out-of-process iframe PDF Viewer</a><div class="snip">Determines whether the PDF viewer in Microsoft Edge uses an out-of-process iframe (OOPIF). This is the new PD…</div></li><li><a href="WinHttpProxyResolverEnabled.html">Use Windows proxy resolver</a><div class="snip">This policy will be superseded by a similar feature in a future release. For more information, see https://cr…</div></li><li><a href="VisualSearchEnabled.html">Visual search enabled</a><div class="snip">Visual search lets you quickly explore more related content about entities in an image. If you enable or don&#x27;…</div></li><li><a href="InternetExplorerIntegrationAlwaysWaitForUnload.html">Wait for Internet Explorer mode tabs to completely unload before ending the browser session</a><div class="snip">This policy causes Microsoft Edge to continue running until all Internet Explorer tabs have completely finish…</div></li><li><a href="WebAppSettings.html">Web App management settings</a><div class="snip">This policy allows an admin to specify settings for installed web apps. This policy maps a Web App ID to its…</div></li><li><a href="WebSelectEnabled.html">Web Select Enabled (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 116. This policy is obsoleted because…</div></li><li><a href="SecurityKeyPermitAttestation.html">Websites or domains that don&#x27;t need permission to use direct Security Key attestation</a><div class="snip">Specifies the WebAuthn RP IDs that don&#x27;t need explicit user permission when attestation certificates from sec…</div></li><li><a href="PDFXFAEnabled.html">XFA support in native PDF reader enabled</a><div class="snip">Lets the Microsoft Edge browser enable XFA (XML Forms Architecture) support in the native PDF reader and allo…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

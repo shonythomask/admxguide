@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disable Brave VPN | Brave policy | ADMX Guide</title>
+<meta name="description" content="Disable Brave VPN in Brave. Allows users to use Brave VPN to block trackers and encrypt every connection to the Web, on every app, even outside the Brave…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/brave/BraveVPNDisabled.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Disable Brave VPN | Brave policy | ADMX Guide">
+<meta property="og:description" content="Disable Brave VPN in Brave. Allows users to use Brave VPN to block trackers and encrypt every connection to the Web, on every app, even outside the Brave…">
+<meta property="og:url" content="https://admxguide.com/policies/brave/BraveVPNDisabled.html">
+<meta property="og:image" content="https://admxguide.com/social/brave.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Disable Brave VPN | Brave policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/brave.png">
+<meta name="twitter:image:alt" content="Disable Brave VPN | Brave policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Disable Brave VPN", "description": "Disable Brave VPN in Brave. Allows users to use Brave VPN to block trackers and encrypt every connection to the Web, on every app, even outside the Brave…", "url": "https://admxguide.com/policies/brave/BraveVPNDisabled.html", "about": "Brave", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Brave", "item": "https://admxguide.com/browse/brave/index.html"}, {"@type": "ListItem", "position": 3, "name": "Brave Software", "item": "https://admxguide.com/browse/brave/brave-software.html"}, {"@type": "ListItem", "position": 4, "name": "Brave", "item": "https://admxguide.com/browse/brave/brave-software--brave.html"}, {"@type": "ListItem", "position": 5, "name": "Brave Software settings", "item": "https://admxguide.com/browse/brave/brave-software--brave--brave-software-settings.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/brave/index.html">Brave</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/brave/index.html">Brave</a> › <a href="../../browse/brave/brave-software.html">Brave Software</a> › <a href="../../browse/brave/brave-software--brave.html">Brave</a> › <a href="../../browse/brave/brave-software--brave--brave-software-settings.html">Brave Software settings</a></div>
+<h1>Disable Brave VPN</h1>
+
+<p><a class="open-link" href="../../apps/brave.html#BraveVPNDisabled">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>BraveVPNDisabled</code></td></tr><tr><th>Category</th><td><a href="../../browse/brave/brave-software--brave--brave-software-settings.html">Brave Software › Brave › Brave Software settings</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Brave Software › Brave › Brave Software settings</code><br><code>User Configuration › Policies › Administrative Templates › Brave Software › Brave › Brave Software settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>brave.admx</code> (template version 159.1.103.7)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Value name</th><td><code>BraveVPNDisabled</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Policies\BraveSoftware\Brave]
+&quot;BraveVPNDisabled&quot;=dword:00000001
+
+[HKEY_CURRENT_USER\Software\Policies\BraveSoftware\Brave]
+&quot;BraveVPNDisabled&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Policies\BraveSoftware\Brave]
+&quot;BraveVPNDisabled&quot;=dword:00000000
+
+[HKEY_CURRENT_USER\Software\Policies\BraveSoftware\Brave]
+&quot;BraveVPNDisabled&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave&#x27; -ValueName &#x27;BraveVPNDisabled&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave&#x27; -ValueName &#x27;BraveVPNDisabled&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave&#x27; -ValueName &#x27;BraveVPNDisabled&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave&#x27; -Name &#x27;BraveVPNDisabled&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave&#x27; -Name &#x27;BraveVPNDisabled&#x27; -Type DWord -Value 0
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Disable Brave VPN in Brave.</p>
+<p>Allows users to use Brave VPN to block trackers and encrypt every connection to the Web, on every app, even outside the Brave browser.</p>
+<p>If this policy is set to true, Brave VPN will always be disabled.</p>
+<p>If this policy is set to false, Brave VPN will always be enabled.</p>
+<p>If you set this policy, users cannot change or override it.</p>
+<p>If this policy is left unset, Brave VPN will be enabled by default.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="BraveNewsDisabled.html">Disable Brave News</a><div class="snip">Disable Brave News in Brave. Brave News is a feature that allows users to view curated news content from vari…</div></li><li><a href="BraveRewardsDisabled.html">Disable Brave Rewards</a><div class="snip">Disable Brave Rewards in Brave. Brave Rewards is a feature that allows users to get paid for ads they see in…</div></li><li><a href="BraveShieldsDisabledForUrls.html">Disable Brave Shields for URLs</a><div class="snip">Forces the shields in Brave to be disabled for specific web sites. You can use special syntax to wildcard a d…</div></li><li><a href="BraveTalkDisabled.html">Disable Brave Talk</a><div class="snip">Disable Brave Talk in Brave. Brave Talk is a feature that allows users to start private video calls with frie…</div></li><li><a href="BraveWalletDisabled.html">Disable Brave Wallet</a><div class="snip">Disable Brave Wallet in Brave. The secure, built-in crypto wallet that supercharges your browser for Web3. Ge…</div></li><li><a href="TorDisabled.html">Disable Tor Connectivity</a><div class="snip">Disable Tor connectivity in Brave. Using Tor connectivity in Private Windows makes it more difficult for site…</div></li><li><a href="BraveAIChatEnabled.html">Enable AI Chat</a><div class="snip">Enable AI Chat in Brave. The smart AI assistant built right into your browser. Ask questions, summarize pages…</div></li><li><a href="BravePlaylistEnabled.html">Enable Brave Playlist</a><div class="snip">Enable Brave Playlist functionality. Brave Playlist allows users to save videos and audio from web pages to p…</div></li></ul><p>All 29 policies in <a href="../../browse/brave/brave-software--brave--brave-software-settings.html">Brave Software settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

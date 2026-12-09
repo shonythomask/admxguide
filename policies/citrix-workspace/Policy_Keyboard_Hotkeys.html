@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keyboard shortcuts (Policy_Keyboard_Hotkeys) | Citrix WorkSpace policy | ADMX Guide</title>
+<meta name="description" content="This option enables configuring key combinations that the Citrix Workspace can use. From the Windows Key drop down menu, select the preferred option. The…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/citrix-workspace/Policy_Keyboard_Hotkeys.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Keyboard shortcuts (Policy_Keyboard_Hotkeys) | Citrix WorkSpace policy | ADMX Guide">
+<meta property="og:description" content="This option enables configuring key combinations that the Citrix Workspace can use. From the Windows Key drop down menu, select the preferred option. The…">
+<meta property="og:url" content="https://admxguide.com/policies/citrix-workspace/Policy_Keyboard_Hotkeys.html">
+<meta property="og:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Keyboard shortcuts (Policy_Keyboard_Hotkeys) | Citrix WorkSpace policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta name="twitter:image:alt" content="Keyboard shortcuts (Policy_Keyboard_Hotkeys) | Citrix WorkSpace policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Keyboard shortcuts", "description": "This option enables configuring key combinations that the Citrix Workspace can use. From the Windows Key drop down menu, select the preferred option. The…", "url": "https://admxguide.com/policies/citrix-workspace/Policy_Keyboard_Hotkeys.html", "about": "Citrix WorkSpace", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Citrix WorkSpace", "item": "https://admxguide.com/browse/citrix-workspace/index.html"}, {"@type": "ListItem", "position": 3, "name": "Citrix Components", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components.html"}, {"@type": "ListItem", "position": 4, "name": "Citrix Workspace", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace.html"}, {"@type": "ListItem", "position": 5, "name": "User experience", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace--user-experience.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a> › <a href="../../browse/citrix-workspace/citrix-components.html">Citrix Components</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace.html">Citrix Workspace</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--user-experience.html">User experience</a></div>
+<h1>Keyboard shortcuts</h1>
+
+<p><a class="open-link" href="../../apps/citrix-workspace.html#Policy_Keyboard_Hotkeys">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>Policy_Keyboard_Hotkeys</code></td></tr><tr><th>Category</th><td><a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--user-experience.html">Citrix Components › Citrix Workspace › User experience</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Citrix Components › Citrix Workspace › User experience</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>All Citrix Workspace supported platforms</td></tr><tr><th>Source</th><td><code>receiver.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Task List:</td><td><code>HotKey1Shift</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;Alt&quot;</code> — Alt</li><li><code>&quot;Ctrl&quot;</code> — Ctrl</li><li><code>&quot;Shift&quot;</code> — Shift</li></ul></td></tr><tr><td>+</td><td><code>HotKey1Char</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;F1&quot;</code> — F1</li><li><code>&quot;F10&quot;</code> — F10</li><li><code>&quot;F11&quot;</code> — F11</li><li><code>&quot;F12&quot;</code> — F12</li><li><code>&quot;F2&quot;</code> — F2</li><li><code>&quot;F3&quot;</code> — F3</li><li><code>&quot;F4&quot;</code> — F4</li><li><code>&quot;F5&quot;</code> — F5</li><li><code>&quot;F6&quot;</code> — F6</li><li><code>&quot;F7&quot;</code> — F7</li><li><code>&quot;F8&quot;</code> — F8</li><li><code>&quot;F9&quot;</code> — F9</li><li><code>&quot;minus&quot;</code> — minus</li><li><code>&quot;plus&quot;</code> — plus</li><li><code>&quot;star&quot;</code> — star</li><li><code>&quot;tab&quot;</code> — tab</li></ul></td></tr><tr><td>Close Application:</td><td><code>HotKey2Shift</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;Alt&quot;</code> — Alt</li><li><code>&quot;Ctrl&quot;</code> — Ctrl</li><li><code>&quot;Shift&quot;</code> — Shift</li></ul></td></tr><tr><td>+</td><td><code>HotKey2Char</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;F1&quot;</code> — F1</li><li><code>&quot;F10&quot;</code> — F10</li><li><code>&quot;F11&quot;</code> — F11</li><li><code>&quot;F12&quot;</code> — F12</li><li><code>&quot;F2&quot;</code> — F2</li><li><code>&quot;F3&quot;</code> — F3</li><li><code>&quot;F4&quot;</code> — F4</li><li><code>&quot;F5&quot;</code> — F5</li><li><code>&quot;F6&quot;</code> — F6</li><li><code>&quot;F7&quot;</code> — F7</li><li><code>&quot;F8&quot;</code> — F8</li><li><code>&quot;F9&quot;</code> — F9</li><li><code>&quot;minus&quot;</code> — minus</li><li><code>&quot;plus&quot;</code> — plus</li><li><code>&quot;star&quot;</code> — star</li><li><code>&quot;tab&quot;</code> — tab</li></ul></td></tr><tr><td>Toggle Full-screen:</td><td><code>HotKey3Shift</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;Alt&quot;</code> — Alt</li><li><code>&quot;Ctrl&quot;</code> — Ctrl</li><li><code>&quot;Shift&quot;</code> — Shift</li></ul></td></tr><tr><td>+</td><td><code>HotKey3Char</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;F1&quot;</code> — F1</li><li><code>&quot;F10&quot;</code> — F10</li><li><code>&quot;F11&quot;</code> — F11</li><li><code>&quot;F12&quot;</code> — F12</li><li><code>&quot;F2&quot;</code> — F2</li><li><code>&quot;F3&quot;</code> — F3</li><li><code>&quot;F4&quot;</code> — F4</li><li><code>&quot;F5&quot;</code> — F5</li><li><code>&quot;F6&quot;</code> — F6</li><li><code>&quot;F7&quot;</code> — F7</li><li><code>&quot;F8&quot;</code> — F8</li><li><code>&quot;F9&quot;</code> — F9</li><li><code>&quot;minus&quot;</code> — minus</li><li><code>&quot;plus&quot;</code> — plus</li><li><code>&quot;star&quot;</code> — star</li><li><code>&quot;tab&quot;</code> — tab</li></ul></td></tr><tr><td>Ctrl-Alt-Del:</td><td><code>HotKey4Shift</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;Alt&quot;</code> — Alt</li><li><code>&quot;Ctrl&quot;</code> — Ctrl</li><li><code>&quot;Shift&quot;</code> — Shift</li></ul></td></tr><tr><td>+</td><td><code>HotKey4Char</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;F1&quot;</code> — F1</li><li><code>&quot;F10&quot;</code> — F10</li><li><code>&quot;F11&quot;</code> — F11</li><li><code>&quot;F12&quot;</code> — F12</li><li><code>&quot;F2&quot;</code> — F2</li><li><code>&quot;F3&quot;</code> — F3</li><li><code>&quot;F4&quot;</code> — F4</li><li><code>&quot;F5&quot;</code> — F5</li><li><code>&quot;F6&quot;</code> — F6</li><li><code>&quot;F7&quot;</code> — F7</li><li><code>&quot;F8&quot;</code> — F8</li><li><code>&quot;F9&quot;</code> — F9</li><li><code>&quot;minus&quot;</code> — minus</li><li><code>&quot;plus&quot;</code> — plus</li><li><code>&quot;star&quot;</code> — star</li><li><code>&quot;tab&quot;</code> — tab</li></ul></td></tr><tr><td>Task Manager:</td><td><code>HotKey9Shift</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;Alt&quot;</code> — Alt</li><li><code>&quot;Ctrl&quot;</code> — Ctrl</li><li><code>&quot;Shift&quot;</code> — Shift</li></ul></td></tr><tr><td>+</td><td><code>HotKey9Char</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;F1&quot;</code> — F1</li><li><code>&quot;F10&quot;</code> — F10</li><li><code>&quot;F11&quot;</code> — F11</li><li><code>&quot;F12&quot;</code> — F12</li><li><code>&quot;F2&quot;</code> — F2</li><li><code>&quot;F3&quot;</code> — F3</li><li><code>&quot;F4&quot;</code> — F4</li><li><code>&quot;F5&quot;</code> — F5</li><li><code>&quot;F6&quot;</code> — F6</li><li><code>&quot;F7&quot;</code> — F7</li><li><code>&quot;F8&quot;</code> — F8</li><li><code>&quot;F9&quot;</code> — F9</li><li><code>&quot;minus&quot;</code> — minus</li><li><code>&quot;plus&quot;</code> — plus</li><li><code>&quot;star&quot;</code> — star</li><li><code>&quot;tab&quot;</code> — tab</li></ul></td></tr><tr><td>Alt-Tab:</td><td><code>HotKey7Shift</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;Alt&quot;</code> — Alt</li><li><code>&quot;Ctrl&quot;</code> — Ctrl</li><li><code>&quot;Shift&quot;</code> — Shift</li></ul></td></tr><tr><td>+</td><td><code>HotKey7Char</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;F1&quot;</code> — F1</li><li><code>&quot;F10&quot;</code> — F10</li><li><code>&quot;F11&quot;</code> — F11</li><li><code>&quot;F12&quot;</code> — F12</li><li><code>&quot;F2&quot;</code> — F2</li><li><code>&quot;F3&quot;</code> — F3</li><li><code>&quot;F4&quot;</code> — F4</li><li><code>&quot;F5&quot;</code> — F5</li><li><code>&quot;F6&quot;</code> — F6</li><li><code>&quot;F7&quot;</code> — F7</li><li><code>&quot;F8&quot;</code> — F8</li><li><code>&quot;F9&quot;</code> — F9</li><li><code>&quot;minus&quot;</code> — minus</li><li><code>&quot;plus&quot;</code> — plus</li><li><code>&quot;star&quot;</code> — star</li><li><code>&quot;tab&quot;</code> — tab</li></ul></td></tr><tr><td>Alt-Shift-Tab:</td><td><code>HotKey8Shift</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;Alt&quot;</code> — Alt</li><li><code>&quot;Ctrl&quot;</code> — Ctrl</li><li><code>&quot;Shift&quot;</code> — Shift</li></ul></td></tr><tr><td>+</td><td><code>HotKey8Char</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;F1&quot;</code> — F1</li><li><code>&quot;F10&quot;</code> — F10</li><li><code>&quot;F11&quot;</code> — F11</li><li><code>&quot;F12&quot;</code> — F12</li><li><code>&quot;F2&quot;</code> — F2</li><li><code>&quot;F3&quot;</code> — F3</li><li><code>&quot;F4&quot;</code> — F4</li><li><code>&quot;F5&quot;</code> — F5</li><li><code>&quot;F6&quot;</code> — F6</li><li><code>&quot;F7&quot;</code> — F7</li><li><code>&quot;F8&quot;</code> — F8</li><li><code>&quot;F9&quot;</code> — F9</li><li><code>&quot;minus&quot;</code> — minus</li><li><code>&quot;plus&quot;</code> — plus</li><li><code>&quot;star&quot;</code> — star</li><li><code>&quot;tab&quot;</code> — tab</li></ul></td></tr><tr><td>Ctrl-Esc:</td><td><code>HotKey5Shift</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;Alt&quot;</code> — Alt</li><li><code>&quot;Ctrl&quot;</code> — Ctrl</li><li><code>&quot;Shift&quot;</code> — Shift</li></ul></td></tr><tr><td>+</td><td><code>HotKey5Char</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;F1&quot;</code> — F1</li><li><code>&quot;F10&quot;</code> — F10</li><li><code>&quot;F11&quot;</code> — F11</li><li><code>&quot;F12&quot;</code> — F12</li><li><code>&quot;F2&quot;</code> — F2</li><li><code>&quot;F3&quot;</code> — F3</li><li><code>&quot;F4&quot;</code> — F4</li><li><code>&quot;F5&quot;</code> — F5</li><li><code>&quot;F6&quot;</code> — F6</li><li><code>&quot;F7&quot;</code> — F7</li><li><code>&quot;F8&quot;</code> — F8</li><li><code>&quot;F9&quot;</code> — F9</li><li><code>&quot;minus&quot;</code> — minus</li><li><code>&quot;plus&quot;</code> — plus</li><li><code>&quot;star&quot;</code> — star</li><li><code>&quot;tab&quot;</code> — tab</li></ul></td></tr><tr><td>Ctrl-Alt:</td><td><code>HotKey6Shift</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;Alt&quot;</code> — Alt</li><li><code>&quot;Ctrl&quot;</code> — Ctrl</li><li><code>&quot;Shift&quot;</code> — Shift</li></ul></td></tr><tr><td>+</td><td><code>HotKey6Char</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;F1&quot;</code> — F1</li><li><code>&quot;F10&quot;</code> — F10</li><li><code>&quot;F11&quot;</code> — F11</li><li><code>&quot;F12&quot;</code> — F12</li><li><code>&quot;F2&quot;</code> — F2</li><li><code>&quot;F3&quot;</code> — F3</li><li><code>&quot;F4&quot;</code> — F4</li><li><code>&quot;F5&quot;</code> — F5</li><li><code>&quot;F6&quot;</code> — F6</li><li><code>&quot;F7&quot;</code> — F7</li><li><code>&quot;F8&quot;</code> — F8</li><li><code>&quot;F9&quot;</code> — F9</li><li><code>&quot;minus&quot;</code> — minus</li><li><code>&quot;plus&quot;</code> — plus</li><li><code>&quot;star&quot;</code> — star</li><li><code>&quot;tab&quot;</code> — tab</li></ul></td></tr><tr><td>Latency Reduction:</td><td><code>HotKey10Shift</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;Alt&quot;</code> — Alt</li><li><code>&quot;Ctrl&quot;</code> — Ctrl</li><li><code>&quot;Shift&quot;</code> — Shift</li></ul></td></tr><tr><td>+</td><td><code>HotKey10Char</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;F1&quot;</code> — F1</li><li><code>&quot;F10&quot;</code> — F10</li><li><code>&quot;F11&quot;</code> — F11</li><li><code>&quot;F12&quot;</code> — F12</li><li><code>&quot;F2&quot;</code> — F2</li><li><code>&quot;F3&quot;</code> — F3</li><li><code>&quot;F4&quot;</code> — F4</li><li><code>&quot;F5&quot;</code> — F5</li><li><code>&quot;F6&quot;</code> — F6</li><li><code>&quot;F7&quot;</code> — F7</li><li><code>&quot;F8&quot;</code> — F8</li><li><code>&quot;F9&quot;</code> — F9</li><li><code>&quot;minus&quot;</code> — minus</li><li><code>&quot;plus&quot;</code> — plus</li><li><code>&quot;star&quot;</code> — star</li><li><code>&quot;tab&quot;</code> — tab</li></ul></td></tr><tr><td>Relative Mouse:</td><td><code>HotKey14Shift</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;Alt&quot;</code> — Alt</li><li><code>&quot;Ctrl&quot;</code> — Ctrl</li><li><code>&quot;Shift&quot;</code> — Shift</li></ul></td></tr><tr><td>+</td><td><code>HotKey14Char</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;(none)&quot;</code> — &lt;Disabled&gt;</li><li><code>&quot;F1&quot;</code> — F1</li><li><code>&quot;F10&quot;</code> — F10</li><li><code>&quot;F11&quot;</code> — F11</li><li><code>&quot;F12&quot;</code> — F12</li><li><code>&quot;F2&quot;</code> — F2</li><li><code>&quot;F3&quot;</code> — F3</li><li><code>&quot;F4&quot;</code> — F4</li><li><code>&quot;F5&quot;</code> — F5</li><li><code>&quot;F6&quot;</code> — F6</li><li><code>&quot;F7&quot;</code> — F7</li><li><code>&quot;F8&quot;</code> — F8</li><li><code>&quot;F9&quot;</code> — F9</li><li><code>&quot;minus&quot;</code> — minus</li><li><code>&quot;plus&quot;</code> — plus</li><li><code>&quot;star&quot;</code> — star</li><li><code>&quot;tab&quot;</code> — tab</li></ul></td></tr><tr><td>Windows key:</td><td><code>TransparentKeyPassthrough</code><div class="sub">Key: <code>Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Keyboard</code></div></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;Local&quot;</code> — Access Local Desktop</li><li><code>&quot;Remote&quot;</code> — Access Remote Session</li><li><code>&quot;FullScreenOnly&quot;</code> — Access Remote Session in full-screen only</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Task List:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey1Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey1Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Close Application:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey2Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey2Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Toggle Full-screen:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey3Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey3Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Ctrl-Alt-Del:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey4Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey4Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Task Manager:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey9Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey9Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Alt-Tab:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey7Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey7Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Alt-Shift-Tab:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey8Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey8Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Ctrl-Esc:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey5Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey5Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Ctrl-Alt:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey6Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey6Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Latency Reduction:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey10Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey10Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Relative Mouse:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey14Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey14Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Windows key:
+#   &quot;Local&quot; = Access Local Desktop
+#   &quot;Remote&quot; = Access Remote Session
+#   &quot;FullScreenOnly&quot; = Access Remote Session in full-screen only
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Keyboard&#x27; -ValueName &#x27;TransparentKeyPassthrough&#x27; -Type String -Value &#x27;Local&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey1Shift&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey1Char&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey2Shift&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey2Char&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey3Shift&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey3Char&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey4Shift&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey4Char&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey9Shift&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey9Char&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey7Shift&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey7Char&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey8Shift&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey8Char&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey5Shift&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey5Char&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey6Shift&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey6Char&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey10Shift&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey10Char&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey14Shift&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -ValueName &#x27;HotKey14Char&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Keyboard&#x27; -ValueName &#x27;TransparentKeyPassthrough&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Force | Out-Null
+New-Item -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Keyboard&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Task List:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey1Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey1Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Close Application:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey2Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey2Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Toggle Full-screen:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey3Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey3Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Ctrl-Alt-Del:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey4Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey4Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Task Manager:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey9Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey9Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Alt-Tab:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey7Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey7Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Alt-Shift-Tab:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey8Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey8Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Ctrl-Esc:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey5Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey5Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Ctrl-Alt:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey6Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey6Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Latency Reduction:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey10Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey10Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Relative Mouse:
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;Alt&quot; = Alt
+#   &quot;Ctrl&quot; = Ctrl
+#   &quot;Shift&quot; = Shift
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey14Shift&#x27; -Type String -Value &#x27;(none)&#x27;
+# +
+#   &quot;(none)&quot; = &lt;Disabled&gt;
+#   &quot;F1&quot; = F1
+#   &quot;F10&quot; = F10
+#   &quot;F11&quot; = F11
+#   &quot;F12&quot; = F12
+#   &quot;F2&quot; = F2
+#   &quot;F3&quot; = F3
+#   &quot;F4&quot; = F4
+#   &quot;F5&quot; = F5
+#   &quot;F6&quot; = F6
+#   &quot;F7&quot; = F7
+#   &quot;F8&quot; = F8
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Client Engine\Hot Keys&#x27; -Name &#x27;HotKey14Char&#x27; -Type String -Value &#x27;(none)&#x27;
+# Windows key:
+#   &quot;Local&quot; = Access Local Desktop
+#   &quot;Remote&quot; = Access Remote Session
+#   &quot;FullScreenOnly&quot; = Access Remote Session in full-screen only
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Keyboard&#x27; -Name &#x27;TransparentKeyPassthrough&#x27; -Type String -Value &#x27;Local&#x27;
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This option enables configuring key combinations that the Citrix Workspace can use.</p>
+<p>From the Windows Key drop down menu, select the preferred option. The available options are Access Local Desktop, Access Remote Session and Access Remote session in full screen only. </p>
+<p>When Access Local Desktop is selected, the key combination is applicable only to the local desktop. </p>
+<p>When Access Remote Session is selected, the key combination is applicable only to the remote session. </p>
+<p>When Access Remote session in full screen only is selected, the key combination is applicable to non-seamless ICA sessions in full screen mode. By default, this option is selected.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="Policy_HWacceleration.html">Hardware Acceleration for graphics</a><div class="snip">Use this policy to enable or disable the use of hardware acceleration (GPU) for remote graphics. When not con…</div></li><li><a href="Policy_ToggleFullScreen.html">Hotkeys for Desktop viewer</a><div class="snip">This feature allows you to toggle between a full-screen mode and windows-mode in a desktop session. You can n…</div></li><li><a href="Policy_Keyboard_Settings.html">Keyboard settings</a><div class="snip">The keyboard layout synchronization feature lets you switch among keyboard layouts on the client device. This…</div></li><li><a href="Policy_Keyboard_Settings_1.html">Keyboard settings</a><div class="snip">The keyboard layout synchronization feature lets you switch among keyboard layouts on the client device. This…</div></li><li><a href="Policy_Keyboard_Hotkeys_1.html">Keyboard shortcuts</a><div class="snip">This option enables configuring key combinations that the Citrix Workspace can use. From the Windows Key drop…</div></li><li><a href="Policy_IME_Settings.html">Language bar</a><div class="snip">Select the required option to display the language bar in a session. The language bar displays the preferred…</div></li><li><a href="Policy_IME_Settings_1.html">Language bar</a><div class="snip">Select the required option to display the language bar in a session. The language bar displays the preferred…</div></li><li><a href="Policy_LocalAppAccess.html">Local App Access settings</a><div class="snip">Use this policy to control how the client presents local applications inside a hosted desktop. Local App Acce…</div></li></ul><p>All 33 policies in <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--user-experience.html">User experience</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Opt out of administrator updates | Visual Studio policy | ADMX Guide</title>
+<meta name="description" content="Indicates that the user does not want to receive administrator updates to Visual Studio. If set to 1 (enabled) then the Visual Studio user does not want t…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/visual-studio/AdministratorUpdatesOptOut.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Opt out of administrator updates | Visual Studio policy | ADMX Guide">
+<meta property="og:description" content="Indicates that the user does not want to receive administrator updates to Visual Studio. If set to 1 (enabled) then the Visual Studio user does not want t…">
+<meta property="og:url" content="https://admxguide.com/policies/visual-studio/AdministratorUpdatesOptOut.html">
+<meta property="og:image" content="https://admxguide.com/social/visual-studio.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Opt out of administrator updates | Visual Studio policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/visual-studio.png">
+<meta name="twitter:image:alt" content="Opt out of administrator updates | Visual Studio policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Opt out of administrator updates", "description": "Indicates that the user does not want to receive administrator updates to Visual Studio. If set to 1 (enabled) then the Visual Studio user does not want t…", "url": "https://admxguide.com/policies/visual-studio/AdministratorUpdatesOptOut.html", "about": "Visual Studio", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Visual Studio", "item": "https://admxguide.com/browse/visual-studio/index.html"}, {"@type": "ListItem", "position": 3, "name": "Install and Update Settings", "item": "https://admxguide.com/browse/visual-studio/visual-studio--install-and-update-settings.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/visual-studio/index.html">Visual Studio</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/visual-studio/index.html">Visual Studio</a> › <a href="../../browse/visual-studio/visual-studio--install-and-update-settings.html">Install and Update Settings</a></div>
+<h1>Opt out of administrator updates</h1>
+
+<p><a class="open-link" href="../../apps/visual-studio.html#AdministratorUpdatesOptOut">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>AdministratorUpdatesOptOut</code></td></tr><tr><th>Category</th><td><a href="../../browse/visual-studio/visual-studio--install-and-update-settings.html">Visual Studio › Install and Update Settings</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Visual Studio › Install and Update Settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Visual Studio 2017 and higher.</td></tr><tr><th>Source</th><td><code>VisualStudio.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\VisualStudio\Setup</code></td></tr><tr><th>Value name</th><td><code>AdministratorUpdatesOptOut</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\VisualStudio\Setup]
+&quot;AdministratorUpdatesOptOut&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\VisualStudio\Setup]
+&quot;AdministratorUpdatesOptOut&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\VisualStudio\Setup&#x27; -ValueName &#x27;AdministratorUpdatesOptOut&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\VisualStudio\Setup&#x27; -ValueName &#x27;AdministratorUpdatesOptOut&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\VisualStudio\Setup&#x27; -ValueName &#x27;AdministratorUpdatesOptOut&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\VisualStudio\Setup&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\VisualStudio\Setup&#x27; -Name &#x27;AdministratorUpdatesOptOut&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\VisualStudio\Setup&#x27; -Name &#x27;AdministratorUpdatesOptOut&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Indicates that the user does not want to receive administrator updates to Visual Studio. <br>        <br>If set to 1 (enabled) then the Visual Studio user does not want to receive administrator updates to Visual Studio. This policy is for the developer user to set if they have admin permissions on the client machine. <br>        <br>For more information, see https://aka.ms/vs/admin/updates/control.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="AdministratorUpdatesNotifications.html">Display administrator update notifications</a><div class="snip">This setting enables Visual Studio to provide administrator update prompts and status information to end user…</div></li><li><a href="AdministratorUpdatesEnabled.html">Enable administrator updates</a><div class="snip">Allows administrator updates to be visible to and applied to the client computer. If set to 1 (enabled for WS…</div></li><li><a href="HideAvailableTab.html">Hide the Available tab shown in the Visual Studio Installer</a><div class="snip">This policy determines whether the Available tab in the installer is visible or not. The Available tab contai…</div></li><li><a href="KeepDownloadedPayloads.html">Keep package payloads after installation</a><div class="snip">Keep package payloads even after they are installed. You can change the value anytime. Disabling the policy r…</div></li><li><a href="CachePath.html">Package manifest and payload cache path</a><div class="snip">The directory where package manifests and, optionally, payloads are stored. The Visual Studio Installer enfor…</div></li><li><a href="RemoveOutOfSupport.html">Remove out-of-support components during updates</a><div class="snip">This setting will cause updates to automatically remove all components from all Visual Studio installations t…</div></li><li><a href="SharedInstallationPath.html">Shared installation path</a><div class="snip">The directory where some packages shared across versions of instances of Visual Studio are installed. You can…</div></li></ul><p>All 15 policies in <a href="../../browse/visual-studio/visual-studio--install-and-update-settings.html">Install and Update Settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

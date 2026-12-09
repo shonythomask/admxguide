@@ -1,60 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Print Rasterization Mode | ADMX Guide</title>
-
-<meta name="description" content="Print Rasterization Mode ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Print Rasterization Mode | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Controls how Microsoft Edge prints on Windows. When printing to a non-PostScript printer on Windows, some print jobs need to be rasterized to print correc…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/PrintRasterizationMode.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Print Rasterization Mode | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Controls how Microsoft Edge prints on Windows. When printing to a non-PostScript printer on Windows, some print jobs need to be rasterized to print correc…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/PrintRasterizationMode.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Print Rasterization Mode | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Print Rasterization Mode | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Print Rasterization Mode", "description": "Controls how Microsoft Edge prints on Windows. When printing to a non-PostScript printer on Windows, some print jobs need to be rasterized to print correc…", "url": "https://admxguide.com/policies/edge/PrintRasterizationMode.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Printing", "item": "https://admxguide.com/browse/edge/microsoft-edge--printing.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--printing.html">Printing</a></div>
 <h1>Print Rasterization Mode</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#PrintRasterizationMode">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>PrintRasterizationMode</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--printing.html">Microsoft Edge › Printing</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › Printing</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › Printing</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 90, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Print Rasterization Mode</td><td><code>PrintRasterizationMode</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Full page rasterization</li><li><code>1</code> — Avoid rasterization if possible</li></ul></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge > Printing</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Print Rasterization Mode
+#   0 = Full page rasterization
+#   1 = Avoid rasterization if possible
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;PrintRasterizationMode&#x27; -Type DWord -Value 0
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;PrintRasterizationMode&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Print Rasterization Mode
+#   0 = Full page rasterization
+#   1 = Avoid rasterization if possible
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;PrintRasterizationMode&#x27; -Type DWord -Value 0
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>Controls how Microsoft Edge prints on Windows.
-
-When printing to a non-PostScript printer on Windows, sometimes print jobs need to be rasterized to print correctly.
-
-If you set this policy to 'Full' or don't configure it, Microsoft Edge will do full page rasterization if necessary.
-
-If you set this policy to 'Fast', Microsoft Edge will reduce the amount of rasterization which can help reduce print job sizes and increase printing speed.
-
-Policy options mapping:
-
-* Full (0) = Full page rasterization
-
-* Fast (1) = Avoid rasterization if possible
-
-Use the preceding information when configuring this policy.</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Controls how Microsoft Edge prints on Windows. When printing to a non-PostScript printer on Windows, some print jobs need to be rasterized to print correctly.</p>
+<p>If you set this policy to &#x27;Full&#x27; or don&#x27;t configure it, Microsoft Edge performs full page rasterization if necessary.</p>
+<p>If you set this policy to &#x27;Fast&#x27;, Microsoft Edge reduces the amount of rasterization, which can decrease print job sizes and increase printing speed.</p>
+<p>Policy options mapping:</p>
+<p>* Full (0) = Full page rasterization</p>
+<p>* Fast (1) = Avoid rasterization if possible</p>
+<p>Use the preceding information when configuring this policy.</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/PrintRasterizationMode.html">Print Rasterization Mode</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>PrintRasterizationMode</td><td>PrintRasterizationMode</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>0 (Full page rasterization), 1 (Avoid rasterization if possible)</td><td>0 (Full), 1 (Fast)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 90, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/PrintRasterizationMode.html">Print Rasterization Mode</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>PrintRasterizationMode</td><td>PrintRasterizationMode</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>0 (Full page rasterization), 1 (Avoid rasterization if possible)</td><td>0 (Full), 1 (Fast)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 90, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="PrintHeaderFooter.html">Print headers and footers</a><div class="snip">Force &#x27;headers and footers&#x27; to be on or off in the printing dialog. If you don&#x27;t configure this policy, users…</div></li><li><a href="PrintPdfAsImageDefault.html">Print PDF as Image Default</a><div class="snip">Controls if Microsoft Edge makes the Print as image option the default when printing PDFs. If you enable this…</div></li><li><a href="PrintPostScriptMode.html">Print PostScript Mode</a><div class="snip">Controls how Microsoft Edge prints on Microsoft Windows. Printing to a PostScript printer on Microsoft Window…</div></li><li><a href="PrintStickySettings.html">Print preview sticky settings</a><div class="snip">Specifies whether print preview should apply last used settings for Microsoft Edge PDF and webpages. If you s…</div></li><li><a href="PrintRasterizePdfDpi.html">Print Rasterize PDF DPI</a><div class="snip">Controls print image resolution when Microsoft Edge prints PDFs with rasterization. When printing a PDF using…</div></li><li><a href="UseSystemPrintDialog.html">Print using system print dialog</a><div class="snip">Shows the system print dialog instead of print preview. If you enable this policy, Microsoft Edge opens the s…</div></li><li><a href="PrintingAllowedBackgroundGraphicsModes.html">Restrict background graphics printing mode</a><div class="snip">Restricts background graphics printing mode. If this policy isn&#x27;t set there&#x27;s no restriction on printing back…</div></li><li><a href="PrintPreviewUseSystemDefaultPrinter.html">Set the system default printer as the default printer</a><div class="snip">Tells Microsoft Edge to use the system default printer as the default choice in Print Preview instead of the…</div></li></ul><p>All 18 policies in <a href="../../browse/edge/microsoft-edge--printing.html">Printing</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

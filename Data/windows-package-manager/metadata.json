@@ -1,0 +1,11 @@
+{
+  "appId": "windows-package-manager",
+  "displayName": "Windows Package Manager",
+  "vendor": "Microsoft",
+  "policyCount": 10,
+  "sourceVersion": null,
+  "sourceFiles": [
+    "DesktopAppInstaller.admx"
+  ],
+  "lastUpdated": "2026-12-09"
+}

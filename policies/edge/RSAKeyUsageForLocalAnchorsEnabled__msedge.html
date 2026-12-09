@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Check RSA key usage for server certificates issued by local trust anchors (obsolete) (RSAKeyUsageForLocalAnchorsEnabled__msedge) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 135. The X.509 key usage extension declares how the key in a certificate can be us…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/RSAKeyUsageForLocalAnchorsEnabled__msedge.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Check RSA key usage for server certificates issued by local trust anchors (obsolete) (RSAKeyUsageForLocalAnchorsEnabled__msedge) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 135. The X.509 key usage extension declares how the key in a certificate can be us…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/RSAKeyUsageForLocalAnchorsEnabled__msedge.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Check RSA key usage for server certificates issued by local trust anchors (obsolete) (RSAKeyUsageForLocalAnchorsEnabled__msedge) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Check RSA key usage for server certificates issued by local trust anchors (obsolete) (RSAKeyUsageForLocalAnchorsEnabled__msedge) | Microsoft Edge policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Check RSA key usage for server certificates issued by local trust anchors (obsolete)", "description": "OBSOLETE: This policy is obsolete and doesn't work after Microsoft Edge 135. The X.509 key usage extension declares how the key in a certificate can be us…", "url": "https://admxguide.com/policies/edge/RSAKeyUsageForLocalAnchorsEnabled__msedge.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
+<h1>Check RSA key usage for server certificates issued by local trust anchors (obsolete)</h1>
+
+<p><a class="open-link" href="../../apps/edge.html#RSAKeyUsageForLocalAnchorsEnabled__msedge">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>RSAKeyUsageForLocalAnchorsEnabled</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 123-135, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value name</th><td><code>RSAKeyUsageForLocalAnchorsEnabled</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;RSAKeyUsageForLocalAnchorsEnabled&quot;=dword:00000001
+
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;RSAKeyUsageForLocalAnchorsEnabled&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;RSAKeyUsageForLocalAnchorsEnabled&quot;=dword:00000000
+
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;RSAKeyUsageForLocalAnchorsEnabled&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;RSAKeyUsageForLocalAnchorsEnabled&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;RSAKeyUsageForLocalAnchorsEnabled&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;RSAKeyUsageForLocalAnchorsEnabled&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;RSAKeyUsageForLocalAnchorsEnabled&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;RSAKeyUsageForLocalAnchorsEnabled&#x27; -Type DWord -Value 0
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 135.</p>
+<p>The X.509 key usage extension declares how the key in a certificate can be<br>used. These instructions ensure certificates aren&#x27;t used in an unintended<br>context, which protects against a class of cross-protocol attacks on HTTPS and<br>other protocols. HTTPS clients must verify that server certificates match the<br>connection&#x27;s TLS parameters.</p>
+<p>Starting in Microsoft Edge 124, this<br>check is always enabled.</p>
+<p>Microsoft Edge 123 and earlier have the<br>following behavior:</p>
+<p>If this policy is set to enabled,<br>Microsoft Edge performs this key<br>check. This helps prevent attacks where an attacker manipulates the browser into<br>interpreting a key in ways that the certificate owner didn&#x27;t intend.</p>
+<p>If this policy is set to disabled,<br>Microsoft Edge skips this key check-in<br>HTTPS connections that negotiate TLS 1.2 and use an RSA certificate that<br>chains to a local trust anchor. Examples of local trust anchors include<br>policy-provided or user-installed root certificates. In all other cases, the<br>check is performed independent of this policy&#x27;s setting.</p>
+<p>If this policy isn&#x27;t configured,<br>Microsoft Edge behaves as if the<br>policy is enabled.</p>
+<p>This policy is available for administrators to preview the behavior of a<br>future release, which will enable this check by default. At that point, this<br>policy will remain temporarily available for administrators that need more<br>time to update their certificates to meet the new RSA key usage requirements.</p>
+<p>Connections that fail this check will fail with the error<br>ERR_SSL_KEY_USAGE_INCOMPATIBLE. Sites that fail with this error likely have a<br>misconfigured certificate. Modern ECDHE_RSA cipher suites use the<br>&quot;digitalSignature&quot; key usage option, while legacy RSA decryption cipher suites<br>use the &quot;keyEncipherment&quot; key usage option. If uncertain, administrators should<br>include both in RSA certificates meant for HTTPS.</p>
+<p>The policy has been obsoleted starting from Microsoft Edge version 136,<br>but the key check has been always enabled since Microsoft Edge version 124.</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/RSAKeyUsageForLocalAnchorsEnabled.html">Check RSA key usage for server certificates issued by local trust anchors</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Check RSA key usage for server certificates issued by local trust anchors (obsolete)</td><td>Check RSA key usage for server certificates issued by local trust anchors</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>RSAKeyUsageForLocalAnchorsEnabled</td><td>RSAKeyUsageForLocalAnchorsEnabled</td></tr><tr class=""><th>Kind of setting</th><td>On/off switch</td><td>On/off switch</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 123-135, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/RSAKeyUsageForLocalAnchorsEnabled.html">Check RSA key usage for server certificates issued by local trust anchors</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Check RSA key usage for server certificates issued by local trust anchors (obsolete)</td><td>Check RSA key usage for server certificates issued by local trust anchors</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>RSAKeyUsageForLocalAnchorsEnabled</td><td>RSAKeyUsageForLocalAnchorsEnabled</td></tr><tr class=""><th>Kind of setting</th><td>On/off switch</td><td>On/off switch</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 123-135, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="BrowsingDataLifetime.html">Browsing Data Lifetime Settings</a><div class="snip">This policy controls how long specific types of browsing data are retained. If Sync is enabled, this policy h…</div></li><li><a href="BrowsingWithCopilotAllowList.html">Browsing with Copilot Allowed URLs (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 157. This policy is obsolete and has…</div></li><li><a href="BrowsingWithCopilotBlockList.html">Browsing with Copilot Blocked URLs (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 157. This policy is obsolete and has…</div></li><li><a href="CECPQ2Enabled.html">CECPQ2 post-quantum key-agreement enabled for TLS (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 113. This policy was removed in Micro…</div></li><li><a href="ClearBrowsingDataOnExit.html">Clear browsing data when Microsoft Edge closes</a><div class="snip">Microsoft Edge doesn&#x27;t clear the browsing data by default when it closes. Browsing data includes information…</div></li><li><a href="ClearCachedImagesAndFilesOnExit.html">Clear cached images and files when Microsoft Edge closes</a><div class="snip">Microsoft Edge doesn&#x27;t clear cached images and files by default when it closes. If you enable this policy, ca…</div></li><li><a href="InternetExplorerModeClearDataOnExitEnabled.html">Clear history for IE and IE mode every time you exit</a><div class="snip">This policy controls whether browsing history is deleted from Internet Explorer and Internet Explorer mode ev…</div></li><li><a href="OnBulkDataEntryEnterpriseConnector.html">Configuration policy for bulk data entry for Microsoft Edge for Business Data Loss Prevention Connectors</a><div class="snip">Specifies the list of Microsoft Edge for Business Data Loss Prevention Connector service settings that apply…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

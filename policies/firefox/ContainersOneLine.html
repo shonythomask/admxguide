@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Containers (JSON on one line) | Mozilla Firefox policy | ADMX Guide</title>
+<meta name="description" content="If this policy is enabled, you can use JSON to configure the default containers. If this policy is disabled or not configured, the built-in defaults are u…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/firefox/ContainersOneLine.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Containers (JSON on one line) | Mozilla Firefox policy | ADMX Guide">
+<meta property="og:description" content="If this policy is enabled, you can use JSON to configure the default containers. If this policy is disabled or not configured, the built-in defaults are u…">
+<meta property="og:url" content="https://admxguide.com/policies/firefox/ContainersOneLine.html">
+<meta property="og:image" content="https://admxguide.com/social/firefox.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Containers (JSON on one line) | Mozilla Firefox policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/firefox.png">
+<meta name="twitter:image:alt" content="Containers (JSON on one line) | Mozilla Firefox policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Containers (JSON on one line)", "description": "If this policy is enabled, you can use JSON to configure the default containers. If this policy is disabled or not configured, the built-in defaults are u…", "url": "https://admxguide.com/policies/firefox/ContainersOneLine.html", "about": "Mozilla Firefox", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Mozilla Firefox", "item": "https://admxguide.com/browse/firefox/index.html"}, {"@type": "ListItem", "position": 3, "name": "Mozilla", "item": "https://admxguide.com/browse/firefox/mozilla.html"}, {"@type": "ListItem", "position": 4, "name": "Firefox", "item": "https://admxguide.com/browse/firefox/mozilla--firefox.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/firefox/index.html">Mozilla Firefox</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/firefox/index.html">Mozilla Firefox</a> › <a href="../../browse/firefox/mozilla.html">Mozilla</a> › <a href="../../browse/firefox/mozilla--firefox.html">Firefox</a></div>
+<h1>Containers (JSON on one line)</h1>
+
+<p><a class="open-link" href="../../apps/firefox.html#ContainersOneLine">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>ContainersOneLine</code></td></tr><tr><th>Category</th><td><a href="../../browse/firefox/mozilla--firefox.html">Mozilla › Firefox</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Mozilla › Firefox</code><br><code>User Configuration › Policies › Administrative Templates › Mozilla › Firefox</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Firefox 113 or later</td></tr><tr><th>Source</th><td><code>firefox.admx</code> (template version 8.4)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Mozilla\Firefox</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Mozilla\Firefox</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>JSONOneLine</td><td><code>Containers</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 16384</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# JSONOneLine (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Mozilla\Firefox&#x27; -ValueName &#x27;Containers&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Mozilla\Firefox&#x27; -ValueName &#x27;Containers&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Mozilla\Firefox&#x27; -Force | Out-Null
+
+# Set the option(s)
+# JSONOneLine (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Mozilla\Firefox&#x27; -Name &#x27;Containers&#x27; -Type String -Value &#x27;your value&#x27;
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>If this policy is enabled, you can use JSON to configure the default containers.</p>
+<p>If this policy is disabled or not configured, the built-in defaults are used.</p>
+<p>For detailed information on creating the policy, see https://firefox-admin-docs.mozilla.org/reference/policies/containers/.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="BlockAboutSupport.html">Block Troubleshooting Information</a><div class="snip">If this policy is enabled, the user cannot access Troubleshooting Information or about:support. If this polic…</div></li><li><a href="B_WebsiteFilter_Block.html">Blocked websites</a><div class="snip">If this policy is enabled, you can specify match patterns that indicate sites to be blocked. The match patter…</div></li><li><a href="CaptivePortal.html">Captive Portal</a><div class="snip">If this policy is disabled, captive portal support is disabled. If this policy is enabled or not configured,…</div></li><li><a href="Containers.html">Containers</a><div class="snip">If this policy is enabled, you can use JSON to configure the default containers. If this policy is disabled o…</div></li><li><a href="DefaultSerialGuardSetting.html">Control use of the Web Serial API</a><div class="snip">If this policy is enabled, you can control whether websites can request access to serial ports. Note: If any…</div></li><li><a href="AppUpdateURL.html">Custom Update URL</a><div class="snip">If this policy is enabled, you can set a URL to an update server other than the default. This could be helpfu…</div></li><li><a href="CustomizeFirefoxHome.html">Customize Firefox Home (Moved to category)</a><div class="snip">If this policy is enabled, you can choose the sections displayed on Firefox Home and prevent the user from ch…</div></li><li><a href="DefaultDownloadDirectory.html">Default Download Directory</a><div class="snip">If this policy is enabled, you can set the default directory for downloads. ${home} can be used for the nativ…</div></li></ul><p>All 107 policies in <a href="../../browse/firefox/mozilla--firefox.html">Firefox</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Firefox is a trademark of the Mozilla Foundation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

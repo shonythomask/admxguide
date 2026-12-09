@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Message when Outlook cannot find the digital ID to decode a message | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="Sets the value for the corresponding UI option.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_MessagewhenOutlookcannotfindthedigitalIDtodecodeamessage.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Message when Outlook cannot find the digital ID to decode a message | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="Sets the value for the corresponding UI option.">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_MessagewhenOutlookcannotfindthedigitalIDtodecodeamessage.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Message when Outlook cannot find the digital ID to decode a message | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Message when Outlook cannot find the digital ID to decode a message | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Message when Outlook cannot find the digital ID to decode a message", "description": "Sets the value for the corresponding UI option.", "url": "https://admxguide.com/policies/microsoft-office/L_MessagewhenOutlookcannotfindthedigitalIDtodecodeamessage.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Outlook 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Security", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016--security.html"}, {"@type": "ListItem", "position": 5, "name": "Cryptography", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016--security--cryptography.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016.html">Microsoft Outlook 2016</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016--security.html">Security</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016--security--cryptography.html">Cryptography</a></div>
+<h1>Message when Outlook cannot find the digital ID to decode a message</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_MessagewhenOutlookcannotfindthedigitalIDtodecodeamessage">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_MessagewhenOutlookcannotfindthedigitalIDtodecodeamessage</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-outlook-2016--security--cryptography.html">Microsoft Outlook 2016 › Security › Cryptography</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Outlook 2016 › Security › Cryptography</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>outlk16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\outlook\security</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Enter error message text (max 255 characters):</td><td><code>needencryptionstring</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Enter error message text (max 255 characters): (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\security&#x27; -ValueName &#x27;needencryptionstring&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\security&#x27; -ValueName &#x27;needencryptionstring&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\security&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Enter error message text (max 255 characters): (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\security&#x27; -Name &#x27;needencryptionstring&#x27; -Type String -Value &#x27;your value&#x27;
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Sets the value for the corresponding UI option.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_Encryptallemailmessages.html">Encrypt all e-mail messages</a><div class="snip">This policy setting allows you to require that all e-mail messages be encrypted when sent from Outlook. If yo…</div></li><li><a href="L_EnsureallSMIMEsignedmessageshavealabel.html">Ensure all S/MIME signed messages have a label</a><div class="snip">This policy setting controls whether Outlook requires labels on S/MIME signed messages. If you enable this po…</div></li><li><a href="L_Fortezzacertificatepolicies.html">Fortezza certificate policies</a><div class="snip">This policy setting specifies a list of policies allowed in the policies extension of a certificate that indi…</div></li><li><a href="L_MessageFormats.html">Message Formats</a><div class="snip">This policy setting controls which message encryption formats Outlook can use. Outlook supports three formats…</div></li><li><a href="L_Minimumencryptionsettings.html">Minimum encryption settings</a><div class="snip">This policy setting allows you to set the minimum key length for an encrypted e-mail message. If you enable t…</div></li><li><a href="L_RepliesOrForwardsToSignedEncryptedMessagesAreSignedEncrypted.html">Replies or forwards to signed/encrypted messages are signed/encrypted</a><div class="snip">This policy setting controls whether replies and forwards to signed/encrypted mail should also be signed/encr…</div></li><li><a href="L_RequestanSMIMEreceiptforallSMIMEsignedmessages.html">Request an S/MIME receipt for all S/MIME signed messages</a><div class="snip">This policy setting controls whether Outlook sends S/MIME receipt requests with S/MIME signed messages. If yo…</div></li><li><a href="L_RequireSuiteBAlgorithmsforSMIMEoperations.html">Require SuiteB algorithms for S/MIME operations</a><div class="snip">This policy setting determines whether Outlook is required to use NSA Suite B algorithms for S/MIME operation…</div></li></ul><p>All 25 policies in <a href="../../browse/microsoft-office/microsoft-outlook-2016--security--cryptography.html">Cryptography</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

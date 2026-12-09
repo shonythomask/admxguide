@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Control Blueprint GWA availability | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="This policy controls whether users can send tab content to Copilot to create apps with GenerateWebApp (GWA) in Microsoft Edge. If you set this policy to 0…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/BlueprintGWAAvailability.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Control Blueprint GWA availability | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="This policy controls whether users can send tab content to Copilot to create apps with GenerateWebApp (GWA) in Microsoft Edge. If you set this policy to 0…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/BlueprintGWAAvailability.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Control Blueprint GWA availability | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Control Blueprint GWA availability | Microsoft Edge policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Control Blueprint GWA availability", "description": "This policy controls whether users can send tab content to Copilot to create apps with GenerateWebApp (GWA) in Microsoft Edge. If you set this policy to 0…", "url": "https://admxguide.com/policies/edge/BlueprintGWAAvailability.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
+<h1>Control Blueprint GWA availability</h1>
+
+<p><a class="open-link" href="../../apps/edge.html#BlueprintGWAAvailability">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>BlueprintGWAAvailability</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 157, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Control Blueprint GWA availability</td><td><code>BlueprintGWAAvailability</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — GenerateWebApp (GWA) is unavailable</li><li><code>1</code> — GenerateWebApp (GWA) is available for eligible users</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Control Blueprint GWA availability
+#   0 = GenerateWebApp (GWA) is unavailable
+#   1 = GenerateWebApp (GWA) is available for eligible users
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;BlueprintGWAAvailability&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;BlueprintGWAAvailability&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Control Blueprint GWA availability
+#   0 = GenerateWebApp (GWA) is unavailable
+#   1 = GenerateWebApp (GWA) is available for eligible users
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;BlueprintGWAAvailability&#x27; -Type DWord -Value 0
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy controls whether users can send tab content to Copilot to create apps with GenerateWebApp (GWA) in Microsoft Edge.</p>
+<p>If you set this policy to 0 (&#x27;Unavailable&#x27;), GWA entry points are hidden and users can&#x27;t use this feature.</p>
+<p>If you set this policy to 1 (&#x27;Available&#x27;), GWA is available when the feature is enabled and the user&#x27;s profile is eligible.</p>
+<p>If you don&#x27;t configure this policy or set it to an unsupported value, GWA follows the Connected Feature Control (CFC) policies. It remains available when EdgeConnectedFeatureControl is unconfigured or set to Off (0), Basic (1), or Balanced (2). It is unavailable when EdgeConnectedFeatureControlStrict is enabled.</p>
+<p>A supported, explicitly configured value for this policy takes precedence over CFC for GWA. This policy doesn&#x27;t override feature availability or sign-in requirements and doesn&#x27;t control the Remix toolbar button.</p>
+<p>* 0 = GenerateWebApp (GWA) is unavailable</p>
+<p>* 1 = GenerateWebApp (GWA) is available for eligible users</p>
+<p>Policy options mapping:</p>
+<p>* BlueprintGWAUnavailable (0) = GenerateWebApp (GWA) is unavailable</p>
+<p>* BlueprintGWAAvailable (1) = GenerateWebApp (GWA) is available for eligible users</p>
+<p>Use the preceding information when configuring this policy.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="VerticalTabsAllowed.html">Configures availability of a vertical layout for tabs on the side of the browser</a><div class="snip">Configures whether a user can access an alternative layout where tabs are vertically aligned on the side of t…</div></li><li><a href="BackgroundModeEnabled.html">Continue running background apps after Microsoft Edge closes</a><div class="snip">Allows Microsoft Edge processes to start at OS sign-in and keep running after the last browser window is clos…</div></li><li><a href="EdgeHistoryAISearchEnabled.html">Control access to AI-enhanced search in History</a><div class="snip">This policy controls whether users can use AI-enhanced search in their browsing history in Microsoft Edge. Wh…</div></li><li><a href="ComposeInlineEnabled.html">Control access to Microsoft 365 Copilot writing assistance in Microsoft Edge for Business</a><div class="snip">This policy controls whether users can use writing support features in Microsoft Edge for Business, such as R…</div></li><li><a href="ExperimentationAndConfigurationServiceControl__msedge.html">Control communication with the Experimentation and Configuration Service</a><div class="snip">The Experimentation and Configuration Service is used to deploy Experimentation and Configuration payloads to…</div></li><li><a href="EdgeEntraCopilotPageContext.html">Control Copilot access to Microsoft Edge page content, browsing history, and video transcript for Entra account user profiles when using Copilot in the Microsoft Edge sidepane</a><div class="snip">This policy controls whether Copilot in the Microsoft Edge side pane can access page content, browsing histor…</div></li><li><a href="CopilotPageContext.html">Control Copilot access to page context for Microsoft Entra ID profiles</a><div class="snip">This policy controls whether Copilot in the Microsoft Edge side pane can access page content. This policy app…</div></li><li><a href="CopilotCDPPageContext.html">Control Copilot with Commercial Data Protection access to page context for Microsoft Entra ID profiles (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 132. This policy has been obsoleted a…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

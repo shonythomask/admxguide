@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>List of URL patterns for which Chrome DevTools are blocked | Brave policy | ADMX Guide</title>
+<meta name="description" content="This policy can be used to block Chrome DevTools on specific URLs. For information on the URL format, see https://support.google.com/chrome/a?p=url_blockl…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/brave/DeveloperToolsAvailabilityBlocklist.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="List of URL patterns for which Chrome DevTools are blocked | Brave policy | ADMX Guide">
+<meta property="og:description" content="This policy can be used to block Chrome DevTools on specific URLs. For information on the URL format, see https://support.google.com/chrome/a?p=url_blockl…">
+<meta property="og:url" content="https://admxguide.com/policies/brave/DeveloperToolsAvailabilityBlocklist.html">
+<meta property="og:image" content="https://admxguide.com/social/brave.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="List of URL patterns for which Chrome DevTools are blocked | Brave policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/brave.png">
+<meta name="twitter:image:alt" content="List of URL patterns for which Chrome DevTools are blocked | Brave policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "List of URL patterns for which Chrome DevTools are blocked", "description": "This policy can be used to block Chrome DevTools on specific URLs. For information on the URL format, see https://support.google.com/chrome/a?p=url_blockl…", "url": "https://admxguide.com/policies/brave/DeveloperToolsAvailabilityBlocklist.html", "about": "Brave", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Brave", "item": "https://admxguide.com/browse/brave/index.html"}, {"@type": "ListItem", "position": 3, "name": "Brave Software", "item": "https://admxguide.com/browse/brave/brave-software.html"}, {"@type": "ListItem", "position": 4, "name": "Brave", "item": "https://admxguide.com/browse/brave/brave-software--brave.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/brave/index.html">Brave</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/brave/index.html">Brave</a> › <a href="../../browse/brave/brave-software.html">Brave Software</a> › <a href="../../browse/brave/brave-software--brave.html">Brave</a></div>
+<h1>List of URL patterns for which Chrome DevTools are blocked</h1>
+
+<p><a class="open-link" href="../../apps/brave.html#DeveloperToolsAvailabilityBlocklist">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>DeveloperToolsAvailabilityBlocklist</code></td></tr><tr><th>Category</th><td><a href="../../browse/brave/brave-software--brave.html">Brave Software › Brave</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Brave Software › Brave</code><br><code>User Configuration › Policies › Administrative Templates › Brave Software › Brave</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>brave.admx</code> (template version 159.1.103.7)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>List of URL patterns for which Chrome DevTools are blocked</td><td>—<div class="sub">Key: <code>Software\Policies\BraveSoftware\Brave\DeveloperToolsAvailabilityBlocklist</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# List of URL patterns for which Chrome DevTools are blocked
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave\DeveloperToolsAvailabilityBlocklist&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave\DeveloperToolsAvailabilityBlocklist&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave\DeveloperToolsAvailabilityBlocklist&#x27; -Force | Out-Null
+
+# Set the option(s)
+# List of URL patterns for which Chrome DevTools are blocked
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave\DeveloperToolsAvailabilityBlocklist&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy can be used to block Chrome DevTools on specific URLs. For information on the URL format, see https://support.google.com/chrome/a?p=url_blocklist_filter_format.</p>
+<p>Chrome DevTools availability is evaluated at the target level. URL patterns are matched against the URL of each target being inspected (such as the main frame of a page, an embedded subframe, an extension, or a web application). The resulting behavior depends on whether the DeveloperToolsAvailabilityAllowlist policy is also set.</p>
+<p>If this policy is set and DeveloperToolsAvailabilityAllowlist is not, a target&#x27;s URL matching a pattern on this blocklist will block Chrome DevTools for that target (for example, a subframe whose URL matches this blocklist cannot be inspected, but the main page remains inspectable if its URL is not blocklisted). If a target&#x27;s URL does not match any pattern, the availability is determined by the DeveloperToolsAvailability policy.</p>
+<p>If both this and the DeveloperToolsAvailabilityAllowlist policies are set, the allowlist takes precedence. If a target&#x27;s URL matches a pattern on the allowlist, it will be allowed, even if it also matches a pattern in this blocklist. If a target&#x27;s URL matches a pattern on this blocklist (but not the allowlist), it will be blocked. If a target&#x27;s URL matches neither, the DeveloperToolsAvailability policy will be used as a fallback.</p>
+<p>If this policy is not set, the availability of Chrome DevTools is determined by the DeveloperToolsAvailabilityAllowlist and DeveloperToolsAvailability policies.</p>
+<p>This policy affects Chrome DevTools, direct Chrome DevTools Protocol (CDP) access (for instance, when launched with --remote-debugging-port or --remote-debugging-pipe), and Chrome DevTools Protocol (CDP) access via chrome.debugger APIs. Both this policy and the RemoteDebuggingAllowed policy apply: RemoteDebuggingAllowed controls whether remote debugging can start, while this policy restricts whether individual targets can be inspected even when remote debugging is running.</p>
+<p>This policy is limited to 1,000 entries.</p>
+<p>Example value:</p>
+<p>https://example.com<br>example.com<br>https://ssl.server.com<br>hosting.com/bad_path<br>https://server:8080/path<br>.exact.hostname.com<br>*<br>file://*</p></div>
+<h2>Also in Microsoft Edge</h2><p>This policy exists under the same name in Microsoft Edge: <a href="../edge/DeveloperToolsAvailabilityBlocklist.html">List of URL patterns for which developer tools are blocked</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Brave</th><th>Microsoft Edge</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>List of URL patterns for which Chrome DevTools are blocked</td><td>List of URL patterns for which developer tools are blocked</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\BraveSoftware\Brave</td><td>HKLM\Software\Policies\Microsoft\Edge</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Edge version 148, Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/DeveloperToolsAvailabilityBlocklist.html">List of URL patterns for which Chrome DevTools are blocked</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Brave</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\BraveSoftware\Brave</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="AutoOpenFileTypes.html">List of file types that should be automatically opened on download</a><div class="snip">List of file types that should be automatically opened on download. The leading separator should not be inclu…</div></li><li><a href="HSTSPolicyBypassList.html">List of names that will bypass the HSTS policy check</a><div class="snip">Setting the policy specifies a list of hostnames that bypass preloaded HSTS upgrades from http to https. Only…</div></li><li><a href="SyncTypesListDisabled.html">List of types that should be excluded from synchronization</a><div class="snip">If this policy is set all specified data types will be excluded from synchronization both for Chrome Sync as…</div></li><li><a href="DeveloperToolsAvailabilityAllowlist.html">List of URL patterns for which Chrome DevTools are allowed to be opened</a><div class="snip">This policy can be used to allow Chrome DevTools on specific URLs. Chrome DevTools availability is evaluated…</div></li><li><a href="SharedWorkerBlobURLFixEnabled.html">Make SharedWorker blob URL behavior aligned with the specification</a><div class="snip">Upon https://w3c.github.io/ServiceWorker/#control-and-use-worker-client, workers should inherit controllers f…</div></li><li><a href="ManagedBookmarks.html">Managed Bookmarks</a><div class="snip">Setting the policy sets up a list of bookmarks where each one is a dictionary with the keys &quot;name&quot; and &quot;url&quot;.…</div></li><li><a href="MaxConnectionsPerProxy.html">Maximal number of concurrent connections per proxy server for non-WebSocket requests</a><div class="snip">Setting the policy specifies the maximal number of simultaneous connections per proxy server for non-WebSocke…</div></li><li><a href="MaxConnectionsPerProxyForWebSocket.html">Maximal number of concurrent connections per proxy server for WebSocket requests</a><div class="snip">Setting the policy specifies the maximal number of simultaneous connections per proxy server for WebSocket re…</div></li></ul><p>All 233 policies in <a href="../../browse/brave/brave-software--brave.html">Brave</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

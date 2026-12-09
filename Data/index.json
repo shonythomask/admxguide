@@ -1,11 +1,96 @@
 {
+  "siteUrl": "https://admxguide.com",
   "applications": [
     {
-      "appId": "office",
+      "appId": "edge",
+      "displayName": "Microsoft Edge",
+      "vendor": "Microsoft",
+      "policyCount": 917,
+      "path": "edge/policies.json"
+    },
+    {
+      "appId": "google-chrome",
+      "displayName": "Google Chrome",
+      "vendor": "Google Inc",
+      "policyCount": 1146,
+      "path": "google-chrome/policies.json"
+    },
+    {
+      "appId": "microsoft-office",
       "displayName": "Microsoft Office",
       "vendor": "Microsoft",
-      "policyCount": 2396,
-      "path": "office/policies.json"
+      "policyCount": 2420,
+      "path": "microsoft-office/policies.json"
+    },
+    {
+      "appId": "firefox",
+      "displayName": "Mozilla Firefox",
+      "vendor": "Mozilla",
+      "policyCount": 424,
+      "path": "firefox/policies.json"
+    },
+    {
+      "appId": "brave",
+      "displayName": "Brave",
+      "vendor": "Brave Software Inc",
+      "policyCount": 775,
+      "path": "brave/policies.json"
+    },
+    {
+      "appId": "visual-studio",
+      "displayName": "Visual Studio",
+      "vendor": "Microsoft",
+      "policyCount": 34,
+      "path": "visual-studio/policies.json"
+    },
+    {
+      "appId": "visual-studio-code",
+      "displayName": "Visual Studio Code",
+      "vendor": "Microsoft",
+      "policyCount": 64,
+      "path": "visual-studio-code/policies.json"
+    },
+    {
+      "appId": "windows-package-manager",
+      "displayName": "Windows Package Manager",
+      "vendor": "Microsoft",
+      "policyCount": 10,
+      "path": "windows-package-manager/policies.json"
+    },
+    {
+      "appId": "windows-terminal",
+      "displayName": "Windows Terminal",
+      "vendor": "Microsoft",
+      "policyCount": 2,
+      "path": "windows-terminal/policies.json"
+    },
+    {
+      "appId": "fslogix",
+      "displayName": "FSLogix",
+      "vendor": "Microsoft",
+      "policyCount": 115,
+      "path": "fslogix/policies.json"
+    },
+    {
+      "appId": "finereader-pdf-for-windows",
+      "displayName": "FineReader PDF for Windows",
+      "vendor": "ABBYY.",
+      "policyCount": 1,
+      "path": "finereader-pdf-for-windows/policies.json"
+    },
+    {
+      "appId": "collabora-office-libreoffice",
+      "displayName": "Collabora Office / LibreOffice",
+      "vendor": "Collabora Online",
+      "policyCount": 338,
+      "path": "collabora-office-libreoffice/policies.json"
+    },
+    {
+      "appId": "citrix-workspace",
+      "displayName": "Citrix WorkSpace",
+      "vendor": "Citrix Systems",
+      "policyCount": 172,
+      "path": "citrix-workspace/policies.json"
     }
   ]
 }

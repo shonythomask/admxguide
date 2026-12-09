@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Interface authentication ticket (Policy_WITicket_1) | Citrix WorkSpace policy | ADMX Guide</title>
+<meta name="description" content="Use this policy to control the ticketing infrastructure used when authenticating through the Web Interface. When this policy is enabled, legacy Web Interf…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/citrix-workspace/Policy_WITicket_1.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Web Interface authentication ticket (Policy_WITicket_1) | Citrix WorkSpace policy | ADMX Guide">
+<meta property="og:description" content="Use this policy to control the ticketing infrastructure used when authenticating through the Web Interface. When this policy is enabled, legacy Web Interf…">
+<meta property="og:url" content="https://admxguide.com/policies/citrix-workspace/Policy_WITicket_1.html">
+<meta property="og:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Web Interface authentication ticket (Policy_WITicket_1) | Citrix WorkSpace policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta name="twitter:image:alt" content="Web Interface authentication ticket (Policy_WITicket_1) | Citrix WorkSpace policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Web Interface authentication ticket", "description": "Use this policy to control the ticketing infrastructure used when authenticating through the Web Interface. When this policy is enabled, legacy Web Interf…", "url": "https://admxguide.com/policies/citrix-workspace/Policy_WITicket_1.html", "about": "Citrix WorkSpace", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Citrix WorkSpace", "item": "https://admxguide.com/browse/citrix-workspace/index.html"}, {"@type": "ListItem", "position": 3, "name": "Citrix Components", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components.html"}, {"@type": "ListItem", "position": 4, "name": "Citrix Workspace", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace.html"}, {"@type": "ListItem", "position": 5, "name": "User authentication", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace--user-authentication.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a> › <a href="../../browse/citrix-workspace/citrix-components.html">Citrix Components</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace.html">Citrix Workspace</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--user-authentication.html">User authentication</a></div>
+<h1>Web Interface authentication ticket</h1>
+
+<p><a class="open-link" href="../../apps/citrix-workspace.html#Policy_WITicket_1">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>Policy_WITicket_1</code></td></tr><tr><th>Category</th><td><a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--user-authentication.html">Citrix Components › Citrix Workspace › User authentication</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Citrix Components › Citrix Workspace › User authentication</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>All Citrix Workspace supported platforms</td></tr><tr><th>Source</th><td><code>receiver.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Logon\Saved Credentials</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Legacy ticket handling</td><td><code>ClearPassword</code></td><td><span class="vtype">REG_SZ</span></td><td>Checked → <code>&quot;&quot;</code>, unchecked → <code>&quot;xxxxxxxxx&quot;</code></td></tr><tr><td>Web Interface 4.5 and above</td><td><code>LogonTicket</code><div class="sub">Key: <code>Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Logon\Ticket</code></div></td><td><span class="vtype">REG_SZ</span></td><td>Checked → <code>&quot;&quot;</code>, unchecked → <code>&quot;xxxxxxxxx&quot;</code></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Legacy ticket handling (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Logon\Saved Credentials&#x27; -ValueName &#x27;ClearPassword&#x27; -Type String -Value &#x27;&#x27;
+# Web Interface 4.5 and above (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Logon\Ticket&#x27; -ValueName &#x27;LogonTicket&#x27; -Type String -Value &#x27;&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Logon\Saved Credentials&#x27; -ValueName &#x27;ClearPassword&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Logon\Ticket&#x27; -ValueName &#x27;LogonTicket&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Logon\Saved Credentials&#x27; -Force | Out-Null
+New-Item -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Logon\Ticket&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Legacy ticket handling (checked)
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Logon\Saved Credentials&#x27; -Name &#x27;ClearPassword&#x27; -Type String -Value &#x27;&#x27;
+# Web Interface 4.5 and above (checked)
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Logon\Ticket&#x27; -Name &#x27;LogonTicket&#x27; -Type String -Value &#x27;&#x27;
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Use this policy to control the ticketing infrastructure used when authenticating through the Web Interface.  </p>
+<p>When this policy is enabled, legacy Web Interface ticketing can be disabled by clearing the &quot;Legacy ticket handling&quot; check box.  Legacy Web Interface ticketing was implemented by passing a single-use authentication cookie to the server in the ClearText password field.  </p>
+<p>Starting with version 4.5 of the Web Interface, the client handles an authentication token in the form of an opaque LogonTicket with an associated interpretation defined by the LogonTicketType.  This functionality can be disabled by clearing the &quot;Web Interface 4.5 and above&quot; check box.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="Policy_Smartcard_1.html">Smart card authentication</a><div class="snip">Use this policy to control how the client uses smart cards attached to the client device. When enabled, this…</div></li><li><a href="Policy_SmartcardRemovalAction_AMD64.html">Smartcard Removal Policy for x64 machine</a><div class="snip">Use this policy to control the behaviour for Smart Card Removal Action when User Authenticates to Citrix Web…</div></li><li><a href="Policy_SmartcardRemovalAction_x86.html">Smartcard Removal Policy for x86 machine</a><div class="snip">Use this policy to control the behaviour for Smart Card Removal Action when User Authenticates to Citrix Web…</div></li><li><a href="Policy_WITicket.html">Web Interface authentication ticket</a><div class="snip">Use this policy to control the ticketing infrastructure used when authenticating through the Web Interface. W…</div></li></ul><p>All 19 policies in <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--user-authentication.html">User authentication</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

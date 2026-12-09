@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hosts to Open In the Alternative Browser | Google Chrome policy | ADMX Guide</title>
+<meta name="description" content="Allows you to specify a list of host domain names to be opened in the Alternative browser. If the policy is enabled you have to provide a list of filters…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/google-chrome/URLList_Policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Hosts to Open In the Alternative Browser | Google Chrome policy | ADMX Guide">
+<meta property="og:description" content="Allows you to specify a list of host domain names to be opened in the Alternative browser. If the policy is enabled you have to provide a list of filters…">
+<meta property="og:url" content="https://admxguide.com/policies/google-chrome/URLList_Policy.html">
+<meta property="og:image" content="https://admxguide.com/social/google-chrome.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hosts to Open In the Alternative Browser | Google Chrome policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/google-chrome.png">
+<meta name="twitter:image:alt" content="Hosts to Open In the Alternative Browser | Google Chrome policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Hosts to Open In the Alternative Browser", "description": "Allows you to specify a list of host domain names to be opened in the Alternative browser. If the policy is enabled you have to provide a list of filters…", "url": "https://admxguide.com/policies/google-chrome/URLList_Policy.html", "about": "Google Chrome", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/index.html"}, {"@type": "ListItem", "position": 3, "name": "Google", "item": "https://admxguide.com/browse/google-chrome/google.html"}, {"@type": "ListItem", "position": 4, "name": "Legacy Browser Support", "item": "https://admxguide.com/browse/google-chrome/google--legacy-browser-support.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/google-chrome/index.html">Google Chrome</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/google-chrome/index.html">Google Chrome</a> › <a href="../../browse/google-chrome/google.html">Google</a> › <a href="../../browse/google-chrome/google--legacy-browser-support.html">Legacy Browser Support</a></div>
+<h1>Hosts to Open In the Alternative Browser</h1>
+
+<p><a class="open-link" href="../../apps/google-chrome.html#URLList_Policy">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>URLList_Policy</code></td></tr><tr><th>Category</th><td><a href="../../browse/google-chrome/google--legacy-browser-support.html">Google › Legacy Browser Support</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Google › Legacy Browser Support</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows XP SP2 or later</td></tr><tr><th>Source</th><td><code>LegacyBrowserSupport.admx</code> (template version 158.0.8127.89)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Google\Chrome\3rdparty\Extensions\heildphpnddilhkemkielfhnkaagiabh\policy</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Hosts to Open In the Alternative Browser</td><td>—<div class="sub">Key: <code>Software\Policies\Google\Chrome\3rdparty\Extensions\heildphpnddilhkemkielfhnkaagiabh\policy\url_list</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Hosts to Open In the Alternative Browser
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome\3rdparty\Extensions\heildphpnddilhkemkielfhnkaagiabh\policy\url_list&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome\3rdparty\Extensions\heildphpnddilhkemkielfhnkaagiabh\policy\url_list&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Google\Chrome\3rdparty\Extensions\heildphpnddilhkemkielfhnkaagiabh\policy\url_list&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Hosts to Open In the Alternative Browser
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Google\Chrome\3rdparty\Extensions\heildphpnddilhkemkielfhnkaagiabh\policy\url_list&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Allows you to specify a list of host domain names to be opened in the Alternative browser.</p>
+<p>If the policy is enabled you have to provide a list of filters which will trigger the transition to the alternative browser. Every entry should be one of the following four types:</p>
+<p>Host-name part: Either complete domain names like &quot;www.example.com&quot; should be specified or parts of them like &quot;example.com&quot; or even &quot;example&quot;. Wildcards are not supported yet.<br>URL prefix: Only proper URL prefixes are matched complete with protocol and port if needed. E.g. &quot;http://login.example.com&quot; or &quot;https://www.example.com:8080/login/&quot;.<br>Negative entry: Starts with &quot;!&quot; and continues as host-name part or URL prefix as described above. Negative entries are always opened in Chrome. E.g. &quot;!example.com&quot; or &quot;!file:///c:/localapp/&quot;.<br>Wildcard entry: Contains only a single &quot;*&quot; character. Matches any URL. Intended to be used together with negative entries, if most URLs should be open in the alternative browser and only a small selection of URLs should be opened in Chrome.</p>
+<p>Negative entries have higher priorities than positive entries which allows to whitelist large portions of a domain while saving smaller sections to be opened in Chrome.<br>The wildcard entry if present is applied only after all other rules have been checked.</p>
+<p>The following protocols are monitored for redirecting: http:, https:.</p>
+<p>If not specified or left empty - no transition to the alternative browser will be triggered.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="AlternativeBrowserPath__legacybrowsersupport.html">Alternative Browser Path</a><div class="snip">Specify the executable of the alternative browser. Allows you to specify the program to be used as an alterna…</div></li><li><a href="ChromeArguments.html">Chrome Arguments</a><div class="snip">Allows you to specify the arguments to be passed to the Chrome when it is executed. If the policy is enabled…</div></li><li><a href="ChromePath.html">Chrome Path</a><div class="snip">Allows you to specify the executable of Chrome to be lauched when returning from the alternative browser(*).…</div></li><li><a href="URLGreyList_Policy.html">Hosts that Should Not Trigger a Transition in Either Browser</a><div class="snip">Allows you to specify a list of host domain names to be opened in either browser. When this policy is enabled…</div></li><li><a href="KeepLastChromeTab_Policy.html">Keep Last Chrome Tab On Transition</a><div class="snip">Allows you to specify what happens when the last open tab in Chrome is being redirected to the alternative br…</div></li><li><a href="ShowTransitionScreen_Policy.html">Show Transition Screen in Chrome For Some Time</a><div class="snip">Allows you to specify how long the transition message in the tab will be visible in Chrome before transitioni…</div></li><li><a href="UseIeSiteList_Policy.html">Use IE Enterprise Mode Site List Policy</a><div class="snip">When enabled, transitions between browsers will also be triggered by entries in the SiteList policy for Inter…</div></li></ul><p>All 9 policies in <a href="../../browse/google-chrome/google--legacy-browser-support.html">Legacy Browser Support</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

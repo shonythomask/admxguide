@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disable Clipboard Toolbar triggers | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="Checked: Prevents the Office Clipboard from automatically appearing when multiple Copy commands are performed in any of the Office programs. | Unchecked:…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_DisableClipboardToolbartriggers.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Disable Clipboard Toolbar triggers | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="Checked: Prevents the Office Clipboard from automatically appearing when multiple Copy commands are performed in any of the Office programs. | Unchecked:…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_DisableClipboardToolbartriggers.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Disable Clipboard Toolbar triggers | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Disable Clipboard Toolbar triggers | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Disable Clipboard Toolbar triggers", "description": "Checked: Prevents the Office Clipboard from automatically appearing when multiple Copy commands are performed in any of the Office programs. | Unchecked:…", "url": "https://admxguide.com/policies/microsoft-office/L_DisableClipboardToolbartriggers.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Miscellaneous", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--miscellaneous.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016.html">Microsoft Office 2016</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--miscellaneous.html">Miscellaneous</a></div>
+<h1>Disable Clipboard Toolbar triggers</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_DisableClipboardToolbartriggers">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_DisableClipboardToolbartriggers</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016--miscellaneous.html">Microsoft Office 2016 › Miscellaneous</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Office 2016 › Miscellaneous</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\common\general</code></td></tr><tr><th>Value name</th><td><code>acbcontrol</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\common\general]
+&quot;acbcontrol&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\common\general]
+&quot;acbcontrol&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\general&#x27; -ValueName &#x27;acbcontrol&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\general&#x27; -ValueName &#x27;acbcontrol&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\general&#x27; -ValueName &#x27;acbcontrol&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\general&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\general&#x27; -Name &#x27;acbcontrol&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\general&#x27; -Name &#x27;acbcontrol&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Checked: Prevents the Office Clipboard from automatically appearing when multiple Copy commands are performed in any of the Office programs. | Unchecked: Permits the Office Clipboard to appear automatically when multiple Copy commands are performed in Office programs.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_SignInOptions.html">Block signing into Office</a><div class="snip">This policy setting controls whether users can provide credentials to Office using either their Microsoft Acc…</div></li><li><a href="L_ChangeDestinationURLForSharePointHyperlink.html">Change destination URL for SharePoint hyperlink</a><div class="snip">This policy setting changes the destination URL of the Learn more about SharePoint hyperlink located on the S…</div></li><li><a href="L_ControlBlogging.html">Control Blogging</a><div class="snip">This policy setting controls whether users can compose and post blog entries from Word. If you enable this po…</div></li><li><a href="L_DisableResourceIDNameMapping.html">Disable caching when opening server-only files.</a><div class="snip">This policy setting controls disabling caching when opening server-only files. Caching files helps Office spe…</div></li><li><a href="L_DisableLastMileInAppMessaging.html">Disable Last-Mile In-App Messages</a><div class="snip">This policy setting prevents Office from displaying bizbar messages to the user about last-mile (environmenta…</div></li><li><a href="L_MicrosoftOfficeshareddrawingcode.html">Disable Microsoft Office shared drawing code for blip caching</a><div class="snip">Disables blip (an image representation) caching in the shared drawing code GEL. Caching can speed up certain…</div></li><li><a href="L_MicrosoftOfficeshareddrawingcodeformeta.html">Disable Microsoft Office shared drawing code for metafile rendering</a><div class="snip">Disables nearly all EMF&#x27;s and WMF&#x27;s will no longer be converted at runtime to be anti-aliased. Examples of EM…</div></li><li><a href="L_DisableAnimations.html">Disable Office animations</a><div class="snip">This setting will disable all unnecessary Office animations. By default, animation effects, such as fading be…</div></li></ul><p>All 59 policies in <a href="../../browse/microsoft-office/microsoft-office-2016--miscellaneous.html">Miscellaneous</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

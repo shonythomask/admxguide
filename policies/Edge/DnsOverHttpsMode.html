@@ -1,69 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Control the mode of DNS-over-HTTPS | ADMX Guide</title>
-
-<meta name="description" content="Control the mode of DNS-over-HTTPS ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Control the mode of DNS-over-HTTPS | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Control the mode of the DNS-over-HTTPS resolver. This policy only sets the default mode for each query. The mode can be overridden for special types of qu…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/DnsOverHttpsMode.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Control the mode of DNS-over-HTTPS | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Control the mode of the DNS-over-HTTPS resolver. This policy only sets the default mode for each query. The mode can be overridden for special types of qu…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/DnsOverHttpsMode.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Control the mode of DNS-over-HTTPS | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Control the mode of DNS-over-HTTPS | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Control the mode of DNS-over-HTTPS", "description": "Control the mode of the DNS-over-HTTPS resolver. This policy only sets the default mode for each query. The mode can be overridden for special types of qu…", "url": "https://admxguide.com/policies/edge/DnsOverHttpsMode.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Control the mode of DNS-over-HTTPS</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#DnsOverHttpsMode">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>DnsOverHttpsMode</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 83, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Control the mode of DNS-over-HTTPS</td><td><code>DnsOverHttpsMode</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;off&quot;</code> — Disable DNS-over-HTTPS</li><li><code>&quot;automatic&quot;</code> — Enable DNS-over-HTTPS with insecure fallback</li><li><code>&quot;secure&quot;</code> — Enable DNS-over-HTTPS without insecure fallback</li></ul></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Control the mode of DNS-over-HTTPS
+#   &quot;off&quot; = Disable DNS-over-HTTPS
+#   &quot;automatic&quot; = Enable DNS-over-HTTPS with insecure fallback
+#   &quot;secure&quot; = Enable DNS-over-HTTPS without insecure fallback
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;DnsOverHttpsMode&#x27; -Type String -Value &#x27;off&#x27;
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;DnsOverHttpsMode&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Control the mode of DNS-over-HTTPS
+#   &quot;off&quot; = Disable DNS-over-HTTPS
+#   &quot;automatic&quot; = Enable DNS-over-HTTPS with insecure fallback
+#   &quot;secure&quot; = Enable DNS-over-HTTPS without insecure fallback
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;DnsOverHttpsMode&#x27; -Type String -Value &#x27;off&#x27;
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>Control the mode of the DNS-over-HTTPS resolver. Note that this policy will only set the default mode for each query.
-The mode can be overridden for special types of queries such as requests to resolve a DNS-over-HTTPS server hostname.
-
-The "off" mode will disable DNS-over-HTTPS.
-
-The "automatic" mode will send DNS-over-HTTPS queries first if a DNS-over-HTTPS server is available and may fallback to sending insecure queries on error.
-
-The "secure" mode will only send DNS-over-HTTPS queries and will fail to resolve on error.
-
-If this policy is not configured for managed devices, DNS-over-HTTPS queries will not be sent. Instead, the browser
-may send DNS requests to a resolver associated with the user's system resolver.
-This could lead to a less secure or private DNS resolution process, depending on the resolver in use.
-
-Policy options mapping:
-
-* off (off) = Disable DNS-over-HTTPS
-
-* automatic (automatic) = Enable DNS-over-HTTPS with insecure fallback
-
-* secure (secure) = Enable DNS-over-HTTPS without insecure fallback
-
-Use the preceding information when configuring this policy.
-
-Example value: off</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Control the mode of the DNS-over-HTTPS resolver. This policy only sets the default mode for each query.<br>The mode can be overridden for special types of queries such as requests to resolve a DNS-over-HTTPS server hostname.</p>
+<p>The &quot;off&quot; mode disables DNS-over-HTTPS.</p>
+<p>The &quot;automatic&quot; mode sends DNS-over-HTTPS queries first if a DNS-over-HTTPS server is available, and falls back to sending insecure queries on error.</p>
+<p>The &quot;secure&quot; mode only sends DNS-over-HTTPS queries and will fail to resolve on error.</p>
+<p>If you don&#x27;t configure this policy for managed devices, DNS-over-HTTPS queries aren&#x27;t sent. Instead, the browser<br>may send DNS requests to a resolver associated with the user&#x27;s system resolver.<br>This could lead to a less secure or private DNS resolution process, depending on the resolver in use.</p>
+<p>Policy options mapping:</p>
+<p>* off (off) = Disable DNS-over-HTTPS</p>
+<p>* automatic (automatic) = Enable DNS-over-HTTPS with insecure fallback</p>
+<p>* secure (secure) = Enable DNS-over-HTTPS without insecure fallback</p>
+<p>Use the preceding information when configuring this policy.</p>
+<p>Example value: off</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/DnsOverHttpsMode.html">Controls the mode of DNS-over-HTTPS</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Control the mode of DNS-over-HTTPS</td><td>Controls the mode of DNS-over-HTTPS</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>DnsOverHttpsMode</td><td>DnsOverHttpsMode</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>&quot;off&quot; (Disable DNS-over-HTTPS), &quot;automatic&quot; (Enable DNS-over-HTTPS with insecure fallback), &quot;secure&quot; (Enable DNS-over-HTTPS without insecure fallback)</td><td>&quot;off&quot; (Disable DNS-over-HTTPS), &quot;automatic&quot; (Enable DNS-over-HTTPS with insecure fallback), &quot;secure&quot; (Enable DNS-over-HTTPS without insecure fallback)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 83, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/DnsOverHttpsMode.html">Controls the mode of DNS-over-HTTPS</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Control the mode of DNS-over-HTTPS</td><td>Controls the mode of DNS-over-HTTPS</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>DnsOverHttpsMode</td><td>DnsOverHttpsMode</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>&quot;off&quot; (Disable DNS-over-HTTPS), &quot;automatic&quot; (Enable DNS-over-HTTPS with insecure fallback), &quot;secure&quot; (Enable DNS-over-HTTPS without insecure fallback)</td><td>&quot;off&quot; (Disable DNS-over-HTTPS), &quot;automatic&quot; (Enable DNS-over-HTTPS with insecure fallback), &quot;secure&quot; (Enable DNS-over-HTTPS without insecure fallback)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 83, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="SetTimeoutWithout1MsClampEnabled.html">Control Javascript setTimeout() function minimum timeout (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 109. This policy is obsolete and does…</div></li><li><a href="XSLTEnabled__msedge.html">Control the availability of the XSLT feature</a><div class="snip">Controls whether the XSLT feature (the XSLTProcessor JavaScript API and the XSL processing instruction) is av…</div></li><li><a href="BeforeunloadEventCancelByPreventDefaultEnabled.html">Control the behavior for the cancel dialog produced by the beforeunload event (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 130. This policy provides a temporary…</div></li><li><a href="IntensiveWakeUpThrottlingEnabled.html">Control the IntensiveWakeUpThrottling feature</a><div class="snip">When enabled, the IntensiveWakeUpThrottling feature causes Javascript timers in background tabs to be aggress…</div></li><li><a href="SendMouseEventsDisabledFormControlsEnabled.html">Control the new behavior for event dispatching on disabled form controls (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 120. Event dispatching on disabled fo…</div></li><li><a href="UserAgentClientHintsGREASEUpdateEnabled.html">Control the User-Agent Client Hints GREASE Update feature (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 133. The User-Agent GREASE specificat…</div></li><li><a href="HeadlessModeEnabled.html">Control use of the Headless Mode</a><div class="snip">This policy setting lets you decide whether users can launch Microsoft Edge in headless mode. If you enable o…</div></li><li><a href="DefaultSerialGuardSetting.html">Control use of the Serial API</a><div class="snip">Set whether websites can access serial ports. You can completely block access or ask the user each time a web…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

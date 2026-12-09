@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allow Copilot browser use on specified URLs | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Defines the URLs where Copilot browser use is allowed. Users can&#x27;t modify this policy. If you don&#x27;t configure this policy, all URLs are allowed unless the…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/CopilotBrowserUseAllowList.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Allow Copilot browser use on specified URLs | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Defines the URLs where Copilot browser use is allowed. Users can&#x27;t modify this policy. If you don&#x27;t configure this policy, all URLs are allowed unless the…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/CopilotBrowserUseAllowList.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Allow Copilot browser use on specified URLs | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Allow Copilot browser use on specified URLs | Microsoft Edge policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Allow Copilot browser use on specified URLs", "description": "Defines the URLs where Copilot browser use is allowed. Users can't modify this policy. If you don't configure this policy, all URLs are allowed unless the…", "url": "https://admxguide.com/policies/edge/CopilotBrowserUseAllowList.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
+<h1>Allow Copilot browser use on specified URLs</h1>
+
+<p><a class="open-link" href="../../apps/edge.html#CopilotBrowserUseAllowList">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>CopilotBrowserUseAllowList</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 158, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Allow Copilot browser use on specified URLs</td><td>—<div class="sub">Key: <code>Software\Policies\Microsoft\Edge\CopilotBrowserUseAllowList</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Allow Copilot browser use on specified URLs
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\CopilotBrowserUseAllowList&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\CopilotBrowserUseAllowList&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\CopilotBrowserUseAllowList&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Allow Copilot browser use on specified URLs
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\CopilotBrowserUseAllowList&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Defines the URLs where Copilot browser use is allowed. Users can&#x27;t modify this policy.</p>
+<p>If you don&#x27;t configure this policy, all URLs are allowed unless they match an entry in the &#x27;CopilotBrowserUseBlockList&#x27; (Block Copilot browser use on specified URLs) policy.</p>
+<p>If you configure this policy with a non-empty list, a URL must match an allow rule that takes precedence over any matching block rule. A configured but empty list allows no URLs. To allow all URLs, include &#x27;*&#x27;. A more specific block list rule still blocks access when the allow list contains &#x27;*&#x27;.</p>
+<p>URL patterns use the same syntax as the &#x27;URLAllowlist&#x27; (Define a list of allowed URLs) and &#x27;URLBlocklist&#x27; (Block access to a list of URLs) policies. Patterns can specify schemes, hosts, ports, paths, and query conditions. A hostname such as contoso.com also matches its subdomains. Start the hostname with a dot, such as .contoso.com, to match only that host. Don&#x27;t use &#x27;[*.]contoso.com&#x27; or &#x27;*.contoso.com&#x27;; these forms don&#x27;t match URLs.</p>
+<p>Paths match by prefix, not by path segment. For example, contoso.com/team matches both /team/report and /teamwork.</p>
+<p>The most specific matching rule determines whether a URL is allowed or blocked. Exact-host rules take precedence over rules that include subdomains, followed by longer hostnames, longer paths, and more query conditions. If allow and block rules are equally specific, the allow rule wins. Schemes and ports restrict matching but don&#x27;t increase a rule&#x27;s precedence.</p>
+<p>Only the first 1,000 entries in each list are used; later entries are ignored.</p>
+<p>This policy doesn&#x27;t enable Copilot browser use. The private-network and intranet check also reads this allow list using content-settings patterns, which differ from the URL syntax above. Entries that win under that grammar exempt destinations from that check; &#x27;*&#x27; can exempt private IP addresses, localhost and intranet hosts. &#x27;[*.]contoso.com&#x27; can grant that exemption but doesn&#x27;t match the browser-use URL list, while contoso.com includes subdomains for the URL list but exempts only the exact host from the private-network check. Other safety checks still apply. For guidance on formatting URL patterns, see https://go.microsoft.com/fwlink/?linkid=2095322.</p>
+<p>Example value:</p>
+<p>https://www.contoso.com/approved<br>contoso.edu<br>contoso.net<br>.login.contoso.us</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="EnterpriseModeSiteListManagerAllowed.html">Allow access to the Enterprise Mode Site List Manager tool</a><div class="snip">Allows you to set whether Enterprise Mode Site List Manager is available to users. If you enable this policy,…</div></li><li><a href="BackForwardCacheForWebSocketsAllowed.html">Allow Back/Forward Cache for WebSockets (deprecated)</a><div class="snip">DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release…</div></li><li><a href="EnableSha1ForLocalAnchors.html">Allow certificates signed using SHA-1 when issued by local trust anchors (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 91. If you enable this policy, Micros…</div></li><li><a href="ClipboardAllowedForUrls.html">Allow clipboard use on specific sites</a><div class="snip">Configure the list of URL patterns that specify which sites can use the clipboard site permission. Setting th…</div></li><li><a href="CopilotCoworkToolActionsEnabled.html">Allow Copilot to take browser actions on your behalf.</a><div class="snip">This policy controls whether Copilot is allowed to take browsing actions on behalf of the user. When in Micro…</div></li><li><a href="DefaultSearchProviderContextMenuAccessAllowed.html">Allow default search provider context menu search access</a><div class="snip">Enables the use of a default search provider on the context menu. If you disable this policy, the search cont…</div></li><li><a href="AdditionalDnsQueryTypesEnabled.html">Allow DNS queries for more DNS record types</a><div class="snip">This policy controls whether Microsoft Edge can query more DNS record types when making insecure (non-Secure…</div></li><li><a href="DownloadRestrictions.html">Allow download restrictions</a><div class="snip">Configures the type of downloads that Microsoft Edge completely blocks, without letting users override the se…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

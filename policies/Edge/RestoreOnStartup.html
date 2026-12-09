@@ -1,70 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Action to take on Microsoft Edge startup | ADMX Guide</title>
-
-<meta name="description" content="Action to take on Microsoft Edge startup ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Action to take on Microsoft Edge startup (RestoreOnStartup) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Specify how Microsoft Edge behaves when it starts. If you want a new tab to always open on startup, choose &#x27;RestoreOnStartupIsNewTabPage&#x27;. If you want to…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/RestoreOnStartup.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Action to take on Microsoft Edge startup (RestoreOnStartup) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Specify how Microsoft Edge behaves when it starts. If you want a new tab to always open on startup, choose &#x27;RestoreOnStartupIsNewTabPage&#x27;. If you want to…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/RestoreOnStartup.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Action to take on Microsoft Edge startup (RestoreOnStartup) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Action to take on Microsoft Edge startup (RestoreOnStartup) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Action to take on Microsoft Edge startup", "description": "Specify how Microsoft Edge behaves when it starts. If you want a new tab to always open on startup, choose 'RestoreOnStartupIsNewTabPage'. If you want to…", "url": "https://admxguide.com/policies/edge/RestoreOnStartup.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Startup, home page and new tab page", "item": "https://admxguide.com/browse/edge/microsoft-edge--startup-home-page-and-new-tab-page.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--startup-home-page-and-new-tab-page.html">Startup, home page and new tab page</a></div>
 <h1>Action to take on Microsoft Edge startup</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#RestoreOnStartup">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>RestoreOnStartup</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--startup-home-page-and-new-tab-page.html">Microsoft Edge › Startup, home page and new tab page</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › Startup, home page and new tab page</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › Startup, home page and new tab page</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Action to take on Microsoft Edge startup</td><td><code>RestoreOnStartup</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>5</code> — Open a new tab</li><li><code>1</code> — Restore the last session</li><li><code>4</code> — Open a list of URLs</li><li><code>6</code> — Open a list of URLs and restore the last session</li></ul></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge > Startup, home page and new tab page</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Action to take on Microsoft Edge startup
+#   5 = Open a new tab
+#   1 = Restore the last session
+#   4 = Open a list of URLs
+#   6 = Open a list of URLs and restore the last session
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;RestoreOnStartup&#x27; -Type DWord -Value 5
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;RestoreOnStartup&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Action to take on Microsoft Edge startup
+#   5 = Open a new tab
+#   1 = Restore the last session
+#   4 = Open a list of URLs
+#   6 = Open a list of URLs and restore the last session
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;RestoreOnStartup&#x27; -Type DWord -Value 5
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>Specify how Microsoft Edge behaves when it starts.
-
-If you want a new tab to always open on startup, choose 'RestoreOnStartupIsNewTabPage'.
-
-If you want to reopen URLs that were open the last time Microsoft Edge closed, choose 'RestoreOnStartupIsLastSession'. The browsing session will be restored as it was. Note that this option disables some settings that rely on sessions or that perform actions on exit (such as Clear browsing data on exit or session-only cookies).
-
-If you want to open a specific set of URLs, choose 'RestoreOnStartupIsURLs'.
-
-Starting in Microsoft Edge version 125, if you want to reopen URLs that were open the last time Microsoft Edge closed and open a specific set of URLs, choose 'RestoreOnStartupIsLastSessionAndURLs'.
-
-Disabling this setting is the same as leaving it not configured. Users will be able to change it in Microsoft Edge.
-
-This policy is only available on Windows instances that are joined to a Microsoft Active Directory domain, joined to Microsoft Azure Active Directory, or instances that enrolled for device management. On macOS, this policy is only available on instances that are managed via MDM or joined to a domain via MCX.
-
-Policy options mapping:
-
-* RestoreOnStartupIsNewTabPage (5) = Open a new tab
-
-* RestoreOnStartupIsLastSession (1) = Restore the last session
-
-* RestoreOnStartupIsURLs (4) = Open a list of URLs
-
-* RestoreOnStartupIsLastSessionAndURLs (6) = Open a list of URLs and restore the last session
-
-Use the preceding information when configuring this policy.</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Specify how Microsoft Edge behaves when it starts.</p>
+<p>If you want a new tab to always open on startup, choose &#x27;RestoreOnStartupIsNewTabPage&#x27;.</p>
+<p>If you want to reopen URLs that were open the last time Microsoft Edge closed, choose &#x27;RestoreOnStartupIsLastSession&#x27;. The browsing session is restored as it was. This option disables some settings that rely on sessions or that perform actions on exit (such as Clear browsing data on exit or session-only cookies).</p>
+<p>If you want to open a specific set of URLs, choose &#x27;RestoreOnStartupIsURLs&#x27;.</p>
+<p>Starting in Microsoft Edge version 125, if you want to reopen URLs that were open the last time Microsoft Edge closed and open a specific set of URLs, choose &#x27;RestoreOnStartupIsLastSessionAndURLs&#x27;.</p>
+<p>Disabling this setting is the same as leaving it not configured. Users can change it in Microsoft Edge.</p>
+<p>This policy is only available on Windows instances that are joined to a Microsoft Active Directory domain, joined to Microsoft Azure Active Directory, or instances that enrolled for device management. On macOS, this policy is only available on instances that are managed via MDM or joined to a domain via MCX.</p>
+<p>Policy options mapping:</p>
+<p>* RestoreOnStartupIsNewTabPage (5) = Open a new tab</p>
+<p>* RestoreOnStartupIsLastSession (1) = Restore the last session</p>
+<p>* RestoreOnStartupIsURLs (4) = Open a list of URLs</p>
+<p>* RestoreOnStartupIsLastSessionAndURLs (6) = Open a list of URLs and restore the last session</p>
+<p>Use the preceding information when configuring this policy.</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/RestoreOnStartup.html">Action on startup</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Action to take on Microsoft Edge startup</td><td>Action on startup</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>RestoreOnStartup</td><td>RestoreOnStartup</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>5 (Open a new tab), 1 (Restore the last session), 4 (Open a list of URLs), 6 (Open a list of URLs and restore the last session)</td><td>5 (Open New Tab Page), 1 (Restore the last session), 4 (Open a list of URLs), 6 (Open a list of URLs and restore the last session)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/RestoreOnStartup.html">Action on startup</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Action to take on Microsoft Edge startup</td><td>Action on startup</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>RestoreOnStartup</td><td>RestoreOnStartup</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>5 (Open a new tab), 1 (Restore the last session), 4 (Open a list of URLs), 6 (Open a list of URLs and restore the last session)</td><td>5 (Open New Tab Page), 1 (Restore the last session), 4 (Open a list of URLs), 6 (Open a list of URLs and restore the last session)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="NewTabPageContentEnabled.html">Allow Microsoft content on the new tab page</a><div class="snip">This policy applies for Microsoft Edge to all profile types, namely unsigned local user profiles, profiles si…</div></li><li><a href="NewTabPageQuickLinksEnabled.html">Allow quick links on the new tab page</a><div class="snip">If you enable or don&#x27;t configure this policy, Microsoft Edge displays quick links on the new tab page, and th…</div></li><li><a href="RestoreOnStartupUserURLsEnabled.html">Allow users to add and remove their own sites during startup when the RestoreOnStartupURLs policy is configured.</a><div class="snip">This policy only works if you set the &#x27;RestoreOnStartup&#x27; (Action to take on Microsoft Edge startup) policy to…</div></li><li><a href="NewTabPageAllowedBackgroundTypes.html">Configure the background types allowed for the new tab page layout</a><div class="snip">You can configure which types of background image that are allowed on the new tab page layout in Microsoft Ed…</div></li></ul><p>All 21 policies in <a href="../../browse/edge/microsoft-edge--startup-home-page-and-new-tab-page.html">Startup, home page and new tab page</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

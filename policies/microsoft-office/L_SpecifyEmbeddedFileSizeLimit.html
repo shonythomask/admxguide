@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Embedded File Size Limit | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting enables you to specify the maximum embedded file size that users can insert directly into a OneNote notebook on a SharePoint server. I…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_SpecifyEmbeddedFileSizeLimit.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Embedded File Size Limit | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting enables you to specify the maximum embedded file size that users can insert directly into a OneNote notebook on a SharePoint server. I…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_SpecifyEmbeddedFileSizeLimit.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Embedded File Size Limit | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Embedded File Size Limit | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Embedded File Size Limit", "description": "This policy setting enables you to specify the maximum embedded file size that users can insert directly into a OneNote notebook on a SharePoint server. I…", "url": "https://admxguide.com/policies/microsoft-office/L_SpecifyEmbeddedFileSizeLimit.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft OneNote 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-onenote-2016.html"}, {"@type": "ListItem", "position": 4, "name": "OneNote Options", "item": "https://admxguide.com/browse/microsoft-office/microsoft-onenote-2016--onenote-options.html"}, {"@type": "ListItem", "position": 5, "name": "Other", "item": "https://admxguide.com/browse/microsoft-office/microsoft-onenote-2016--onenote-options--other.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-onenote-2016.html">Microsoft OneNote 2016</a> › <a href="../../browse/microsoft-office/microsoft-onenote-2016--onenote-options.html">OneNote Options</a> › <a href="../../browse/microsoft-office/microsoft-onenote-2016--onenote-options--other.html">Other</a></div>
+<h1>Embedded File Size Limit</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_SpecifyEmbeddedFileSizeLimit">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_SpecifyEmbeddedFileSizeLimit</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-onenote-2016--onenote-options--other.html">Microsoft OneNote 2016 › OneNote Options › Other</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft OneNote 2016 › OneNote Options › Other</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>onent16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\onenote\general</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>L_EmbeddedFileSizeLimit</td><td><code>insertedfilesdisallowembeddingsizethreshold</code></td><td><span class="vtype">REG_DWORD</span></td><td>Range 10485760 – 2147483648; default 52428800</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# L_EmbeddedFileSizeLimit (allowed 10485760 to 2147483648)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\onenote\general&#x27; -ValueName &#x27;insertedfilesdisallowembeddingsizethreshold&#x27; -Type DWord -Value 52428800
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\onenote\general&#x27; -ValueName &#x27;insertedfilesdisallowembeddingsizethreshold&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\onenote\general&#x27; -Force | Out-Null
+
+# Set the option(s)
+# L_EmbeddedFileSizeLimit (allowed 10485760 to 2147483648)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\onenote\general&#x27; -Name &#x27;insertedfilesdisallowembeddingsizethreshold&#x27; -Type DWord -Value 52428800
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting enables you to specify the maximum embedded file size that users can insert directly into a OneNote notebook on a SharePoint server.<br> <br>If you enable this policy setting, you can increase or decrease the default maximum file size of 50 MB. </p>
+<p>If you increase this value, users can insert larger files directly into the notebook, but this may reduce server performance. </p>
+<p>If you decrease this value, users can only insert smaller files directly into the notebook, which may improve server performance if OneNote sync is generating a lot of traffic.</p>
+<p>If you disable or do not configure this policy setting, users cannot insert a file larger than 50MB inserted into a OneNote notebook. Instead, the file is uploaded to a SharePoint folder and inserted as a hyperlink into the notebook.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_DisableOCR.html">Disable OCR</a><div class="snip">This policy turns off the OneNote image optical character recognition (OCR) feature. The OCR feature allows O…</div></li><li><a href="L_DisableOneNotescreenclippingnotifications.html">Disable OneNote screen clipping notifications</a><div class="snip">Turns off all of the OneNote screen clipping notifications.</div></li><li><a href="L_DisableOneNoteScreenClippings.html">Disable OneNote Screen Clippings</a><div class="snip">Disables the screen clipping feature in OneNote.</div></li><li><a href="L_TurnOffNewStickyNotesInOneNote.html">Disable the new Sticky Notes experience</a><div class="snip">This policy controls the ability of users to access the new Sticky Notes experiences from OneNote. If you ena…</div></li><li><a href="L_EmbeddedFilesBlockedExtensions.html">Embedded Files Blocked Extensions</a><div class="snip">To disable the ability of the users in your organization from being able to open a file attachment of a speci…</div></li><li><a href="L_Loadanotebookonfirstboot.html">Load a notebook on first boot</a><div class="snip">Points to a folder containing a notebook that should be loaded on first boot.</div></li><li><a href="L_SharePointbackgroundsyncintervalmultiplier.html">Multiplier for background sync interval for notebooks stored on SharePoint</a><div class="snip">This policy setting allows you to increase the interval between background polls of a SharePoint site for cha…</div></li><li><a href="L_SharePointlivesyncintervalmultiplier.html">Multiplier for foreground sync interval for the currently viewed section stored on SharePoint</a><div class="snip">This policy setting allows you to increase the interval between foreground polls of a SharePoint site for cha…</div></li></ul><p>All 19 policies in <a href="../../browse/microsoft-office/microsoft-onenote-2016--onenote-options--other.html">Other</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

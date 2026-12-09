@@ -1,54 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Clear cached images and files when Microsoft Edge closes | ADMX Guide</title>
-
-<meta name="description" content="Clear cached images and files when Microsoft Edge closes ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Clear cached images and files when Microsoft Edge closes (ClearCachedImagesAndFilesOnExit_recommended) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Microsoft Edge doesn&#x27;t clear cached images and files by default when it closes. If you enable this policy, cached images and files are deleted each time M…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/ClearCachedImagesAndFilesOnExit_recommended.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Clear cached images and files when Microsoft Edge closes (ClearCachedImagesAndFilesOnExit_recommended) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Microsoft Edge doesn&#x27;t clear cached images and files by default when it closes. If you enable this policy, cached images and files are deleted each time M…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/ClearCachedImagesAndFilesOnExit_recommended.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Clear cached images and files when Microsoft Edge closes (ClearCachedImagesAndFilesOnExit_recommended) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Clear cached images and files when Microsoft Edge closes (ClearCachedImagesAndFilesOnExit_recommended) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Clear cached images and files when Microsoft Edge closes", "description": "Microsoft Edge doesn't clear cached images and files by default when it closes. If you enable this policy, cached images and files are deleted each time M…", "url": "https://admxguide.com/policies/edge/ClearCachedImagesAndFilesOnExit_recommended.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Edge - Default Settings (users can override)", "item": "https://admxguide.com/browse/edge/microsoft-edge-default-settings-users-can-override.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge-default-settings-users-can-override.html">Microsoft Edge - Default Settings (users can override)</a></div>
 <h1>Clear cached images and files when Microsoft Edge closes</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#ClearCachedImagesAndFilesOnExit_recommended">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>ClearCachedImagesAndFilesOnExit_recommended</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge-default-settings-users-can-override.html">Microsoft Edge - Default Settings (users can override)</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge - Default Settings (users can override)</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge - Default Settings (users can override)</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 83, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge\Recommended</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge\Recommended</code></td></tr><tr><th>Value name</th><td><code>ClearCachedImagesAndFilesOnExit</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge - Default Settings (users can override)</p>
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Scope</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge\Recommended]
+&quot;ClearCachedImagesAndFilesOnExit&quot;=dword:00000001
 
-<p>Both</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge\Recommended]
+&quot;ClearCachedImagesAndFilesOnExit&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Registry Key</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge\Recommended]
+&quot;ClearCachedImagesAndFilesOnExit&quot;=dword:00000000
 
-<p>HKLM\Software\Policies\Microsoft\Edge\Recommended</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge\Recommended]
+&quot;ClearCachedImagesAndFilesOnExit&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Description</h3>
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\Recommended&#x27; -ValueName &#x27;ClearCachedImagesAndFilesOnExit&#x27; -Type DWord -Value 1
 
-<p>Microsoft Edge doesn't clear cached images and files by default when it closes.
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\Recommended&#x27; -ValueName &#x27;ClearCachedImagesAndFilesOnExit&#x27; -Type DWord -Value 0
 
-If you enable this policy, cached images and files will be deleted each time Microsoft Edge closes.
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\Recommended&#x27; -ValueName &#x27;ClearCachedImagesAndFilesOnExit&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\Recommended&#x27; -Force | Out-Null
 
-If you disable this policy, users cannot configure the cached images and files option in edge://settings/clearBrowsingDataOnClose.
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\Recommended&#x27; -Name &#x27;ClearCachedImagesAndFilesOnExit&#x27; -Type DWord -Value 1
 
-If you don't configure this policy, users can choose whether cached images and files are cleared on exit.
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\Recommended&#x27; -Name &#x27;ClearCachedImagesAndFilesOnExit&#x27; -Type DWord -Value 0
 
-If you disable this policy, don't enable the 'ClearBrowsingDataOnExit' (Clear browsing data when Microsoft Edge closes) policy, because they both deal with deleting data. If you configure both, the 'ClearBrowsingDataOnExit' policy takes precedence and deletes all data when Microsoft Edge closes, regardless of how you configured 'ClearCachedImagesAndFilesOnExit' (Clear cached images and files when Microsoft Edge closes).</p>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Microsoft Edge doesn&#x27;t clear cached images and files by default when it closes.</p>
+<p>If you enable this policy, cached images and files are deleted each time Microsoft Edge closes.</p>
+<p>If you disable this policy, users can&#x27;t configure the cached images and files option in edge://settings/clearBrowsingDataOnClose.</p>
+<p>If you don&#x27;t configure this policy, users can choose whether cached images and files are cleared on exit.</p>
+<p>If you disable this policy, don&#x27;t enable the &#x27;ClearBrowsingDataOnExit&#x27; (Clear browsing data when Microsoft Edge closes) policy, because they both deal with deleting data. If you configure both, the &#x27;ClearBrowsingDataOnExit&#x27; policy takes precedence and deletes all data when Microsoft Edge closes, regardless of how you configured &#x27;ClearCachedImagesAndFilesOnExit&#x27; (Clear cached images and files when Microsoft Edge closes).</p></div>
 
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="OrganizationLogoOverlayOnAppIconEnabled_recommended.html">Allow your organization&#x27;s logo from Microsoft Entra to be overlaid on the Microsoft Edge app icon of a work or school profile</a><div class="snip">Allows your organization&#x27;s logo from Entra, if any, to be overlaid on the Microsoft Edge app icon of a profil…</div></li><li><a href="SmartActionsBlockList_recommended.html">Block smart actions for a list of services</a><div class="snip">List specific services, such as PDFs, and websites that don&#x27;t show smart actions. (Smart actions are actions…</div></li><li><a href="BlockThirdPartyCookies_recommended.html">Block third party cookies</a><div class="snip">This policy controls whether third-party cookies are blocked in regular browsing sessions. If you enable this…</div></li><li><a href="ClearBrowsingDataOnExit_recommended.html">Clear browsing data when Microsoft Edge closes</a><div class="snip">Microsoft Edge doesn&#x27;t clear the browsing data by default when it closes. Browsing data includes information…</div></li><li><a href="AutomaticHttpsDefault_recommended.html">Configure Automatic HTTPS (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 139. This policy lets you manage sett…</div></li><li><a href="ConfigureFriendlyURLFormat_recommended.html">Configure the default paste format of URLs copied from Microsoft Edge, and determine if additional formats will be available to users</a><div class="snip">If FriendlyURLs are enabled, Microsoft Edge computes more representations of the URL and places them on the c…</div></li><li><a href="BackgroundModeEnabled_recommended.html">Continue running background apps after Microsoft Edge closes</a><div class="snip">Allows Microsoft Edge processes to start at OS sign-in and keep running after the last browser window is clos…</div></li><li><a href="Microsoft365CopilotChatIconEnabled_recommended.html">Control whether Microsoft 365 Copilot Chat shows in the Microsoft Edge for Business toolbar</a><div class="snip">For users in an Entra ID Microsoft Edge profile, this policy controls whether the Microsoft 365 Copilot Chat…</div></li></ul><p>All 68 policies in <a href="../../browse/edge/microsoft-edge-default-settings-users-can-override.html">Microsoft Edge - Default Settings (users can override)</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

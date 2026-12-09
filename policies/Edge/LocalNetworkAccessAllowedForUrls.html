@@ -1,61 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Allow sites to make requests to local network endpoints. | ADMX Guide</title>
-
-<meta name="description" content="Allow sites to make requests to local network endpoints. ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Allow sites to make network requests to local devices and local network endpoints. | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Specifies a list of URL patterns for which requests initiated from matching origins are exempt from Local Network Access restrictions. Network requests in…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/LocalNetworkAccessAllowedForUrls.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Allow sites to make network requests to local devices and local network endpoints. | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Specifies a list of URL patterns for which requests initiated from matching origins are exempt from Local Network Access restrictions. Network requests in…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/LocalNetworkAccessAllowedForUrls.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Allow sites to make network requests to local devices and local network endpoints. | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Allow sites to make network requests to local devices and local network endpoints. | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Allow sites to make network requests to local devices and local network endpoints.", "description": "Specifies a list of URL patterns for which requests initiated from matching origins are exempt from Local Network Access restrictions. Network requests in…", "url": "https://admxguide.com/policies/edge/LocalNetworkAccessAllowedForUrls.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Network settings", "item": "https://admxguide.com/browse/edge/microsoft-edge--network-settings.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--network-settings.html">Network settings</a></div>
+<h1>Allow sites to make network requests to local devices and local network endpoints.</h1>
 
-<div style="padding:40px;max-width:900px;margin:auto">
+<p><a class="open-link" href="../../apps/edge.html#LocalNetworkAccessAllowedForUrls">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>LocalNetworkAccessAllowedForUrls</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--network-settings.html">Microsoft Edge › Network settings</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › Network settings</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › Network settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 140, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Allow sites to make network requests to local devices and local network endpoints.</td><td>—<div class="sub">Key: <code>Software\Policies\Microsoft\Edge\LocalNetworkAccessAllowedForUrls</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
 
-<h1>Allow sites to make requests to local network endpoints.</h1>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Category</h3>
+# Enable and set the option(s)
+# Allow sites to make network requests to local devices and local network endpoints.
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\LocalNetworkAccessAllowedForUrls&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge > Network settings</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\LocalNetworkAccessAllowedForUrls&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\LocalNetworkAccessAllowedForUrls&#x27; -Force | Out-Null
 
-<h3>Scope</h3>
+# Set the option(s)
+# Allow sites to make network requests to local devices and local network endpoints.
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\LocalNetworkAccessAllowedForUrls&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
 
-<p>Both</p>
-
-<h3>Registry Key</h3>
-
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>Specifies a list of URL patterns for which requests initiated from matching origins are exempt from Local Network Access restrictions.
-
-If an origin is specified by both this policy and the 'LocalNetworkAccessBlockedForUrls' (Block sites from making requests to local network endpoints.) policy, the blocked list takes precedence.
-
-For origins not covered by this policy, the user's personal settings and local network access restrictions will apply.
-
-For guidance on valid URL pattern syntax, see:
-https://learn.microsoft.com/deployedge/edge-learnmore-ent-policy-url-patterns
-
-Note: This policy enables controlled exceptions to local network access restrictions. It allows specific public websites to access private IP addresses when necessary for trusted local communication scenarios. For more information about Local Network Access, see https://wicg.github.io/local-network-access/.
-
-Example value:
-
-http://www.example.com:8080
-[*.]example.edu
-*</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Specifies a list of URL patterns for which requests initiated from matching origins are exempt from Local Network Access restrictions.</p>
+<p>Network requests initiated from websites served by matching origins are not subject to Local Network Access checks.</p>
+<p>For origins not covered by the patterns specified here, the user&#x27;s personal configuration and applicable local network access restrictions apply.</p>
+<p>There are multiple policies that control origins impacting requests to local device and local network endpoints. If an origin matches more than one of the following policies, the policies take precedence in the following order:</p>
+<p>- LocalNetworkBlockedForUrls<br>- LocalNetworkAllowedForUrls<br>- LoopbackNetworkBlockedForUrls<br>- LoopbackNetworkAllowedForUrls<br>- LocalNetworkAccessBlockedForUrls<br>- LocalNetworkAccessAllowedForUrls</p>
+<p>For detailed information about valid URL pattern syntax, see:<br>https://learn.microsoft.com/deployedge/edge-learnmore-ent-policy-url-patterns</p>
+<p>For more information about Local Network Access, see:<br>https://wicg.github.io/local-network-access/</p>
+<p>Note: This policy enables controlled exceptions to local network access restrictions. It allows specified public websites to access private IP addresses when required for trusted local communication scenarios.</p>
+<p>Example value:</p>
+<p>http://www.example.com:8080<br>[*.]example.edu<br>*</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/LocalNetworkAccessAllowedForUrls.html">Allow sites to make network requests to local devices and local network endpoints.</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 140, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/LocalNetworkAccessAllowedForUrls.html">Allow sites to make network requests to local devices and local network endpoints.</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 140, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="LocalNetworkAccessPermissionsPolicyDefaultEnabled.html">Allow Local Network Access (LNA) requests in subframes without explicit delegation</a><div class="snip">Controls whether Local Network Access (LNA) permissions are inherited by cross-origin subframes. By default,…</div></li><li><a href="LocalNetworkAllowedForUrls.html">Allow sites to make network requests to local network endpoints.</a><div class="snip">Controls which website origins are exempt from Local Network Access checks when accessing local network endpo…</div></li><li><a href="LoopbackNetworkAllowedForUrls.html">Allow sites to make network requests to the local device.</a><div class="snip">Specifies a list of URL patterns for which requests initiated from matching origins are exempt from Local Net…</div></li><li><a href="LocalNetworkAccessBlockedForUrls.html">Block sites from making network requests to local devices and local network endpoints.</a><div class="snip">Specifies a list of URL patterns for which requests initiated from matching origins are blocked from issuing…</div></li><li><a href="LocalNetworkBlockedForUrls.html">Block sites from making network requests to local network endpoints.</a><div class="snip">Controls which website origins are blocked from making Local Network Access requests to local network endpoin…</div></li></ul><p>All 18 policies in <a href="../../browse/edge/microsoft-edge--network-settings.html">Network settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

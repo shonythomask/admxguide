@@ -1,71 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Grant access to specific sites to connect to specific USB devices | ADMX Guide</title>
-
-<meta name="description" content="Grant access to specific sites to connect to specific USB devices ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Grant access to specific sites to connect to specific USB devices | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Allows you to set a list of URLs that specify which sites will automatically be granted permission to access a USB device with the given vendor and produc…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/WebUsbAllowDevicesForUrls.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Grant access to specific sites to connect to specific USB devices | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Allows you to set a list of URLs that specify which sites will automatically be granted permission to access a USB device with the given vendor and produc…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/WebUsbAllowDevicesForUrls.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Grant access to specific sites to connect to specific USB devices | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Grant access to specific sites to connect to specific USB devices | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Grant access to specific sites to connect to specific USB devices", "description": "Allows you to set a list of URLs that specify which sites will automatically be granted permission to access a USB device with the given vendor and produc…", "url": "https://admxguide.com/policies/edge/WebUsbAllowDevicesForUrls.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Content settings", "item": "https://admxguide.com/browse/edge/microsoft-edge--content-settings.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--content-settings.html">Content settings</a></div>
 <h1>Grant access to specific sites to connect to specific USB devices</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#WebUsbAllowDevicesForUrls">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>WebUsbAllowDevicesForUrls</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--content-settings.html">Microsoft Edge › Content settings</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › Content settings</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › Content settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Grant access to specific sites to connect to specific USB devices</td><td><code>WebUsbAllowDevicesForUrls</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 1000000</td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge > Content settings</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Grant access to specific sites to connect to specific USB devices (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;WebUsbAllowDevicesForUrls&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;WebUsbAllowDevicesForUrls&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Grant access to specific sites to connect to specific USB devices (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;WebUsbAllowDevicesForUrls&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>Allows you to set a list of urls that specify which sites will automatically be granted permission to access a USB device with the given vendor and product IDs. Each item in the list must contain both devices and urls in order for the policy to be valid. Each item in devices can contain a vendor ID and product ID field. Any ID that is omitted is treated as a wildcard with one exception, and that exception is that a product ID cannot be specified without a vendor ID also being specified. Otherwise, the policy will not be valid and will be ignored.
-
-The USB permission model uses the URL of the requesting site ("requesting URL") and the URL of the top-level frame site ("embedding URL") to grant permission to the requesting URL to access the USB device. The requesting URL may be different than the embedding URL when the requesting site is loaded in an iframe. Therefore, the "urls" field can contain up to two URL strings delimited by a comma to specify the requesting and embedding URL respectively. If only one URL is specified, then access to the corresponding USB devices will be granted when the requesting site's URL matches this URL regardless of embedding status. The URLs in "urls" must be valid URLs, otherwise the policy will be ignored.
-
-This is deprecated and only supported for backwards compatibility in the following manner. If both a requesting and embedding URL is specified, then the embedding URL will be granted the permission as top-level origin and the requesting URL will be ignored entirely.
-
-If this policy is left not set, the global default value will be used for all sites either from the 'DefaultWebUsbGuardSetting' (Control use of the WebUSB API) policy if it is set, or the user's personal configuration otherwise.
-
-URL patterns in this policy should not clash with the ones configured via 'WebUsbBlockedForUrls' (Block WebUSB on specific sites). If there is a clash, this policy will take precedence over 'WebUsbBlockedForUrls' and 'WebUsbAskForUrls' (Allow WebUSB on specific sites).
-
-Example value:
-
-[
-  {
-    "devices": [
-      {
-        "product_id": 5678,
-        "vendor_id": 1234
-      }
-    ],
-    "urls": [
-      "https://contoso.com",
-      "https://fabrikam.com"
-    ]
-  }
-]</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Allows you to set a list of URLs that specify which sites will automatically be granted permission to access a USB device with the given vendor and product IDs. Each item in the list must contain both devices and URLs for the policy to be valid. Each item in devices can contain a vendor ID and product ID field. Any ID that is omitted is treated as a wildcard with one exception, and that exception is that a product ID can&#x27;t be specified without a vendor ID also being specified. Otherwise, the policy isn&#x27;t valid and is ignored.</p>
+<p>The USB permission model uses the URL of the requesting site (&quot;requesting URL&quot;) and the URL of the top-level frame site (&quot;embedding URL&quot;) to grant permission to the requesting URL to access the USB device. The requesting URL may be different than the embedding URL when the requesting site is loaded in an iframe. Therefore, the &quot;urls&quot; field can contain up to two URL strings delimited by a comma to specify the requesting and embedding URL respectively. If only one URL is specified, then access to the corresponding USB devices is granted when the requesting site&#x27;s URL matches this URL regardless of embedding status. The URLs in &quot;urls&quot; must be valid URLs; otherwise, the policy is ignored.</p>
+<p>This is deprecated and only supported for backwards compatibility in the following manner. If both a requesting and embedding URL are specified, then the embedding URL is granted the permission as top-level origin, and the requesting URL is ignored entirely.</p>
+<p>If you don&#x27;t configure this policy, the global default value is used for all sites either from the &#x27;DefaultWebUsbGuardSetting&#x27; (Control use of the WebUSB API) policy if it is set, or the user&#x27;s personal configuration otherwise.</p>
+<p>URL patterns in this policy shouldn&#x27;t clash with the ones configured via &#x27;WebUsbBlockedForUrls&#x27; (Block WebUSB on specific sites). If there&#x27;s a clash, this policy takes precedence over &#x27;WebUsbBlockedForUrls&#x27; and &#x27;WebUsbAskForUrls&#x27; (Allow WebUSB on specific sites).</p>
+<p>Example value:</p>
+<p>[<br>  {<br>    &quot;devices&quot;: [<br>      {<br>        &quot;product_id&quot;: 5678,<br>        &quot;vendor_id&quot;: 1234<br>      }<br>    ],<br>    &quot;urls&quot;: [<br>      &quot;https://contoso.com&quot;,<br>      &quot;https://fabrikam.com&quot;<br>    ]<br>  }<br>]</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/WebUsbAllowDevicesForUrls.html">Automatically grant permission to these sites to connect to USB devices with the given vendor and product IDs.</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Grant access to specific sites to connect to specific USB devices</td><td>Automatically grant permission to these sites to connect to USB devices with the given vendor and product IDs.</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>WebUsbAllowDevicesForUrls</td><td>WebUsbAllowDevicesForUrls</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: text box</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/WebUsbAllowDevicesForUrls.html">Automatically grant permission to these sites to connect to USB devices with the given vendor and product IDs.</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Grant access to specific sites to connect to specific USB devices</td><td>Automatically grant permission to these sites to connect to USB devices with the given vendor and product IDs.</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>WebUsbAllowDevicesForUrls</td><td>WebUsbAllowDevicesForUrls</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: text box</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="DefaultThirdPartyStoragePartitioningSetting.html">Default setting for third-party storage partitioning (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 145. This policy controls whether thi…</div></li><li><a href="DefaultWindowManagementSetting.html">Default Window Management permission setting</a><div class="snip">Setting the policy to &quot;BlockWindowManagement&quot; (value 2) automatically denies the window management permission…</div></li><li><a href="ThirdPartyStoragePartitioningBlockedForOrigins.html">Disable third-party storage partitioning for specific top-level origins (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 145. This policy lets you set a list…</div></li><li><a href="LegacySameSiteCookieBehaviorEnabled.html">Enable default legacy SameSite cookie behavior setting (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 94. This policy doesn&#x27;t work because…</div></li><li><a href="CookiesSessionOnlyForUrls.html">Limit cookies from specific websites to the current session</a><div class="snip">Cookies created by websites that match a URL pattern you define are deleted when the session ends (when the w…</div></li><li><a href="PartitionedBlobUrlUsage.html">Manage Blob URL Partitioning During Fetching and Navigation</a><div class="snip">The &#x27;PartitionedBlobUrlUsage&#x27; (Manage Blob URL Partitioning During Fetching and Navigation) policy controls w…</div></li><li><a href="LegacySameSiteCookieBehaviorEnabledForDomainList.html">Revert to legacy SameSite behavior for cookies on specified sites (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 132. Cookies set for domains match sp…</div></li></ul><p>All 75 policies in <a href="../../browse/edge/microsoft-edge--content-settings.html">Content settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

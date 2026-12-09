@@ -1,70 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Set new tab page quick links | ADMX Guide</title>
-
-<meta name="description" content="Set new tab page quick links ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Set new tab page quick links (NewTabPageManagedQuickLinks) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="By default, Microsoft Edge displays quick links on the new tab page from user-added shortcuts and top sites based on browsing history. With this policy, y…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/NewTabPageManagedQuickLinks.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Set new tab page quick links (NewTabPageManagedQuickLinks) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="By default, Microsoft Edge displays quick links on the new tab page from user-added shortcuts and top sites based on browsing history. With this policy, y…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/NewTabPageManagedQuickLinks.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Set new tab page quick links (NewTabPageManagedQuickLinks) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Set new tab page quick links (NewTabPageManagedQuickLinks) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Set new tab page quick links", "description": "By default, Microsoft Edge displays quick links on the new tab page from user-added shortcuts and top sites based on browsing history. With this policy, y…", "url": "https://admxguide.com/policies/edge/NewTabPageManagedQuickLinks.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Startup, home page and new tab page", "item": "https://admxguide.com/browse/edge/microsoft-edge--startup-home-page-and-new-tab-page.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--startup-home-page-and-new-tab-page.html">Startup, home page and new tab page</a></div>
 <h1>Set new tab page quick links</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#NewTabPageManagedQuickLinks">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>NewTabPageManagedQuickLinks</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--startup-home-page-and-new-tab-page.html">Microsoft Edge › Startup, home page and new tab page</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › Startup, home page and new tab page</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › Startup, home page and new tab page</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 79, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Set new tab page quick links</td><td><code>NewTabPageManagedQuickLinks</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 1000000</td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge > Startup, home page and new tab page</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Set new tab page quick links (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;NewTabPageManagedQuickLinks&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;NewTabPageManagedQuickLinks&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Set new tab page quick links (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;NewTabPageManagedQuickLinks&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>By default, Microsoft Edge displays quick links on the new tab page from user-added shortcuts and top sites based on browsing history. With this policy, you can configure up to three quick link tiles on the new tab page, expressed as a JSON object:</p>
+<p>[ { &quot;url&quot;: &quot;https://www.contoso.com&quot;, &quot;title&quot;: &quot;Contoso Portal&quot;, &quot;pinned&quot;: true/false }, ... ]</p>
+<p>The &#x27;url&#x27; field is required and must resolve to a valid HTTP or HTTPS URL. URLs without a scheme are normalized to HTTP. Other schemes, including edge:// and chrome://, aren&#x27;t supported, even for mandatory or pinned links. Previously stored quick links with invalid or unsupported URLs are removed. The &#x27;title&#x27; and &#x27;pinned&#x27; fields are optional. If &#x27;title&#x27; isn&#x27;t provided, the URL is used as the default title. If &#x27;pinned&#x27; isn&#x27;t provided, the default value is false.</p>
+<p>Microsoft Edge presents these tiles in the order listed, from left to right, with all pinned tiles displayed ahead of nonpinned tiles.</p>
+<p>If you set this policy as mandatory, the &#x27;pinned&#x27; field is ignored and all tiles are pinned. The tiles can&#x27;t be deleted by the user and always appear at the front of the quick links list.</p>
+<p>If you set this policy as recommended, pinned tiles remain in the list but the user has the ability to edit and delete them. Quick link tiles that aren&#x27;t pinned behave like default top sites and are pushed off the list if other websites are visited more frequently. When applying nonpinned links via this policy to an existing browser profile, the links don&#x27;t appear at all, depending on how they rank compared to the user&#x27;s browsing history.</p>
+<p>Example value:</p>
+<p>[<br>  {<br>    &quot;pinned&quot;: true,<br>    &quot;title&quot;: &quot;Contoso Portal&quot;,<br>    &quot;url&quot;: &quot;https://contoso.com&quot;<br>  },<br>  {<br>    &quot;title&quot;: &quot;Fabrikam&quot;,<br>    &quot;url&quot;: &quot;https://fabrikam.com&quot;<br>  }<br>]</p></div>
 
-<h3>Description</h3>
-
-<p>By default, Microsoft Edge displays quick links on the new tab page from user-added shortcuts and top sites based on browsing history. With this policy, you can configure up to three quick link tiles on the new tab page, expressed as a JSON object:
-
-[ { "url": "https://www.contoso.com", "title": "Contoso Portal", "pinned": true/false }, ... ]
-
-The 'url' field is required; 'title' and 'pinned' are optional. If 'title' is not provided, the URL is used as the default title. If 'pinned' is not provided, the default value is false.
-
-Microsoft Edge presents these in the order listed, from left to right, with all pinned tiles displayed ahead of non-pinned tiles.
-
-If the policy is set as mandatory, the 'pinned' field will be ignored and all tiles will be pinned. The tiles can't be deleted by the user and will always appear at the front of the quick links list.
-
-If the policy is set as recommended, pinned tiles will remain in the list but the user has the ability to edit and delete them. Quick link tiles that aren't pinned behave like default top sites and are pushed off the list if other websites are visited more frequently. When applying non-pinned links via this policy to an existing browser profile, the links may not appear at all, depending on how they rank compared to the user's browsing history.
-
-Example value:
-
-[
-  {
-    "pinned": true,
-    "title": "Contoso Portal",
-    "url": "https://contoso.com"
-  },
-  {
-    "title": "Fabrikam",
-    "url": "https://fabrikam.com"
-  }
-]</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="NewTabPageAppLauncherEnabled.html">Hide App Launcher on Microsoft Edge new tab page</a><div class="snip">By default, the App Launcher is shown every time a user opens a new tab page. If you enable or don&#x27;t configur…</div></li><li><a href="NewTabPageCompanyLogoEnabled.html">Hide the company logo on the Microsoft Edge new tab page</a><div class="snip">By default, the company logo is shown on the new tab page if the company logo is configured in Admin Portal.…</div></li><li><a href="NewTabPageHideDefaultTopSites.html">Hide the default top sites from the new tab page</a><div class="snip">Hides the default top sites from the new tab page in Microsoft Edge. If you set this policy to true, the defa…</div></li><li><a href="NewTabPageCompanyLogo.html">Set new tab page company logo (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 85. This policy didn&#x27;t work as expect…</div></li><li><a href="NewTabPageCompanyLogoBackplateColor.html">Set the company logo backplate color on the new tab page.</a><div class="snip">By default, the new tab page sets the company logo backplate color to the neutralStrokeActive (#cecece) const…</div></li><li><a href="SetNTPDefaultFeedTab.html">Set the default Copilot new tab page feed tab to Work or Discover</a><div class="snip">This policy sets the default feed tab on the Copilot new tab page to Work or Discover. If you set this policy…</div></li><li><a href="HomepageIsNewTabPage.html">Set the new tab page as the home page</a><div class="snip">Configures the default home page in Microsoft Edge. You can set the home page to a URL you specify or to the…</div></li><li><a href="ShowHomeButton.html">Show Home button on toolbar</a><div class="snip">Shows the Home button on Microsoft Edge&#x27;s toolbar. Enable this policy to always show the Home button. Disable…</div></li></ul><p>All 21 policies in <a href="../../browse/edge/microsoft-edge--startup-home-page-and-new-tab-page.html">Startup, home page and new tab page</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

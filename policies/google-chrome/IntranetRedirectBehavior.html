@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intranet Redirection Behavior | Google Chrome policy | ADMX Guide</title>
+<meta name="description" content="This policy configures behavior for intranet redirection via DNS interception checks. The checks attempt to discover whether the browser is behind a proxy…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/google-chrome/IntranetRedirectBehavior.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Intranet Redirection Behavior | Google Chrome policy | ADMX Guide">
+<meta property="og:description" content="This policy configures behavior for intranet redirection via DNS interception checks. The checks attempt to discover whether the browser is behind a proxy…">
+<meta property="og:url" content="https://admxguide.com/policies/google-chrome/IntranetRedirectBehavior.html">
+<meta property="og:image" content="https://admxguide.com/social/google-chrome.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Intranet Redirection Behavior | Google Chrome policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/google-chrome.png">
+<meta name="twitter:image:alt" content="Intranet Redirection Behavior | Google Chrome policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Intranet Redirection Behavior", "description": "This policy configures behavior for intranet redirection via DNS interception checks. The checks attempt to discover whether the browser is behind a proxy…", "url": "https://admxguide.com/policies/google-chrome/IntranetRedirectBehavior.html", "about": "Google Chrome", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/index.html"}, {"@type": "ListItem", "position": 3, "name": "Google", "item": "https://admxguide.com/browse/google-chrome/google.html"}, {"@type": "ListItem", "position": 4, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/google--google-chrome.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/google-chrome/index.html">Google Chrome</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/google-chrome/index.html">Google Chrome</a> › <a href="../../browse/google-chrome/google.html">Google</a> › <a href="../../browse/google-chrome/google--google-chrome.html">Google Chrome</a></div>
+<h1>Intranet Redirection Behavior</h1>
+
+<p><a class="open-link" href="../../apps/google-chrome.html#IntranetRedirectBehavior">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>IntranetRedirectBehavior</code></td></tr><tr><th>Category</th><td><a href="../../browse/google-chrome/google--google-chrome.html">Google › Google Chrome</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Google › Google Chrome</code><br><code>User Configuration › Policies › Administrative Templates › Google › Google Chrome</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>chrome.admx</code> (template version 158.0.8127.89)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Google\Chrome</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Google\Chrome</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Intranet Redirection Behavior</td><td><code>IntranetRedirectBehavior</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Use default browser behavior.</li><li><code>1</code> — Disable DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.</li><li><code>2</code> — Disable DNS interception checks; allow did-you-mean &quot;http://intranetsite/&quot; infobars.</li><li><code>3</code> — Allow DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Intranet Redirection Behavior
+#   0 = Use default browser behavior.
+#   1 = Disable DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.
+#   2 = Disable DNS interception checks; allow did-you-mean &quot;http://intranetsite/&quot; infobars.
+#   3 = Allow DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome&#x27; -ValueName &#x27;IntranetRedirectBehavior&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome&#x27; -ValueName &#x27;IntranetRedirectBehavior&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Google\Chrome&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Intranet Redirection Behavior
+#   0 = Use default browser behavior.
+#   1 = Disable DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.
+#   2 = Disable DNS interception checks; allow did-you-mean &quot;http://intranetsite/&quot; infobars.
+#   3 = Allow DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Google\Chrome&#x27; -Name &#x27;IntranetRedirectBehavior&#x27; -Type DWord -Value 0
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy configures behavior for intranet redirection via DNS interception checks. The checks attempt to discover whether the browser is behind a proxy that redirects unknown host names.</p>
+<p>If this policy is not set, the browser will use the default behavior of DNS interception checks and intranet redirect suggestions. In M88, they are enabled by default but will be disabled by default in the future release.</p>
+<p>DNSInterceptionChecksEnabled is a related policy that may also disable DNS interception checks; this policy is a more flexible version which may separately control intranet redirection infobars and may be expanded in the future.<br>If either DNSInterceptionChecksEnabled or this policy requests to disable interception checks, the checks will be disabled.</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/IntranetRedirectBehavior.html">Intranet Redirection Behavior</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Google Chrome</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Google\Chrome</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>IntranetRedirectBehavior</td><td>IntranetRedirectBehavior</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>0 (Use default browser behavior.), 1 (Disable DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.), 2 (Disable DNS interception checks; allow did-you-mean &quot;http://intranetsite/&quot; infobars.), 3 (Allow DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.)</td><td>0 (Use default browser behavior.), 1 (Disable DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.), 2 (Disable DNS interception checks; allow did-you-mean &quot;http://intranetsite/&quot; infobars.), 3 (Allow DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Microsoft Edge</h2><p>This policy exists under the same name in Microsoft Edge: <a href="../edge/IntranetRedirectBehavior.html">Intranet Redirection Behavior</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Google Chrome</th><th>Microsoft Edge</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Google\Chrome</td><td>HKLM\Software\Policies\Microsoft\Edge</td></tr><tr class=""><th>Value name</th><td>IntranetRedirectBehavior</td><td>IntranetRedirectBehavior</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>0 (Use default browser behavior.), 1 (Disable DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.), 2 (Disable DNS interception checks; allow did-you-mean &quot;http://intranetsite/&quot; infobars.), 3 (Allow DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.)</td><td>0 (Use default browser behavior.), 1 (Disable DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.), 2 (Disable DNS interception checks; allow did-you-mean &quot;http://intranetsite/&quot; infobars.), 3 (Allow DNS interception checks and did-you-mean &quot;http://intranetsite/&quot; infobars.)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Edge version 88, Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="ImportHomepage.html">Import of homepage from default browser on first run</a><div class="snip">Setting the policy to Enabled imports the homepage from the previous default browser on first run. Setting th…</div></li><li><a href="ImportSavedPasswords.html">Import saved passwords from default browser on first run</a><div class="snip">This policy controls only the first run import behavior after installation. It enables more seamless transiti…</div></li><li><a href="ImportSearchEngine.html">Import search engines from default browser on first run</a><div class="snip">Setting the policy to Enabled imports the default search engine from the previous default browser on first ru…</div></li><li><a href="IncognitoModeAvailability.html">Incognito mode availability</a><div class="snip">Specifies whether the user may open pages in Incognito mode in Google Chrome. If &#x27;Enabled&#x27; is selected or the…</div></li><li><a href="EnterpriseProfileCreationKeepBrowsingData.html">Keep browsing data when creating enterprise profile by default</a><div class="snip">If this policy is Enabled, the option to keep any existing browsing data when creating an enterprise profile…</div></li><li><a href="UserDataSnapshotRetentionLimit.html">Limits the number of user data snapshots retained for use in case of emergency rollback.</a><div class="snip">Following each major version update, Chrome will create a snapshot of certain portions of the user&#x27;s browsing…</div></li><li><a href="AutoOpenFileTypes.html">List of file types that should be automatically opened on download</a><div class="snip">List of file types that should be automatically opened on download. The leading separator should not be inclu…</div></li><li><a href="HSTSPolicyBypassList.html">List of names that will bypass the HSTS policy check</a><div class="snip">Setting the policy specifies a list of hostnames that bypass preloaded HSTS upgrades from http to https. Only…</div></li></ul><p>All 233 policies in <a href="../../browse/google-chrome/google--google-chrome.html">Google Chrome</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

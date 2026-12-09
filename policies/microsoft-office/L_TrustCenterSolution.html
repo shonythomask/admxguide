@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trust Local Solution | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="Suppresses prompt that asks to load a locally installed full-trust solution of a Document Information Panel in the background. This is normally shown if a…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_TrustCenterSolution.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Trust Local Solution | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="Suppresses prompt that asks to load a locally installed full-trust solution of a Document Information Panel in the background. This is normally shown if a…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_TrustCenterSolution.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Trust Local Solution | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Trust Local Solution | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Trust Local Solution", "description": "Suppresses prompt that asks to load a locally installed full-trust solution of a Document Information Panel in the background. This is normally shown if a…", "url": "https://admxguide.com/policies/microsoft-office/L_TrustCenterSolution.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Document Information Panel", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--document-information-panel.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016.html">Microsoft Office 2016</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--document-information-panel.html">Document Information Panel</a></div>
+<h1>Trust Local Solution</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_TrustCenterSolution">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_TrustCenterSolution</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016--document-information-panel.html">Microsoft Office 2016 › Document Information Panel</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Office 2016 › Document Information Panel</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\common\documentinformationpanel\trustsolution</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>L_empty421</td><td>—</td><td><span class="vtype">REG_SZ</span></td><td>List of name/value pairs</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# L_empty421
+$entries = [ordered]@{ &#x27;first name&#x27; = &#x27;first value&#x27;; &#x27;second name&#x27; = &#x27;second value&#x27; }   # replace with your own pairs
+foreach ($kv in $entries.GetEnumerator()) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\documentinformationpanel\trustsolution&#x27; -ValueName $kv.Key -Type String -Value $kv.Value
+}
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\documentinformationpanel\trustsolution&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\documentinformationpanel\trustsolution&#x27; -Force | Out-Null
+
+# Set the option(s)
+# L_empty421
+$entries = [ordered]@{ &#x27;first name&#x27; = &#x27;first value&#x27;; &#x27;second name&#x27; = &#x27;second value&#x27; }   # replace with your own pairs
+foreach ($kv in $entries.GetEnumerator()) {
+    Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\documentinformationpanel\trustsolution&#x27; -Name $kv.Key -Type String -Value $kv.Value
+}
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Suppresses prompt that asks to load a locally installed full-trust solution of a Document Information Panel in the background. This is normally shown if a full-trust solution is deployed and there are bound properties in the document (e.g. lookups) that must load the Document Information Panel in the background to retrieve the contents of the property. </p>
+<p>Enter pairs corresponding to the Document Information Panel solution path and a value of 1 to disable. If the value is set, the user will not be prompted when loading the full-trust solution in the background. The solution will load normally (and any non-related warnings that exist).</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_DisableDocumentInformationPanel.html">Disable Document Information Panel</a><div class="snip">This policy setting controls whether Excel, PowerPoint, and Word users can view document information in the D…</div></li><li><a href="L_DocumentInformationpanelBeaconingUI.html">Document Information Panel Beaconing UI</a><div class="snip">This policy setting controls whether users see a security warning when they open custom Document Information…</div></li><li><a href="L_OfflineModeforDocumentInformationPanel.html">Offline Mode for Document Information Panel</a><div class="snip">Specify if Offline Mode is disabled/enabled for custom Document Information Panel templates and if the Docume…</div></li></ul><p>All 4 policies in <a href="../../browse/microsoft-office/microsoft-office-2016--document-information-panel.html">Document Information Panel</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

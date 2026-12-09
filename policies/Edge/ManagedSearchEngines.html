@@ -1,92 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Manage Search Engines | ADMX Guide</title>
-
-<meta name="description" content="Manage Search Engines ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Manage Search Engines (ManagedSearchEngines) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Lets you configure a list of up to 10 search engines, one of which must be marked as the default search engine. With Microsoft Edge version 100, you can c…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/ManagedSearchEngines.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Manage Search Engines (ManagedSearchEngines) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Lets you configure a list of up to 10 search engines, one of which must be marked as the default search engine. With Microsoft Edge version 100, you can c…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/ManagedSearchEngines.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Manage Search Engines (ManagedSearchEngines) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Manage Search Engines (ManagedSearchEngines) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Manage Search Engines", "description": "Lets you configure a list of up to 10 search engines, one of which must be marked as the default search engine. With Microsoft Edge version 100, you can c…", "url": "https://admxguide.com/policies/edge/ManagedSearchEngines.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Manage Search Engines</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#ManagedSearchEngines">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>ManagedSearchEngines</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Manage Search Engines</td><td><code>ManagedSearchEngines</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 1000000</td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Manage Search Engines (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ManagedSearchEngines&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ManagedSearchEngines&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Manage Search Engines (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;ManagedSearchEngines&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Lets you configure a list of up to 10 search engines, one of which must be marked as the default search engine. With Microsoft Edge version 100, you can configure up to 100 engines.</p>
+<p>You don&#x27;t need to specify the encoding. With Microsoft Edge version 80, the suggest_url and image_search_url parameters are optional. The optional parameter, image_search_post_params (consists of comma-separated name/value pairs), is available starting in Microsoft Edge version 80.</p>
+<p>With Microsoft Edge version 83, you can enable search engine discovery with the optional allow_search_engine_discovery parameter. This parameter must be the first item in the list. If allow_search_engine_discovery isn&#x27;t specified, search engine discovery is disabled by default. With Microsoft Edge version 84, you can set this policy as a recommended policy to allow search provider discovery. You don&#x27;t need to add the optional allow_search_engine_discovery parameter. With Microsoft Edge version 100, setting this policy as a recommended policy also allows users to manually add new search engines from their Microsoft Edge settings.</p>
+<p>If you enable this policy, users can&#x27;t add, remove, or change any search engine in the list. Users can set their default search engine to any search engine in the list.</p>
+<p>If you disable or don&#x27;t configure this policy, users can modify the search engines list as desired.</p>
+<p>If the &#x27;DefaultSearchProviderSearchURL&#x27; (Default search provider search URL) policy is set, this policy (ManagedSearchEngines) is ignored. The user must restart their browser to finish applying this policy.</p>
+<p>Example value:</p>
+<p>[<br>  {<br>    &quot;allow_search_engine_discovery&quot;: true<br>  },<br>  {<br>    &quot;is_default&quot;: true,<br>    &quot;keyword&quot;: &quot;example1.com&quot;,<br>    &quot;name&quot;: &quot;Example1&quot;,<br>    &quot;search_url&quot;: &quot;https://www.example1.com/search?q={searchTerms}&quot;,<br>    &quot;suggest_url&quot;: &quot;https://www.example1.com/qbox?query={searchTerms}&quot;<br>  },<br>  {<br>    &quot;image_search_post_params&quot;: &quot;content={imageThumbnail},url={imageURL},sbisrc={SearchSource}&quot;,<br>    &quot;image_search_url&quot;: &quot;https://www.example2.com/images/detail/search?iss=sbiupload&quot;,<br>    &quot;keyword&quot;: &quot;example2.com&quot;,<br>    &quot;name&quot;: &quot;Example2&quot;,<br>    &quot;search_url&quot;: &quot;https://www.example2.com/search?q={searchTerms}&quot;,<br>    &quot;suggest_url&quot;: &quot;https://www.example2.com/qbox?query={searchTerms}&quot;<br>  },<br>  {<br>    &quot;encoding&quot;: &quot;UTF-8&quot;,<br>    &quot;image_search_url&quot;: &quot;https://www.example3.com/images/detail/search?iss=sbiupload&quot;,<br>    &quot;keyword&quot;: &quot;example3.com&quot;,<br>    &quot;name&quot;: &quot;Example3&quot;,<br>    &quot;search_url&quot;: &quot;https://www.example3.com/search?q={searchTerms}&quot;,<br>    &quot;suggest_url&quot;: &quot;https://www.example3.com/qbox?query={searchTerms}&quot;<br>  },<br>  {<br>    &quot;keyword&quot;: &quot;example4.com&quot;,<br>    &quot;name&quot;: &quot;Example4&quot;,<br>    &quot;search_url&quot;: &quot;https://www.example4.com/search?q={searchTerms}&quot;<br>  }<br>]</p></div>
 
-<h3>Description</h3>
-
-<p>Lets you configure a list of up to 10 search engines, one of which must be marked as the default search engine. Starting in Microsoft Edge version 100, you can configure up to 100 engines.
-
-You do not need to specify the encoding. Starting in Microsoft Edge 80, the suggest_url and image_search_url parameters are optional. The optional parameter, image_search_post_params (consists of comma-separated name/value pairs), is available starting in Microsoft Edge 80.
-
-Starting in Microsoft Edge 83, you can enable search engine discovery with the optional allow_search_engine_discovery parameter. This parameter must be the first item in the list. If allow_search_engine_discovery isn't specified, search engine discovery will be disabled by default. Starting in Microsoft Edge 84, you can set this policy as a recommended policy to allow search provider discovery. You don't need to add the optional allow_search_engine_discovery parameter. Starting in Microsoft Edge 100, setting this policy as a recommended policy will also allow users to manually add new search engines from their Microsoft Edge settings.
-
-If you enable this policy, users can't add, remove, or change any search engine in the list. Users can set their default search engine to any search engine in the list.
-
-If you disable or don't configure this policy, users can modify the search engines list as desired.
-
-If the 'DefaultSearchProviderSearchURL' (Default search provider search URL) policy is set, this policy (ManagedSearchEngines) is ignored. The user must restart their browser to finish applying this policy.
-
-Example value:
-
-[
-  {
-    "allow_search_engine_discovery": true
-  },
-  {
-    "is_default": true,
-    "keyword": "example1.com",
-    "name": "Example1",
-    "search_url": "https://www.example1.com/search?q={searchTerms}",
-    "suggest_url": "https://www.example1.com/qbox?query={searchTerms}"
-  },
-  {
-    "image_search_post_params": "content={imageThumbnail},url={imageURL},sbisrc={SearchSource}",
-    "image_search_url": "https://www.example2.com/images/detail/search?iss=sbiupload",
-    "keyword": "example2.com",
-    "name": "Example2",
-    "search_url": "https://www.example2.com/search?q={searchTerms}",
-    "suggest_url": "https://www.example2.com/qbox?query={searchTerms}"
-  },
-  {
-    "encoding": "UTF-8",
-    "image_search_url": "https://www.example3.com/images/detail/search?iss=sbiupload",
-    "keyword": "example3.com",
-    "name": "Example3",
-    "search_url": "https://www.example3.com/search?q={searchTerms}",
-    "suggest_url": "https://www.example3.com/qbox?query={searchTerms}"
-  },
-  {
-    "keyword": "example4.com",
-    "name": "Example4",
-    "search_url": "https://www.example4.com/search?q={searchTerms}"
-  }
-]</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="SharedWorkerBlobURLFixEnabled.html">Make SharedWorker blob URL behavior aligned with the specification</a><div class="snip">According to Service Worker specification https://w3c.github.io/ServiceWorker/#control-and-use-worker-client,…</div></li><li><a href="WebRtcLocalIpsAllowedUrls.html">Manage exposure of local IP addressess by WebRTC</a><div class="snip">Specifies a list of origins (URLs) or hostname patterns (like &quot;*contoso.com*&quot;) for which local IP address sho…</div></li><li><a href="EnhanceSecurityModeOptOutUXEnabled.html">Manage opt-out user experience for Enhanced Security Mode (ESM) in Microsoft Edge (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 135. This policy is obsolete because…</div></li><li><a href="QuickViewOfficeFilesEnabled.html">Manage QuickView Office files capability in Microsoft Edge</a><div class="snip">Allows you to set whether users can view publicly accessible Office files on the web that aren&#x27;t on OneDrive…</div></li><li><a href="EnhanceSecurityModeIndicatorUIEnabled.html">Manage the indicator UI of the Enhanced Security Mode (ESM) feature in Microsoft Edge</a><div class="snip">This policy manages whether the indicator User Interface (UI) for enhanced security mode is shown or not when…</div></li><li><a href="MaxConnectionsPerProxy.html">Maximum number of concurrent connections to the proxy server for non-WebSocket requests</a><div class="snip">This policy configures the maximum number of simultaneous connections to a proxy server. Some web application…</div></li><li><a href="MaxConnectionsPerProxyForWebSocket.html">Maximum number of concurrent connections to the proxy server for WebSocket requests</a><div class="snip">Specifies the maximum number of simultaneous connections to a proxy server for WebSocket requests. To configu…</div></li><li><a href="NewPDFReaderEnabled.html">Microsoft Edge built-in PDF reader powered by Adobe Acrobat enabled (deprecated)</a><div class="snip">DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

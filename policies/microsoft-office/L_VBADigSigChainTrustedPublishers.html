@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allow root or intermediate certificates as VBA trusted publishers | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting controls whether root and intermediate certificates can be added as trusted publishers for VBA macro validation when the VBA Macro Not…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_VBADigSigChainTrustedPublishers.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Allow root or intermediate certificates as VBA trusted publishers | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting controls whether root and intermediate certificates can be added as trusted publishers for VBA macro validation when the VBA Macro Not…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_VBADigSigChainTrustedPublishers.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Allow root or intermediate certificates as VBA trusted publishers | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Allow root or intermediate certificates as VBA trusted publishers | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Allow root or intermediate certificates as VBA trusted publishers", "description": "This policy setting controls whether root and intermediate certificates can be added as trusted publishers for VBA macro validation when the VBA Macro Not…", "url": "https://admxguide.com/policies/microsoft-office/L_VBADigSigChainTrustedPublishers.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Security Settings", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--security-settings.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016.html">Microsoft Office 2016</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--security-settings.html">Security Settings</a></div>
+<h1>Allow root or intermediate certificates as VBA trusted publishers</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_VBADigSigChainTrustedPublishers">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_VBADigSigChainTrustedPublishers</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016--security-settings.html">Microsoft Office 2016 › Security Settings</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Office 2016 › Security Settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows 10 0</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\common\security</code></td></tr><tr><th>Value name</th><td><code>vbadigsigchaintrustedpublishers</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\common\security]
+&quot;vbadigsigchaintrustedpublishers&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\common\security]
+&quot;vbadigsigchaintrustedpublishers&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\security&#x27; -ValueName &#x27;vbadigsigchaintrustedpublishers&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\security&#x27; -ValueName &#x27;vbadigsigchaintrustedpublishers&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\security&#x27; -ValueName &#x27;vbadigsigchaintrustedpublishers&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\security&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\security&#x27; -Name &#x27;vbadigsigchaintrustedpublishers&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\security&#x27; -Name &#x27;vbadigsigchaintrustedpublishers&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting controls whether root and intermediate certificates can be added as trusted publishers for VBA macro validation when the VBA Macro Notification Settings policy is set to &quot;Disable all except digitally signed macros&quot;.</p>
+<p>If you enable this policy setting, administrators can add root or intermediate certificates to the trusted publishers store. VBA macros signed by any certificate that chains to these trusted root or intermediate certificates will be considered as signed by a trusted publisher and allowed to run.</p>
+<p>If you disable or don&#x27;t configure this policy setting, only end (leaf) certificates can be added as trusted publishers.</p>
+<p>Note: This policy setting only takes effect when the VBA Macro Notification Settings policy is set to &quot;Disable all except digitally signed macros&quot;.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_ActiveXControlInitialization.html">ActiveX Control Initialization</a><div class="snip">This policy setting specifies the Microsoft ActiveX® initialization security level for all Microsoft Office a…</div></li><li><a href="L_BasicAuthProxyBehavior.html">Allow Basic Authentication prompts from network proxies</a><div class="snip">This policy setting controls whether network proxies are allowed to show Basic Authentication prompts. By def…</div></li><li><a href="L_AllowedExtensions.html">Allow file extensions for OLE embedding</a><div class="snip">This policy setting only applies to subscription versions of Office, such as Microsoft 365 Apps for enterpris…</div></li><li><a href="L_BasicAuthPromptBehavior.html">Allow specified hosts to show Basic Authentication prompts to Office apps</a><div class="snip">This policy setting allows you to specify which hosts can show Basic Authentication sign-in prompts to Office…</div></li><li><a href="L_AllowVbaIntranetRefs.html">Allow VBA to load typelib references by path from untrusted intranet locations</a><div class="snip">This policy setting permits VBA to load typelib references by explicit path read from the project data if tha…</div></li><li><a href="L_AutomationSecurity.html">Automation Security</a><div class="snip">This policy setting controls whether macros can run in an Office 2016 application that is opened programmatic…</div></li><li><a href="L_BlockedExtensions.html">Block additional file extensions for OLE embedding</a><div class="snip">This policy setting only applies to subscription versions of Office, such as Microsoft 365 Apps for enterpris…</div></li></ul><p>All 50 policies in <a href="../../browse/microsoft-office/microsoft-office-2016--security-settings.html">Security Settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

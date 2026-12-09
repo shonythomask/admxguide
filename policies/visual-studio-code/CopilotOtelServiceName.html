@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CopilotOtelServiceName | Visual Studio Code policy | ADMX Guide</title>
+<meta name="description" content="Controls the enterprise-managed OTel `service.name` resource attribute for Copilot OpenTelemetry export.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/visual-studio-code/CopilotOtelServiceName.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="CopilotOtelServiceName | Visual Studio Code policy | ADMX Guide">
+<meta property="og:description" content="Controls the enterprise-managed OTel `service.name` resource attribute for Copilot OpenTelemetry export.">
+<meta property="og:url" content="https://admxguide.com/policies/visual-studio-code/CopilotOtelServiceName.html">
+<meta property="og:image" content="https://admxguide.com/social/visual-studio-code.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CopilotOtelServiceName | Visual Studio Code policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/visual-studio-code.png">
+<meta name="twitter:image:alt" content="CopilotOtelServiceName | Visual Studio Code policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "CopilotOtelServiceName", "description": "Controls the enterprise-managed OTel `service.name` resource attribute for Copilot OpenTelemetry export.", "url": "https://admxguide.com/policies/visual-studio-code/CopilotOtelServiceName.html", "about": "Visual Studio Code", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Visual Studio Code", "item": "https://admxguide.com/browse/visual-studio-code/index.html"}, {"@type": "ListItem", "position": 3, "name": "Chat", "item": "https://admxguide.com/browse/visual-studio-code/visual-studio-code--chat.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/visual-studio-code/index.html">Visual Studio Code</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/visual-studio-code/index.html">Visual Studio Code</a> › <a href="../../browse/visual-studio-code/visual-studio-code--chat.html">Chat</a></div>
+<h1>CopilotOtelServiceName</h1>
+
+<p><a class="open-link" href="../../apps/visual-studio-code.html#CopilotOtelServiceName">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>CopilotOtelServiceName</code></td></tr><tr><th>Category</th><td><a href="../../browse/visual-studio-code/visual-studio-code--chat.html">Visual Studio Code › Chat</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Visual Studio Code › Chat</code><br><code>User Configuration › Policies › Administrative Templates › Visual Studio Code › Chat</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Visual Studio Code &gt;= 1.127</td></tr><tr><th>Source</th><td><code>VSCode.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\VSCode</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\VSCode</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>CopilotOtelServiceName:</td><td><code>CopilotOtelServiceName</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# CopilotOtelServiceName: (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\VSCode&#x27; -ValueName &#x27;CopilotOtelServiceName&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\VSCode&#x27; -ValueName &#x27;CopilotOtelServiceName&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\VSCode&#x27; -Force | Out-Null
+
+# Set the option(s)
+# CopilotOtelServiceName: (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\VSCode&#x27; -Name &#x27;CopilotOtelServiceName&#x27; -Type String -Value &#x27;your value&#x27;
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Controls the enterprise-managed OTel `service.name` resource attribute for Copilot OpenTelemetry export.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="CopilotOtelOtlpProtocol.html">CopilotOtelOtlpProtocol</a><div class="snip">Controls the enterprise-managed OTLP wire protocol (protobuf vs JSON) for Copilot OpenTelemetry export.</div></li><li><a href="CopilotOtelOutfile.html">CopilotOtelOutfile</a><div class="snip">Controls the enterprise-managed file export destination for Copilot OpenTelemetry and prevents local file exp…</div></li><li><a href="CopilotOtelProtocol.html">CopilotOtelProtocol</a><div class="snip">Controls the enterprise-managed OTLP protocol for Copilot OpenTelemetry export.</div></li><li><a href="CopilotOtelResourceAttributes.html">CopilotOtelResourceAttributes</a><div class="snip">Controls the enterprise-managed OTel resource attributes for Copilot OpenTelemetry export.</div></li><li><a href="CopilotReviewAgent.html">CopilotReviewAgent</a><div class="snip">Enables the code review agent.</div></li><li><a href="CopilotReviewSelection.html">CopilotReviewSelection</a><div class="snip">Enables code review on current selection.</div></li><li><a href="CopilotSessionSync.html">CopilotSessionSync</a><div class="snip">Enable session sync to GitHub.com for cross-device Copilot session history. When disabled by organization pol…</div></li><li><a href="DictationEnabled.html">DictationEnabled</a><div class="snip">Controls whether dictation is available across the product (chat input, editor, and terminal).</div></li></ul><p>All 51 policies in <a href="../../browse/visual-studio-code/visual-studio-code--chat.html">Chat</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

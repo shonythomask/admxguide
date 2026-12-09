@@ -1,101 +1,98 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Proxy settings | ADMX Guide</title>
-
-<meta name="description" content="Proxy settings ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Proxy settings | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Configures the proxy settings for Microsoft Edge. If you enable this policy, Microsoft Edge ignores all proxy-related options specified from the command l…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/ProxySettings.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Proxy settings | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Configures the proxy settings for Microsoft Edge. If you enable this policy, Microsoft Edge ignores all proxy-related options specified from the command l…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/ProxySettings.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Proxy settings | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Proxy settings | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Proxy settings", "description": "Configures the proxy settings for Microsoft Edge. If you enable this policy, Microsoft Edge ignores all proxy-related options specified from the command l…", "url": "https://admxguide.com/policies/edge/ProxySettings.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Proxy server", "item": "https://admxguide.com/browse/edge/microsoft-edge--proxy-server.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--proxy-server.html">Proxy server</a></div>
 <h1>Proxy settings</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#ProxySettings">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>ProxySettings</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--proxy-server.html">Microsoft Edge › Proxy server</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › Proxy server</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › Proxy server</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Proxy settings</td><td><code>ProxySettings</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 1000000</td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge > Proxy server</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Proxy settings (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ProxySettings&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ProxySettings&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Proxy settings (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;ProxySettings&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>Configures the proxy settings for Microsoft Edge.
-
-If you enable this policy, Microsoft Edge ignores all proxy-related options specified from the command line.
-
-If you don't configure this policy, users can choose their own proxy settings.
-
-This policy overrides the following individual policies:
-
-'ProxyMode' (Configure proxy server settings)
-
-'ProxyPacUrl' (Set the proxy .pac file URL)
-
-'ProxyServer' (Configure address or URL of proxy server)
-
-'ProxyBypassList' (Configure proxy bypass rules)
-
-Setting the 'ProxySettings' (Proxy settings) policy accepts the following fields:
-
-* ProxyMode, which lets you specify the proxy server used by Microsoft Edge and prevents users from changing proxy settings
-
-* ProxyPacUrl, a URL to a proxy .pac file, or a PAC script encoded as a data URL with MIME type application/x-ns-proxy-autoconfig
-
-* ProxyPacMandatory, a boolean flag which prevents the network stack from falling back to direct connections with invalid or unavailable PAC script
-
-* ProxyServer, a URL for the proxy server
-
-* ProxyBypassList, a list of proxy hosts that Microsoft Edge bypasses
-
-For ProxyMode, if you choose the value:
-
-* direct, a proxy is never used and all other fields are ignored.
-
-* system, the systems's proxy is used and all other fields are ignored.
-
-* auto_detect, all other fields are ignored.
-
-* fixed_servers, the ProxyServer and ProxyBypassList fields are used.
-
-* pac_script, the ProxyPacUrl, ProxyPacMandatory and ProxyBypassList fields are used.
-
-For more detailed examples go to https://go.microsoft.com/fwlink/?linkid=2094936.
-
-Example value:
-
-{
-  "ProxyBypassList": "https://www.example1.com,https://www.example2.com,https://internalsite/",
-  "ProxyMode": "pac_script",
-  "ProxyPacMandatory": false,
-  "ProxyPacUrl": "https://internal.site/example.pac",
-  "ProxyServer": "123.123.123.123:8080"
-}
-
-
-Compact example value:
-
-{"ProxyBypassList": "https://www.example1.com,https://www.example2.com,https://internalsite/", "ProxyMode": "pac_script", "ProxyPacMandatory": false, "ProxyPacUrl": "https://internal.site/example.pac", "ProxyServer": "123.123.123.123:8080"}</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Configures the proxy settings for Microsoft Edge.</p>
+<p>If you enable this policy, Microsoft Edge ignores all proxy-related options specified from the command line.</p>
+<p>If you don&#x27;t configure this policy, users can choose their own proxy settings.</p>
+<p>This policy overrides the following individual policies:</p>
+<p>&#x27;ProxyMode&#x27; (Configure proxy server settings)</p>
+<p>&#x27;ProxyPacUrl&#x27; (Set the proxy .pac file URL)</p>
+<p>&#x27;ProxyServer&#x27; (Configure address or URL of proxy server)</p>
+<p>&#x27;ProxyBypassList&#x27; (Configure proxy bypass rules)</p>
+<p>Setting the &#x27;ProxySettings&#x27; (Proxy settings) policy accepts the following fields:</p>
+<p>* ProxyMode, which lets you specify the proxy server used by Microsoft Edge and prevents users from changing proxy settings</p>
+<p>* ProxyPacUrl, a URL to a proxy .pac file or a PAC script encoded as a data URL with MIME type application/x-ns-proxy-autoconfig</p>
+<p>* ProxyPacMandatory, a boolean flag that prevents the network stack from falling back to direct connections with invalid or unavailable PAC script</p>
+<p>* ProxyServer, a URL for the proxy server</p>
+<p>* ProxyBypassList, a list of proxy hosts that Microsoft Edge bypasses</p>
+<p>For ProxyMode, the following values when chosen lead to the following results:</p>
+<p>* direct, a proxy is never used and all other fields are ignored.</p>
+<p>* system, the systems&#x27;s proxy is used and all other fields are ignored.</p>
+<p>* auto_detect, all other fields are ignored.</p>
+<p>* fixed_servers, the ProxyServer and ProxyBypassList fields are used.</p>
+<p>* pac_script, the ProxyPacUrl, ProxyPacMandatory and ProxyBypassList fields are used.</p>
+<p>For more detailed examples, see https://go.microsoft.com/fwlink/?linkid=2094936.</p>
+<p>Example value:</p>
+<p>{<br>  &quot;ProxyBypassList&quot;: &quot;https://www.example1.com,https://www.example2.com,https://internalsite/&quot;,<br>  &quot;ProxyMode&quot;: &quot;pac_script&quot;,<br>  &quot;ProxyPacMandatory&quot;: false,<br>  &quot;ProxyPacUrl&quot;: &quot;https://internal.site/example.pac&quot;,<br>  &quot;ProxyServer&quot;: &quot;123.123.123.123:8080&quot;<br>}</p>
+<p>Compact example value:</p>
+<p>{&quot;ProxyBypassList&quot;: &quot;https://www.example1.com,https://www.example2.com,https://internalsite/&quot;, &quot;ProxyMode&quot;: &quot;pac_script&quot;, &quot;ProxyPacMandatory&quot;: false, &quot;ProxyPacUrl&quot;: &quot;https://internal.site/example.pac&quot;, &quot;ProxyServer&quot;: &quot;123.123.123.123:8080&quot;}</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/ProxySettings.html">Proxy settings</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>ProxySettings</td><td>ProxySettings</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: text box</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/ProxySettings.html">Proxy settings</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>ProxySettings</td><td>ProxySettings</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: text box</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="ProxyServer.html">Configure address or URL of proxy server (deprecated)</a><div class="snip">DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release…</div></li><li><a href="ProxyBypassList.html">Configure proxy bypass rules (deprecated)</a><div class="snip">DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release…</div></li><li><a href="ProxyMode.html">Configure proxy server settings (deprecated)</a><div class="snip">DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release…</div></li><li><a href="PacMyIpAddressIPv4ProbeAddress.html">Set the IPv4 route-probe address for PAC scripts</a><div class="snip">This policy sets the IPv4 destination that Microsoft Edge uses to determine the local network address or addr…</div></li><li><a href="PacMyIpAddressIPv6ProbeAddress.html">Set the IPv6 route-probe address for PAC scripts</a><div class="snip">This policy sets the IPv6 destination that Microsoft Edge uses to determine the local network address or addr…</div></li><li><a href="ProxyPacUrl.html">Set the proxy .pac file URL (deprecated)</a><div class="snip">DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release…</div></li></ul><p>All 7 policies in <a href="../../browse/edge/microsoft-edge--proxy-server.html">Proxy server</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

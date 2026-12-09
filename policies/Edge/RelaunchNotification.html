@@ -1,62 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Notify a user that a browser restart is recommended or required for pending updates | ADMX Guide</title>
-
-<meta name="description" content="Notify a user that a browser restart is recommended or required for pending updates ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Notify a user that a browser restart is recommended or required for pending updates | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Notify users that they need to restart Microsoft Edge to apply a pending update. If you don&#x27;t configure this policy, Microsoft Edge adds a recycle icon at…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/RelaunchNotification.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Notify a user that a browser restart is recommended or required for pending updates | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Notify users that they need to restart Microsoft Edge to apply a pending update. If you don&#x27;t configure this policy, Microsoft Edge adds a recycle icon at…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/RelaunchNotification.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Notify a user that a browser restart is recommended or required for pending updates | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Notify a user that a browser restart is recommended or required for pending updates | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Notify a user that a browser restart is recommended or required for pending updates", "description": "Notify users that they need to restart Microsoft Edge to apply a pending update. If you don't configure this policy, Microsoft Edge adds a recycle icon at…", "url": "https://admxguide.com/policies/edge/RelaunchNotification.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Relaunch", "item": "https://admxguide.com/browse/edge/microsoft-edge--relaunch.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--relaunch.html">Relaunch</a></div>
 <h1>Notify a user that a browser restart is recommended or required for pending updates</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#RelaunchNotification">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>RelaunchNotification</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--relaunch.html">Microsoft Edge › Relaunch</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › Relaunch</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › Relaunch</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Notify a user that a browser restart is recommended or required for pending updates</td><td><code>RelaunchNotification</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>1</code> — Recommended - Show a recurring prompt to the user indicating that a restart is recommended</li><li><code>2</code> — Required - Show a recurring prompt to the user indicating that a restart is required</li></ul></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Notify a user that a browser restart is recommended or required for pending updates
+#   1 = Recommended - Show a recurring prompt to the user indicating that a restart is recommended
+#   2 = Required - Show a recurring prompt to the user indicating that a restart is required
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;RelaunchNotification&#x27; -Type DWord -Value 1
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;RelaunchNotification&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Notify a user that a browser restart is recommended or required for pending updates
+#   1 = Recommended - Show a recurring prompt to the user indicating that a restart is recommended
+#   2 = Required - Show a recurring prompt to the user indicating that a restart is required
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;RelaunchNotification&#x27; -Type DWord -Value 1
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>Notify users that they need to restart Microsoft Edge to apply a pending update.
-
-If you don't configure this policy, Microsoft Edge adds a recycle icon at the far right of the top menu bar to prompt users to restart the browser to apply the update.
-
-If you enable this policy and set it to 'Recommended', a recurring warning prompts users that a restart is recommended. Users can dismiss this warning and defer the restart.
-
-If you set the policy to 'Required', a recurring warning prompts users that the browser will be restarted automatically as soon as a notification period passes. The default period is seven days. You can configure this period with the 'RelaunchNotificationPeriod' (Set the time period for update notifications) policy.
-
-The user's session is restored when the browser restarts.
-
-Policy options mapping:
-
-* Recommended (1) = Recommended - Show a recurring prompt to the user indicating that a restart is recommended
-
-* Required (2) = Required - Show a recurring prompt to the user indicating that a restart is required
-
-Use the preceding information when configuring this policy.</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Notify users that they need to restart Microsoft Edge to apply a pending update.</p>
+<p>If you don&#x27;t configure this policy, Microsoft Edge adds a recycle icon at the far right of the top menu bar to prompt users to restart the browser to apply the update.</p>
+<p>If you enable this policy and set it to &#x27;Recommended&#x27;, a recurring warning prompts users that a restart is recommended. Users can dismiss this warning and defer the restart.</p>
+<p>If you set the policy to &#x27;Required&#x27;, a recurring warning prompts users that the browser will be restarted automatically as soon as a notification period passes. The default period is seven days. You can configure this period with the &#x27;RelaunchNotificationPeriod&#x27; (Set the time period for update notifications) policy.</p>
+<p>The user&#x27;s session is restored when the browser restarts.</p>
+<p>Policy options mapping:</p>
+<p>* Recommended (1) = Recommended - Show a recurring prompt to the user indicating that a restart is recommended</p>
+<p>* Required (2) = Required - Show a recurring prompt to the user indicating that a restart is required</p>
+<p>Use the preceding information when configuring this policy.</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/RelaunchNotification.html">Notify a user that a browser relaunch or device restart is recommended or required</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Notify a user that a browser restart is recommended or required for pending updates</td><td>Notify a user that a browser relaunch or device restart is recommended or required</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>RelaunchNotification</td><td>RelaunchNotification</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>1 (Recommended - Show a recurring prompt to the user indicating that a restart is recommended), 2 (Required - Show a recurring prompt to the user indicating that a restart is required)</td><td>1 (Show a recurring prompt to the user indicating that a relaunch is recommended), 2 (Show a recurring prompt to the user indicating that a relaunch is required)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/RelaunchNotification.html">Notify a user that a browser relaunch or device restart is recommended or required</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Notify a user that a browser restart is recommended or required for pending updates</td><td>Notify a user that a browser relaunch or device restart is recommended or required</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>RelaunchNotification</td><td>RelaunchNotification</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>1 (Recommended - Show a recurring prompt to the user indicating that a restart is recommended), 2 (Required - Show a recurring prompt to the user indicating that a restart is required)</td><td>1 (Show a recurring prompt to the user indicating that a relaunch is recommended), 2 (Show a recurring prompt to the user indicating that a relaunch is required)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="RelaunchFastIfOutdated.html">Relaunch browser quickly when the current version is outdated</a><div class="snip">This policy specifies the minimum release age after which relaunch notifications become more aggressive. The…</div></li><li><a href="RelaunchWindow.html">Set the time interval for relaunch</a><div class="snip">Specifies a target time window for the end of the relaunch notification period. Users are notified of the nee…</div></li><li><a href="RelaunchNotificationPeriod.html">Set the time period for update notifications</a><div class="snip">Allows you to set the time period, in milliseconds, over which users are notified that Microsoft Edge must be…</div></li></ul><p>All 4 policies in <a href="../../browse/edge/microsoft-edge--relaunch.html">Relaunch</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

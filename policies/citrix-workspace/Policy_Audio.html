@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Client audio settings (Policy_Audio) | Citrix WorkSpace policy | ADMX Guide</title>
+<meta name="description" content="This option controls how the sound from the remote application or desktop is directed to the client machine. Select &#x27;Enable Audio&#x27; to disable client audio…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/citrix-workspace/Policy_Audio.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Client audio settings (Policy_Audio) | Citrix WorkSpace policy | ADMX Guide">
+<meta property="og:description" content="This option controls how the sound from the remote application or desktop is directed to the client machine. Select &#x27;Enable Audio&#x27; to disable client audio…">
+<meta property="og:url" content="https://admxguide.com/policies/citrix-workspace/Policy_Audio.html">
+<meta property="og:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Client audio settings (Policy_Audio) | Citrix WorkSpace policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta name="twitter:image:alt" content="Client audio settings (Policy_Audio) | Citrix WorkSpace policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Client audio settings", "description": "This option controls how the sound from the remote application or desktop is directed to the client machine. Select 'Enable Audio' to disable client audio…", "url": "https://admxguide.com/policies/citrix-workspace/Policy_Audio.html", "about": "Citrix WorkSpace", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Citrix WorkSpace", "item": "https://admxguide.com/browse/citrix-workspace/index.html"}, {"@type": "ListItem", "position": 3, "name": "Citrix Components", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components.html"}, {"@type": "ListItem", "position": 4, "name": "Citrix Workspace", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace.html"}, {"@type": "ListItem", "position": 5, "name": "User experience", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace--user-experience.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a> › <a href="../../browse/citrix-workspace/citrix-components.html">Citrix Components</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace.html">Citrix Workspace</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--user-experience.html">User experience</a></div>
+<h1>Client audio settings</h1>
+
+<p><a class="open-link" href="../../apps/citrix-workspace.html#Policy_Audio">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>Policy_Audio</code></td></tr><tr><th>Category</th><td><a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--user-experience.html">Citrix Components › Citrix Workspace › User experience</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Citrix Components › Citrix Workspace › User experience</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>All Citrix Workspace supported platforms</td></tr><tr><th>Source</th><td><code>receiver.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Enable audio</td><td><code>ClientAudio</code></td><td><span class="vtype">REG_SZ</span></td><td>Checked → <code>&quot;true,false&quot;</code>, unchecked → <code>&quot;false&quot;</code></td></tr><tr><td>Sound quality</td><td><code>AudioBandwidthLimit</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;0-&quot;</code> — High</li><li><code>&quot;1-&quot;</code> — Medium</li><li><code>&quot;2-&quot;</code> — Low</li></ul></td></tr><tr><td>Enable Real-Time Transport</td><td><code>EnableRtpAudio</code></td><td><span class="vtype">REG_SZ</span></td><td>Checked → <code>&quot;true,false&quot;</code>, unchecked → <code>&quot;false&quot;</code></td></tr><tr><td>Lowest Port Number</td><td><code>RtpAudioLowestPort</code></td><td><span class="vtype">REG_SZ</span></td><td>Range 16384 – 65535; default 16500; stored as text</td></tr><tr><td>Highest Port Number</td><td><code>RtpAudioHighestPort</code></td><td><span class="vtype">REG_SZ</span></td><td>Range 16384 – 65535; default 16509; stored as text</td></tr><tr><td>Allow Real-Time Transport through NetScaler Gateway</td><td><code>EnableUDPThroughGateway</code></td><td><span class="vtype">REG_SZ</span></td><td>Checked → <code>&quot;true,false&quot;</code>, unchecked → <code>&quot;false&quot;</code></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Enable audio (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -ValueName &#x27;ClientAudio&#x27; -Type String -Value &#x27;true,false&#x27;
+# Sound quality
+#   &quot;0-&quot; = High
+#   &quot;1-&quot; = Medium
+#   &quot;2-&quot; = Low
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -ValueName &#x27;AudioBandwidthLimit&#x27; -Type String -Value &#x27;0-&#x27;
+# Enable Real-Time Transport (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -ValueName &#x27;EnableRtpAudio&#x27; -Type String -Value &#x27;true,false&#x27;
+# Lowest Port Number (allowed 16384 to 65535)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -ValueName &#x27;RtpAudioLowestPort&#x27; -Type String -Value &#x27;16500&#x27;
+# Highest Port Number (allowed 16384 to 65535)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -ValueName &#x27;RtpAudioHighestPort&#x27; -Type String -Value &#x27;16509&#x27;
+# Allow Real-Time Transport through NetScaler Gateway (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -ValueName &#x27;EnableUDPThroughGateway&#x27; -Type String -Value &#x27;true,false&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -ValueName &#x27;ClientAudio&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -ValueName &#x27;AudioBandwidthLimit&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -ValueName &#x27;EnableRtpAudio&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -ValueName &#x27;RtpAudioLowestPort&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -ValueName &#x27;RtpAudioHighestPort&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -ValueName &#x27;EnableUDPThroughGateway&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Enable audio (checked)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -Name &#x27;ClientAudio&#x27; -Type String -Value &#x27;true,false&#x27;
+# Sound quality
+#   &quot;0-&quot; = High
+#   &quot;1-&quot; = Medium
+#   &quot;2-&quot; = Low
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -Name &#x27;AudioBandwidthLimit&#x27; -Type String -Value &#x27;0-&#x27;
+# Enable Real-Time Transport (checked)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -Name &#x27;EnableRtpAudio&#x27; -Type String -Value &#x27;true,false&#x27;
+# Lowest Port Number (allowed 16384 to 65535)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -Name &#x27;RtpAudioLowestPort&#x27; -Type String -Value &#x27;16500&#x27;
+# Highest Port Number (allowed 16384 to 65535)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -Name &#x27;RtpAudioHighestPort&#x27; -Type String -Value &#x27;16509&#x27;
+# Allow Real-Time Transport through NetScaler Gateway (checked)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Virtual Channels\Audio&#x27; -Name &#x27;EnableUDPThroughGateway&#x27; -Type String -Value &#x27;true,false&#x27;
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This option controls how the sound from the remote application or desktop is directed to the client machine. </p>
+<p>Select &#x27;Enable Audio&#x27; to disable client audio mapping. This does not affect the client to server audio data, which is controlled through the &quot;Remoting client devices&quot; policy.  </p>
+<p>The audio quality between client and server can be set from the Sound Quality drop-down menu. The available options are High, Low and Medium.</p>
+<p>The lowest and highest port number ranges must be between - 16384 to 65535</p>
+<p>Troubleshooting:<br>The server audio options take precedence over these settings, so selecting high quality from the client might not result in a high quality audio being used. The server cannot increase the quality of the audio selected by the client.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="Policy_HostRenderedAudio.html">Audio through Generic USB Redirection</a><div class="snip">Use this policy to control audio redirection through Generic USB Redirection. This policy applies only to Xen…</div></li><li><a href="Policy_HostRenderedAudio_1.html">Audio through Generic USB Redirection</a><div class="snip">Use this policy to control audio redirection through Generic USB Redirection. This policy applies only to Xen…</div></li><li><a href="Policy_BidirectionalContentRedirection.html">Bidirectional Content Redirection</a><div class="snip">Bidirectional Content Redirection is the feature that allows URLs to be redirected from client to server and…</div></li><li><a href="Policy_BidirectionalContentRedirectionOverrides.html">Bidirectional Content Redirection Overrides</a><div class="snip">Bidirectional Content Redirection Overrides are URL-specific overrides that apply to the Bidirectional Conten…</div></li><li><a href="Policy_Audio_1.html">Client audio settings</a><div class="snip">This option controls how the sound from the remote application or desktop is directed to the client machine.…</div></li><li><a href="Policy_Display.html">Client display settings</a><div class="snip">This option controls how the client displays remote application and desktop to the end user. From the Seamles…</div></li><li><a href="Policy_Display_1.html">Client display settings</a><div class="snip">This option controls how the client displays remote application and desktop to the end user. From the Seamles…</div></li><li><a href="Policy_Graphics.html">Client graphics settings</a><div class="snip">This option enables the quality of graphics displayed by the remote application or desktop. From the color-de…</div></li></ul><p>All 33 policies in <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--user-experience.html">User experience</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Macro Runtime Scan Scope | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting specifies the behavior for both the VBA and Excel 4.0 (XLM) runtime scan features. Multiple Office apps support VBA macros, but XLM ma…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_MacroRuntimeScanScope.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Macro Runtime Scan Scope | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting specifies the behavior for both the VBA and Excel 4.0 (XLM) runtime scan features. Multiple Office apps support VBA macros, but XLM ma…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_MacroRuntimeScanScope.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Macro Runtime Scan Scope | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Macro Runtime Scan Scope | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Macro Runtime Scan Scope", "description": "This policy setting specifies the behavior for both the VBA and Excel 4.0 (XLM) runtime scan features. Multiple Office apps support VBA macros, but XLM ma…", "url": "https://admxguide.com/policies/microsoft-office/L_MacroRuntimeScanScope.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Security Settings", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--security-settings.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016.html">Microsoft Office 2016</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--security-settings.html">Security Settings</a></div>
+<h1>Macro Runtime Scan Scope</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_MacroRuntimeScanScope">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_MacroRuntimeScanScope</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016--security-settings.html">Microsoft Office 2016 › Security Settings</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Office 2016 › Security Settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows 10 0</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\common\security</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>L_MacroRuntimeScanScopeEnum</td><td><code>macroruntimescanscope</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Disable for all documents</li><li><code>1</code> — Enable for low trust documents</li><li><code>2</code> — Enable for all documents</li><li><code>3</code> — Scan excluding documents marked as trusted by an admin</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# L_MacroRuntimeScanScopeEnum
+#   0 = Disable for all documents
+#   1 = Enable for low trust documents
+#   2 = Enable for all documents
+#   3 = Scan excluding documents marked as trusted by an admin
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\security&#x27; -ValueName &#x27;macroruntimescanscope&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\security&#x27; -ValueName &#x27;macroruntimescanscope&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\security&#x27; -Force | Out-Null
+
+# Set the option(s)
+# L_MacroRuntimeScanScopeEnum
+#   0 = Disable for all documents
+#   1 = Enable for low trust documents
+#   2 = Enable for all documents
+#   3 = Scan excluding documents marked as trusted by an admin
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\security&#x27; -Name &#x27;macroruntimescanscope&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting specifies the behavior for both the VBA and Excel 4.0 (XLM) runtime scan features. Multiple Office apps support VBA macros, but XLM macros are only supported by Excel. Macros can only be scanned if the anti-virus software registers as an Antimalware Scan Interface (AMSI) provider on the device.</p>
+<p>If you enable this policy setting, you can choose from the following options to determine the macro runtime scanning behavior:</p>
+<p>- Disable for all files (not recommended): If you choose this option, no runtime scanning of enabled macros will be performed.</p>
+<p>- Enable for low trust files: If you choose this option, runtime scanning will be enabled for all files for which macros are enabled, except for the following files:<br>      - Files opened while macro security settings are set to “Enable All Macros”<br>      - Files opened from a Trusted Location<br>      - Files that are Trusted Documents<br>      - Files that contain VBA that is digitally signed by a Trusted Publisher</p>
+<p>- Enable for all files: If you choose this option, then low trust files are not excluded from runtime scanning.</p>
+<p>- Enable for files, excluding documents marked as trusted by an admin: If you choose this option, runtime scanning will be enabled for all files for which macros are enabled, except for the following files:<br>      - Files opened from a Trusted Location<br>      - Files that contain VBA that is digitally signed by a Trusted Publisher</p>
+<p>The VBA and XLM runtimes report to an antivirus system certain high-risk code behaviors the macro is about to execute. This allows the antivirus system to indicate whether or not the macro behavior is malicious. If the behavior is determined to be malicious, the Office application closes the session and the antivirus system can quarantine the file. If the behavior is non-malicious, the macro execution proceeds.</p>
+<p>Note: When macro runtime scanning is enabled, the runtime performance of affected VBA projects and XLM sheets may be reduced.</p>
+<p>If you disable this policy setting, no runtime scanning of enabled macros will be performed.</p>
+<p>If you don’t configure this policy setting, “Enable for low trust files” will be the default setting.</p>
+<p>Note: This policy setting only applies to subscription versions of Office, such as Microsoft 365 Apps for enterprise.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_Encryptiontypeforpasswordprotectedofficeopen.html">Encryption type for password protected Office Open XML files</a><div class="snip">This policy setting allows you to specify an encryption type for Office Open XML files. If you enable this po…</div></li><li><a href="L_ForceRuntimeAVScan.html">Force Runtime AV Scan</a><div class="snip">This policy setting only applies to subscription versions of Office, such as Microsoft 365 Apps for enterpris…</div></li><li><a href="L_AllowedCOMAddins.html">List of allowed COM/VSTO add-ins registered in HKCU</a><div class="snip">This policy setting allows you to specify COM/VSTO add-ins registered in HKEY_CURRENT_USER (HKCU) that should…</div></li><li><a href="L_LoadControlsinForms3.html">Load Controls in Forms3</a><div class="snip">This policy setting allows you to control how ActiveX controls in UserForms should be initialized based upon…</div></li><li><a href="L_PreventWordandExcelfromloadingmanagedcodeextensions.html">Prevent Word and Excel from loading managed code extensions</a><div class="snip">This policy setting allows you to prevent Word 2016 and Excel 2016 from loading managed code extensions. If y…</div></li><li><a href="L_Protectdocumentmetadataforpasswordprotected.html">Protect document metadata for password protected files</a><div class="snip">This policy setting determines whether metadata is encrypted when an Office Open XML file is password protect…</div></li><li><a href="L_Protectdocumentmetadataforrightsmanaged.html">Protect document metadata for rights managed Office Open XML Files</a><div class="snip">This policy setting determines whether metadata is encrypted in Office Open XML files that are protected by I…</div></li><li><a href="L_RequireAlwaysOnMacroSig.html">Require trusted publisher signatures for macros that are always loaded</a><div class="snip">This policy setting controls signature requirements for macros that are automatically loaded when Office appl…</div></li></ul><p>All 50 policies in <a href="../../browse/microsoft-office/microsoft-office-2016--security-settings.html">Security Settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

@@ -1,62 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Default Adobe Flash setting (obsolete) | ADMX Guide</title>
-
-<meta name="description" content="Default Adobe Flash setting (obsolete) ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Default Adobe Flash setting (obsolete) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 87. This policy doesn&#x27;t work because Flash is no longer supported by Microsoft Edg…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/DefaultPluginsSetting.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Default Adobe Flash setting (obsolete) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 87. This policy doesn&#x27;t work because Flash is no longer supported by Microsoft Edg…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/DefaultPluginsSetting.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Default Adobe Flash setting (obsolete) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Default Adobe Flash setting (obsolete) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Default Adobe Flash setting (obsolete)", "description": "OBSOLETE: This policy is obsolete and doesn't work after Microsoft Edge 87. This policy doesn't work because Flash is no longer supported by Microsoft Edg…", "url": "https://admxguide.com/policies/edge/DefaultPluginsSetting.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Content settings", "item": "https://admxguide.com/browse/edge/microsoft-edge--content-settings.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--content-settings.html">Content settings</a></div>
 <h1>Default Adobe Flash setting (obsolete)</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#DefaultPluginsSetting">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>DefaultPluginsSetting</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--content-settings.html">Microsoft Edge › Content settings</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › Content settings</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › Content settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 77-87, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Default Adobe Flash setting</td><td><code>DefaultPluginsSetting</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>2</code> — Block the Adobe Flash plugin</li><li><code>3</code> — Click to play</li></ul></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge > Content settings</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Default Adobe Flash setting
+#   2 = Block the Adobe Flash plugin
+#   3 = Click to play
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;DefaultPluginsSetting&#x27; -Type DWord -Value 2
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;DefaultPluginsSetting&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Default Adobe Flash setting
+#   2 = Block the Adobe Flash plugin
+#   3 = Click to play
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;DefaultPluginsSetting&#x27; -Type DWord -Value 2
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>OBSOLETE: This policy is obsolete and doesn't work after Microsoft Edge 87.
-
-This policy doesn't work because Flash is no longer supported by Microsoft Edge.
-
-'PluginsAllowedForUrls' (Allow the Adobe Flash plug-in on specific sites) and 'PluginsBlockedForUrls' (Block the Adobe Flash plug-in on specific sites) are checked first, then this policy. The options are 'ClickToPlay' and 'BlockPlugins'. If you set this policy to 'BlockPlugins', this plugin is denied for all websites. 'ClickToPlay' lets the Flash plugin run, but users click the placeholder to start it.
-
-If you don't configure this policy, the user can change this setting manually.
-
-Note: Automatic playback is only for domains explicitly listed in the 'PluginsAllowedForUrls' policy. To turn automatic playback on for all sites, add http://* and https://* to the allowed list of URLs.
-
-Policy options mapping:
-
-* BlockPlugins (2) = Block the Adobe Flash plugin
-
-* ClickToPlay (3) = Click to play
-
-Use the preceding information when configuring this policy.</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 87.</p>
+<p>This policy doesn&#x27;t work because Flash is no longer supported by Microsoft Edge.</p>
+<p>&#x27;PluginsAllowedForUrls&#x27; (Allow the Adobe Flash plug-in on specific sites) and &#x27;PluginsBlockedForUrls&#x27; (Block the Adobe Flash plug-in on specific sites) are checked first, then this policy. The options are &#x27;ClickToPlay&#x27; and &#x27;BlockPlugins&#x27;. If you set this policy to &#x27;BlockPlugins&#x27;, this plugin is denied for all websites. &#x27;ClickToPlay&#x27; lets the Flash plugin run, but users click the placeholder to start it.</p>
+<p>If you don&#x27;t configure this policy, the user can change this setting manually.</p>
+<p>Note: Automatic playback is only for domains explicitly listed in the &#x27;PluginsAllowedForUrls&#x27; policy. To turn automatic playback on for all sites, add http://* and https://* to the allowed list of URLs.</p>
+<p>Policy options mapping:</p>
+<p>* BlockPlugins (2) = Block the Adobe Flash plugin</p>
+<p>* ClickToPlay (3) = Click to play</p>
+<p>Use the preceding information when configuring this policy.</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/DefaultPluginsSetting.html">Default Flash setting</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Default Adobe Flash setting (obsolete)</td><td>Default Flash setting</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>DefaultPluginsSetting</td><td>DefaultPluginsSetting</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class="diff"><th>Allowed values</th><td>2 (Block the Adobe Flash plugin), 3 (Click to play)</td><td>1 (Allow all sites to automatically run the Flash plugin), 2 (Block the Flash plugin), 3 (Click to play)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77-87, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub"><strong>Differences to check:</strong> allowed values (only in Brave: 1). Read both descriptions before you reuse values from one browser in the other.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/DefaultPluginsSetting.html">Default Flash setting</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Default Adobe Flash setting (obsolete)</td><td>Default Flash setting</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>DefaultPluginsSetting</td><td>DefaultPluginsSetting</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class="diff"><th>Allowed values</th><td>2 (Block the Adobe Flash plugin), 3 (Click to play)</td><td>1 (Allow all sites to automatically run the Flash plugin), 2 (Block the Flash plugin), 3 (Click to play)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77-87, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub"><strong>Differences to check:</strong> allowed values (only in Google Chrome: 1). Read both descriptions before you reuse values from one browser in the other.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="DefaultWebBluetoothGuardSetting.html">Control use of the Web Bluetooth API</a><div class="snip">Control whether websites can access nearby Bluetooth devices. You can completely block access or require the…</div></li><li><a href="DefaultWebHidGuardSetting.html">Control use of the WebHID API</a><div class="snip">Setting the policy to 3 lets websites ask for access to HID devices. Setting the policy to 2 denies access to…</div></li><li><a href="DefaultWebUsbGuardSetting.html">Control use of the WebUSB API</a><div class="snip">Set whether websites can access connected USB devices. You can completely block access or ask the user each t…</div></li><li><a href="DataUrlInSvgUseEnabled.html">Data URL support for SVGUseElement</a><div class="snip">This policy enables Data URL support for SVGUseElement, which is disabled by default starting in Microsoft Ed…</div></li><li><a href="DefaultAutomaticDownloadsSetting.html">Default automatic downloads setting</a><div class="snip">Administrators can use this policy to control whether websites can perform multiple downloads successively. I…</div></li><li><a href="DefaultGeolocationSetting.html">Default geolocation setting</a><div class="snip">Set whether websites can track users&#x27; physical locations. You can allow tracking by default (&#x27;AllowGeolocatio…</div></li><li><a href="DefaultIdleDetectionSetting.html">Default idle detection setting</a><div class="snip">Setting this policy to 1 - AllowIdleDetection allows websites to use the Idle Detection API without requestin…</div></li><li><a href="DefaultImagesSetting.html">Default images setting</a><div class="snip">Set whether websites can display images. You can allow images on all sites (&#x27;AllowImages&#x27;) or block them on a…</div></li></ul><p>All 75 policies in <a href="../../browse/edge/microsoft-edge--content-settings.html">Content settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

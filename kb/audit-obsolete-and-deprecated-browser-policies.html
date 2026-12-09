@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Obsolete, deprecated and removed browser policies: how to audit your GPOs | ADMX Guide</title>
+<meta name="description" content="Old browser policies keep sitting in Group Policy objects long after they stop working. How to find them in Edge and Chrome, and what to do about each.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/audit-obsolete-and-deprecated-browser-policies.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Obsolete, deprecated and removed browser policies: how to audit your GPOs | ADMX Guide">
+<meta property="og:description" content="Old browser policies keep sitting in Group Policy objects long after they stop working. How to find them in Edge and Chrome, and what to do about each.">
+<meta property="og:url" content="https://admxguide.com/kb/audit-obsolete-and-deprecated-browser-policies.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Obsolete, deprecated and removed browser policies: how to audit your GPOs | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Obsolete, deprecated and removed browser policies: how to audit your GPOs | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Obsolete, deprecated and removed browser policies: how to audit your GPOs", "description": "Old browser policies keep sitting in Group Policy objects long after they stop working. How to find them in Edge and Chrome, and what to do about each.", "url": "https://admxguide.com/kb/audit-obsolete-and-deprecated-browser-policies.html", "mainEntityOfPage": "https://admxguide.com/kb/audit-obsolete-and-deprecated-browser-policies.html", "datePublished": "2026-12-01", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Obsolete, deprecated and removed browser policies: how to audit your GPOs", "item": "https://admxguide.com/kb/audit-obsolete-and-deprecated-browser-policies.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Obsolete, deprecated and removed browser policies: how to audit your GPOs</h1>
+<p class="article-meta">Published 1 December 2026 · Updated 2 December 2026 · How-to guides · 3 min read</p>
+<div class="article-body">
+<p>Browser policies come and go. A setting you configured years ago may now do nothing, or may be about to stop working. Group Policy will not warn you: the value is still written to the registry, the browser just ignores it. This guide shows how to find these policies in your own Group Policy objects (GPOs) and how to deal with them.</p>
+<h2 id="what-the-three-words-mean">What the three words mean</h2>
+<ul><li><strong>Obsolete</strong> (Edge): the policy no longer works. Microsoft&#x27;s description says from which version, for example &quot;doesn&#x27;t work after Microsoft Edge 87&quot;.</li><li><strong>Deprecated</strong>: the policy still works for now, but a replacement exists and the policy will be removed. The description usually names the replacement.</li><li><strong>Removed</strong> (Chrome): the policy has been taken out of the browser. Google lists these in a <em>Removed policies</em> category in its templates.</li></ul>
+<h2 id="how-many-are-there">How many are there?</h2>
+<p>In the template versions on this site (Edge 158.0.4370.45, Chrome 158.0.8127.89):</p>
+<table class="data-table"><thead><tr><th>Browser</th><th>Retired policies in the templates</th></tr></thead><tbody><tr><td>Microsoft Edge</td><td><strong>118</strong> of the 732 mandatory policies are marked &quot;(obsolete)&quot; or &quot;(deprecated)&quot;</td></tr><tr><td>Google Chrome</td><td><strong>161</strong> in <em>Removed policies</em> and <strong>39</strong> in <em>Deprecated policies</em></td></tr></tbody></table>
+<p>So a long-lived GPO has a real chance of containing settings that have been dead for years.</p>
+<h2 id="examples">Examples</h2>
+<p>Some Edge policies that no longer work (from the vendor&#x27;s descriptions):</p>
+<table class="data-table"><thead><tr><th>Policy</th><th>Stops working after</th></tr></thead><tbody><tr><td><a href="../policies/edge/DefaultPluginsSetting.html">Default Adobe Flash setting</a></td><td>Edge 87</td></tr><tr><td><a href="../policies/edge/LegacySameSiteCookieBehaviorEnabled.html">Enable default legacy SameSite cookie behavior setting</a></td><td>Edge 94</td></tr><tr><td><a href="../policies/edge/LinkedAccountEnabled.html">Enable the linked account feature</a></td><td>Edge 133</td></tr><tr><td><a href="../policies/edge/GamerModeEnabled.html">Enable Gamer Mode</a></td><td>Edge 140</td></tr><tr><td><a href="../policies/edge/DefaultThirdPartyStoragePartitioningSetting.html">Default setting for third-party storage partitioning</a></td><td>Edge 145</td></tr></tbody></table>
+<p>An Edge policy with a named replacement: <a href="../policies/edge/ProxyServer.html">Configure address or URL of proxy server</a> is deprecated, and its description says to use <a href="../policies/edge/ProxySettings.html">Proxy settings</a> instead.</p>
+<p>Chrome examples: <a href="../policies/google-chrome/DefaultPluginsSetting.html">Default Flash setting</a> and <a href="../policies/google-chrome/DefaultKeygenSetting.html">Default key generation setting</a> are in <em>Removed policies</em>, and <a href="../policies/google-chrome/DefaultMediaStreamSetting.html">Default mediastream setting</a> and <a href="../policies/google-chrome/AutoFillEnabled.html">Enable AutoFill</a> are in <em>Deprecated policies</em>.</p>
+<h2 id="step-1-export-what-your-gpos-configure">Step 1: export what your GPOs configure</h2>
+<p>In PowerShell, on a computer with the Group Policy tools, create a report of all your GPOs:</p>
+<pre><code>Get-GPOReport -All -ReportType Html -Path C:\Temp\all-gpos.html</code></pre>
+<p>Open the report in a browser and use Find to search for the setting names you are unsure about. The Group Policy Management Console can also save a single GPO&#x27;s report.</p>
+<h2 id="step-2-compare-against-the-retired-lists">Step 2: compare against the retired lists</h2>
+<ul><li><strong>Chrome:</strong> open the lists of <a href="../browse/google-chrome/google--google-chrome--removed-policies.html">Removed policies</a> and <a href="../browse/google-chrome/google--google-chrome--deprecated-policies.html">Deprecated policies</a> and check each against your report.</li><li><strong>Edge:</strong> open the <a href="../apps/edge.html">interactive Edge browser</a> and search for <code>obsolete</code> and then <code>deprecated</code>. Every result&#x27;s page shows the vendor&#x27;s note and the version.</li></ul>
+<h2 id="step-3-decide-what-to-do-with-each-one">Step 3: decide what to do with each one</h2>
+<ol><li><strong>Obsolete or removed:</strong> delete the setting from the GPO. It does nothing, and it only makes the policy harder to read.</li><li><strong>Deprecated:</strong> read the description for the replacement, configure the new policy, test, and then delete the old one.</li><li><strong>A setting whose purpose you cannot recall:</strong> check what it was for before removing it, because sometimes an old policy was working around a problem that still exists.</li></ol>
+<p>Change one GPO at a time, and confirm in <code>edge://policy</code> or <code>chrome://policy</code> that the browser no longer reports errors for the settings you changed.</p>
+<h2 id="keep-it-from-piling-up-again">Keep it from piling up again</h2>
+<p>Add a review after each major browser release: look at what changed in the templates and check your GPOs against it. The <strong>Compared with the current version</strong> summary on the admin console&#x27;s update screen shows exactly which policies were added and removed when a new template release is imported.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

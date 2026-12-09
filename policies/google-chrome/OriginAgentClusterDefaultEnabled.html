@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allows origin-keyed agent clustering by default. | Google Chrome policy | ADMX Guide</title>
+<meta name="description" content="This policy allows origin-keyed agent clustering by default. The Origin-Agent-Cluster HTTP header controls whether a document is isolated in an origin-key…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/google-chrome/OriginAgentClusterDefaultEnabled.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Allows origin-keyed agent clustering by default. | Google Chrome policy | ADMX Guide">
+<meta property="og:description" content="This policy allows origin-keyed agent clustering by default. The Origin-Agent-Cluster HTTP header controls whether a document is isolated in an origin-key…">
+<meta property="og:url" content="https://admxguide.com/policies/google-chrome/OriginAgentClusterDefaultEnabled.html">
+<meta property="og:image" content="https://admxguide.com/social/google-chrome.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Allows origin-keyed agent clustering by default. | Google Chrome policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/google-chrome.png">
+<meta name="twitter:image:alt" content="Allows origin-keyed agent clustering by default. | Google Chrome policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Allows origin-keyed agent clustering by default.", "description": "This policy allows origin-keyed agent clustering by default. The Origin-Agent-Cluster HTTP header controls whether a document is isolated in an origin-key…", "url": "https://admxguide.com/policies/google-chrome/OriginAgentClusterDefaultEnabled.html", "about": "Google Chrome", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/index.html"}, {"@type": "ListItem", "position": 3, "name": "Google", "item": "https://admxguide.com/browse/google-chrome/google.html"}, {"@type": "ListItem", "position": 4, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/google--google-chrome.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/google-chrome/index.html">Google Chrome</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/google-chrome/index.html">Google Chrome</a> › <a href="../../browse/google-chrome/google.html">Google</a> › <a href="../../browse/google-chrome/google--google-chrome.html">Google Chrome</a></div>
+<h1>Allows origin-keyed agent clustering by default.</h1>
+
+<p><a class="open-link" href="../../apps/google-chrome.html#OriginAgentClusterDefaultEnabled">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>OriginAgentClusterDefaultEnabled</code></td></tr><tr><th>Category</th><td><a href="../../browse/google-chrome/google--google-chrome.html">Google › Google Chrome</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Google › Google Chrome</code><br><code>User Configuration › Policies › Administrative Templates › Google › Google Chrome</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>chrome.admx</code> (template version 158.0.8127.89)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Google\Chrome</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Google\Chrome</code></td></tr><tr><th>Value name</th><td><code>OriginAgentClusterDefaultEnabled</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Google\Chrome]
+&quot;OriginAgentClusterDefaultEnabled&quot;=dword:00000001
+
+[HKEY_CURRENT_USER\Software\Policies\Google\Chrome]
+&quot;OriginAgentClusterDefaultEnabled&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Google\Chrome]
+&quot;OriginAgentClusterDefaultEnabled&quot;=dword:00000000
+
+[HKEY_CURRENT_USER\Software\Policies\Google\Chrome]
+&quot;OriginAgentClusterDefaultEnabled&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome&#x27; -ValueName &#x27;OriginAgentClusterDefaultEnabled&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome&#x27; -ValueName &#x27;OriginAgentClusterDefaultEnabled&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome&#x27; -ValueName &#x27;OriginAgentClusterDefaultEnabled&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Google\Chrome&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Google\Chrome&#x27; -Name &#x27;OriginAgentClusterDefaultEnabled&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Google\Chrome&#x27; -Name &#x27;OriginAgentClusterDefaultEnabled&#x27; -Type DWord -Value 0
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy allows origin-keyed agent clustering by default.</p>
+<p>The Origin-Agent-Cluster HTTP header controls whether a document is<br>isolated in an origin-keyed agent cluster, or in a site-keyed agent<br>cluster. This has security implications since an origin-keyed agent<br>cluster allows isolating documents by origin. The developer-visible<br>consequence of this is that the document.domain accessor can no longer<br>be set.</p>
+<p>The default behaviour - when no Origin-Agent-Cluster header has been set -<br>changes in M111 from site-keyed to origin-keyed.</p>
+<p>If this policy is enabled or not set, the browser will follow this<br>new default from that version on.</p>
+<p>If this policy is disabled this change is reversed and<br>documents without Origin-Agent-Cluster headers will be assigned to<br>site-keyed agent clusters. As a consequence, the document.domain accessor<br>remains settable by default. This matches the legacy behaviour.</p>
+<p>See https://developer.chrome.com/blog/immutable-document-domain/ for<br>additional details.</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/OriginAgentClusterDefaultEnabled.html">Allows origin-keyed agent clustering by default.</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Google Chrome</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Google\Chrome</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>OriginAgentClusterDefaultEnabled</td><td>OriginAgentClusterDefaultEnabled</td></tr><tr class=""><th>Kind of setting</th><td>On/off switch</td><td>On/off switch</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Microsoft Edge</h2><p>This policy exists under the same name in Microsoft Edge: <a href="../edge/OriginAgentClusterDefaultEnabled.html">Origin-keyed agent clustering enabled by default</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Google Chrome</th><th>Microsoft Edge</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Allows origin-keyed agent clustering by default.</td><td>Origin-keyed agent clustering enabled by default</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Google\Chrome</td><td>HKLM\Software\Policies\Microsoft\Edge</td></tr><tr class=""><th>Value name</th><td>OriginAgentClusterDefaultEnabled</td><td>OriginAgentClusterDefaultEnabled</td></tr><tr class=""><th>Kind of setting</th><td>On/off switch</td><td>On/off switch</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Edge version 103, Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="AllowWebAuthnWithBrokenTlsCerts.html">Allow Web Authentication requests on sites with broken TLS certificates.</a><div class="snip">If set to Enabled, Google Chrome will allow Web Authentication requests on websites that have TLS certificate…</div></li><li><a href="WebRtcTextLogCollectionAllowed.html">Allow WebRTC text logs collection from Google Services</a><div class="snip">Setting the policy to enabled means Google Chrome can collect WebRTC text logs from Google services such as G…</div></li><li><a href="PaymentMethodQueryEnabled.html">Allow websites to query for available payment methods.</a><div class="snip">Allows you to set whether websites are allowed to check if the user has payment methods saved. If this policy…</div></li><li><a href="WebAuthenticationRemoteDesktopAllowedOrigins.html">Allowed Origins for Proxied WebAuthn Requests from Remote Desktop Applications.</a><div class="snip">A list of origins of remote desktop client apps that may execute WebAuthn API requests that originate from a…</div></li><li><a href="AlwaysOpenPdfExternally.html">Always Open PDF files externally</a><div class="snip">Setting the policy to Enabled turns the internal PDF viewer off in Google Chrome, treats PDF files as a downl…</div></li><li><a href="ApplicationLocaleValue.html">Application locale</a><div class="snip">Setting the policy specifies the locale Google Chrome uses. Turning it off or leaving it unset means the loca…</div></li><li><a href="PromptForDownloadLocation.html">Ask where to save each file before downloading</a><div class="snip">Setting the policy to Enabled means users are asked where to save each file before downloading. Setting the p…</div></li><li><a href="URLBlocklist.html">Block access to a list of URLs</a><div class="snip">Setting the URLBlocklist policy stops web pages with prohibited URLs from loading. Administrators can specify…</div></li></ul><p>All 233 policies in <a href="../../browse/google-chrome/google--google-chrome.html">Google Chrome</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

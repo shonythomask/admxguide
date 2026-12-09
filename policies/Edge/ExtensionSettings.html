@@ -1,135 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Configure extension management settings | ADMX Guide</title>
-
-<meta name="description" content="Configure extension management settings ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Configure extension management settings | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Setting this policy controls extension management settings for Microsoft Edge, including those configured by other extension-related policies. This policy…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/ExtensionSettings.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configure extension management settings | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Setting this policy controls extension management settings for Microsoft Edge, including those configured by other extension-related policies. This policy…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/ExtensionSettings.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configure extension management settings | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Configure extension management settings | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configure extension management settings", "description": "Setting this policy controls extension management settings for Microsoft Edge, including those configured by other extension-related policies. This policy…", "url": "https://admxguide.com/policies/edge/ExtensionSettings.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Extensions", "item": "https://admxguide.com/browse/edge/microsoft-edge--extensions.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--extensions.html">Extensions</a></div>
 <h1>Configure extension management settings</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#ExtensionSettings">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>ExtensionSettings</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--extensions.html">Microsoft Edge › Extensions</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › Extensions</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › Extensions</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Configure extension management settings</td><td><code>ExtensionSettings</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 1000000</td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge > Extensions</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Configure extension management settings (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ExtensionSettings&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ExtensionSettings&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Configure extension management settings (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;ExtensionSettings&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>Setting this policy controls extension management settings for Microsoft Edge, including any controlled by existing extension-related policies. This policy supersedes any legacy policies that might be set.
-
-This policy maps an extension ID or an update URL to its specific setting only. A default configuration can be set for the special ID "*", which applies to all extensions without a custom configuration in this policy. With an update URL, configuration applies to extensions with the exact update URL stated in the extension manifest. If the 'override_update_url' flag is set to true, the extension is installed and updated using the update URL specified in the 'ExtensionInstallForcelist' (Control which extensions are installed silently) policy or in 'update_url' field in this policy. The flag 'override_update_url' is ignored if the 'update_url' is the Edge Add-ons website update URL. For more details, check out the detailed guide to ExtensionSettings policy available at https://go.microsoft.com/fwlink/?linkid=2161555.
-
-To block extensions from a particular third party store, you only need to block the update_url for that store. For example, if you want to block extensions from Chrome Web Store, you can use the following JSON.
-
-{"update_url:https://clients2.google.com/service/update2/crx":{"installation_mode":"blocked"}}
-
-Note that you can still use 'ExtensionInstallForcelist' and 'ExtensionInstallAllowlist' (Allow specific extensions to be installed) to allow / force install specific extensions even if the store is blocked using the JSON in the previous example.
-
-If the 'sidebar_auto_open_blocked' flag is set to true in an extension's configuration, the hub-app (sidebar app) corresponding to the specified extension will be prevented from automatically opening.
-
-On Windows instances, apps and extensions from outside the Microsoft Edge Add-ons website can only be forced installed if the instance is joined to a Microsoft Active Directory domain or joined to Microsoft Azure Active Directory®`.
-
-On macOS instances, apps and extensions from outside the Microsoft Edge Add-ons website can only be force installed if the instance is managed via MDM, joined to a domain via MCX.
-
-Example value:
-
-{
-  "*": {
-    "allowed_types": [
-      "hosted_app"
-    ],
-    "blocked_install_message": "Custom error message.",
-    "blocked_permissions": [
-      "downloads",
-      "bookmarks"
-    ],
-    "install_sources": [
-      "https://company-intranet/apps"
-    ],
-    "installation_mode": "blocked",
-    "runtime_allowed_hosts": [
-      "*://good.contoso.com"
-    ],
-    "runtime_blocked_hosts": [
-      "*://*.contoso.com"
-    ]
-  },
-  "abcdefghijklmnopabcdefghijklmnop": {
-    "blocked_permissions": [
-      "history"
-    ],
-    "installation_mode": "allowed",
-    "minimum_version_required": "1.0.1",
-    "file_url_navigation_allowed": true
-  },
-  "bcdefghijklmnopabcdefghijklmnopa": {
-    "allowed_permissions": [
-      "downloads"
-    ],
-    "installation_mode": "force_installed",
-    "override_update_url": true,
-    "sidebar_auto_open_blocked": true,
-    "runtime_allowed_hosts": [
-      "*://good.contoso.com"
-    ],
-    "runtime_blocked_hosts": [
-      "*://*.contoso.com"
-    ],
-    "toolbar_state": "force_shown",
-    "update_url": "https://contoso.com/update_url"
-  },
-  "cdefghijklmnopabcdefghijklmnopab": {
-    "blocked_install_message": "Custom error message.",
-    "installation_mode": "blocked"
-  },
-  "defghijklmnopabcdefghijklmnopabc,efghijklmnopabcdefghijklmnopabcd": {
-    "blocked_install_message": "Custom error message.",
-    "installation_mode": "blocked"
-  },
-  "fghijklmnopabcdefghijklmnopabcde": {
-    "blocked_install_message": "Custom removal message.",
-    "installation_mode": "removed"
-  },
-  "update_url:https://www.contoso.com/update.xml": {
-    "allowed_permissions": [
-      "downloads"
-    ],
-    "blocked_permissions": [
-      "wallpaper"
-    ],
-    "installation_mode": "allowed"
-  }
-}
-
-
-Compact example value:
-
-{"*": {"allowed_types": ["hosted_app"], "blocked_install_message": "Custom error message.", "blocked_permissions": ["downloads", "bookmarks"], "install_sources": ["https://company-intranet/apps"], "installation_mode": "blocked", "runtime_allowed_hosts": ["*://good.contoso.com"], "runtime_blocked_hosts": ["*://*.contoso.com"]}, "abcdefghijklmnopabcdefghijklmnop": {"blocked_permissions": ["history"], "installation_mode": "allowed", "minimum_version_required": "1.0.1", "file_url_navigation_allowed": true}, "bcdefghijklmnopabcdefghijklmnopa": {"allowed_permissions": ["downloads"], "installation_mode": "force_installed", "override_update_url": true, "sidebar_auto_open_blocked": true, "runtime_allowed_hosts": ["*://good.contoso.com"], "runtime_blocked_hosts": ["*://*.contoso.com"], "toolbar_state": "force_shown", "update_url": "https://contoso.com/update_url"}, "cdefghijklmnopabcdefghijklmnopab": {"blocked_install_message": "Custom error message.", "installation_mode": "blocked"}, "defghijklmnopabcdefghijklmnopabc,efghijklmnopabcdefghijklmnopabcd": {"blocked_install_message": "Custom error message.", "installation_mode": "blocked"}, "fghijklmnopabcdefghijklmnopabcde": {"blocked_install_message": "Custom removal message.", "installation_mode": "removed"}, "update_url:https://www.contoso.com/update.xml": {"allowed_permissions": ["downloads"], "blocked_permissions": ["wallpaper"], "installation_mode": "allowed"}}</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Setting this policy controls extension management settings for Microsoft Edge, including those configured by other extension-related policies. This policy supersedes any legacy policies.</p>
+<p>This policy maps an extension ID or update URL to a specific configuration. You can define a default configuration using the special ID &quot;*&quot;, which applies to extensions without a custom configuration.</p>
+<p>Note that any per-ID extension setting from either &#x27;ExtensionInstallForcelist&#x27; (Control which extensions are installed silently), &#x27;ExtensionInstallAllowlist&#x27; (Allow specific extensions to be installed), &#x27;ExtensionInstallBlocklist&#x27; (Control which extensions cannot be installed), or &#x27;ExtensionSettings&#x27; (Configure extension management settings) will only inherit &#x27;installation_mode&#x27; and &#x27;update_url&#x27; from the &quot;*&quot; defaults. It will not inherit any other properties. With an update URL, configuration applies to extensions with the exact update URL stated in the extension manifest. If the &#x27;override_update_url&#x27; flag is set to true, the extension is installed and updated using the update URL specified in the &#x27;ExtensionInstallForcelist&#x27; policy or in &#x27;update_url&#x27; field in this policy. The flag &#x27;override_update_url&#x27; is ignored if the &#x27;update_url&#x27; is the Edge Add-ons website update URL. For more details, check out the detailed guide to ExtensionSettings policy available at https://go.microsoft.com/fwlink/?linkid=2161555.</p>
+<p>To block extensions from a particular third party store, you only need to block the update_url for that store. For example, if you want to block extensions from Chrome Web Store, you can use the following JSON.</p>
+<p>{&quot;update_url:https://clients2.google.com/service/update2/crx&quot;:{&quot;installation_mode&quot;:&quot;blocked&quot;}}</p>
+<p>Note that you can still use &#x27;ExtensionInstallForcelist&#x27; and &#x27;ExtensionInstallAllowlist&#x27; to allow / force install specific extensions even if the store is blocked using the JSON in the previous example.</p>
+<p>If the &#x27;sidebar_auto_open_blocked&#x27; flag is set to true in an extension&#x27;s configuration, the hub-app (sidebar app) corresponding to the specified extension will be prevented from automatically opening.</p>
+<p>As of Microsoft Edge version 154, applying &#x27;runtime_blocked_hosts&#x27; to an extension with the &#x27;debugger&#x27; permission will completely disable &#x27;chrome.debugger.attach()&#x27; on all targets.</p>
+<p>On Windows instances, apps and extensions from outside the Microsoft Edge Add-ons website can only be forced installed if the instance is joined to a Microsoft Active Directory domain or joined to Microsoft Azure Active Directory®.</p>
+<p>On macOS instances, apps and extensions from outside the Microsoft Edge Add-ons website can only be force installed if the instance is managed via MDM, joined to a domain via MCX.</p>
+<p>Starting in Microsoft Edge version 149, the &#x27;Microsoft365CopilotChatIconEnabled&#x27; (Control whether Microsoft 365 Copilot Chat shows in the Microsoft Edge for Business toolbar) policy controls the display of Copilot in the toolbar.</p>
+<p>Example value:</p>
+<p>{<br>  &quot;*&quot;: {<br>    &quot;allowed_types&quot;: [<br>      &quot;hosted_app&quot;<br>    ],<br>    &quot;blocked_install_message&quot;: &quot;Custom error message.&quot;,<br>    &quot;blocked_permissions&quot;: [<br>      &quot;downloads&quot;,<br>      &quot;bookmarks&quot;<br>    ],<br>    &quot;install_sources&quot;: [<br>      &quot;https://company-intranet/apps&quot;<br>    ],<br>    &quot;installation_mode&quot;: &quot;blocked&quot;,<br>    &quot;runtime_allowed_hosts&quot;: [<br>      &quot;*://good.contoso.com&quot;<br>    ],<br>    &quot;runtime_blocked_hosts&quot;: [<br>      &quot;*://*.contoso.com&quot;<br>    ]<br>  },<br>  &quot;abcdefghijklmnopabcdefghijklmnop&quot;: {<br>    &quot;blocked_permissions&quot;: [<br>      &quot;history&quot;<br>    ],<br>    &quot;installation_mode&quot;: &quot;allowed&quot;,<br>    &quot;minimum_version_required&quot;: &quot;1.0.1&quot;,<br>    &quot;file_url_navigation_allowed&quot;: true<br>  },<br>  &quot;bcdefghijklmnopabcdefghijklmnopa&quot;: {<br>    &quot;allowed_permissions&quot;: [<br>      &quot;downloads&quot;<br>    ],<br>    &quot;installation_mode&quot;: &quot;force_installed&quot;,<br>    &quot;override_update_url&quot;: true,<br>    &quot;sidebar_auto_open_blocked&quot;: true,<br>    &quot;runtime_allowed_hosts&quot;: [<br>      &quot;*://good.contoso.com&quot;<br>    ],<br>    &quot;runtime_blocked_hosts&quot;: [<br>      &quot;*://*.contoso.com&quot;<br>    ],<br>    &quot;toolbar_state&quot;: &quot;force_shown&quot;,<br>    &quot;update_url&quot;: &quot;https://contoso.com/update_url&quot;<br>  },<br>  &quot;cdefghijklmnopabcdefghijklmnopab&quot;: {<br>    &quot;blocked_install_message&quot;: &quot;Custom error message.&quot;,<br>    &quot;installation_mode&quot;: &quot;blocked&quot;<br>  },<br>  &quot;defghijklmnopabcdefghijklmnopabc,efghijklmnopabcdefghijklmnopabcd&quot;: {<br>    &quot;blocked_install_message&quot;: &quot;Custom error message.&quot;,<br>    &quot;installation_mode&quot;: &quot;blocked&quot;<br>  },<br>  &quot;fghijklmnopabcdefghijklmnopabcde&quot;: {<br>    &quot;blocked_install_message&quot;: &quot;Custom removal message.&quot;,<br>    &quot;installation_mode&quot;: &quot;removed&quot;<br>  },<br>  &quot;update_url:https://www.contoso.com/update.xml&quot;: {<br>    &quot;allowed_permissions&quot;: [<br>      &quot;downloads&quot;<br>    ],<br>    &quot;blocked_permissions&quot;: [<br>      &quot;wallpaper&quot;<br>    ],<br>    &quot;installation_mode&quot;: &quot;allowed&quot;<br>  }<br>}</p>
+<p>Compact example value:</p>
+<p>{&quot;*&quot;: {&quot;allowed_types&quot;: [&quot;hosted_app&quot;], &quot;blocked_install_message&quot;: &quot;Custom error message.&quot;, &quot;blocked_permissions&quot;: [&quot;downloads&quot;, &quot;bookmarks&quot;], &quot;install_sources&quot;: [&quot;https://company-intranet/apps&quot;], &quot;installation_mode&quot;: &quot;blocked&quot;, &quot;runtime_allowed_hosts&quot;: [&quot;*://good.contoso.com&quot;], &quot;runtime_blocked_hosts&quot;: [&quot;*://*.contoso.com&quot;]}, &quot;abcdefghijklmnopabcdefghijklmnop&quot;: {&quot;blocked_permissions&quot;: [&quot;history&quot;], &quot;installation_mode&quot;: &quot;allowed&quot;, &quot;minimum_version_required&quot;: &quot;1.0.1&quot;, &quot;file_url_navigation_allowed&quot;: true}, &quot;bcdefghijklmnopabcdefghijklmnopa&quot;: {&quot;allowed_permissions&quot;: [&quot;downloads&quot;], &quot;installation_mode&quot;: &quot;force_installed&quot;, &quot;override_update_url&quot;: true, &quot;sidebar_auto_open_blocked&quot;: true, &quot;runtime_allowed_hosts&quot;: [&quot;*://good.contoso.com&quot;], &quot;runtime_blocked_hosts&quot;: [&quot;*://*.contoso.com&quot;], &quot;toolbar_state&quot;: &quot;force_shown&quot;, &quot;update_url&quot;: &quot;https://contoso.com/update_url&quot;}, &quot;cdefghijklmnopabcdefghijklmnopab&quot;: {&quot;blocked_install_message&quot;: &quot;Custom error message.&quot;, &quot;installation_mode&quot;: &quot;blocked&quot;}, &quot;defghijklmnopabcdefghijklmnopabc,efghijklmnopabcdefghijklmnopabcd&quot;: {&quot;blocked_install_message&quot;: &quot;Custom error message.&quot;, &quot;installation_mode&quot;: &quot;blocked&quot;}, &quot;fghijklmnopabcdefghijklmnopabcde&quot;: {&quot;blocked_install_message&quot;: &quot;Custom removal message.&quot;, &quot;installation_mode&quot;: &quot;removed&quot;}, &quot;update_url:https://www.contoso.com/update.xml&quot;: {&quot;allowed_permissions&quot;: [&quot;downloads&quot;], &quot;blocked_permissions&quot;: [&quot;wallpaper&quot;], &quot;installation_mode&quot;: &quot;allowed&quot;}}</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/ExtensionSettings.html">Extension management settings</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Configure extension management settings</td><td>Extension management settings</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>ExtensionSettings</td><td>ExtensionSettings</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: text box</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Mozilla Firefox</h2><p>This policy exists under the same name in Mozilla Firefox: <a href="../firefox/ExtensionSettings.html">Extension Management</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Mozilla Firefox</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Configure extension management settings</td><td>Extension Management</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Mozilla\Firefox</td></tr><tr class=""><th>Value name</th><td>ExtensionSettings</td><td>ExtensionSettings</td></tr><tr class="diff"><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: multi-line text</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Firefox 69 or later, Firefox 68.1 ESR or later</td></tr></tbody></table><p class="sub"><strong>Differences to check:</strong> the kind of setting. Read both descriptions before you reuse values from one browser in the other.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/ExtensionSettings.html">Extension management settings</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Configure extension management settings</td><td>Extension management settings</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>ExtensionSettings</td><td>ExtensionSettings</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: text box</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="BlockExternalExtensions.html">Blocks external extensions from being installed</a><div class="snip">Control the installation of external extensions. If you enable this setting, external extensions are blocked…</div></li><li><a href="ExtensionExtendedBackgroundLifetimeForPortConnectionsToUrls.html">Configure a list of origins that grant an extended background lifetime to connecting extensions.</a><div class="snip">Extensions that connect to one of these origins keep running as long as the port is connected. If unset, the…</div></li><li><a href="ExtensionAllowedTypes.html">Configure allowed extension types</a><div class="snip">Setting the policy controls which apps and extensions can be installed in Microsoft Edge, which hosts they ca…</div></li><li><a href="ExtensionInstallSources.html">Configure extension and user script install sources</a><div class="snip">Define URLs that can install extensions and themes. Define URLs that can install extensions and themes direct…</div></li><li><a href="ExtensionManifestV2Availability.html">Control Manifest v2 extension availability</a><div class="snip">Control if Manifest v2 extensions can be used by browser. Manifest v2 extensions support will be deprecated a…</div></li><li><a href="EdgeSafeHostingExtensionEnabled.html">Control Microsoft Edge Safe Hosting Extension (deprecated)</a><div class="snip">DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release…</div></li><li><a href="ExtensionDeveloperModeSettings.html">Control the availability of developer mode on extensions page</a><div class="snip">Control if users can turn on Developer Mode on edge://extensions. If the policy isn&#x27;t set, users can turn on…</div></li><li><a href="ExtensionInstallForcelist.html">Control which extensions are installed silently</a><div class="snip">Set this policy to specify a list of apps and extensions that install silently, without user interaction. Use…</div></li></ul><p>All 13 policies in <a href="../../browse/edge/microsoft-edge--extensions.html">Extensions</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

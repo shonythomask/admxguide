@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About ADMX Guide</title>
+<meta name="description" content="How ADMX Guide works: where the policy data comes from, how it is generated from vendor ADMX/ADML files, and how to report a mistake.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/about.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="About ADMX Guide">
+<meta property="og:description" content="How ADMX Guide works: where the policy data comes from, how it is generated from vendor ADMX/ADML files, and how to report a mistake.">
+<meta property="og:url" content="https://admxguide.com/about.html">
+<meta property="og:image" content="https://admxguide.com/social/default.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="About ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/default.png">
+<meta name="twitter:image:alt" content="About ADMX Guide">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="extra.css">
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="index.html">Home</a><a href="blog/index.html">Blog</a><a href="kb/index.html">Knowledge base</a><a href="faq.html">FAQ</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<h1>About ADMX Guide</h1>
+<p>ADMX Guide is an independent, free reference for Windows <strong>Administrative Template</strong> policies.
+Administrators use these policies, through Group Policy, Microsoft Intune or other management tools, to configure
+Windows, Microsoft 365, web browsers and other enterprise software. The vendor documentation for them is spread over
+many places and is hard to search, and the registry key and value behind a setting is often not shown at all. This site
+puts it together: search a setting by name, description or registry value, and see exactly what it writes.</p>
+
+<h2>Where the information comes from</h2>
+<p>Nothing on this site is typed in by hand. Every policy page is generated directly from the vendor's own template
+files:</p>
+<ul>
+<li><strong>ADMX files</strong> define each policy: its internal name, category, whether it applies to the computer or the
+user, the registry key and value it writes, the allowed values, and which product versions support it.</li>
+<li><strong>ADML files</strong> supply the English display names and descriptions shown in the Group Policy editor.</li>
+</ul>
+<p>We read these files programmatically, so the registry paths, value names, types and allowed values on each page match
+the vendor's definition. Descriptions are the vendor's own text, unmodified. We add the structure around them: category
+browsing, search, related settings, and example <code>.reg</code> files for settings that map to a single registry value.</p>
+
+<h2>What each policy page shows</h2>
+<ul>
+<li>the setting's display name, internal policy name and its category in the Group Policy tree;</li>
+<li>whether it is a computer or user setting, and which product versions support it;</li>
+<li>the registry hive(s), key, value name, value type, and the values written when it is enabled or disabled;</li>
+<li>for settings with options (drop-downs, numbers, lists): each option and its allowed range or values;</li>
+<li>the full vendor description, and related policies from the same category.</li>
+</ul>
+
+<h2>What is covered</h2>
+<table class="data-table"><thead><tr><th>Application</th><th>Vendor</th><th>Policies</th><th>Template version</th><th>Last updated</th></tr></thead>
+<tbody><tr><td><a href="browse/edge/index.html">Microsoft Edge</a></td><td>Microsoft</td><td>917</td><td>158.0.4370.45</td><td>2026-12-01</td></tr><tr><td><a href="browse/google-chrome/index.html">Google Chrome</a></td><td>Google Inc</td><td>1146</td><td>158.0.8127.89</td><td>2026-12-01</td></tr><tr><td><a href="browse/microsoft-office/index.html">Microsoft Office</a></td><td>Microsoft</td><td>2420</td><td>–</td><td>2026-12-02</td></tr><tr><td><a href="browse/firefox/index.html">Mozilla Firefox</a></td><td>Mozilla</td><td>424</td><td>8.4 (+1 older)</td><td>2026-12-09</td></tr><tr><td><a href="browse/brave/index.html">Brave</a></td><td>Brave Software Inc</td><td>775</td><td>159.1.103.7</td><td>2026-12-09</td></tr><tr><td><a href="browse/visual-studio/index.html">Visual Studio</a></td><td>Microsoft</td><td>34</td><td>–</td><td>2026-12-09</td></tr><tr><td><a href="browse/visual-studio-code/index.html">Visual Studio Code</a></td><td>Microsoft</td><td>64</td><td>–</td><td>2026-12-09</td></tr><tr><td><a href="browse/windows-package-manager/index.html">Windows Package Manager</a></td><td>Microsoft</td><td>10</td><td>–</td><td>2026-12-09</td></tr><tr><td><a href="browse/windows-terminal/index.html">Windows Terminal</a></td><td>Microsoft</td><td>2</td><td>–</td><td>2026-12-09</td></tr><tr><td><a href="browse/fslogix/index.html">FSLogix</a></td><td>Microsoft</td><td>115</td><td>–</td><td>2026-12-09</td></tr><tr><td><a href="browse/finereader-pdf-for-windows/index.html">FineReader PDF for Windows</a></td><td>ABBYY.</td><td>1</td><td>–</td><td>2026-12-09</td></tr><tr><td><a href="browse/collabora-office-libreoffice/index.html">Collabora Office / LibreOffice</a></td><td>Collabora Online</td><td>338</td><td>–</td><td>2026-12-09</td></tr><tr><td><a href="browse/citrix-workspace/index.html">Citrix WorkSpace</a></td><td>Citrix Systems</td><td>172</td><td>–</td><td>2026-12-09</td></tr></tbody></table>
+<p>Pages are regenerated when a vendor publishes a new template release; the version and date above show how current each
+set is.</p>
+
+<h2>Independence and trademarks</h2>
+<p>ADMX Guide is an unofficial community resource. It is not affiliated with, endorsed by or sponsored by Microsoft, Google
+or any other vendor. Product names and trademarks belong to their respective owners and are used only to identify the
+software the policies apply to. Information is provided as is, without warranty: always test a policy in a lab before
+deploying it, and check the vendor's current documentation for anything critical.</p>
+
+<h2>Spotted a mistake?</h2>
+<p>If a registry path, value or description looks wrong, please tell us at the contact details published on our <a href="contact.html">Contact page</a>. Include the page address
+and, if you can, the template version you are using. See the <a href="contact.html">Contact page</a>.</p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="blog/index.html">Blog</a><a href="kb/index.html">Knowledge base</a><a href="faq.html">FAQ</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

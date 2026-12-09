@@ -1,0 +1,11 @@
+{
+  "appId": "finereader-pdf-for-windows",
+  "displayName": "FineReader PDF for Windows",
+  "vendor": "ABBYY.",
+  "policyCount": 1,
+  "sourceVersion": null,
+  "sourceFiles": [
+    "FineReader16.admx"
+  ],
+  "lastUpdated": "2026-12-09"
+}

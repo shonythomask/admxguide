@@ -1,0 +1,11 @@
+{
+  "appId": "windows-terminal",
+  "displayName": "Windows Terminal",
+  "vendor": "Microsoft",
+  "policyCount": 2,
+  "sourceVersion": null,
+  "sourceFiles": [
+    "WindowsTerminal.admx"
+  ],
+  "lastUpdated": "2026-12-09"
+}

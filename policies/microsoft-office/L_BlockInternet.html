@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Include Internet in Safe Zones for Automatic Picture Download | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting controls whether pictures and external content in HTML e-mail messages from untrusted senders on the Internet are downloaded without O…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_BlockInternet.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Include Internet in Safe Zones for Automatic Picture Download | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting controls whether pictures and external content in HTML e-mail messages from untrusted senders on the Internet are downloaded without O…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_BlockInternet.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Include Internet in Safe Zones for Automatic Picture Download | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Include Internet in Safe Zones for Automatic Picture Download | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Include Internet in Safe Zones for Automatic Picture Download", "description": "This policy setting controls whether pictures and external content in HTML e-mail messages from untrusted senders on the Internet are downloaded without O…", "url": "https://admxguide.com/policies/microsoft-office/L_BlockInternet.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Outlook 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Security", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016--security.html"}, {"@type": "ListItem", "position": 5, "name": "Automatic Picture Download Settings", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016--security--automatic-picture-download-settings.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016.html">Microsoft Outlook 2016</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016--security.html">Security</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016--security--automatic-picture-download-settings.html">Automatic Picture Download Settings</a></div>
+<h1>Include Internet in Safe Zones for Automatic Picture Download</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_BlockInternet">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_BlockInternet</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-outlook-2016--security--automatic-picture-download-settings.html">Microsoft Outlook 2016 › Security › Automatic Picture Download Settings</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Outlook 2016 › Security › Automatic Picture Download Settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>outlk16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\outlook\options\mail</code></td></tr><tr><th>Value name</th><td><code>internet</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\outlook\options\mail]
+&quot;internet&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\outlook\options\mail]
+&quot;internet&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\options\mail&#x27; -ValueName &#x27;internet&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\options\mail&#x27; -ValueName &#x27;internet&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\options\mail&#x27; -ValueName &#x27;internet&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\options\mail&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\options\mail&#x27; -Name &#x27;internet&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\options\mail&#x27; -Name &#x27;internet&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting controls whether pictures and external content in HTML e-mail messages from untrusted senders on the Internet are downloaded without Outlook users explicitly choosing to do so. </p>
+<p>If you enable this policy setting, Outlook will automatically download external content in all e-mail messages sent over the Internet and users will not be able to change the setting. </p>
+<p>If you disable or do not configure this policy setting, Outlook does not consider the Internet a safe zone, which means that Outlook will not automatically download content from external servers unless the sender is included in the Safe Senders list. Recipients can choose to download external content from untrusted senders on a message-by-message basis.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_PermitdownloadofcontentfromSafeSenderandRecipientlists.html">Automatically download content for e-mail from people in Safe Senders and Safe Recipients Lists</a><div class="snip">This policy setting controls whether Outlook automatically downloads external content in e-mail from senders…</div></li><li><a href="L_BlockTrustedZones.html">Block Trusted Zones</a><div class="snip">This policy setting controls whether pictures from sites in the Trusted Sites security zone are automatically…</div></li><li><a href="L_Blockexternalcontent.html">Display pictures and external content in HTML e-mail</a><div class="snip">This policy setting setting controls whether Outlook downloads untrusted pictures and external content locate…</div></li><li><a href="L_Permitdownloadofcontentfromsafezones.html">Do not permit download of content from safe zones</a><div class="snip">This policy setting controls whether Outlook automatically downloads content from safe zones when displaying…</div></li><li><a href="L_BlockIntranet.html">Include Intranet in Safe Zones for Automatic Picture Download</a><div class="snip">This policy setting controls whether pictures and external content in HTML e-mail messages from untrusted sen…</div></li></ul><p>All 6 policies in <a href="../../browse/microsoft-office/microsoft-outlook-2016--security--automatic-picture-download-settings.html">Automatic Picture Download Settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Block Copilot browser use on specified URLs | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Defines the URLs where Copilot browser use is blocked. Users can&#x27;t modify this policy. A matching block rule blocks access unless a more specific or equal…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/CopilotBrowserUseBlockList.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Block Copilot browser use on specified URLs | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Defines the URLs where Copilot browser use is blocked. Users can&#x27;t modify this policy. A matching block rule blocks access unless a more specific or equal…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/CopilotBrowserUseBlockList.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Block Copilot browser use on specified URLs | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Block Copilot browser use on specified URLs | Microsoft Edge policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Block Copilot browser use on specified URLs", "description": "Defines the URLs where Copilot browser use is blocked. Users can't modify this policy. A matching block rule blocks access unless a more specific or equal…", "url": "https://admxguide.com/policies/edge/CopilotBrowserUseBlockList.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
+<h1>Block Copilot browser use on specified URLs</h1>
+
+<p><a class="open-link" href="../../apps/edge.html#CopilotBrowserUseBlockList">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>CopilotBrowserUseBlockList</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 158, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Block Copilot browser use on specified URLs</td><td>—<div class="sub">Key: <code>Software\Policies\Microsoft\Edge\CopilotBrowserUseBlockList</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Block Copilot browser use on specified URLs
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\CopilotBrowserUseBlockList&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\CopilotBrowserUseBlockList&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\CopilotBrowserUseBlockList&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Block Copilot browser use on specified URLs
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\CopilotBrowserUseBlockList&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Defines the URLs where Copilot browser use is blocked. Users can&#x27;t modify this policy.</p>
+<p>A matching block rule blocks access unless a more specific or equally specific allow rule takes precedence. Blocking can still apply when the &#x27;CopilotBrowserUseAllowList&#x27; (Allow Copilot browser use on specified URLs) policy isn&#x27;t configured or contains &#x27;*&#x27;. For example, you can allow all URLs with &#x27;*&#x27; and block paths starting with /private on contoso.com and its subdomains with this policy.</p>
+<p>If you don&#x27;t configure this policy or configure an empty list, this policy blocks no URLs. The allow list still applies: an unconfigured allow list allows all URLs, a configured empty allow list allows none, and a populated allow list allows only listed URLs.</p>
+<p>URL patterns use the same syntax as the &#x27;URLAllowlist&#x27; (Define a list of allowed URLs) and &#x27;URLBlocklist&#x27; (Block access to a list of URLs) policies. Patterns can specify schemes, hosts, ports, paths, and query conditions. A hostname such as contoso.com also matches its subdomains. Start the hostname with a dot, such as .contoso.com, to match only that host. Don&#x27;t use &#x27;[*.]contoso.com&#x27; or &#x27;*.contoso.com&#x27;; these forms don&#x27;t match URLs.</p>
+<p>Paths match by prefix, not by path segment. For example, contoso.com/private matches both /private/report and /private-old.</p>
+<p>The most specific matching rule determines whether a URL is allowed or blocked. Exact-host rules take precedence over rules that include subdomains, followed by longer hostnames, longer paths, and more query conditions. If allow and block rules are equally specific, the allow rule wins. Schemes and ports restrict matching but don&#x27;t increase a rule&#x27;s precedence.</p>
+<p>Only the first 1,000 entries in each list are used; later entries are ignored.</p>
+<p>This policy doesn&#x27;t enable Copilot browser use. Other safety checks still apply. For guidance on formatting URL patterns, see https://go.microsoft.com/fwlink/?linkid=2095322.</p>
+<p>Example value:</p>
+<p>https://www.contoso.com/private<br>contoso.edu<br>contoso.net<br>.login.contoso.us</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="SensorsBlockedForUrls.html">Block access to sensors on specific sites</a><div class="snip">Define a list of sites, based on URL patterns, that can&#x27;t access sensors such as motion and light sensors. If…</div></li><li><a href="BingAdsSuppression.html">Block all ads on Bing search results</a><div class="snip">Enables an ad-free search experience on Bing.com If you enable this policy, then a user can search on bing.co…</div></li><li><a href="AutofillSettings.html">Block AutoFill data types for specific sites</a><div class="snip">Setting this policy allows you to specify which AutoFill data types are blocked on specific URL patterns. The…</div></li><li><a href="ClipboardBlockedForUrls.html">Block clipboard use on specific sites</a><div class="snip">Configure the list of URL patterns that specify which sites can use the clipboard site permission. Setting th…</div></li><li><a href="SmartActionsBlockList.html">Block smart actions for a list of services</a><div class="snip">List specific services, such as PDFs, and websites that don&#x27;t show smart actions. (Smart actions are actions…</div></li><li><a href="SerialBlockedForUrls.html">Block the Serial API on specific sites</a><div class="snip">Specifies URL patterns for sites that aren&#x27;t allowed to request access to a serial port. If not configured, M…</div></li><li><a href="BlockThirdPartyCookies.html">Block third party cookies</a><div class="snip">This policy controls whether third-party cookies are blocked in regular browsing sessions. If you enable this…</div></li><li><a href="TrackingPrevention.html">Block tracking of users&#x27; web-browsing activity</a><div class="snip">Lets you decide whether to block websites from tracking users&#x27; web-browsing activity. If you disable this pol…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

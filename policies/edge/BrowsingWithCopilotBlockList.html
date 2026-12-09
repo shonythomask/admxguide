@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Browsing with Copilot Blocked URLs (obsolete) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 157. This policy is obsolete and has no effect starting with Microsoft Edge versio…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/BrowsingWithCopilotBlockList.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Browsing with Copilot Blocked URLs (obsolete) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 157. This policy is obsolete and has no effect starting with Microsoft Edge versio…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/BrowsingWithCopilotBlockList.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Browsing with Copilot Blocked URLs (obsolete) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Browsing with Copilot Blocked URLs (obsolete) | Microsoft Edge policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Browsing with Copilot Blocked URLs (obsolete)", "description": "OBSOLETE: This policy is obsolete and doesn't work after Microsoft Edge 157. This policy is obsolete and has no effect starting with Microsoft Edge versio…", "url": "https://admxguide.com/policies/edge/BrowsingWithCopilotBlockList.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
+<h1>Browsing with Copilot Blocked URLs (obsolete)</h1>
+
+<p><a class="open-link" href="../../apps/edge.html#BrowsingWithCopilotBlockList">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>BrowsingWithCopilotBlockList</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 148-157, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Browsing with Copilot Blocked URLs</td><td>—<div class="sub">Key: <code>Software\Policies\Microsoft\Edge\BrowsingWithCopilotBlockList</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Browsing with Copilot Blocked URLs
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\BrowsingWithCopilotBlockList&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\BrowsingWithCopilotBlockList&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\BrowsingWithCopilotBlockList&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Browsing with Copilot Blocked URLs
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\BrowsingWithCopilotBlockList&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 157.</p>
+<p>This policy is obsolete and has no effect starting with Microsoft Edge version 158.</p>
+<p>Use the &#x27;CopilotBrowserUseBlockList&#x27; (Block Copilot browser use on specified URLs) policy to control the URLs where Copilot browser use is blocked.</p>
+<p>Example value:</p>
+<p>https://www.contoso.com<br>[*.]contoso.edu<br>contoso.net<br>login.contoso.us</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="TrackingPrevention.html">Block tracking of users&#x27; web-browsing activity</a><div class="snip">Lets you decide whether to block websites from tracking users&#x27; web-browsing activity. If you disable this pol…</div></li><li><a href="BrowserSignin.html">Browser sign-in settings</a><div class="snip">Specify whether a user can sign into Microsoft Edge with their account and use account-related services like…</div></li><li><a href="BrowsingDataLifetime.html">Browsing Data Lifetime Settings</a><div class="snip">This policy controls how long specific types of browsing data are retained. If Sync is enabled, this policy h…</div></li><li><a href="BrowsingWithCopilotAllowList.html">Browsing with Copilot Allowed URLs (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 157. This policy is obsolete and has…</div></li><li><a href="CECPQ2Enabled.html">CECPQ2 post-quantum key-agreement enabled for TLS (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 113. This policy was removed in Micro…</div></li><li><a href="RSAKeyUsageForLocalAnchorsEnabled__msedge.html">Check RSA key usage for server certificates issued by local trust anchors (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 135. The X.509 key usage extension de…</div></li><li><a href="ClearBrowsingDataOnExit.html">Clear browsing data when Microsoft Edge closes</a><div class="snip">Microsoft Edge doesn&#x27;t clear the browsing data by default when it closes. Browsing data includes information…</div></li><li><a href="ClearCachedImagesAndFilesOnExit.html">Clear cached images and files when Microsoft Edge closes</a><div class="snip">Microsoft Edge doesn&#x27;t clear cached images and files by default when it closes. If you enable this policy, ca…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

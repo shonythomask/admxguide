@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Configure Add-In Trust Level | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="All installed trusted COM addins can be trusted. Exchange Settings for the addins still override if present and this option is selected.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_ConfigureAddInTrustLevel.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configure Add-In Trust Level | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="All installed trusted COM addins can be trusted. Exchange Settings for the addins still override if present and this option is selected.">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_ConfigureAddInTrustLevel.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configure Add-In Trust Level | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Configure Add-In Trust Level | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configure Add-In Trust Level", "description": "All installed trusted COM addins can be trusted. Exchange Settings for the addins still override if present and this option is selected.", "url": "https://admxguide.com/policies/microsoft-office/L_ConfigureAddInTrustLevel.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Outlook 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Security", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016--security.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016.html">Microsoft Outlook 2016</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016--security.html">Security</a></div>
+<h1>Configure Add-In Trust Level</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_ConfigureAddInTrustLevel">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_ConfigureAddInTrustLevel</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-outlook-2016--security.html">Microsoft Outlook 2016 › Security</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Outlook 2016 › Security</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>outlk16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\outlook\security</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>L_empty28</td><td><code>addintrust</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Trust all, or use Exchange settings if present</li><li><code>1</code> — Trust all loaded and installed COM addins</li><li><code>2</code> — Do NOT trust loaded and installed COM addins</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# L_empty28
+#   0 = Trust all, or use Exchange settings if present
+#   1 = Trust all loaded and installed COM addins
+#   2 = Do NOT trust loaded and installed COM addins
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\security&#x27; -ValueName &#x27;addintrust&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\security&#x27; -ValueName &#x27;addintrust&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\security&#x27; -Force | Out-Null
+
+# Set the option(s)
+# L_empty28
+#   0 = Trust all, or use Exchange settings if present
+#   1 = Trust all loaded and installed COM addins
+#   2 = Do NOT trust loaded and installed COM addins
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\security&#x27; -Name &#x27;addintrust&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>All installed trusted COM addins can be trusted.  Exchange Settings for the addins still override if present and this option is selected.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_AllowActiveXOneOffForms.html">Allow Active X One Off Forms</a><div class="snip">By default, third-party ActiveX controls are not allowed to run in one-off forms in Outlook. You can change t…</div></li><li><a href="L_DisableRememberPasswordcheckboxforInternetEmailsettingsdialo.html">Disable &#x27;Remember password&#x27; for Internet e-mail accounts</a><div class="snip">Use this option to hide your user&#x27;s ability to cache passwords locally in the computer&#x27;s registry. When confi…</div></li><li><a href="L_Donotautomaticallysignreplies.html">Do not automatically sign replies</a><div class="snip">This policy setting allows you to specify whether replies will be automatically signed. If you enable this po…</div></li><li><a href="L_Preventusersfromcustomizingattachmentsecuritysettings.html">Prevent users from customizing attachment security settings</a><div class="snip">This policy setting prevents users from overriding the set of attachments blocked by Outlook. If you enable t…</div></li><li><a href="L_Promptusertochoosesecuritysettingsifdefaultsettingsfail.html">Prompt user to choose security settings if default settings fail</a><div class="snip">Check to prompt the user to choose security settings if default settings fail; uncheck to automatically selec…</div></li></ul><p>All 8 policies in <a href="../../browse/microsoft-office/microsoft-outlook-2016--security.html">Security</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

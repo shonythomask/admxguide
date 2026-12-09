@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Block Autofill data types for specific sites | Google Chrome policy | ADMX Guide</title>
+<meta name="description" content="Setting this policy allows you to specify which Autofill data types are blocked on specific URL patterns. The policy is structured as a list of dictionari…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/google-chrome/AutofillSettings.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Block Autofill data types for specific sites | Google Chrome policy | ADMX Guide">
+<meta property="og:description" content="Setting this policy allows you to specify which Autofill data types are blocked on specific URL patterns. The policy is structured as a list of dictionari…">
+<meta property="og:url" content="https://admxguide.com/policies/google-chrome/AutofillSettings.html">
+<meta property="og:image" content="https://admxguide.com/social/google-chrome.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Block Autofill data types for specific sites | Google Chrome policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/google-chrome.png">
+<meta name="twitter:image:alt" content="Block Autofill data types for specific sites | Google Chrome policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Block Autofill data types for specific sites", "description": "Setting this policy allows you to specify which Autofill data types are blocked on specific URL patterns. The policy is structured as a list of dictionari…", "url": "https://admxguide.com/policies/google-chrome/AutofillSettings.html", "about": "Google Chrome", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/index.html"}, {"@type": "ListItem", "position": 3, "name": "Google", "item": "https://admxguide.com/browse/google-chrome/google.html"}, {"@type": "ListItem", "position": 4, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/google--google-chrome.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/google-chrome/index.html">Google Chrome</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/google-chrome/index.html">Google Chrome</a> › <a href="../../browse/google-chrome/google.html">Google</a> › <a href="../../browse/google-chrome/google--google-chrome.html">Google Chrome</a></div>
+<h1>Block Autofill data types for specific sites</h1>
+
+<p><a class="open-link" href="../../apps/google-chrome.html#AutofillSettings">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>AutofillSettings</code></td></tr><tr><th>Category</th><td><a href="../../browse/google-chrome/google--google-chrome.html">Google › Google Chrome</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Google › Google Chrome</code><br><code>User Configuration › Policies › Administrative Templates › Google › Google Chrome</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>chrome.admx</code> (template version 158.0.8127.89)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Google\Chrome</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Google\Chrome</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Block Autofill data types for specific sites</td><td><code>AutofillSettings</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 1000000</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Block Autofill data types for specific sites (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome&#x27; -ValueName &#x27;AutofillSettings&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome&#x27; -ValueName &#x27;AutofillSettings&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Google\Chrome&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Block Autofill data types for specific sites (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Google\Chrome&#x27; -Name &#x27;AutofillSettings&#x27; -Type String -Value &#x27;your value&#x27;
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Setting this policy allows you to specify which Autofill data types are blocked on specific URL patterns.</p>
+<p>The policy is structured as a list of dictionaries. Each dictionary must contain:<br>* &quot;url_pattern&quot;: A content setting URL pattern for the main frame (e.g., &quot;https://[*.]example.com&quot;).<br>* &quot;blocked_types&quot;: A list of strings representing the categories of Autofill data to block.</p>
+<p>The supported values for &quot;blocked_types&quot; are:<br>* &quot;contact_info&quot;: Blocks filling and saving of contact information.<br>* &quot;payments&quot;: Blocks filling and saving of credit cards and payment methods.<br>* &quot;identity_docs&quot;: Blocks filling and saving of identity documents (e.g. passport, drivers license, national id).<br>* &quot;travel&quot;: Blocks filling and saving of travel information (e.g. flight reservation, vehicle registration).<br>* &quot;shopping&quot;: Blocks filling and saving of shopping information (e.g. online orders, shipments).<br>* &quot;all&quot;: Blocks filling and saving of all Autofill data types.</p>
+<p>If a data type is blocked for a site, both the generation of suggestions and the prompt to save/import new data of that type are disabled on that site.</p>
+<p>If a URL matches multiple pattern entries in the list, the blocked types from all matching entries are combined (union-merged). Invalid URL patterns in the list are ignored.</p>
+<p>If this policy is unset, no Autofill data types are blocked by domain.</p>
+<p>For detailed information on valid URL patterns, please see:<br>https://chromeenterprise.google/policies/url-patterns. Wildcard * is supported, this pattern matches any URL, with any scheme, port, and path.<br>See https://chromeenterprise.google/policies/?policy=AutofillSettings for more information about schema and formatting.</p>
+<p>Example value:</p>
+<p>[<br>  {<br>    &quot;url_pattern&quot;: &quot;https://[*.]example.com&quot;,<br>    &quot;blocked_types&quot;: [<br>      &quot;contact_info&quot;,<br>      &quot;payments&quot;<br>    ]<br>  },<br>  {<br>    &quot;url_pattern&quot;: &quot;https://another-example.com&quot;,<br>    &quot;blocked_types&quot;: [<br>      &quot;payments&quot;<br>    ]<br>  },<br>  {<br>    &quot;url_pattern&quot;: &quot;*&quot;,<br>    &quot;blocked_types&quot;: [<br>      &quot;identity_docs&quot;<br>    ]<br>  }<br>]</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/AutofillSettings.html">Block Autofill data types for specific sites</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Google Chrome</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Google\Chrome</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>AutofillSettings</td><td>AutofillSettings</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: text box</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Microsoft Edge</h2><p>This policy exists under the same name in Microsoft Edge: <a href="../edge/AutofillSettings.html">Block AutoFill data types for specific sites</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Google Chrome</th><th>Microsoft Edge</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Block Autofill data types for specific sites</td><td>Block AutoFill data types for specific sites</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Google\Chrome</td><td>HKLM\Software\Policies\Microsoft\Edge</td></tr><tr class=""><th>Value name</th><td>AutofillSettings</td><td>AutofillSettings</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: text box</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Edge version 154, Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="ApplicationLocaleValue.html">Application locale</a><div class="snip">Setting the policy specifies the locale Google Chrome uses. Turning it off or leaving it unset means the loca…</div></li><li><a href="PromptForDownloadLocation.html">Ask where to save each file before downloading</a><div class="snip">Setting the policy to Enabled means users are asked where to save each file before downloading. Setting the p…</div></li><li><a href="URLBlocklist.html">Block access to a list of URLs</a><div class="snip">Setting the URLBlocklist policy stops web pages with prohibited URLs from loading. Administrators can specify…</div></li><li><a href="IncognitoModeUrlBlocklist.html">Block access to a list of URLs in Incognito mode.</a><div class="snip">Setting the IncognitoModeUrlBlocklist policy stops web pages with prohibited URLs from loading in Incognito m…</div></li><li><a href="BrowserLegacyExtensionPointsBlocked.html">Block Browser Legacy Extension Points</a><div class="snip">Setting the policy to Enabled or leaving it unset will permit Google Chrome to apply the additional extension…</div></li><li><a href="BlockThirdPartyCookies.html">Block third party cookies</a><div class="snip">Setting the policy to Enabled prevents webpage elements that aren&#x27;t from the domain that&#x27;s in the browser&#x27;s a…</div></li><li><a href="BrowserLabsEnabled.html">Browser experiments icon in toolbar</a><div class="snip">Setting the policy to Enabled or leaving the policy unset means that users can access browser experimental fe…</div></li><li><a href="BrowserSignin.html">Browser sign in settings</a><div class="snip">This policy controls the sign-in behavior of the browser. It allows you to specify if the user can sign in to…</div></li></ul><p>All 233 policies in <a href="../../browse/google-chrome/google--google-chrome.html">Google Chrome</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

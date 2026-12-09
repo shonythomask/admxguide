@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Configure Client failover proxy settings (Policy_AltProxyLockdown_1) | Citrix WorkSpace policy | ADMX Guide</title>
+<meta name="description" content="Use this policy to configure alternative network proxies that the client can use if the primary network proxy fails to connect to a remote application or…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/citrix-workspace/Policy_AltProxyLockdown_1.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configure Client failover proxy settings (Policy_AltProxyLockdown_1) | Citrix WorkSpace policy | ADMX Guide">
+<meta property="og:description" content="Use this policy to configure alternative network proxies that the client can use if the primary network proxy fails to connect to a remote application or…">
+<meta property="og:url" content="https://admxguide.com/policies/citrix-workspace/Policy_AltProxyLockdown_1.html">
+<meta property="og:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configure Client failover proxy settings (Policy_AltProxyLockdown_1) | Citrix WorkSpace policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta name="twitter:image:alt" content="Configure Client failover proxy settings (Policy_AltProxyLockdown_1) | Citrix WorkSpace policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configure Client failover proxy settings", "description": "Use this policy to configure alternative network proxies that the client can use if the primary network proxy fails to connect to a remote application or…", "url": "https://admxguide.com/policies/citrix-workspace/Policy_AltProxyLockdown_1.html", "about": "Citrix WorkSpace", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Citrix WorkSpace", "item": "https://admxguide.com/browse/citrix-workspace/index.html"}, {"@type": "ListItem", "position": 3, "name": "Citrix Components", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components.html"}, {"@type": "ListItem", "position": 4, "name": "Citrix Workspace", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace.html"}, {"@type": "ListItem", "position": 5, "name": "Network routing", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace--network-routing.html"}, {"@type": "ListItem", "position": 6, "name": "Proxy", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace--network-routing--proxy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a> › <a href="../../browse/citrix-workspace/citrix-components.html">Citrix Components</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace.html">Citrix Workspace</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--network-routing.html">Network routing</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--network-routing--proxy.html">Proxy</a></div>
+<h1>Configure Client failover proxy settings</h1>
+
+<p><a class="open-link" href="../../apps/citrix-workspace.html#Policy_AltProxyLockdown_1">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>Policy_AltProxyLockdown_1</code></td></tr><tr><th>Category</th><td><a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--network-routing--proxy.html">Citrix Components › Citrix Workspace › Network routing › Proxy</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Citrix Components › Citrix Workspace › Network routing › Proxy</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>All Citrix Workspace supported platforms</td></tr><tr><th>Source</th><td><code>receiver.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Proxy types</td><td><code>AltProxyType</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;Auto&quot;</code> — Auto</li><li><code>&quot;None&quot;</code> — None</li><li><code>&quot;SOCKS&quot;</code> — SOCKS</li><li><code>&quot;SOCKSv4&quot;</code> — SOCKSv4</li><li><code>&quot;SOCKSv5&quot;</code> — SOCKSv5</li><li><code>&quot;Secure&quot;</code> — Secure</li><li><code>&quot;Script&quot;</code> — Script</li></ul></td></tr><tr><td>Proxy host names</td><td><code>AltProxyHost</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr><tr><td>Proxy ports</td><td><code>AltProxyPort</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr><tr><td>Proxy script URLs</td><td><code>AltProxyAutoConfigUrl</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr><tr><td>Bypass server list</td><td><code>AltProxyBypassList</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr><tr><td>Failover to direct</td><td><code>ProxyFallback</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Proxy types
+#   &quot;Auto&quot; = Auto
+#   &quot;None&quot; = None
+#   &quot;SOCKS&quot; = SOCKS
+#   &quot;SOCKSv4&quot; = SOCKSv4
+#   &quot;SOCKSv5&quot; = SOCKSv5
+#   &quot;Secure&quot; = Secure
+#   &quot;Script&quot; = Script
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;AltProxyType&#x27; -Type String -Value &#x27;Auto&#x27;
+# Proxy host names (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;AltProxyHost&#x27; -Type String -Value &#x27;your value&#x27;
+# Proxy ports (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;AltProxyPort&#x27; -Type String -Value &#x27;your value&#x27;
+# Proxy script URLs (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;AltProxyAutoConfigUrl&#x27; -Type String -Value &#x27;your value&#x27;
+# Bypass server list (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;AltProxyBypassList&#x27; -Type String -Value &#x27;your value&#x27;
+# Failover to direct (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;ProxyFallback&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;AltProxyType&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;AltProxyHost&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;AltProxyPort&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;AltProxyAutoConfigUrl&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;AltProxyBypassList&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;ProxyFallback&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Proxy types
+#   &quot;Auto&quot; = Auto
+#   &quot;None&quot; = None
+#   &quot;SOCKS&quot; = SOCKS
+#   &quot;SOCKSv4&quot; = SOCKSv4
+#   &quot;SOCKSv5&quot; = SOCKSv5
+#   &quot;Secure&quot; = Secure
+#   &quot;Script&quot; = Script
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -Name &#x27;AltProxyType&#x27; -Type String -Value &#x27;Auto&#x27;
+# Proxy host names (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -Name &#x27;AltProxyHost&#x27; -Type String -Value &#x27;your value&#x27;
+# Proxy ports (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -Name &#x27;AltProxyPort&#x27; -Type String -Value &#x27;your value&#x27;
+# Proxy script URLs (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -Name &#x27;AltProxyAutoConfigUrl&#x27; -Type String -Value &#x27;your value&#x27;
+# Bypass server list (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -Name &#x27;AltProxyBypassList&#x27; -Type String -Value &#x27;your value&#x27;
+# Failover to direct (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -Name &#x27;ProxyFallback&#x27; -Type String -Value &#x27;your value&#x27;
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Use this policy to configure alternative network proxies that the client can use if the primary network proxy fails to connect to a remote application or desktop.  </p>
+<p>When this policy is not configured, the client will use its own settings to decide whether to connect through a proxy server.  </p>
+<p>When this policy is enabled, the client will attempt a connection using an alternative proxy if connection to a primary proxy fails.  The failover proxy settings operate in an identical fashion to the primary proxy settings.  </p>
+<p>If both the primary and alternative proxy fail to service the connection, selecting the &quot;Failover to direct&quot; check box instructs the client to attempt a final direct connection with no proxies.</p>
+<p>Troubleshooting:<br>Some proxy failures can make the client appear to hang on connection.  This is usually due to the proxy server reattempting the connection itself, or having a long time-out period.  Depending on the network topology, it may be preferable to configure the Web Interface server to identify the currently functioning proxy, or alter the proxy server time-out settings.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="Policy_AltProxyLockdown.html">Configure Client failover proxy settings</a><div class="snip">Use this policy to configure alternative network proxies that the client can use if the primary network proxy…</div></li><li><a href="Policy_ProxyLockdown.html">Configure client proxy settings</a><div class="snip">Enable this policy to configure the primary network proxies that the client can use to connect to remote appl…</div></li><li><a href="Policy_ProxyLockdown_1.html">Configure client proxy settings</a><div class="snip">Enable this policy to configure the primary network proxies that the client can use to connect to remote appl…</div></li><li><a href="POL_CONFIGURE_LAN_PROXY_MANUALLY.html">Configure NetScaler LAN proxy manually</a><div class="snip">Citrix Workspace app supports session launches using the NetScaler LAN proxy. If both static proxy and dynami…</div></li><li><a href="POL_CONFIGURE_LAN_PROXY_DLL.html">Configure NetScaler LAN proxy using DLL</a><div class="snip">Citrix Workspace app supports session launches using the NetScaler LAN proxy. If both static proxy and dynami…</div></li></ul><p>All 10 policies in <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--network-routing--proxy.html">Proxy</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

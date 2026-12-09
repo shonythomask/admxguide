@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Show the option for Microsoft 365 Insider | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting controls whether the option for Microsoft 365 Insider is shown under File &gt; Account in an app, such as Word. By showing this option, a…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_OfficeInsiderUserExperience.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Show the option for Microsoft 365 Insider | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting controls whether the option for Microsoft 365 Insider is shown under File &gt; Account in an app, such as Word. By showing this option, a…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_OfficeInsiderUserExperience.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Show the option for Microsoft 365 Insider | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Show the option for Microsoft 365 Insider | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Show the option for Microsoft 365 Insider", "description": "This policy setting controls whether the option for Microsoft 365 Insider is shown under File > Account in an app, such as Word. By showing this option, a…", "url": "https://admxguide.com/policies/microsoft-office/L_OfficeInsiderUserExperience.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Miscellaneous", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--miscellaneous.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016.html">Microsoft Office 2016</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--miscellaneous.html">Miscellaneous</a></div>
+<h1>Show the option for Microsoft 365 Insider</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_OfficeInsiderUserExperience">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_OfficeInsiderUserExperience</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016--miscellaneous.html">Microsoft Office 2016 › Miscellaneous</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Office 2016 › Miscellaneous</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows 10 0</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\common</code></td></tr><tr><th>Value name</th><td><code>insiderslabbehavior</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>2</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\common]
+&quot;insiderslabbehavior&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\common]
+&quot;insiderslabbehavior&quot;=dword:00000002
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common&#x27; -ValueName &#x27;insiderslabbehavior&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common&#x27; -ValueName &#x27;insiderslabbehavior&#x27; -Type DWord -Value 2
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common&#x27; -ValueName &#x27;insiderslabbehavior&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common&#x27; -Name &#x27;insiderslabbehavior&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common&#x27; -Name &#x27;insiderslabbehavior&#x27; -Type DWord -Value 2
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting controls whether the option for Microsoft 365 Insider is shown under File &gt; Account in an app, such as Word.</p>
+<p>By showing this option, a user can choose to join or leave the Microsoft 365 Insider program. For more information about the Microsoft 365 Insider program, see https://insider.office.com.</p>
+<p>If you enable this policy setting, the option for Microsoft 365 Insider is shown under File &gt; Account.</p>
+<p>Note: if you enable this policy setting, you shouldn’t enable and configure the “Update Channel” or the “Update Path” policy setting under Computer Configuration\Policies\Administrative Templates\Microsoft Office 2016 (Machine)\Updates. If you do, those policy settings will take precedence, even though the option for Microsoft 365 Insider is shown.</p>
+<p>If you disable this policy setting, the option for Microsoft 365 Insider is not shown under File &gt; Account.</p>
+<p>Note: This policy setting only applies to subscription versions of Office, such as Microsoft 365 Apps for enterprise, and to subscription versions of Project and Visio.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_ShowPasteOptionsbuttons__office16.html">Show Paste Options button when content is pasted</a><div class="snip">This policy setting configures the Paste Options button. If you enable this policy setting, the Paste Options…</div></li><li><a href="L_OfficeRecommendedDocuments.html">Show recommended files on the File tab or start page</a><div class="snip">This policy setting allows you to control whether users see a list of recommended files on the File tab or st…</div></li><li><a href="L_ShowScreenTips.html">Show Screen Tips</a><div class="snip">This policy setting allows you to determine whether Office applications display screen tips when users hover…</div></li><li><a href="L_IsCustomTabDefaultInNewPlace.html">Show the Custom tab as the default tab when creating a new file</a><div class="snip">This policy settings controls whether the Custom tab shows as the default tab under File &gt; New in Word, Excel…</div></li><li><a href="L_UpdateChannelSelectorUser.html">Show the Update Channel option to allow users to select an update channel</a><div class="snip">This policy setting controls whether the Update Channel option is shown under File &gt; Account in an app, such…</div></li><li><a href="L_SuppressRecommendedSettingsDialog.html">Suppress recommended settings dialog</a><div class="snip">This policy setting controls the Recommended Settings dialog on first run of Office. If you enable this polic…</div></li><li><a href="L_IsCustomAddinTabDefaultBackstagePlace.html">Take users to a custom File menu tab</a><div class="snip">This policy setting controls whether users are taken to a custom menu tab when they choose the File menu in a…</div></li><li><a href="L_DisallowedRoamingMruDomains.html">Turn off roaming of file names and metadata by server domain</a><div class="snip">This policy setting controls whether file names and metadata for Office files are roamed and appear in the li…</div></li></ul><p>All 59 policies in <a href="../../browse/microsoft-office/microsoft-office-2016--miscellaneous.html">Miscellaneous</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

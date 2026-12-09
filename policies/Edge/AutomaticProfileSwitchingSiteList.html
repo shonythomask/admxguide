@@ -1,77 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Configure the automatic profile switching site list | ADMX Guide</title>
-
-<meta name="description" content="Configure the automatic profile switching site list ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Configure the automatic profile switching site list (AutomaticProfileSwitchingSiteList) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Sets this policy to control which profiles Microsoft Edge uses to open sites in. Switching configurations for sites listed in this policy takes precedence…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/AutomaticProfileSwitchingSiteList.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configure the automatic profile switching site list (AutomaticProfileSwitchingSiteList) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Sets this policy to control which profiles Microsoft Edge uses to open sites in. Switching configurations for sites listed in this policy takes precedence…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/AutomaticProfileSwitchingSiteList.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configure the automatic profile switching site list (AutomaticProfileSwitchingSiteList) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Configure the automatic profile switching site list (AutomaticProfileSwitchingSiteList) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configure the automatic profile switching site list", "description": "Sets this policy to control which profiles Microsoft Edge uses to open sites in. Switching configurations for sites listed in this policy takes precedence…", "url": "https://admxguide.com/policies/edge/AutomaticProfileSwitchingSiteList.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Identity and sign-in", "item": "https://admxguide.com/browse/edge/microsoft-edge--identity-and-sign-in.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--identity-and-sign-in.html">Identity and sign-in</a></div>
 <h1>Configure the automatic profile switching site list</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#AutomaticProfileSwitchingSiteList">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>AutomaticProfileSwitchingSiteList</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--identity-and-sign-in.html">Microsoft Edge › Identity and sign-in</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › Identity and sign-in</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › Identity and sign-in</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 120, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Configure the automatic profile switching site list</td><td><code>AutomaticProfileSwitchingSiteList</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 1000000</td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge > Identity and sign-in</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Configure the automatic profile switching site list (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;AutomaticProfileSwitchingSiteList&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;AutomaticProfileSwitchingSiteList&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Configure the automatic profile switching site list (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;AutomaticProfileSwitchingSiteList&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Sets this policy to control which profiles Microsoft Edge uses to open sites in. Switching configurations for sites listed in this policy takes precedence over other heuristics Microsoft Edge uses for switching sites; however, sites not listed on this policy are still subject to switching by those heuristics. If you don&#x27;t configure this policy, Microsoft Edge continues using its heuristics to automatically switch sites.</p>
+<p>This policy maps a URL hostname to a profile that&#x27;s used to open the site.</p>
+<p>The &#x27;site&#x27; field takes the form of a URL hostname.</p>
+<p>The &#x27;profile&#x27; field can take one of the following values:</p>
+<p>- &#x27;Work&#x27;: The most recently used Microsoft Entra signed-in profile is used to open a &#x27;site&#x27;.<br>- &#x27;Personal&#x27;: The most recently used Microsoft Account (MSA) signed-in profile is used to open a &#x27;site&#x27;.<br>- &#x27;No preference&#x27;: The currently used profile is used to open a &#x27;site&#x27;.<br>- &#x27;Wildcard email address&#x27;: This takes the form of &#x27;*@contoso.com&#x27;. A profile whose username ends with the contents following the &#x27;*&#x27; is used to open a &#x27;site&#x27;.</p>
+<p>Example value:</p>
+<p>[<br>  {<br>    &quot;site&quot;: &quot;work.com&quot;,<br>    &quot;profile&quot;: &quot;Work&quot;<br>  },<br>  {<br>    &quot;site&quot;: &quot;personal.com&quot;,<br>    &quot;profile&quot;: &quot;Personal&quot;<br>  },<br>  {<br>    &quot;site&quot;: &quot;nopreference.com&quot;,<br>    &quot;profile&quot;: &quot;No preference&quot;<br>  },<br>  {<br>    &quot;site&quot;: &quot;contoso.com&quot;,<br>    &quot;profile&quot;: &quot;*@contoso.com&quot;<br>  }<br>]</p></div>
 
-<h3>Description</h3>
-
-<p>Set this policy to control which profiles Microsoft Edge will use to open sites in. Switching configurations for sites listed in this policy take precedence over other heuristics Microsoft Edge uses for switching sites but note that sites not listed on this policy are still subject to switching by those heuristics. If this policy is not configured, Microsoft Edge will continue using its heuristics to automatically switch sites.
-
-This policy maps a URL hostname to a profile that it should be opened in.
-
-The 'site' field should take the form of a URL hostname.
-
-The 'profile' field can take one of the following values:
-- 'Work': The most recently used Microsoft Entra signed-in profile will be used to open 'site'.
-- 'Personal': The most recently used MSA signed-in profile will be used to open 'site'.
-- 'No preference': The currently used profile will be used to open 'site'.
-- Wildcard email address: This takes the form of '*@contoso.com'. A profile whose username ends with the contents following the '*' will be used to open 'site'.
-
-Example value:
-
-[
-  {
-    "site": "work.com",
-    "profile": "Work"
-  },
-  {
-    "site": "personal.com",
-    "profile": "Personal"
-  },
-  {
-    "site": "nopreference.com",
-    "profile": "No preference"
-  },
-  {
-    "site": "contoso.com",
-    "profile": "*@contoso.com"
-  }
-]</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="M365AuthPopupsInWorkEnabled.html">Allow M365 authentication popups in work profiles</a><div class="snip">This policy controls whether Microsoft Edge allows Microsoft 365 authentication pop-ups to bypass the pop-up…</div></li><li><a href="EdgeDefaultProfileEnabled.html">Default Profile Setting Enabled</a><div class="snip">Configuring this policy lets you set a default profile in Microsoft Edge to be used when opening the browser…</div></li><li><a href="EditProfileEnabled.html">Enable editing profile in settings</a><div class="snip">This policy controls whether users can modify profile properties (such as profile avatar) from the profile se…</div></li><li><a href="ImplicitSignInEnabled.html">Enable implicit sign-in</a><div class="snip">Configure this policy to allow/disallow implicit sign-in. If you have configured the &#x27;BrowserSignin&#x27; (Browser…</div></li><li><a href="ProactiveAuthWorkflowEnabled.html">Enable proactive authentication</a><div class="snip">This policy controls the proactive authentication in Microsoft Edge, that connects the signed-in user identit…</div></li></ul><p>All 17 policies in <a href="../../browse/edge/microsoft-edge--identity-and-sign-in.html">Identity and sign-in</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

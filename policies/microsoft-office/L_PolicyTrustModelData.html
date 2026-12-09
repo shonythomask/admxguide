@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trusted Domain List (L_PolicyTrustModelData) | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="When Lync connects to an unknown domain, it needs explicit user consent. A dialog is shown asking the user for confirmation on whether it should continue.…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_PolicyTrustModelData.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Trusted Domain List (L_PolicyTrustModelData) | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="When Lync connects to an unknown domain, it needs explicit user consent. A dialog is shown asking the user for confirmation on whether it should continue.…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_PolicyTrustModelData.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Trusted Domain List (L_PolicyTrustModelData) | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Trusted Domain List (L_PolicyTrustModelData) | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Trusted Domain List", "description": "When Lync connects to an unknown domain, it needs explicit user consent. A dialog is shown asking the user for confirmation on whether it should continue.…", "url": "https://admxguide.com/policies/microsoft-office/L_PolicyTrustModelData.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Skype for Business 2016", "item": "https://admxguide.com/browse/microsoft-office/skype-for-business-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Microsoft Lync Feature Policies", "item": "https://admxguide.com/browse/microsoft-office/skype-for-business-2016--microsoft-lync-feature-policies.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/skype-for-business-2016.html">Skype for Business 2016</a> › <a href="../../browse/microsoft-office/skype-for-business-2016--microsoft-lync-feature-policies.html">Microsoft Lync Feature Policies</a></div>
+<h1>Trusted Domain List</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_PolicyTrustModelData">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_PolicyTrustModelData</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/skype-for-business-2016--microsoft-lync-feature-policies.html">Skype for Business 2016 › Microsoft Lync Feature Policies</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Skype for Business 2016 › Microsoft Lync Feature Policies</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>lync16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\software\policies\microsoft\office\16.0\lync</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Trusted Domains (comma separated list):</td><td><code>trustmodeldata</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Trusted Domains (comma separated list): (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\policies\microsoft\office\16.0\lync&#x27; -ValueName &#x27;trustmodeldata&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\policies\microsoft\office\16.0\lync&#x27; -ValueName &#x27;trustmodeldata&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\software\policies\microsoft\office\16.0\lync&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Trusted Domains (comma separated list): (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\software\policies\microsoft\office\16.0\lync&#x27; -Name &#x27;trustmodeldata&#x27; -Type String -Value &#x27;your value&#x27;
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>When Lync connects to an unknown domain, it needs explicit user consent.  A dialog is shown asking the user for confirmation on whether it should continue.</p>
+<p>This policy gives administrators the ability to provide trusted domain names.  If a domain name is added to this list, Lync will trust that domain and will not show the dialog requesting permission.  Multiple domain addresses as comma separated values can be provided.</p>
+<p>By setting this policy, Lync will not explicitly trust the default domains specified below.  It will exclusively trust the domain specified by the policy.</p>
+<p>Supported values:<br>  Not Configured (Default)/Disabled:  By default the following domains will be trusted:  &quot;lync.com, outlook.com, lync.glbdns.microsoft.com, and microsoftonline.com.&quot;<br>  Enabled:  The list of domains to be trusted.  For example: &quot;contoso.com, contoso.co.in&quot;</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_PolicyDisableNTCredentials.html">Require logon credentials</a><div class="snip">Requires the user to provide logon credentials for Microsoft Lync rather than automatically using the Windows…</div></li><li><a href="L_PolicyDisableNTCredentials_1.html">Require logon credentials</a><div class="snip">Requires the user to provide logon credentials for Microsoft Lync rather than automatically using the Windows…</div></li><li><a href="L_PolicyConfigurationMode.html">Specify server</a><div class="snip">Specifies how Microsoft Lync identifies the server. If you enable this policy setting, you must specify the s…</div></li><li><a href="L_PolicyConfigurationMode_1.html">Specify server</a><div class="snip">Specifies how Microsoft Lync identifies the server. If you enable this policy setting, you must specify the s…</div></li><li><a href="L_PolicyTrustModelData_1.html">Trusted Domain List</a><div class="snip">When Lync connects to an unknown domain, it needs explicit user consent. A dialog is shown asking the user fo…</div></li></ul><p>All 26 policies in <a href="../../browse/microsoft-office/skype-for-business-2016--microsoft-lync-feature-policies.html">Microsoft Lync Feature Policies</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

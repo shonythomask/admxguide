@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Default terminal application | Windows Terminal policy | ADMX Guide</title>
+<meta name="description" content="Select the default terminal application used in Windows. If you select Windows Terminal Preview and it is not installed the system will fall back to the l…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/windows-terminal/DefaultTerminalApplication.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Default terminal application | Windows Terminal policy | ADMX Guide">
+<meta property="og:description" content="Select the default terminal application used in Windows. If you select Windows Terminal Preview and it is not installed the system will fall back to the l…">
+<meta property="og:url" content="https://admxguide.com/policies/windows-terminal/DefaultTerminalApplication.html">
+<meta property="og:image" content="https://admxguide.com/social/windows-terminal.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Default terminal application | Windows Terminal policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/windows-terminal.png">
+<meta name="twitter:image:alt" content="Default terminal application | Windows Terminal policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Default terminal application", "description": "Select the default terminal application used in Windows. If you select Windows Terminal Preview and it is not installed the system will fall back to the l…", "url": "https://admxguide.com/policies/windows-terminal/DefaultTerminalApplication.html", "about": "Windows Terminal", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Windows Terminal", "item": "https://admxguide.com/browse/windows-terminal/index.html"}, {"@type": "ListItem", "position": 3, "name": "Windows Components", "item": "https://admxguide.com/browse/windows-terminal/windows-components.html"}, {"@type": "ListItem", "position": 4, "name": "Windows Terminal", "item": "https://admxguide.com/browse/windows-terminal/windows-components--windows-terminal.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/windows-terminal/index.html">Windows Terminal</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/windows-terminal/index.html">Windows Terminal</a> › <a href="../../browse/windows-terminal/windows-components.html">Windows Components</a> › <a href="../../browse/windows-terminal/windows-components--windows-terminal.html">Windows Terminal</a></div>
+<h1>Default terminal application</h1>
+
+<p><a class="open-link" href="../../apps/windows-terminal.html#DefaultTerminalApplication">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>DefaultTerminalApplication</code></td></tr><tr><th>Category</th><td><a href="../../browse/windows-terminal/windows-components--windows-terminal.html">Windows Components › Windows Terminal</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Windows Components › Windows Terminal</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>At least Windows 11 22H2 or Windows 10 22H2 (Build 19045.3031, KB5026435) with Windows Terminal 1.17</td></tr><tr><th>Source</th><td><code>WindowsTerminal.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\Console\%%Startup</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Select from the following options:</td><td><code>DelegationTerminal</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;{00000000-0000-0000-0000-000000000000}&quot;</code> — Automatic selection (Windows Terminal, if available)</li><li><code>&quot;{B23D10C0-E52E-411E-9D5B-C09FDF709C7D}&quot;</code> — Windows Console Host (legacy)</li><li><code>&quot;{E12CFF52-A866-4C77-9A90-F570A7AA2C6B}&quot;</code> — Windows Terminal</li><li><code>&quot;{86633F1F-6454-40EC-89CE-DA4EBA977EE2}&quot;</code> — Windows Terminal Preview (if available)</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Select from the following options:
+#   &quot;{00000000-0000-0000-0000-000000000000}&quot; = Automatic selection (Windows Terminal, if available)
+#   &quot;{B23D10C0-E52E-411E-9D5B-C09FDF709C7D}&quot; = Windows Console Host (legacy)
+#   &quot;{E12CFF52-A866-4C77-9A90-F570A7AA2C6B}&quot; = Windows Terminal
+#   &quot;{86633F1F-6454-40EC-89CE-DA4EBA977EE2}&quot; = Windows Terminal Preview (if available)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Console\%%Startup&#x27; -ValueName &#x27;DelegationTerminal&#x27; -Type String -Value &#x27;{00000000-0000-0000-0000-000000000000}&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Console\%%Startup&#x27; -ValueName &#x27;DelegationTerminal&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\Console\%%Startup&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Select from the following options:
+#   &quot;{00000000-0000-0000-0000-000000000000}&quot; = Automatic selection (Windows Terminal, if available)
+#   &quot;{B23D10C0-E52E-411E-9D5B-C09FDF709C7D}&quot; = Windows Console Host (legacy)
+#   &quot;{E12CFF52-A866-4C77-9A90-F570A7AA2C6B}&quot; = Windows Terminal
+#   &quot;{86633F1F-6454-40EC-89CE-DA4EBA977EE2}&quot; = Windows Terminal Preview (if available)
+Set-ItemProperty -Path &#x27;HKCU:\Console\%%Startup&#x27; -Name &#x27;DelegationTerminal&#x27; -Type String -Value &#x27;{00000000-0000-0000-0000-000000000000}&#x27;
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Select the default terminal application used in Windows.</p>
+<p>If you select Windows Terminal Preview and it is not installed the system will fall back to the legacy Windows Console Host. (Please note that the settings interfaces showing &quot;Let windows decide&quot; in this case as configuration.)</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="DisabledProfileSources.html">Disabled Profile Sources</a><div class="snip">Profiles will not be generated from any sources listed here. Source names can be arbitrary strings. Potential…</div></li></ul><p>All 2 policies in <a href="../../browse/windows-terminal/windows-components--windows-terminal.html">Windows Terminal</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

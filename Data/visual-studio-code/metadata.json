@@ -1,0 +1,11 @@
+{
+  "appId": "visual-studio-code",
+  "displayName": "Visual Studio Code",
+  "vendor": "Microsoft",
+  "policyCount": 64,
+  "sourceVersion": null,
+  "sourceFiles": [
+    "VSCode.admx"
+  ],
+  "lastUpdated": "2026-12-09"
+}

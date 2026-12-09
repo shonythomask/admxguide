@@ -1,0 +1,11 @@
+{
+  "appId": "collabora-office-libreoffice",
+  "displayName": "Collabora Office / LibreOffice",
+  "vendor": "Collabora Online",
+  "policyCount": 338,
+  "sourceVersion": null,
+  "sourceFiles": [
+    "Collabora-Office.admx"
+  ],
+  "lastUpdated": "2026-12-09"
+}

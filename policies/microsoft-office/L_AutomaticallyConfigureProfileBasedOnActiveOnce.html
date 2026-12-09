@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Automatically configure profile based on Active Directory Primary SMTP address (one-time only) | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting controls whether a user can create additional profiles and specify a different SMTP address, after the first profile is automatically…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_AutomaticallyConfigureProfileBasedOnActiveOnce.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Automatically configure profile based on Active Directory Primary SMTP address (one-time only) | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting controls whether a user can create additional profiles and specify a different SMTP address, after the first profile is automatically…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_AutomaticallyConfigureProfileBasedOnActiveOnce.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Automatically configure profile based on Active Directory Primary SMTP address (one-time only) | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Automatically configure profile based on Active Directory Primary SMTP address (one-time only) | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Automatically configure profile based on Active Directory Primary SMTP address (one-time only)", "description": "This policy setting controls whether a user can create additional profiles and specify a different SMTP address, after the first profile is automatically…", "url": "https://admxguide.com/policies/microsoft-office/L_AutomaticallyConfigureProfileBasedOnActiveOnce.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Outlook 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Account Settings", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016--account-settings.html"}, {"@type": "ListItem", "position": 5, "name": "Exchange", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016--account-settings--exchange.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016.html">Microsoft Outlook 2016</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016--account-settings.html">Account Settings</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016--account-settings--exchange.html">Exchange</a></div>
+<h1>Automatically configure profile based on Active Directory Primary SMTP address (one-time only)</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_AutomaticallyConfigureProfileBasedOnActiveOnce">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_AutomaticallyConfigureProfileBasedOnActiveOnce</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-outlook-2016--account-settings--exchange.html">Microsoft Outlook 2016 › Account Settings › Exchange</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Outlook 2016 › Account Settings › Exchange</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>outlk16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\outlook\autodiscover</code></td></tr><tr><th>Value name</th><td><code>zeroconfigexchangeonce</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\outlook\autodiscover]
+&quot;zeroconfigexchangeonce&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\outlook\autodiscover]
+&quot;zeroconfigexchangeonce&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\autodiscover&#x27; -ValueName &#x27;zeroconfigexchangeonce&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\autodiscover&#x27; -ValueName &#x27;zeroconfigexchangeonce&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\autodiscover&#x27; -ValueName &#x27;zeroconfigexchangeonce&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\autodiscover&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\autodiscover&#x27; -Name &#x27;zeroconfigexchangeonce&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\autodiscover&#x27; -Name &#x27;zeroconfigexchangeonce&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting controls whether a user can create additional profiles and specify a different SMTP address, after the first profile is automatically created using the user’s Active Directory Primary SMTP address.</p>
+<p>If you enable this policy setting, the first time a user creates a new profile, the user’s Active Directory Primary SMTP address is used for the profile. The user can only enter a profile name. The wizard used to configure specific profile settings is not shown to the user as the profile is created.</p>
+<p>After the first profile is created automatically, the user can manually create additional profiles. The wizard used to configure specific profile settings is shown to the user and the user can specify any SMTP address as the profile is created.</p>
+<p>Note: If you want the user’s Active Directory Primary SMTP address to always be used when creating a new profile, then use the “Automatically configure profile based on Active Directory Primary SMTP address” policy setting instead. If that policy setting is enabled, then it takes precedence over this policy setting.</p>
+<p>If you disable or don’t configure this policy setting, when a user creates a new profile, the wizard used to configure specific profile settings is shown to the user and the user can specify any SMTP address as the profile is created.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_OutlookEnableOfficeConfigServiceInAutodiscover.html">Allow Outlook Autodiscover to interact with Office Config Service</a><div class="snip">This policy setting determines whether Outlook can interact with the Office Config Service to get Autodiscove…</div></li><li><a href="L_AuthenticationwithExchangeServer.html">Authentication with Exchange Server</a><div class="snip">This policy setting controls which authentication method Outlook uses to authenticate with Microsoft Exchange…</div></li><li><a href="L_AlwaysUseMSOAuthForAutodiscover.html">Autodiscover is always capable of using modern authentication</a><div class="snip">This policy setting controls whether Autodiscover is always capable of using modern authentication, regardles…</div></li><li><a href="L_AutomaticallyConfigureProfileBasedOnActive.html">Automatically configure profile based on Active Directory Primary SMTP address</a><div class="snip">This policy setting controls whether a user’s Active Directory Primary SMTP address is automatically used whe…</div></li><li><a href="L_CachedExchangelowbandwidththreshold.html">Cached Exchange low bandwidth threshold</a><div class="snip">Specifies the bit rate threshold value. If the bit rate of the active network connection is below this value,…</div></li><li><a href="L_EnableExchangeOverInternetUserInterface.html">Configure Outlook Anywhere user interface options</a><div class="snip">This policy setting allows you to determine whether users can view and change user interface (UI) options for…</div></li><li><a href="L_OutlookDisableAutoDiscover.html">Disable AutoDiscover</a><div class="snip">This policy setting allows you to disable AutoDiscover. If you enable this policy setting, you can select one…</div></li><li><a href="L_DisableRpcTransportFallback.html">Disable connection fallback between protocols</a><div class="snip">This policy setting allows you to control the connection transport fallback behavior in Outlook when it attem…</div></li></ul><p>All 33 policies in <a href="../../browse/microsoft-office/microsoft-outlook-2016--account-settings--exchange.html">Exchange</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

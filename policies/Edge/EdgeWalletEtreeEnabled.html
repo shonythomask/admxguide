@@ -1,50 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Edge Wallet E-Tree Enabled | ADMX Guide</title>
-
-<meta name="description" content="Edge Wallet E-Tree Enabled ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Edge Wallet E-Tree Enabled (deprecated) (EdgeWalletEtreeEnabled) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release. This policy is deprecated because the E-Tre…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/EdgeWalletEtreeEnabled.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Edge Wallet E-Tree Enabled (deprecated) (EdgeWalletEtreeEnabled) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release. This policy is deprecated because the E-Tre…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/EdgeWalletEtreeEnabled.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Edge Wallet E-Tree Enabled (deprecated) (EdgeWalletEtreeEnabled) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Edge Wallet E-Tree Enabled (deprecated) (EdgeWalletEtreeEnabled) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Edge Wallet E-Tree Enabled (deprecated)", "description": "DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release. This policy is deprecated because the E-Tre…", "url": "https://admxguide.com/policies/edge/EdgeWalletEtreeEnabled.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
+<h1>Edge Wallet E-Tree Enabled (deprecated)</h1>
 
-<div style="padding:40px;max-width:900px;margin:auto">
+<p><a class="open-link" href="../../apps/edge.html#EdgeWalletEtreeEnabled">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>EdgeWalletEtreeEnabled</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 117, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value name</th><td><code>EdgeWalletEtreeEnabled</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
 
-<h1>Edge Wallet E-Tree Enabled</h1>
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Category</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;EdgeWalletEtreeEnabled&quot;=dword:00000001
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;EdgeWalletEtreeEnabled&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Scope</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;EdgeWalletEtreeEnabled&quot;=dword:00000000
 
-<p>Both</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;EdgeWalletEtreeEnabled&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Registry Key</h3>
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;EdgeWalletEtreeEnabled&#x27; -Type DWord -Value 1
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;EdgeWalletEtreeEnabled&#x27; -Type DWord -Value 0
 
-<h3>Description</h3>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;EdgeWalletEtreeEnabled&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<p>The Edge Wallet E-Tree feature in Microsoft Edge allows users to plant a E-Tree for their own.
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;EdgeWalletEtreeEnabled&#x27; -Type DWord -Value 1
 
-If you enable or don't configure this policy, users can use the Edge Wallet E-Tree feature.
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;EdgeWalletEtreeEnabled&#x27; -Type DWord -Value 0
 
-If you disable this policy, users can't use the Edge Wallet E-Tree feature.</p>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release.</p>
+<p>This policy is deprecated because the E-Tree feature has been removed from Microsoft Edge.</p>
+<p>If you enable or don&#x27;t configure this policy, users can use the Edge Wallet E-Tree feature.</p>
+<p>If you disable this policy, users can&#x27;t use the Edge Wallet E-Tree feature.</p></div>
 
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="TargetBlankImpliesNoOpener.html">Do not set window.opener for links targeting _blank (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 102. If you enable this policy or lea…</div></li><li><a href="DoubleClickCloseTabEnabled.html">Double Click feature in Microsoft Edge enabled (only available in China)</a><div class="snip">This policy lets you configure the double click feature in Microsoft Edge. Double Click lets users close a ta…</div></li><li><a href="DynamicCodeSettings.html">Dynamic Code Settings</a><div class="snip">This policy controls the dynamic code settings for Microsoft Edge. Disabling dynamic code improves the securi…</div></li><li><a href="Edge3PSerpTelemetryEnabled.html">Edge 3P SERP Telemetry Enabled</a><div class="snip">Edge3P Telemetry in Microsoft Edge captures the searches that a user does on third-party search providers wit…</div></li><li><a href="TripleDESEnabled.html">Enable 3DES cipher suites in TLS (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 96. This policy was removed in versio…</div></li><li><a href="TLS13HardeningForLocalAnchorsEnabled.html">Enable a TLS 1.3 security feature for local trust anchors (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 85. This policy doesn&#x27;t work because…</div></li><li><a href="WebAudioOutputBufferingEnabled.html">Enable adaptive buffering for Web Audio</a><div class="snip">This policy determines whether the browser enables adaptive buffering for Web Audio. Adaptive buffering can r…</div></li><li><a href="AdditionalSearchBoxEnabled.html">Enable additional search box in browser</a><div class="snip">A search box is another text input field located next to the address bar in a web browser. It allows users to…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

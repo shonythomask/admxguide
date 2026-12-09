@@ -1,127 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Configure Web Content Filtering | ADMX Guide</title>
-
-<meta name="description" content="Configure Web Content Filtering ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Configure Web Content Filtering | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Configure this policy to block access to specific categories of websites in Microsoft Edge on Windows devices. Web Content Filtering is available exclusiv…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/WebContentFilteringBlockedCategories.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configure Web Content Filtering | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Configure this policy to block access to specific categories of websites in Microsoft Edge on Windows devices. Web Content Filtering is available exclusiv…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/WebContentFilteringBlockedCategories.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configure Web Content Filtering | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Configure Web Content Filtering | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configure Web Content Filtering", "description": "Configure this policy to block access to specific categories of websites in Microsoft Edge on Windows devices. Web Content Filtering is available exclusiv…", "url": "https://admxguide.com/policies/edge/WebContentFilteringBlockedCategories.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Configure Web Content Filtering</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#WebContentFilteringBlockedCategories">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>WebContentFilteringBlockedCategories</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 135, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>List of blocked categories</td><td>—<div class="sub">Key: <code>Software\Policies\Microsoft\Edge\WebContentFilteringBlockedCategories</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# List of blocked categories
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\WebContentFilteringBlockedCategories&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\WebContentFilteringBlockedCategories&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\WebContentFilteringBlockedCategories&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# List of blocked categories
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\WebContentFilteringBlockedCategories&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Configure this policy to block access to specific categories of websites in Microsoft Edge on Windows devices. Web Content Filtering is available exclusively in Microsoft Edge on Windows and requires the appropriate Microsoft 365 licensing.</p>
+<p>When this policy is enabled, users are blocked from accessing URLs that fall within the defined list of content categories. You can configure this by adding Category Strings to the list of blocked categories.</p>
+<p>If the policy is not configured or is disabled, no categories will be blocked.</p>
+<p>To view the list of supported content categories, including each Category String and its definition, refer to: https://learn.microsoft.com/defender-endpoint/web-content-filtering?view=o365-worldwide#category-definitions</p>
+<p>To block a specific URL outside of a category, use the “Block access to a list of URLs” policy.</p>
+<p>To allow a specific URL that falls under a blocked category, use the “Define a list of allowed URLs” policy.</p>
+<p>Note: This policy is supported only when deployed through the Edge management service, not via Microsoft Intune.</p>
+<p>To use this policy, your organization must have one of the following licenses:<br>- Microsoft 365 A1, A3, or A5<br>- Microsoft 365 Business Premium<br>- Microsoft 365 Business Basic or Standard with Intune Plan 1 or Plan 2</p>
+<p>Policy options mapping:</p>
+<p>* chat (chat) = Chat</p>
+<p>* child_abuse_images (child_abuse_images) = Child Abuse Images</p>
+<p>* criminal_activity (criminal_activity) = Criminal Activity</p>
+<p>* download_sites (download_sites) = Download Sites</p>
+<p>* gambling (gambling) = Gambling</p>
+<p>* games (games) = Games</p>
+<p>* hacking (hacking) = Hacking</p>
+<p>* hate_and_intolerance (hate_and_intolerance) = Hate and Intolerance</p>
+<p>* illegal_drug (illegal_drug) = Illegal Drug</p>
+<p>* illegal_software (illegal_software) = Illegal Software</p>
+<p>* image_sharing (image_sharing) = Image Sharing</p>
+<p>* instant_messaging (instant_messaging) = Instant Messaging</p>
+<p>* nudity (nudity) = Nudity</p>
+<p>* peer_to_peer (peer_to_peer) = Peer to Peer</p>
+<p>* pornography_or_sexually_explicit (pornography_or_sexually_explicit) = Pornography or Sexually Explicit</p>
+<p>* professional_networking (professional_networking) = Professional Networking</p>
+<p>* self_harm (self_harm) = Self Harm</p>
+<p>* sex_education (sex_education) = Sex Education</p>
+<p>* social_networking (social_networking) = Social Networking</p>
+<p>* streaming_and_downloads (streaming_and_downloads) = Streaming Media and Downloads</p>
+<p>* tasteless (tasteless) = Tasteless</p>
+<p>* violence (violence) = Violence</p>
+<p>* weapons (weapons) = Weapons</p>
+<p>* web_based_email (web_based_email) = Web Based Email</p>
+<p>* gen_ai (gen_ai) = Gen AI</p>
+<p>* shopping (shopping) = Shopping</p>
+<p>* 3p_search_engines (3p_search_engines) = 3P Search Engines</p>
+<p>* none (none) = None</p>
+<p>Use the preceding information when configuring this policy.</p>
+<p>Example value:</p>
+<p>gambling<br>streaming_and_downloads<br>games</p></div>
 
-<h3>Description</h3>
-
-<p>Configure this policy to block access to specific categories of websites in Microsoft Edge on Windows devices. Web Content Filtering is available exclusively in Microsoft Edge on Windows and requires the appropriate Microsoft 365 licensing.
-
-When this policy is enabled, users are blocked from accessing URLs that fall within the defined list of content categories. You can configure this by adding Category Strings to the list of blocked categories.
-
-If the policy is not configured or is disabled, no categories will be blocked.
-
-To view the list of supported content categories, including each Category String and its definition, refer to: https://learn.microsoft.com/en-us/defender-endpoint/web-content-filtering?view=o365-worldwide#category-definitions
-
-To block a specific URL outside of a category, use the “Block access to a list of URLs” policy.
-
-To allow a specific URL that falls under a blocked category, use the “Define a list of allowed URLs” policy.
-
-Note: This policy is supported only when deployed through the Edge management service, not via Microsoft Intune.
-
-To use this policy, your organization must have one of the following licenses:
-- Microsoft 365 A1, A3, or A5
-- Microsoft 365 Business Premium
-- Microsoft 365 Business Basic or Standard with Intune Plan 1 or Plan 2
-
-Policy options mapping:
-
-* chat (chat) = Chat
-
-* child_abuse_images (child_abuse_images) = Child Abuse Images
-
-* criminal_activity (criminal_activity) = Criminal Activity
-
-* download_sites (download_sites) = Download Sites
-
-* gambling (gambling) = Gambling
-
-* games (games) = Games
-
-* hacking (hacking) = Hacking
-
-* hate_and_intolerance (hate_and_intolerance) = Hate and Intolerance
-
-* illegal_drug (illegal_drug) = Illegal Drug
-
-* illegal_software (illegal_software) = Illegal Software
-
-* image_sharing (image_sharing) = Image Sharing
-
-* instant_messaging (instant_messaging) = Instant Messaging
-
-* nudity (nudity) = Nudity
-
-* peer_to_peer (peer_to_peer) = Peer to Peer
-
-* pornography_or_sexually_explicit (pornography_or_sexually_explicit) = Pornography or Sexually Explicit
-
-* professional_networking (professional_networking) = Professional Networking
-
-* self_harm (self_harm) = Self Harm
-
-* sex_education (sex_education) = Sex Education
-
-* social_networking (social_networking) = Social Networking
-
-* streaming_and_downloads (streaming_and_downloads) = Streaming Media and Downloads
-
-* tasteless (tasteless) = Tasteless
-
-* violence (violence) = Violence
-
-* weapons (weapons) = Weapons
-
-* web_based_email (web_based_email) = Web Based Email
-
-* gen_ai (gen_ai) = Gen AI
-
-* shopping (shopping) = Shopping
-
-* none (none) = None
-
-Use the preceding information when configuring this policy.
-
-Example value:
-
-gambling
-streaming_and_downloads
-games</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="InternetExplorerIntegrationWindowOpenWidthAdjustment.html">Configure the pixel adjustment between window.open widths sourced from IE mode pages vs. Edge mode pages</a><div class="snip">This setting lets you specify a custom adjustment to the width of popup windows generated via window.open fro…</div></li><li><a href="ConfigureShare.html">Configure the Share experience</a><div class="snip">If you set this policy to &#x27;ShareAllowed&#x27; (the default), users can access the Share experience from the Settin…</div></li><li><a href="ConfigureViewInFileExplorer.html">Configure the View in File Explorer feature for SharePoint pages in Microsoft Edge</a><div class="snip">This setting allows you to configure the View in File Explorer capability for file management in SharePoint O…</div></li><li><a href="AllowTrackingForUrls.html">Configure tracking prevention exceptions for specific sites</a><div class="snip">Configure the list of URL patterns that are excluded from tracking prevention. If you configure this policy,…</div></li><li><a href="NonRemovableProfileEnabled.html">Configure whether a user always has a default profile automatically signed in with their work or school account</a><div class="snip">This policy determines if a user can remove the Microsoft Edge profile automatically signed in with a user&#x27;s…</div></li><li><a href="InternetExplorerIntegrationComplexNavDataTypes.html">Configure whether form data and HTTP headers will be sent when entering or exiting Internet Explorer mode</a><div class="snip">From Microsoft Edge version 96, navigations that switch between Internet Explorer mode and Microsoft Edge inc…</div></li><li><a href="ForceCertificatePromptsOnMultipleMatches.html">Configure whether Microsoft Edge should automatically select a certificate when there are multiple certificate matches for a site configured with &quot;AutoSelectCertificateForUrls&quot; (deprecated)</a><div class="snip">DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release…</div></li><li><a href="VerticalTabsAllowed.html">Configures availability of a vertical layout for tabs on the side of the browser</a><div class="snip">Configures whether a user can access an alternative layout where tabs are vertically aligned on the side of t…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

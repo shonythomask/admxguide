@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Configure component updates | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Controls component updates in Microsoft Edge. If you set this policy to &#x27;AllComponentUpdates&#x27; (0), updates are enabled for all components. If you set this…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/ComponentUpdatesMode.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configure component updates | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Controls component updates in Microsoft Edge. If you set this policy to &#x27;AllComponentUpdates&#x27; (0), updates are enabled for all components. If you set this…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/ComponentUpdatesMode.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configure component updates | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Configure component updates | Microsoft Edge policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configure component updates", "description": "Controls component updates in Microsoft Edge. If you set this policy to 'AllComponentUpdates' (0), updates are enabled for all components. If you set this…", "url": "https://admxguide.com/policies/edge/ComponentUpdatesMode.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
+<h1>Configure component updates</h1>
+
+<p><a class="open-link" href="../../apps/edge.html#ComponentUpdatesMode">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>ComponentUpdatesMode</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 158, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Configure component updates</td><td><code>ComponentUpdatesMode</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Enable updates for all components</li><li><code>1</code> — Enable updates for only critical components</li><li><code>2</code> — Disable updates for all components (not recommended)</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Configure component updates
+#   0 = Enable updates for all components
+#   1 = Enable updates for only critical components
+#   2 = Disable updates for all components (not recommended)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ComponentUpdatesMode&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ComponentUpdatesMode&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Configure component updates
+#   0 = Enable updates for all components
+#   1 = Enable updates for only critical components
+#   2 = Disable updates for all components (not recommended)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;ComponentUpdatesMode&#x27; -Type DWord -Value 0
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Controls component updates in Microsoft Edge.</p>
+<p>If you set this policy to &#x27;AllComponentUpdates&#x27; (0), updates are enabled for all components.</p>
+<p>If you set this policy to &#x27;CriticalComponentUpdatesOnly&#x27; (1), updates are enabled only for critical components. This preserves the existing component exemptions that apply when ComponentUpdatesEnabled is set to false.</p>
+<p>If you set this policy to &#x27;NoComponentUpdates&#x27; (2), updates are disabled for all components, including critical components.</p>
+<p>When this policy is configured with a supported value, it takes precedence over ComponentUpdatesEnabled, whether that policy is enabled, disabled, or not configured. If you don&#x27;t configure this policy, ComponentUpdatesEnabled controls component updates. If neither policy is configured, updates are enabled for all components. If you configure an invalid value, a policy error is reported and ComponentUpdatesEnabled controls component updates instead.</p>
+<p>This policy applies to scheduled and on-demand component updates. Already installed components are not removed.</p>
+<p>Disabling all component updates prevents updates to critical security components, including certificate revocation lists and security lists. This can prevent timely delivery of security fixes and is not recommended.</p>
+<p>Restart the application for policy changes to take effect. This policy does not disable application updates, extension updates, or all network communication. Update checks can still report that component updates are disabled.</p>
+<p>Older application versions that don&#x27;t support this policy continue to follow ComponentUpdatesEnabled. They can&#x27;t disable updates to all components through that policy because exempt components remain eligible for updates.</p>
+<p>Policy options mapping:</p>
+<p>* AllComponentUpdates (0) = Enable updates for all components</p>
+<p>* CriticalComponentUpdatesOnly (1) = Enable updates for only critical components</p>
+<p>* NoComponentUpdates (2) = Disable updates for all components (not recommended)</p>
+<p>Use the preceding information when configuring this policy.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="AddressBarEditingEnabled.html">Configure address bar editing</a><div class="snip">If you enable or don&#x27;t configure this policy, users can change the URL in the address bar. If you disable thi…</div></li><li><a href="AutomaticHttpsDefault.html">Configure Automatic HTTPS (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 139. This policy lets you manage sett…</div></li><li><a href="ConfigureOnPremisesAccountAutoSignIn.html">Configure automatic sign in with an Active Directory domain account when there is no Azure AD domain account</a><div class="snip">Enables the use of Azure Active Directory (Azure AD) accounts for automatic sign in if your users&#x27; machines a…</div></li><li><a href="BrowserCodeIntegritySetting.html">Configure browser process code integrity guard setting</a><div class="snip">This policy controls the use of code integrity guard in the browser process, which only allows Microsoft sign…</div></li><li><a href="ConfigureDoNotTrack.html">Configure Do Not Track</a><div class="snip">Specify whether to send Do Not Track requests to websites that ask for tracking info. Do Not Track requests l…</div></li><li><a href="InternetExplorerIntegrationEnhancedHangDetection.html">Configure enhanced hang detection for Internet Explorer mode</a><div class="snip">Enhanced hang detection is a more granular approach to detecting hung webpages in Internet Explorer mode than…</div></li><li><a href="ManagedFavorites.html">Configure favorites</a><div class="snip">Configures a list of managed favorites. The policy creates a list of favorites. Each favorite contains the ke…</div></li><li><a href="InternetExplorerIntegrationSiteListRefreshInterval.html">Configure how frequently the Enterprise Mode Site List is refreshed</a><div class="snip">This setting lets you specify a custom refresh interval for the Enterprise Mode Site List. The refresh interv…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

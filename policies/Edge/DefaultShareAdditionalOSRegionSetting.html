@@ -1,70 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Set the default "share additional operating system region" setting | ADMX Guide</title>
-
-<meta name="description" content="Set the default "share additional operating system region" setting ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Set the default &quot;share additional operating system region&quot; setting (DefaultShareAdditionalOSRegionSetting) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="This policy controls the default value for the &quot;share additional operating system region&quot; setting in Microsoft Edge. The &quot;share additional operating syste…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/DefaultShareAdditionalOSRegionSetting.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Set the default &quot;share additional operating system region&quot; setting (DefaultShareAdditionalOSRegionSetting) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="This policy controls the default value for the &quot;share additional operating system region&quot; setting in Microsoft Edge. The &quot;share additional operating syste…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/DefaultShareAdditionalOSRegionSetting.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Set the default &quot;share additional operating system region&quot; setting (DefaultShareAdditionalOSRegionSetting) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Set the default &quot;share additional operating system region&quot; setting (DefaultShareAdditionalOSRegionSetting) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Set the default \"share additional operating system region\" setting", "description": "This policy controls the default value for the \"share additional operating system region\" setting in Microsoft Edge. The \"share additional operating syste…", "url": "https://admxguide.com/policies/edge/DefaultShareAdditionalOSRegionSetting.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
+<h1>Set the default &quot;share additional operating system region&quot; setting</h1>
 
-<div style="padding:40px;max-width:900px;margin:auto">
+<p><a class="open-link" href="../../apps/edge.html#DefaultShareAdditionalOSRegionSetting">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>DefaultShareAdditionalOSRegionSetting</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 108, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>&#x27;Set the default &quot;share additional operating system region&quot; setting</td><td><code>DefaultShareAdditionalOSRegionSetting</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Limited</li><li><code>1</code> — Always share the OS Regional format</li><li><code>2</code> — Never share the OS Regional format</li></ul></td></tr></tbody></table>
 
-<h1>Set the default "share additional operating system region" setting</h1>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Category</h3>
+# Enable and set the option(s)
+# &#x27;Set the default &quot;share additional operating system region&quot; setting
+#   0 = Limited
+#   1 = Always share the OS Regional format
+#   2 = Never share the OS Regional format
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;DefaultShareAdditionalOSRegionSetting&#x27; -Type DWord -Value 0
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;DefaultShareAdditionalOSRegionSetting&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Scope</h3>
+# Set the option(s)
+# &#x27;Set the default &quot;share additional operating system region&quot; setting
+#   0 = Limited
+#   1 = Always share the OS Regional format
+#   2 = Never share the OS Regional format
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;DefaultShareAdditionalOSRegionSetting&#x27; -Type DWord -Value 0
 
-<p>Both</p>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy controls the default value for the &quot;share additional operating system region&quot; setting in Microsoft Edge.</p>
+<p>The &quot;share additional operating system region&quot; Microsoft Edge setting controls whether the OS Regional format setting is shared with the web through the default JavaScript locale. If shared, websites can query the OS Regional format using JavaScript code, for example; &quot;Intl.DateTimeFormat().resolvedOptions().locale&quot;. The default value for the setting is &quot;Limited&quot;.</p>
+<p>If you set this policy to &quot;Limited&quot;, the OS Regional format is shared only if its language part matches the Microsoft Edge display language.</p>
+<p>If you set this policy to &quot;Always&quot;, the OS Regional format is always shared. This value could cause unexpected website behavior if the OS Regional format language is different from the Microsoft Edge display language. For example, if a website uses the JavaScript default locale to format dates, the names of the days and months are displayed in one language while the surrounding text is displayed in another language.</p>
+<p>If you set this policy to &quot;Never&quot;, the OS Regional format is never shared.</p>
+<p>Example 1: In this example the OS Regional format is set to &quot;en-GB&quot;, and the browser display language is set to &quot;en-US&quot;. Then the OS Regional format is shared if the policy is set to &quot;Limited&quot;, or &quot;Always&quot;.</p>
+<p>Example 2: In this example the OS Regional format is set to &quot;es-MX&quot;, and the browser display language is set to &quot;en-US&quot;. Then the OS Regional format is shared if the policy is set to &quot;Always&quot;; however, the OS Regional format isn&#x27;t shared if the policy is set to &quot;Limited&quot;.</p>
+<p>For more information about this setting, see https://go.microsoft.com/fwlink/?linkid=2222282.</p>
+<p>Policy options mapping:</p>
+<p>* Limited (0) = Limited</p>
+<p>* Always (1) = Always share the OS Regional format</p>
+<p>* Never (2) = Never share the OS Regional format</p>
+<p>Use the preceding information when configuring this policy.</p></div>
 
-<h3>Registry Key</h3>
-
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>This policy controls the default value for the "share additional operating system region" setting in Microsoft Edge.
-
-The "share additional operating system region" Microsoft Edge setting controls whether the OS Regional format setting will be shared with the web through the default JavaScript locale. If shared, websites will be able to query the OS Regional format using JavaScript code, for example; "Intl.DateTimeFormat().resolvedOptions().locale". The default value for the setting is "Limited".
-
-If you set this policy to "Limited", the OS Regional format will only be shared if its language part matches the Microsoft Edge display language.
-
-If you set this policy to "Always", the OS Regional format will always be shared. This value could cause unexpected website behavior if the OS Regional format language is different from the Microsoft Edge display language. For example, if a website uses the JavaScript default locale to format dates, the names of the days and months can be displayed in one language while the surrounding text is displayed in another language.
-
-If you set this policy to "Never", the OS Regional format will never be shared.
-
-Example 1: In this example the OS Regional format is set to "en-GB" and the browser display language is set to "en-US". Then the OS Regional format will be shared if the policy is set to "Limited", or "Always".
-
-Example 2: In this example the OS Regional format is set to "es-MX" and the browser display language is set to "en-US". Then the OS Regional format will be shared if the policy is set to "Always" but will not if the policy is set to "Limited".
-
-For more information about this setting, see https://go.microsoft.com/fwlink/?linkid=2222282
-
-Policy options mapping:
-
-* Limited (0) = Limited
-
-* Always (1) = Always share the OS Regional format
-
-* Never (2) = Never share the OS Regional format
-
-Use the preceding information when configuring this policy.</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="DiskCacheSize.html">Set disk cache size, in bytes</a><div class="snip">This policy configures the disk cache size in Microsoft Edge. If you enable this policy, Microsoft Edge uses…</div></li><li><a href="DownloadDirectory.html">Set download directory</a><div class="snip">Configures the directory to use when downloading files. If you enable this policy, Microsoft Edge uses the pr…</div></li><li><a href="TotalMemoryLimitMb.html">Set limit on megabytes of memory a single Microsoft Edge instance can use</a><div class="snip">Configures the amount of memory that a single Microsoft Edge instance can use before tabs start getting disca…</div></li><li><a href="DefaultBrowserSettingEnabled.html">Set Microsoft Edge as default browser</a><div class="snip">If you set this policy to True, Microsoft Edge always checks whether it&#x27;s the default browser on startup and,…</div></li><li><a href="RoamingProfileLocation.html">Set the roaming profile directory</a><div class="snip">Configures the directory to use to store the roaming copy of profiles. If you enable this policy, Microsoft E…</div></li><li><a href="UserDataDir.html">Set the user data directory</a><div class="snip">Set the directory to use for storing user data. If you enable this policy, Microsoft Edge uses the specified…</div></li><li><a href="WPADQuickCheckEnabled.html">Set WPAD optimization</a><div class="snip">Allows you to turn off WPAD (Web Proxy Auto-Discovery) optimization in Microsoft Edge. If you disable this po…</div></li><li><a href="ManagedConfigurationPerOrigin.html">Sets managed configuration values for websites to specific origins</a><div class="snip">Setting this policy defines the return value of Managed Configuration API for given origin. Managed Configura…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

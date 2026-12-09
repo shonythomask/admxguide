@@ -1,55 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Block sleeping tabs on specific sites | ADMX Guide</title>
-
-<meta name="description" content="Block sleeping tabs on specific sites ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Block sleeping tabs on specific sites (SleepingTabsBlockedForUrls_recommended) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Define a list of sites, based on URL patterns, that aren&#x27;t allowed to be put to sleep by sleeping tabs. Sites in this list are also excluded from other pe…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/SleepingTabsBlockedForUrls_recommended.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Block sleeping tabs on specific sites (SleepingTabsBlockedForUrls_recommended) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Define a list of sites, based on URL patterns, that aren&#x27;t allowed to be put to sleep by sleeping tabs. Sites in this list are also excluded from other pe…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/SleepingTabsBlockedForUrls_recommended.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Block sleeping tabs on specific sites (SleepingTabsBlockedForUrls_recommended) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Block sleeping tabs on specific sites (SleepingTabsBlockedForUrls_recommended) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Block sleeping tabs on specific sites", "description": "Define a list of sites, based on URL patterns, that aren't allowed to be put to sleep by sleeping tabs. Sites in this list are also excluded from other pe…", "url": "https://admxguide.com/policies/edge/SleepingTabsBlockedForUrls_recommended.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Edge - Default Settings (users can override)", "item": "https://admxguide.com/browse/edge/microsoft-edge-default-settings-users-can-override.html"}, {"@type": "ListItem", "position": 4, "name": "Sleeping tabs settings", "item": "https://admxguide.com/browse/edge/microsoft-edge-default-settings-users-can-override--sleeping-tabs-settings.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge-default-settings-users-can-override.html">Microsoft Edge - Default Settings (users can override)</a> › <a href="../../browse/edge/microsoft-edge-default-settings-users-can-override--sleeping-tabs-settings.html">Sleeping tabs settings</a></div>
 <h1>Block sleeping tabs on specific sites</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#SleepingTabsBlockedForUrls_recommended">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>SleepingTabsBlockedForUrls_recommended</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge-default-settings-users-can-override--sleeping-tabs-settings.html">Microsoft Edge - Default Settings (users can override) › Sleeping tabs settings</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge - Default Settings (users can override) › Sleeping tabs settings</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge - Default Settings (users can override) › Sleeping tabs settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 88, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge\Recommended</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge\Recommended</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Block sleeping tabs on specific sites</td><td>—<div class="sub">Key: <code>Software\Policies\Microsoft\Edge\Recommended\SleepingTabsBlockedForUrls</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge - Default Settings (users can override) > Sleeping tabs settings</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Block sleeping tabs on specific sites
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\Recommended\SleepingTabsBlockedForUrls&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\Recommended\SleepingTabsBlockedForUrls&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\Recommended\SleepingTabsBlockedForUrls&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Block sleeping tabs on specific sites
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\Recommended\SleepingTabsBlockedForUrls&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
 
-<p>HKLM\Software\Policies\Microsoft\Edge\Recommended</p>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Define a list of sites, based on URL patterns, that aren&#x27;t allowed to be put to sleep by sleeping tabs. Sites in this list are also excluded from other performance optimizations like energy saver and tab discard.</p>
+<p>This list applies regardless of the &#x27;SleepingTabsEnabled&#x27; (Configure sleeping tabs) policy setting.</p>
+<p>If you don&#x27;t configure this policy, all sites are eligible to be put to sleep unless the user&#x27;s personal configuration or a site list maintained by Microsoft Edge blocks them.</p>
+<p>Example value:</p>
+<p>https://www.contoso.com<br>[*.]contoso.edu</p></div>
 
-<h3>Description</h3>
-
-<p>Define a list of sites, based on URL patterns, that are not allowed to be put to sleep by sleeping tabs. Sites in this list are also excluded from other performance optimizations like efficiency mode and tab discard.
-
-If the policy 'SleepingTabsEnabled' (Configure sleeping tabs) is disabled, this list is not used and no sites will be put to sleep automatically.
-
-If you don't configure this policy, all sites will be eligible to be put to sleep unless the user's personal configuration blocks them.
-
-Example value:
-
-https://www.contoso.com
-[*.]contoso.edu</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="AutoDiscardSleepingTabsEnabled_recommended.html">Configure auto discard sleeping tabs</a><div class="snip">This policy setting lets you configure whether to turn on auto discard. Auto discard reduces memory usage by…</div></li><li><a href="SleepingTabsEnabled_recommended.html">Configure sleeping tabs</a><div class="snip">This policy setting lets you configure whether to turn on sleeping tabs. Sleeping tabs reduces CPU, battery,…</div></li><li><a href="SleepingTabsTimeout_recommended.html">Set the background tab inactivity timeout for sleeping tabs</a><div class="snip">This policy setting lets you configure the timeout, in seconds, after which inactive background tabs are auto…</div></li></ul><p>All 4 policies in <a href="../../browse/edge/microsoft-edge-default-settings-users-can-override--sleeping-tabs-settings.html">Sleeping tabs settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

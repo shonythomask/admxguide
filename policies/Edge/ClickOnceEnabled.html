@@ -1,56 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Allow users to open files using the ClickOnce protocol | ADMX Guide</title>
-
-<meta name="description" content="Allow users to open files using the ClickOnce protocol ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Allow users to open files using the ClickOnce protocol | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Allow users to open files using the ClickOnce protocol. The ClickOnce protocol allows websites to request that the browser open files from a specific URL…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/ClickOnceEnabled.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Allow users to open files using the ClickOnce protocol | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Allow users to open files using the ClickOnce protocol. The ClickOnce protocol allows websites to request that the browser open files from a specific URL…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/ClickOnceEnabled.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Allow users to open files using the ClickOnce protocol | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Allow users to open files using the ClickOnce protocol | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Allow users to open files using the ClickOnce protocol", "description": "Allow users to open files using the ClickOnce protocol. The ClickOnce protocol allows websites to request that the browser open files from a specific URL…", "url": "https://admxguide.com/policies/edge/ClickOnceEnabled.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Allow users to open files using the ClickOnce protocol</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#ClickOnceEnabled">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>ClickOnceEnabled</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 78, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value name</th><td><code>ClickOnceEnabled</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Scope</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;ClickOnceEnabled&quot;=dword:00000001
 
-<p>Both</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;ClickOnceEnabled&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Registry Key</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;ClickOnceEnabled&quot;=dword:00000000
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;ClickOnceEnabled&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Description</h3>
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ClickOnceEnabled&#x27; -Type DWord -Value 1
 
-<p>Allow users to open files using the ClickOnce protocol. The ClickOnce protocol allows websites to request that the browser open files from a specific URL using the ClickOnce file handler on the user's computer or device.
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ClickOnceEnabled&#x27; -Type DWord -Value 0
 
-If you enable this policy, users can open files using the ClickOnce protocol. This policy overrides the user's ClickOnce setting in the edge://flags/ page.
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ClickOnceEnabled&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-If you disable this policy, users can't open files using the ClickOnce protocol. Instead, the file will be saved to the file system using the browser. This policy overrides the user's ClickOnce setting in the edge://flags/ page.
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;ClickOnceEnabled&#x27; -Type DWord -Value 1
 
-If you don't configure this policy, users with Microsoft Edge versions before Microsoft Edge 87 can't open files using the ClickOnce protocol by default. However, they have the option to enable the use of the ClickOnce protocol with the edge://flags/ page. Users with Microsoft Edge versions 87 and later can open files using the ClickOnce protocol by default but have the option to disable the ClickOnce protocol with edge://flags/ page.
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;ClickOnceEnabled&#x27; -Type DWord -Value 0
 
-Disabling ClickOnce may prevent ClickOnce applications (.application files) from launching properly.
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Allow users to open files using the ClickOnce protocol. The ClickOnce protocol allows websites to request that the browser open files from a specific URL using the ClickOnce file handler on the user&#x27;s computer or device.</p>
+<p>If you enable this policy, users can open files using the ClickOnce protocol. This policy overrides the user&#x27;s ClickOnce setting in the edge://flags/ page.</p>
+<p>If you disable this policy, users can&#x27;t open files using the ClickOnce protocol. Instead, the file is saved to the file system using the browser. This policy overrides the user&#x27;s ClickOnce setting in the edge://flags/ page.</p>
+<p>If you don&#x27;t configure this policy, users with Microsoft Edge versions before Microsoft Edge 87 can&#x27;t open files using the ClickOnce protocol by default. However, they can enable the use of the ClickOnce protocol with the edge://flags/ page. Users with Microsoft Edge versions 87 and later can open files using the ClickOnce protocol by default but can disable the ClickOnce protocol with edge://flags/ page.</p>
+<p>Disabling ClickOnce can prevent ClickOnce applications (.application files) from launching properly.</p>
+<p>For more information about ClickOnce, see https://go.microsoft.com/fwlink/?linkid=2103872 and https://go.microsoft.com/fwlink/?linkid=2099880.</p></div>
 
-For more information about ClickOnce, see https://go.microsoft.com/fwlink/?linkid=2103872 and https://go.microsoft.com/fwlink/?linkid=2099880.</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="OutlookHubMenuEnabled.html">Allow users to access the Outlook menu (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 105. This policy doesn&#x27;t work because…</div></li><li><a href="EnhanceSecurityModeAllowUserBypass.html">Allow users to bypass Enhanced Security Mode</a><div class="snip">Microsoft Edge lets users bypass Enhanced Security Mode on a site via Settings page or PageInfo flyout. This…</div></li><li><a href="FamilySafetySettingsEnabled.html">Allow users to configure Family safety and Kids Mode</a><div class="snip">This policy disables two family safety-related features in the browser. This hides the Family page inside Set…</div></li><li><a href="SiteSafetyServicesEnabled.html">Allow users to configure Site safety services (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 127. This policy is obsolete as the f…</div></li><li><a href="DirectInvokeEnabled.html">Allow users to open files using the DirectInvoke protocol</a><div class="snip">Allow users to open files using the DirectInvoke protocol. The DirectInvoke protocol allows websites to reque…</div></li><li><a href="SSLErrorOverrideAllowed.html">Allow users to proceed from the HTTPS warning page</a><div class="snip">Microsoft Edge shows a warning page when users visit sites that have SSL errors. If you enable or don&#x27;t confi…</div></li><li><a href="SSLErrorOverrideAllowedForOrigins.html">Allow users to proceed from the HTTPS warning page for specific origins</a><div class="snip">Microsoft Edge shows a warning page when users visit sites that have SSL errors. If you enable or don&#x27;t confi…</div></li><li><a href="U2fSecurityKeyApiEnabled.html">Allow using the deprecated U2F Security Key API (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 103. This policy is obsolete because…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

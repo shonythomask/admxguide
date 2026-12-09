@@ -1,64 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Browser sign-in settings | ADMX Guide</title>
-
-<meta name="description" content="Browser sign-in settings ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Browser sign-in settings | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Specify whether a user can sign into Microsoft Edge with their account and use account-related services like sync and single sign-on (SSO). To control the…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/BrowserSignin.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Browser sign-in settings | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Specify whether a user can sign into Microsoft Edge with their account and use account-related services like sync and single sign-on (SSO). To control the…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/BrowserSignin.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Browser sign-in settings | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Browser sign-in settings | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Browser sign-in settings", "description": "Specify whether a user can sign into Microsoft Edge with their account and use account-related services like sync and single sign-on (SSO). To control the…", "url": "https://admxguide.com/policies/edge/BrowserSignin.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Browser sign-in settings</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#BrowserSignin">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>BrowserSignin</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Browser sign-in settings</td><td><code>BrowserSignin</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Disable browser sign-in</li><li><code>1</code> — Enable browser sign-in</li><li><code>2</code> — Force users to sign-in to use the browser (all profiles)</li></ul></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Browser sign-in settings
+#   0 = Disable browser sign-in
+#   1 = Enable browser sign-in
+#   2 = Force users to sign-in to use the browser (all profiles)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;BrowserSignin&#x27; -Type DWord -Value 0
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;BrowserSignin&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Browser sign-in settings
+#   0 = Disable browser sign-in
+#   1 = Enable browser sign-in
+#   2 = Force users to sign-in to use the browser (all profiles)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;BrowserSignin&#x27; -Type DWord -Value 0
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>Specify whether a user can sign into Microsoft Edge with their account and use account-related services like sync and single sign on. To control the availability of sync, use the 'SyncDisabled' (Disable synchronization of data using Microsoft sync services) policy instead.
-
-If you set this policy to 'Disable', make sure that you also set the 'NonRemovableProfileEnabled' (Configure whether a user always has a default profile automatically signed in with their work or school account) policy to disabled because 'NonRemovableProfileEnabled' disables the creation of an automatically signed in browser profile. If both policies are set, Microsoft Edge will use the 'Disable browser sign-in' policy and behave as if 'NonRemovableProfileEnabled' is set to disabled.
-
-If you set this policy to 'Enable', users can sign into the browser. Signing into the browser doesn't mean that sync is turned on by default; the user must separately opt-in to use this feature.
-
-If you set this policy to 'Force', users must sign into a profile to use the browser. By default, this will allow the user to choose whether they want to sync to their account, unless sync is disabled by the domain admin or with the 'SyncDisabled' policy. The default value of 'BrowserGuestModeEnabled' (Enable guest mode) policy is set to false.
-
-If you don't configure this policy users can decide if they want to enable the browser sign-in option and use it as they see fit.
-
-Policy options mapping:
-
-* Disable (0) = Disable browser sign-in
-
-* Enable (1) = Enable browser sign-in
-
-* Force (2) = Force users to sign-in to use the browser (all profiles)
-
-Use the preceding information when configuring this policy.</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Specify whether a user can sign into Microsoft Edge with their account and use account-related services like sync and single sign-on (SSO). To control the availability of sync, use the &#x27;SyncDisabled&#x27; (Disable synchronization of data using Microsoft sync services) policy instead.</p>
+<p>If you set this policy to &#x27;Disable&#x27;, make sure that you also set the &#x27;NonRemovableProfileEnabled&#x27; (Configure whether a user always has a default profile automatically signed in with their work or school account) policy to disabled because &#x27;NonRemovableProfileEnabled&#x27; disables the creation of an automatically signed in browser profile. If both policies are set, Microsoft Edge uses the &#x27;Disable browser sign-in&#x27; policy and behaves as if &#x27;NonRemovableProfileEnabled&#x27; is set to disabled.</p>
+<p>If you set this policy to &#x27;Enable&#x27;, users can sign in to the browser. Signing in to the browser doesn&#x27;t mean that sync is turned on by default; the user must separately opt in to use this feature.</p>
+<p>If you set this policy to &#x27;Force&#x27;, users must sign in to a profile to use the browser. By default, this allows the user to choose whether they want to sync to their account, unless sync is disabled by the domain admin or with the &#x27;SyncDisabled&#x27; policy. The default value of &#x27;BrowserGuestModeEnabled&#x27; (Enable guest mode) policy is set to false.</p>
+<p>If you don&#x27;t configure this policy, users can decide if they want to enable the browser sign-in option and use it as they see fit.</p>
+<p>Policy options mapping:</p>
+<p>* Disable (0) = Disable browser sign-in</p>
+<p>* Enable (1) = Enable browser sign-in</p>
+<p>* Force (2) = Force users to sign-in to use the browser (all profiles)</p>
+<p>Use the preceding information when configuring this policy.</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/BrowserSignin.html">Browser sign in settings</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Browser sign-in settings</td><td>Browser sign in settings</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>BrowserSignin</td><td>BrowserSignin</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>0 (Disable browser sign-in), 1 (Enable browser sign-in), 2 (Force users to sign-in to use the browser (all profiles))</td><td>0 (Disable browser sign-in), 1 (Enable browser sign-in), 2 (Force users to sign-in to use the browser)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/BrowserSignin.html">Browser sign in settings</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Browser sign-in settings</td><td>Browser sign in settings</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>BrowserSignin</td><td>BrowserSignin</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>0 (Disable browser sign-in), 1 (Enable browser sign-in), 2 (Force users to sign-in to use the browser (all profiles))</td><td>0 (Disable browser sign-in), 1 (Enable browser sign-in), 2 (Force users to sign-in to use the browser)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="SmartActionsBlockList.html">Block smart actions for a list of services</a><div class="snip">List specific services, such as PDFs, and websites that don&#x27;t show smart actions. (Smart actions are actions…</div></li><li><a href="SerialBlockedForUrls.html">Block the Serial API on specific sites</a><div class="snip">Specifies URL patterns for sites that aren&#x27;t allowed to request access to a serial port. If not configured, M…</div></li><li><a href="BlockThirdPartyCookies.html">Block third party cookies</a><div class="snip">This policy controls whether third-party cookies are blocked in regular browsing sessions. If you enable this…</div></li><li><a href="TrackingPrevention.html">Block tracking of users&#x27; web-browsing activity</a><div class="snip">Lets you decide whether to block websites from tracking users&#x27; web-browsing activity. If you disable this pol…</div></li><li><a href="BrowsingDataLifetime.html">Browsing Data Lifetime Settings</a><div class="snip">This policy controls how long specific types of browsing data are retained. If Sync is enabled, this policy h…</div></li><li><a href="BrowsingWithCopilotAllowList.html">Browsing with Copilot Allowed URLs (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 157. This policy is obsolete and has…</div></li><li><a href="BrowsingWithCopilotBlockList.html">Browsing with Copilot Blocked URLs (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 157. This policy is obsolete and has…</div></li><li><a href="CECPQ2Enabled.html">CECPQ2 post-quantum key-agreement enabled for TLS (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 113. This policy was removed in Micro…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

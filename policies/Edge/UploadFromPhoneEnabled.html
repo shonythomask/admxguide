@@ -1,52 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Enable upload files from mobile in Microsoft Edge desktop | ADMX Guide</title>
-
-<meta name="description" content="Enable upload files from mobile in Microsoft Edge desktop ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Enable upload files from mobile in Microsoft Edge desktop | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="This policy lets you configure the &quot;Upload from mobile&quot; feature in Microsoft Edge. Upload from mobile lets users select file from mobile devices to deskto…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/UploadFromPhoneEnabled.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Enable upload files from mobile in Microsoft Edge desktop | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="This policy lets you configure the &quot;Upload from mobile&quot; feature in Microsoft Edge. Upload from mobile lets users select file from mobile devices to deskto…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/UploadFromPhoneEnabled.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Enable upload files from mobile in Microsoft Edge desktop | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Enable upload files from mobile in Microsoft Edge desktop | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Enable upload files from mobile in Microsoft Edge desktop", "description": "This policy lets you configure the \"Upload from mobile\" feature in Microsoft Edge. Upload from mobile lets users select file from mobile devices to deskto…", "url": "https://admxguide.com/policies/edge/UploadFromPhoneEnabled.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Enable upload files from mobile in Microsoft Edge desktop</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#UploadFromPhoneEnabled">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>UploadFromPhoneEnabled</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 117, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value name</th><td><code>UploadFromPhoneEnabled</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Scope</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;UploadFromPhoneEnabled&quot;=dword:00000001
 
-<p>Both</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;UploadFromPhoneEnabled&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Registry Key</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;UploadFromPhoneEnabled&quot;=dword:00000000
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;UploadFromPhoneEnabled&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Description</h3>
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;UploadFromPhoneEnabled&#x27; -Type DWord -Value 1
 
-<p>This policy lets you configure the "Upload from mobile" feature in Microsoft Edge.
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;UploadFromPhoneEnabled&#x27; -Type DWord -Value 0
 
-Upload from mobile lets users select file from mobile devices to desktop when user upload file in a webpage in Microsoft Edge.
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;UploadFromPhoneEnabled&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-If you enable or don't configure this policy, you can use the Upload from mobile feature in Microsoft Edge.
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;UploadFromPhoneEnabled&#x27; -Type DWord -Value 1
 
-If you disable this policy, you can't use the Upload from mobile feature in Microsoft Edge.</p>
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;UploadFromPhoneEnabled&#x27; -Type DWord -Value 0
 
-</div>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy lets you configure the &quot;Upload from mobile&quot; feature in Microsoft Edge.</p>
+<p>Upload from mobile lets users select file from mobile devices to desktop when user upload file in a webpage in Microsoft Edge.</p>
+<p>If you enable or don&#x27;t configure this policy, you can use the Upload from mobile feature in Microsoft Edge.</p>
+<p>If you disable this policy, you can&#x27;t use the Upload from mobile feature in Microsoft Edge.</p></div>
 
+<h2>Related policies</h2><ul class="plist"><li><a href="WebWidgetAllowed.html">Enable the Search bar (deprecated)</a><div class="snip">DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release…</div></li><li><a href="UserAgentClientHintsEnabled.html">Enable the User-Agent Client Hints feature (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 93. This policy is obsolete because i…</div></li><li><a href="TranslateEnabled.html">Enable Translate</a><div class="snip">Enables the integrated Microsoft translation service on Microsoft Edge. If you enable this policy, Microsoft…</div></li><li><a href="TravelAssistanceEnabled.html">Enable travel assistance (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 105. This policy is obsolete as the f…</div></li><li><a href="MetricsReportingEnabled.html">Enable usage and crash-related data reporting (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 88. This policy is no longer supporte…</div></li><li><a href="ForceEphemeralProfiles.html">Enable use of ephemeral profiles</a><div class="snip">Controls whether user profiles are switched to ephemeral mode. An ephemeral profile is created when a session…</div></li><li><a href="WebAppInstallByUserEnabled.html">Enable User Web App Install From Browser</a><div class="snip">This policy controls whether users can install web apps through Microsoft Edge. If you enable or don’t config…</div></li><li><a href="RoamingProfileSupportEnabled.html">Enable using roaming copies for Microsoft Edge profile data</a><div class="snip">Enable this policy to use roaming profiles on Windows. The settings stored in Microsoft Edge profiles (favori…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

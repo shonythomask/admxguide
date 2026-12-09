@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Configure HTTP Header Injection for specific URL patterns | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="This policy lets you define rules that inject custom HTTP headers into web requests matching specific URL patterns. Headers injected by this policy take p…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/HttpHeaderInjection.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configure HTTP Header Injection for specific URL patterns | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="This policy lets you define rules that inject custom HTTP headers into web requests matching specific URL patterns. Headers injected by this policy take p…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/HttpHeaderInjection.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configure HTTP Header Injection for specific URL patterns | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Configure HTTP Header Injection for specific URL patterns | Microsoft Edge policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configure HTTP Header Injection for specific URL patterns", "description": "This policy lets you define rules that inject custom HTTP headers into web requests matching specific URL patterns. Headers injected by this policy take p…", "url": "https://admxguide.com/policies/edge/HttpHeaderInjection.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Network settings", "item": "https://admxguide.com/browse/edge/microsoft-edge--network-settings.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--network-settings.html">Network settings</a></div>
+<h1>Configure HTTP Header Injection for specific URL patterns</h1>
+
+<p><a class="open-link" href="../../apps/edge.html#HttpHeaderInjection">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>HttpHeaderInjection</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--network-settings.html">Microsoft Edge › Network settings</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › Network settings</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › Network settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 153, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Configure HTTP Header Injection for specific URL patterns</td><td><code>HttpHeaderInjection</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 1000000</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Configure HTTP Header Injection for specific URL patterns (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;HttpHeaderInjection&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;HttpHeaderInjection&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Configure HTTP Header Injection for specific URL patterns (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;HttpHeaderInjection&#x27; -Type String -Value &#x27;your value&#x27;
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy lets you define rules that inject custom HTTP headers into web requests matching specific URL patterns. Headers injected by this policy take precedence over headers already present in the request and over modifications made by users or extensions.</p>
+<p>A common use case for this policy is enforcing tenant access controls by injecting custom headers (for example, X-Tenant-ID).</p>
+<p>The policy accepts a list of Rules. Each Rule contains:</p>
+<p>* patterns: A list of URL patterns to match. For information about URL pattern format, see https://go.microsoft.com/fwlink/?linkid=2095322.</p>
+<p>* headers: A list of header objects to inject. Each object contains:</p>
+<p>* name: The name of the header to inject.</p>
+<p>* value: The value of the header to inject.</p>
+<p>If multiple rules match a request, headers from all matching rules are applied. If multiple matching rules specify the same header name, the header from the most specific URL pattern is applied. If multiple matching patterns are equally specific, the header from the rule that appears last in the list is applied.</p>
+<p>Header names must comply with RFC 2616 (https://www.rfc-editor.org/rfc/rfc2616). Header values must not contain NUL, CR, or LF characters. Individual headers can&#x27;t exceed 8 KB. Invalid headers and URL patterns are ignored.</p>
+<p>This policy supports a maximum of 500 URL patterns across all rules. Each rule can contain up to 20 headers. URL patterns and headers that exceed these limits are ignored.</p>
+<p>Example value:</p>
+<p>[<br>  {<br>    &quot;patterns&quot;: [<br>      &quot;example.com&quot;,<br>      &quot;.example.org&quot;<br>    ],<br>    &quot;headers&quot;: [<br>      {<br>        &quot;name&quot;: &quot;X-Tenant-ID&quot;,<br>        &quot;value&quot;: &quot;123456&quot;<br>      },<br>      {<br>        &quot;name&quot;: &quot;X-Custom-Header&quot;,<br>        &quot;value&quot;: &quot;CustomValue&quot;<br>      }<br>    ]<br>  }<br>]</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/HttpHeaderInjection.html">Configure HTTP Header Injection for specific URL patterns</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>HttpHeaderInjection</td><td>HttpHeaderInjection</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: text box</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 153, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/HttpHeaderInjection.html">Configure HTTP Header Injection for specific URL patterns</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>HttpHeaderInjection</td><td>HttpHeaderInjection</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: text box</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 153, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="LocalNetworkAccessBlockedForUrls.html">Block sites from making network requests to local devices and local network endpoints.</a><div class="snip">Specifies a list of URL patterns for which requests initiated from matching origins are blocked from issuing…</div></li><li><a href="LocalNetworkBlockedForUrls.html">Block sites from making network requests to local network endpoints.</a><div class="snip">Controls which website origins are blocked from making Local Network Access requests to local network endpoin…</div></li><li><a href="LoopbackNetworkBlockedForUrls.html">Block sites from making network requests to the local device.</a><div class="snip">Specifies a list of URL patterns for which requests initiated from matching origins to loopback addresses (12…</div></li><li><a href="BlockTruncatedCookies__msedge.html">Block truncated cookies (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 131. This policy provides a temporary…</div></li><li><a href="DataURLWhitespacePreservationEnabled.html">DataURL Whitespace Preservation for all media types</a><div class="snip">This policy provides a temporary opt-out for changes to how Edge handles whitepsace in data URLS. Previously,…</div></li><li><a href="CompressionDictionaryTransportEnabled.html">Enable compression dictionary transport support</a><div class="snip">This feature enables the use of dictionary-specific content encodings in the Accept-Encoding request header (…</div></li><li><a href="IPv6ReachabilityOverrideEnabled.html">Enable IPv6 reachability check override</a><div class="snip">This policy enables an override of the IPv6 reachability check. When overridden, the system will always query…</div></li><li><a href="ZstdContentEncodingEnabled__msedge.html">Enable zstd content encoding support (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 137. This policy controls whether Mic…</div></li></ul><p>All 18 policies in <a href="../../browse/edge/microsoft-edge--network-settings.html">Network settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

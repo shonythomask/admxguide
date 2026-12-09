@@ -1,64 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Rollback to Target version | ADMX Guide</title>
-
-<meta name="description" content="Rollback to Target version ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Rollback to Target version (Pol_RollbackToTargetVersionMicrosoftEdgeDev) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Specifies that Microsoft Edge Update should rollback installations of Microsoft Edge to the version indicated in &#x27;Target version override&#x27;. This policy ha…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/Pol_RollbackToTargetVersionMicrosoftEdgeDev.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Rollback to Target version (Pol_RollbackToTargetVersionMicrosoftEdgeDev) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Specifies that Microsoft Edge Update should rollback installations of Microsoft Edge to the version indicated in &#x27;Target version override&#x27;. This policy ha…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/Pol_RollbackToTargetVersionMicrosoftEdgeDev.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rollback to Target version (Pol_RollbackToTargetVersionMicrosoftEdgeDev) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Rollback to Target version (Pol_RollbackToTargetVersionMicrosoftEdgeDev) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Rollback to Target version", "description": "Specifies that Microsoft Edge Update should rollback installations of Microsoft Edge to the version indicated in 'Target version override'. This policy ha…", "url": "https://admxguide.com/policies/edge/Pol_RollbackToTargetVersionMicrosoftEdgeDev.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Edge Update", "item": "https://admxguide.com/browse/edge/microsoft-edge-update.html"}, {"@type": "ListItem", "position": 4, "name": "Applications", "item": "https://admxguide.com/browse/edge/microsoft-edge-update--applications.html"}, {"@type": "ListItem", "position": 5, "name": "Microsoft Edge Dev", "item": "https://admxguide.com/browse/edge/microsoft-edge-update--applications--microsoft-edge-dev.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge-update.html">Microsoft Edge Update</a> › <a href="../../browse/edge/microsoft-edge-update--applications.html">Applications</a> › <a href="../../browse/edge/microsoft-edge-update--applications--microsoft-edge-dev.html">Microsoft Edge Dev</a></div>
 <h1>Rollback to Target version</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#Pol_RollbackToTargetVersionMicrosoftEdgeDev">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>Pol_RollbackToTargetVersionMicrosoftEdgeDev</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge-update--applications--microsoft-edge-dev.html">Microsoft Edge Update › Applications › Microsoft Edge Dev</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge Update › Applications › Microsoft Edge Dev</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge Update 1.3.133.3 and later</td></tr><tr><th>Source</th><td><code>msedgeupdate.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\EdgeUpdate</code></td></tr><tr><th>Value name</th><td><code>RollbackToTargetVersion{0D50BFEC-CD6A-4F9A-964C-C7416E3ACB10}</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge Update > Applications > Microsoft Edge Dev</p>
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Scope</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\EdgeUpdate]
+&quot;RollbackToTargetVersion{0D50BFEC-CD6A-4F9A-964C-C7416E3ACB10}&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<p>Machine</p>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\EdgeUpdate]
+&quot;RollbackToTargetVersion{0D50BFEC-CD6A-4F9A-964C-C7416E3ACB10}&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Registry Key</h3>
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\EdgeUpdate&#x27; -ValueName &#x27;RollbackToTargetVersion{0D50BFEC-CD6A-4F9A-964C-C7416E3ACB10}&#x27; -Type DWord -Value 1
 
-<p>HKLM\Software\Policies\Microsoft\EdgeUpdate</p>
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\EdgeUpdate&#x27; -ValueName &#x27;RollbackToTargetVersion{0D50BFEC-CD6A-4F9A-964C-C7416E3ACB10}&#x27; -Type DWord -Value 0
 
-<h3>Description</h3>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\EdgeUpdate&#x27; -ValueName &#x27;RollbackToTargetVersion{0D50BFEC-CD6A-4F9A-964C-C7416E3ACB10}&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\EdgeUpdate&#x27; -Force | Out-Null
 
-<p>Specifies that Microsoft Edge Update should rollback installations of Microsoft Edge to the version indicated in 'Target version override'.
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\EdgeUpdate&#x27; -Name &#x27;RollbackToTargetVersion{0D50BFEC-CD6A-4F9A-964C-C7416E3ACB10}&#x27; -Type DWord -Value 1
 
-This policy has no effect unless 'Target version override' is set and 'Update policy override' is set to one of the ON states (Always allow updates, Automatic silent updates only, Manual updates only).
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\EdgeUpdate&#x27; -Name &#x27;RollbackToTargetVersion{0D50BFEC-CD6A-4F9A-964C-C7416E3ACB10}&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Specifies that Microsoft Edge Update should rollback installations of Microsoft Edge to the version indicated in &#x27;Target version override&#x27;.</p>
+<p>This policy has no effect unless &#x27;Target version override&#x27; is set and &#x27;Update policy override&#x27; is set to one of the ON states (Always allow updates, Automatic silent updates only, Manual updates only).</p>
+<p>If you disable (0) this policy or don&#x27;t configure it, installs that have a version higher than that specified by &#x27;Target version override&#x27; will be left as-is.</p>
+<p>If you enable (1) this policy, installs that have a current version higher than specified by the &#x27;Target version override&#x27; will be downgraded to the target version.</p>
+<p>We recommend that users install the latest version of the Microsoft Edge browser to ensure protection by the latest security updates. Rollback to an earlier version risks exposure to known security issues. This policy is meant to be used as a temporary fix to address issues in a Microsoft Edge browser update.</p>
+<p>Before temporarily rolling back your browser version, we recommend that you turn on Sync (https://go.microsoft.com/fwlink/?linkid=2133032) for all users in your organization. If you don&#x27;t turn on Sync, there is a risk of permanent browsing data loss. Use this policy at your own risk.</p>
+<p>Note: All versions available for rollback can be viewed here https://aka.ms/EdgeEnterprise.</p>
+<p>This policy applies to Microsoft Edge version 86 or later.</p>
+<p>See https://go.microsoft.com/fwlink/?linkid=2133918 for more information.</p>
+<p>This policy is available only on Windows instances that are joined to a Microsoft® Active Directory® domain.</p></div>
 
-If you disable (0) this policy or don't configure it, installs that have a version higher than that specified by 'Target version override' will be left as-is.
-
-If you enable (1) this policy, installs that have a current version higher than specified by the 'Target version override' will be downgraded to the target version.
-
-We recommend that users install the latest version of the Microsoft Edge browser to ensure protection by the latest security updates. Rollback to an earlier version risks exposure to known security issues. This policy is meant to be used as a temporary fix to address issues in a Microsoft Edge browser update.
-
-Before temporarily rolling back your browser version, we recommend that you turn on Sync (https://go.microsoft.com/fwlink/?linkid=2133032) for all users in your organization. If you don't turn on Sync, there is a risk of permanent browsing data loss. Use this policy at your own risk.
-
-Note: All versions available for rollback can be viewed here https://aka.ms/EdgeEnterprise.
-
-This policy applies to Microsoft Edge version 86 or later.
-
-See https://go.microsoft.com/fwlink/?linkid=2133918 for more information.
-
-This policy is available only on Windows instances that are joined to a Microsoft® Active Directory® domain.</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="Pol_AllowInstallationMicrosoftEdgeDev.html">Allow installation</a><div class="snip">Specifies whether a Microsoft Edge channel can be installed on domain-joined devices. If you enable (1) this…</div></li><li><a href="Pol_CreateDesktopShortcutMicrosoftEdgeDev.html">Create Desktop Shortcut upon install</a><div class="snip">If you enable (1) this policy a desktop shortcut is created when Microsoft Edge is installed. If you disable…</div></li><li><a href="Pol_MeteredUpdatesMicrosoftEdgeDev.html">Let users update on metered connections</a><div class="snip">Specifies whether Microsoft Edge Update will update on connections marked as metered, such as cellular connec…</div></li><li><a href="Pol_RemoveDesktopShortcutMicrosoftEdgeDev.html">Remove Desktop Shortcuts upon update</a><div class="snip">If you set this policy to &quot;Force delete system-level Desktop Shortcuts&quot; (1), any existing system-level Micros…</div></li><li><a href="Pol_TargetVersionPrefixMicrosoftEdgeDev.html">Target version override</a><div class="snip">When this policy is enabled, and auto-update is enabled, Microsoft Edge will be updated to the version specif…</div></li><li><a href="Pol_UpdatePolicyMicrosoftEdgeDev.html">Update policy override</a><div class="snip">Specifies how Microsoft Edge Update handles available updates from Microsoft Edge. If you enable this policy,…</div></li></ul><p>All 7 policies in <a href="../../browse/edge/microsoft-edge-update--applications--microsoft-edge-dev.html">Microsoft Edge Dev</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

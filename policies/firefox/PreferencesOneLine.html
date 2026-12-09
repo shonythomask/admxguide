@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preferences (JSON on one line) | Mozilla Firefox policy | ADMX Guide</title>
+<meta name="description" content="Note: In order to use this policy, you must clear all settings in the old Preferences (Deprecated) section. If this policy is enabled, you can use JSON to…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/firefox/PreferencesOneLine.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Preferences (JSON on one line) | Mozilla Firefox policy | ADMX Guide">
+<meta property="og:description" content="Note: In order to use this policy, you must clear all settings in the old Preferences (Deprecated) section. If this policy is enabled, you can use JSON to…">
+<meta property="og:url" content="https://admxguide.com/policies/firefox/PreferencesOneLine.html">
+<meta property="og:image" content="https://admxguide.com/social/firefox.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Preferences (JSON on one line) | Mozilla Firefox policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/firefox.png">
+<meta name="twitter:image:alt" content="Preferences (JSON on one line) | Mozilla Firefox policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Preferences (JSON on one line)", "description": "Note: In order to use this policy, you must clear all settings in the old Preferences (Deprecated) section. If this policy is enabled, you can use JSON to…", "url": "https://admxguide.com/policies/firefox/PreferencesOneLine.html", "about": "Mozilla Firefox", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Mozilla Firefox", "item": "https://admxguide.com/browse/firefox/index.html"}, {"@type": "ListItem", "position": 3, "name": "Mozilla", "item": "https://admxguide.com/browse/firefox/mozilla.html"}, {"@type": "ListItem", "position": 4, "name": "Firefox", "item": "https://admxguide.com/browse/firefox/mozilla--firefox.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/firefox/index.html">Mozilla Firefox</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/firefox/index.html">Mozilla Firefox</a> › <a href="../../browse/firefox/mozilla.html">Mozilla</a> › <a href="../../browse/firefox/mozilla--firefox.html">Firefox</a></div>
+<h1>Preferences (JSON on one line)</h1>
+
+<p><a class="open-link" href="../../apps/firefox.html#PreferencesOneLine">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>PreferencesOneLine</code></td></tr><tr><th>Category</th><td><a href="../../browse/firefox/mozilla--firefox.html">Mozilla › Firefox</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Mozilla › Firefox</code><br><code>User Configuration › Policies › Administrative Templates › Mozilla › Firefox</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Firefox 81 or later, Firefox 78.3 ESR or later</td></tr><tr><th>Source</th><td><code>firefox.admx</code> (template version 8.4)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Mozilla\Firefox</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Mozilla\Firefox</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>JSONOneLine</td><td><code>Preferences</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 16384</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# JSONOneLine (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Mozilla\Firefox&#x27; -ValueName &#x27;Preferences&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Mozilla\Firefox&#x27; -ValueName &#x27;Preferences&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Mozilla\Firefox&#x27; -Force | Out-Null
+
+# Set the option(s)
+# JSONOneLine (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Mozilla\Firefox&#x27; -Name &#x27;Preferences&#x27; -Type String -Value &#x27;your value&#x27;
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Note: In order to use this policy, you must clear all settings in the old Preferences (Deprecated) section.</p>
+<p>If this policy is enabled, you can use JSON to configure preferences.</p>
+<p>If this policy is disabled or not configured, preferences are not modified.</p>
+<p>For detailed information on creating the policy, see https://firefox-admin-docs.mozilla.org/reference/policies/preferences/.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="PasswordManagerEnabled.html">Password Manager</a><div class="snip">If this policy is disabled, the password manager is not available via preferences. If this policy is enabled…</div></li><li><a href="PasswordManagerExceptions.html">Password Manager Exceptions</a><div class="snip">If this policy is enabled, you can specify sites where Firefox won&#x27;t offer to save passwords. If this policy…</div></li><li><a href="AppUpdatePin.html">Pin updates to a specific version</a><div class="snip">If this policy is enabled, you can specify a Firefox version as xx. or xx.xx. and Firefox will not be updated…</div></li><li><a href="Preferences.html">Preferences</a><div class="snip">Note: In order to use this policy, you must clear all settings in the old Preferences (Deprecated) section. I…</div></li><li><a href="P_DisableSecurityBypass_InvalidCertificate.html">Prevent overriding certificate errors</a><div class="snip">If this policy is enabled, the &quot;Add Exception&quot; button is not available when a certificate is invalid. This pr…</div></li><li><a href="P_DisableSecurityBypass_SafeBrowsing.html">Prevent overriding safe browsing errors</a><div class="snip">If this policy is enabled, a user cannot bypass the warning and visit a harmful site. If this policy is disab…</div></li><li><a href="PrimaryPassword.html">Primary (Master) Password</a><div class="snip">If this policy is enabled, a primary password is required. If this policy is disabled, the user cannot create…</div></li><li><a href="PrintingEnabled.html">Printing</a><div class="snip">If this policy is disabled, printing is disabled. If this policy is enabled or not configured, printing is en…</div></li></ul><p>All 107 policies in <a href="../../browse/firefox/mozilla--firefox.html">Firefox</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Firefox is a trademark of the Mozilla Foundation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

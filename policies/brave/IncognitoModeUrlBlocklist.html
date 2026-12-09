@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Block access to a list of URLs in Incognito mode. | Brave policy | ADMX Guide</title>
+<meta name="description" content="Setting the IncognitoModeUrlBlocklist policy stops web pages with prohibited URLs from loading in Incognito mode. Administrators can specify the list of U…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/brave/IncognitoModeUrlBlocklist.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Block access to a list of URLs in Incognito mode. | Brave policy | ADMX Guide">
+<meta property="og:description" content="Setting the IncognitoModeUrlBlocklist policy stops web pages with prohibited URLs from loading in Incognito mode. Administrators can specify the list of U…">
+<meta property="og:url" content="https://admxguide.com/policies/brave/IncognitoModeUrlBlocklist.html">
+<meta property="og:image" content="https://admxguide.com/social/brave.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Block access to a list of URLs in Incognito mode. | Brave policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/brave.png">
+<meta name="twitter:image:alt" content="Block access to a list of URLs in Incognito mode. | Brave policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Block access to a list of URLs in Incognito mode.", "description": "Setting the IncognitoModeUrlBlocklist policy stops web pages with prohibited URLs from loading in Incognito mode. Administrators can specify the list of U…", "url": "https://admxguide.com/policies/brave/IncognitoModeUrlBlocklist.html", "about": "Brave", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Brave", "item": "https://admxguide.com/browse/brave/index.html"}, {"@type": "ListItem", "position": 3, "name": "Brave Software", "item": "https://admxguide.com/browse/brave/brave-software.html"}, {"@type": "ListItem", "position": 4, "name": "Brave", "item": "https://admxguide.com/browse/brave/brave-software--brave.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/brave/index.html">Brave</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/brave/index.html">Brave</a> › <a href="../../browse/brave/brave-software.html">Brave Software</a> › <a href="../../browse/brave/brave-software--brave.html">Brave</a></div>
+<h1>Block access to a list of URLs in Incognito mode.</h1>
+
+<p><a class="open-link" href="../../apps/brave.html#IncognitoModeUrlBlocklist">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>IncognitoModeUrlBlocklist</code></td></tr><tr><th>Category</th><td><a href="../../browse/brave/brave-software--brave.html">Brave Software › Brave</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Brave Software › Brave</code><br><code>User Configuration › Policies › Administrative Templates › Brave Software › Brave</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>brave.admx</code> (template version 159.1.103.7)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Block access to a list of URLs in Incognito mode.</td><td>—<div class="sub">Key: <code>Software\Policies\BraveSoftware\Brave\IncognitoModeUrlBlocklist</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Block access to a list of URLs in Incognito mode.
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave\IncognitoModeUrlBlocklist&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave\IncognitoModeUrlBlocklist&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave\IncognitoModeUrlBlocklist&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Block access to a list of URLs in Incognito mode.
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave\IncognitoModeUrlBlocklist&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Setting the IncognitoModeUrlBlocklist policy stops web pages with prohibited URLs from loading in Incognito mode. Administrators can specify the list of URL patterns to be blocked. See how to format a URL pattern ( https://support.google.com/chrome/a?p=url_blocklist_filter_format ).</p>
+<p>If both this and the IncognitoModeUrlAllowlist are set, the allowlist takes precedence. If a URL matches a pattern on the allowlist, it will be allowed. If it matches a pattern on the blocklist but not the allowlist, it will be blocked. If a URL matches neither, the general URLBlocklist/URLAllowlist policies will be used as a fallback.</p>
+<p>If the IncognitoModeUrlAllowlist policy is set and this policy is not, any URL not on the allowlist will be blocked in Incognito mode.</p>
+<p>If IncognitoModeAvailability is set to disallow (value 1), but the IncognitoModeUrlAllowlist policy is configured, Incognito mode will be available only for the URLs matching the allowlist.</p>
+<p>This policy only affects Incognito mode. To block URLs for all user profiles, please use the URLBlocklist policy.</p>
+<p>This policy is limited to 1000 entries.</p>
+<p>Example value:</p>
+<p>example.com<br>https://ssl.server.com<br>hosting.com/bad_path<br>https://server:8080/path<br>.exact.hostname.com<br>file://*<br>custom_scheme:*<br>*</p></div>
+<h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/IncognitoModeUrlBlocklist.html">Block access to a list of URLs in Incognito mode.</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Brave</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\BraveSoftware\Brave</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="AlwaysOpenPdfExternally.html">Always Open PDF files externally</a><div class="snip">Setting the policy to Enabled turns the internal PDF viewer off in Brave, treats PDF files as a download, and…</div></li><li><a href="ApplicationLocaleValue.html">Application locale</a><div class="snip">Setting the policy specifies the locale Brave uses. Turning it off or leaving it unset means the locale will…</div></li><li><a href="PromptForDownloadLocation.html">Ask where to save each file before downloading</a><div class="snip">Setting the policy to Enabled means users are asked where to save each file before downloading. Setting the p…</div></li><li><a href="URLBlocklist.html">Block access to a list of URLs</a><div class="snip">Setting the URLBlocklist policy stops web pages with prohibited URLs from loading. Administrators can specify…</div></li><li><a href="AutofillSettings.html">Block Autofill data types for specific sites</a><div class="snip">Setting this policy allows you to specify which Autofill data types are blocked on specific URL patterns. The…</div></li><li><a href="BrowserLegacyExtensionPointsBlocked.html">Block Browser Legacy Extension Points</a><div class="snip">Setting the policy to Enabled or leaving it unset will permit Brave to apply the additional extension point s…</div></li><li><a href="BlockThirdPartyCookies.html">Block third party cookies</a><div class="snip">Setting the policy to Enabled prevents webpage elements that aren&#x27;t from the domain that&#x27;s in the browser&#x27;s a…</div></li><li><a href="CloudPolicyOverridesPlatformPolicy.html">Brave cloud policy overrides Platform policy.</a><div class="snip">Setting the policy to Enabled means cloud policy takes precedence if it conflicts with platform policy. Setti…</div></li></ul><p>All 233 policies in <a href="../../browse/brave/brave-software--brave.html">Brave</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

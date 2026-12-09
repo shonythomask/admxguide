@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blocked websites | Mozilla Firefox policy | ADMX Guide</title>
+<meta name="description" content="If this policy is enabled, you can specify match patterns that indicate sites to be blocked. The match patterns are documented at https://developer.mozill…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/firefox/B_WebsiteFilter_Block.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Blocked websites | Mozilla Firefox policy | ADMX Guide">
+<meta property="og:description" content="If this policy is enabled, you can specify match patterns that indicate sites to be blocked. The match patterns are documented at https://developer.mozill…">
+<meta property="og:url" content="https://admxguide.com/policies/firefox/B_WebsiteFilter_Block.html">
+<meta property="og:image" content="https://admxguide.com/social/firefox.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Blocked websites | Mozilla Firefox policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/firefox.png">
+<meta name="twitter:image:alt" content="Blocked websites | Mozilla Firefox policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Blocked websites", "description": "If this policy is enabled, you can specify match patterns that indicate sites to be blocked. The match patterns are documented at https://developer.mozill…", "url": "https://admxguide.com/policies/firefox/B_WebsiteFilter_Block.html", "about": "Mozilla Firefox", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Mozilla Firefox", "item": "https://admxguide.com/browse/firefox/index.html"}, {"@type": "ListItem", "position": 3, "name": "Mozilla", "item": "https://admxguide.com/browse/firefox/mozilla.html"}, {"@type": "ListItem", "position": 4, "name": "Firefox", "item": "https://admxguide.com/browse/firefox/mozilla--firefox.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/firefox/index.html">Mozilla Firefox</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/firefox/index.html">Mozilla Firefox</a> › <a href="../../browse/firefox/mozilla.html">Mozilla</a> › <a href="../../browse/firefox/mozilla--firefox.html">Firefox</a></div>
+<h1>Blocked websites</h1>
+
+<p><a class="open-link" href="../../apps/firefox.html#B_WebsiteFilter_Block">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>B_WebsiteFilter_Block</code></td></tr><tr><th>Category</th><td><a href="../../browse/firefox/mozilla--firefox.html">Mozilla › Firefox</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Mozilla › Firefox</code><br><code>User Configuration › Policies › Administrative Templates › Mozilla › Firefox</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Firefox 60 or later, Firefox 60 ESR or later</td></tr><tr><th>Source</th><td><code>firefox.admx</code> (template version 8.4)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Mozilla\WebsiteFilter\Block</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Mozilla\WebsiteFilter\Block</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>WebsiteFilter</td><td>—<div class="sub">Key: <code>Software\Policies\Mozilla\Firefox\WebsiteFilter\Block</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# WebsiteFilter
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Mozilla\Firefox\WebsiteFilter\Block&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Mozilla\Firefox\WebsiteFilter\Block&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Mozilla\Firefox\WebsiteFilter\Block&#x27; -Force | Out-Null
+
+# Set the option(s)
+# WebsiteFilter
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Mozilla\Firefox\WebsiteFilter\Block&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>If this policy is enabled, you can specify match patterns that indicate sites to be blocked. The match patterns are documented at https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Match_patterns. There is a 1000 entry limit.</p>
+<p>If this policy is disabled or not configured, no websites are blocked.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="BlockAboutConfig.html">Block about:config</a><div class="snip">If this policy is enabled, the user cannot access about:config. If this policy is disabled or not configured,…</div></li><li><a href="BlockAboutProfiles.html">Block about:profiles</a><div class="snip">If this policy is enabled, the user cannot access about:profiles. If this policy is disabled or not configure…</div></li><li><a href="BlockAboutAddons.html">Block Add-ons Manager</a><div class="snip">If this policy is enabled, the user cannot access the Add-ons Manager or about:addons. If this policy is disa…</div></li><li><a href="BlockAboutSupport.html">Block Troubleshooting Information</a><div class="snip">If this policy is enabled, the user cannot access Troubleshooting Information or about:support. If this polic…</div></li><li><a href="CaptivePortal.html">Captive Portal</a><div class="snip">If this policy is disabled, captive portal support is disabled. If this policy is enabled or not configured,…</div></li><li><a href="Containers.html">Containers</a><div class="snip">If this policy is enabled, you can use JSON to configure the default containers. If this policy is disabled o…</div></li><li><a href="ContainersOneLine.html">Containers (JSON on one line)</a><div class="snip">If this policy is enabled, you can use JSON to configure the default containers. If this policy is disabled o…</div></li><li><a href="DefaultSerialGuardSetting.html">Control use of the Web Serial API</a><div class="snip">If this policy is enabled, you can control whether websites can request access to serial ports. Note: If any…</div></li></ul><p>All 107 policies in <a href="../../browse/firefox/mozilla--firefox.html">Firefox</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Firefox is a trademark of the Mozilla Foundation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

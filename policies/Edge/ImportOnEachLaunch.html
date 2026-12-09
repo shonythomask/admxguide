@@ -1,52 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Allow import of data from other browsers on each Microsoft Edge launch | ADMX Guide</title>
-
-<meta name="description" content="Allow import of data from other browsers on each Microsoft Edge launch ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Allow import of data from Chrome on each Microsoft Edge launch | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="If you enable this policy, users may see a prompt to import their browsing data from Chrome to Microsoft Edge. If a user gives consent, supported browsing…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/ImportOnEachLaunch.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Allow import of data from Chrome on each Microsoft Edge launch | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="If you enable this policy, users may see a prompt to import their browsing data from Chrome to Microsoft Edge. If a user gives consent, supported browsing…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/ImportOnEachLaunch.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Allow import of data from Chrome on each Microsoft Edge launch | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Allow import of data from Chrome on each Microsoft Edge launch | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Allow import of data from Chrome on each Microsoft Edge launch", "description": "If you enable this policy, users may see a prompt to import their browsing data from Chrome to Microsoft Edge. If a user gives consent, supported browsing…", "url": "https://admxguide.com/policies/edge/ImportOnEachLaunch.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
+<h1>Allow import of data from Chrome on each Microsoft Edge launch</h1>
 
-<div style="padding:40px;max-width:900px;margin:auto">
+<p><a class="open-link" href="../../apps/edge.html#ImportOnEachLaunch">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>ImportOnEachLaunch</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 104, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value name</th><td><code>ImportOnEachLaunch</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
 
-<h1>Allow import of data from other browsers on each Microsoft Edge launch</h1>
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Category</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;ImportOnEachLaunch&quot;=dword:00000001
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;ImportOnEachLaunch&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Scope</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;ImportOnEachLaunch&quot;=dword:00000000
 
-<p>Both</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;ImportOnEachLaunch&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Registry Key</h3>
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ImportOnEachLaunch&#x27; -Type DWord -Value 1
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ImportOnEachLaunch&#x27; -Type DWord -Value 0
 
-<h3>Description</h3>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ImportOnEachLaunch&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<p>If you enable this policy, users will see a prompt to import their browsing data from other browsers on each Microsoft Edge launch.
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;ImportOnEachLaunch&#x27; -Type DWord -Value 1
 
-If you disable this policy, users will never see a prompt to import their browsing data from other browsers on each Microsoft Edge launch.
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;ImportOnEachLaunch&#x27; -Type DWord -Value 0
 
-If the policy is left unconfigured, users can activate this feature from a Microsoft Edge prompt or from the Settings page.
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>If you enable this policy, users may see a prompt to import their browsing data from Chrome to Microsoft Edge. If a user gives consent, supported browsing data is imported from Chrome on each Microsoft Edge launch.</p>
+<p>This policy applies to profiles that aren&#x27;t signed in and profiles signed in with a Microsoft account (MSA). It doesn&#x27;t apply to profiles signed in with a Microsoft Entra ID account.</p>
+<p>If you disable this policy, users won&#x27;t be prompted to import their browsing data from Chrome on each Microsoft Edge launch.</p>
+<p>If you don&#x27;t configure this policy, users can enable this feature from a Microsoft Edge prompt or from Settings.</p></div>
 
-Note: A similar policy named 'AutoImportAtFirstRun' (Automatically import another browser's data and settings at first run) exists. This policy should be used if you want to import supported data from other browsers only once while setting up your device.</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="TabFreezingEnabled.html">Allow freezing of background tabs (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 86. This policy doesn&#x27;t work, use &#x27;Sl…</div></li><li><a href="FullscreenAllowed.html">Allow full screen mode</a><div class="snip">Set the availability of full screen mode - all Microsoft Edge UI is hidden and only web content is visible. I…</div></li><li><a href="MediaRouterCastAllowAllIPs.html">Allow Google Cast to connect to Cast devices on all IP addresses</a><div class="snip">Enable this policy to let Google Cast connect to Cast devices on all IP addresses, not just RFC1918/RFC4193 p…</div></li><li><a href="HttpsOnlyMode.html">Allow HTTPS-Only Mode to be enabled</a><div class="snip">This policy controls whether users can enable HTTPS-Only Mode (Always Use Secure Connections) in Settings. HT…</div></li><li><a href="ImportAutofillFormData.html">Allow importing of autofill form data</a><div class="snip">Allows users to import autofill form data from another browser into Microsoft Edge. If you enable this policy…</div></li><li><a href="ImportBrowserSettings.html">Allow importing of browser settings</a><div class="snip">Allows users to import browser settings from another browser into Microsoft Edge. If you enable this policy,…</div></li><li><a href="ImportHistory.html">Allow importing of browsing history</a><div class="snip">Allows users to import their browsing history from another browser into Microsoft Edge. If you enable this po…</div></li><li><a href="ImportCookies.html">Allow importing of Cookies</a><div class="snip">Allows users to import Cookies from another browser into Microsoft Edge. If you disable this policy, Cookies…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

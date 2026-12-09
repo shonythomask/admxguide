@@ -1,54 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Configure sleeping tabs | ADMX Guide</title>
-
-<meta name="description" content="Configure sleeping tabs ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Configure sleeping tabs (SleepingTabsEnabled_recommended) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="This policy setting lets you configure whether to turn on sleeping tabs. Sleeping tabs reduces CPU, battery, and memory usage by putting idle background t…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/SleepingTabsEnabled_recommended.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configure sleeping tabs (SleepingTabsEnabled_recommended) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="This policy setting lets you configure whether to turn on sleeping tabs. Sleeping tabs reduces CPU, battery, and memory usage by putting idle background t…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/SleepingTabsEnabled_recommended.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configure sleeping tabs (SleepingTabsEnabled_recommended) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Configure sleeping tabs (SleepingTabsEnabled_recommended) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configure sleeping tabs", "description": "This policy setting lets you configure whether to turn on sleeping tabs. Sleeping tabs reduces CPU, battery, and memory usage by putting idle background t…", "url": "https://admxguide.com/policies/edge/SleepingTabsEnabled_recommended.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Edge - Default Settings (users can override)", "item": "https://admxguide.com/browse/edge/microsoft-edge-default-settings-users-can-override.html"}, {"@type": "ListItem", "position": 4, "name": "Sleeping tabs settings", "item": "https://admxguide.com/browse/edge/microsoft-edge-default-settings-users-can-override--sleeping-tabs-settings.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge-default-settings-users-can-override.html">Microsoft Edge - Default Settings (users can override)</a> › <a href="../../browse/edge/microsoft-edge-default-settings-users-can-override--sleeping-tabs-settings.html">Sleeping tabs settings</a></div>
 <h1>Configure sleeping tabs</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#SleepingTabsEnabled_recommended">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>SleepingTabsEnabled_recommended</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge-default-settings-users-can-override--sleeping-tabs-settings.html">Microsoft Edge - Default Settings (users can override) › Sleeping tabs settings</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge - Default Settings (users can override) › Sleeping tabs settings</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge - Default Settings (users can override) › Sleeping tabs settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 88, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge\Recommended</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge\Recommended</code></td></tr><tr><th>Value name</th><td><code>SleepingTabsEnabled</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge - Default Settings (users can override) > Sleeping tabs settings</p>
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Scope</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge\Recommended]
+&quot;SleepingTabsEnabled&quot;=dword:00000001
 
-<p>Both</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge\Recommended]
+&quot;SleepingTabsEnabled&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Registry Key</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge\Recommended]
+&quot;SleepingTabsEnabled&quot;=dword:00000000
 
-<p>HKLM\Software\Policies\Microsoft\Edge\Recommended</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge\Recommended]
+&quot;SleepingTabsEnabled&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Description</h3>
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\Recommended&#x27; -ValueName &#x27;SleepingTabsEnabled&#x27; -Type DWord -Value 1
 
-<p>This policy setting lets you configure whether to turn on sleeping tabs. Sleeping tabs reduces CPU, battery, and memory usage by putting idle background tabs to sleep. Microsoft Edge uses heuristics to avoid putting tabs to sleep that do useful work in the background, such as display notifications, play sound, and stream video. By default, sleeping tabs is turned on.
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\Recommended&#x27; -ValueName &#x27;SleepingTabsEnabled&#x27; -Type DWord -Value 0
 
-Individual sites may be blocked from being put to sleep by configuring the policy 'SleepingTabsBlockedForUrls' (Block sleeping tabs on specific sites).
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\Recommended&#x27; -ValueName &#x27;SleepingTabsEnabled&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\Recommended&#x27; -Force | Out-Null
 
-If you enable this setting, sleeping tabs is turned on.
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\Recommended&#x27; -Name &#x27;SleepingTabsEnabled&#x27; -Type DWord -Value 1
 
-If you disable this setting, sleeping tabs is turned off.
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\Recommended&#x27; -Name &#x27;SleepingTabsEnabled&#x27; -Type DWord -Value 0
 
-If you don't configure this setting, users can choose whether to use sleeping tabs.</p>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting lets you configure whether to turn on sleeping tabs. Sleeping tabs reduces CPU, battery, and memory usage by putting idle background tabs to sleep. Microsoft Edge uses heuristics to avoid putting tabs to sleep that do useful work in the background, such as display notifications, play sound, and stream video. By default, sleeping tabs is turned on.</p>
+<p>Individual sites may be blocked from being put to sleep by configuring the policy &#x27;SleepingTabsBlockedForUrls&#x27; (Block sleeping tabs on specific sites).</p>
+<p>If this policy is enabled, sleeping tabs are turned on.</p>
+<p>If this policy is disabled, sleeping tabs are turned off. However, during moderate memory pressure, the system may freeze (sleep) tabs before discarding them.</p>
+<p>If this policy is not configured, users can choose whether to enable sleeping tabs.</p></div>
 
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="SleepingTabsBlockedForUrls_recommended.html">Block sleeping tabs on specific sites</a><div class="snip">Define a list of sites, based on URL patterns, that aren&#x27;t allowed to be put to sleep by sleeping tabs. Sites…</div></li><li><a href="AutoDiscardSleepingTabsEnabled_recommended.html">Configure auto discard sleeping tabs</a><div class="snip">This policy setting lets you configure whether to turn on auto discard. Auto discard reduces memory usage by…</div></li><li><a href="SleepingTabsTimeout_recommended.html">Set the background tab inactivity timeout for sleeping tabs</a><div class="snip">This policy setting lets you configure the timeout, in seconds, after which inactive background tabs are auto…</div></li></ul><p>All 4 policies in <a href="../../browse/edge/microsoft-edge-default-settings-users-can-override--sleeping-tabs-settings.html">Sleeping tabs settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

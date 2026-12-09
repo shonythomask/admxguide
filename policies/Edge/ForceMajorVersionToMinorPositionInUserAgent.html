@@ -1,81 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Enable or disable freezing the User-Agent string at major version 99 (obsolete) | ADMX Guide</title>
-
-<meta name="description" content="Enable or disable freezing the User-Agent string at major version 99 (obsolete) ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Enable or disable freezing the User-Agent string at major version 99 (obsolete) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 117. This policy was removed in Microsoft Edge 118 and is ignored if configured. T…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/ForceMajorVersionToMinorPositionInUserAgent.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Enable or disable freezing the User-Agent string at major version 99 (obsolete) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 117. This policy was removed in Microsoft Edge 118 and is ignored if configured. T…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/ForceMajorVersionToMinorPositionInUserAgent.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Enable or disable freezing the User-Agent string at major version 99 (obsolete) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Enable or disable freezing the User-Agent string at major version 99 (obsolete) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Enable or disable freezing the User-Agent string at major version 99 (obsolete)", "description": "OBSOLETE: This policy is obsolete and doesn't work after Microsoft Edge 117. This policy was removed in Microsoft Edge 118 and is ignored if configured. T…", "url": "https://admxguide.com/policies/edge/ForceMajorVersionToMinorPositionInUserAgent.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Enable or disable freezing the User-Agent string at major version 99 (obsolete)</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#ForceMajorVersionToMinorPositionInUserAgent">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>ForceMajorVersionToMinorPositionInUserAgent</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 99-117, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Enable or disable freezing the User-Agent string at major version 99</td><td><code>ForceMajorVersionToMinorPositionInUserAgent</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Default to browser settings for User-Agent string version.</li><li><code>1</code> — The User-Agent string won&#x27;t freeze the major version.</li><li><code>2</code> — The User-Agent string will freeze the major version as 99 and include the browser&#x27;s major version in the minor position.</li></ul></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Enable or disable freezing the User-Agent string at major version 99
+#   0 = Default to browser settings for User-Agent string version.
+#   1 = The User-Agent string won&#x27;t freeze the major version.
+#   2 = The User-Agent string will freeze the major version as 99 and include the browser&#x27;s major version in the minor position.
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ForceMajorVersionToMinorPositionInUserAgent&#x27; -Type DWord -Value 0
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ForceMajorVersionToMinorPositionInUserAgent&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Enable or disable freezing the User-Agent string at major version 99
+#   0 = Default to browser settings for User-Agent string version.
+#   1 = The User-Agent string won&#x27;t freeze the major version.
+#   2 = The User-Agent string will freeze the major version as 99 and include the browser&#x27;s major version in the minor position.
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;ForceMajorVersionToMinorPositionInUserAgent&#x27; -Type DWord -Value 0
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>OBSOLETE: This policy is obsolete and doesn't work after Microsoft Edge 117.
-
-This policy was removed in Microsoft Edge 118 and is ignored if configured.
-
-This policy controls whether the User-Agent string major
-version should be frozen at 99.
-
-The User-Agent request header lets websites identify the application,
-operating system, vendor, and/or version of the requesting user agent.
-Some websites make assumptions about how this header is formatted and may
-encounter issues with version strings that include three digits in the
-major position (for example, 100.0.0.0).
-
-Setting the policy to 'Default' or leaving it unset will default to
-browser settings for the User-Agent string major version.
-If set to 'ForceEnabled', the User-Agent string will always report the
-major version as 99 and include the browser's major version in the minor
-position. For example, browser version 101.0.0.0 would send a User-Agent
-request header that reports version 99.101.0.0.
-If set to 'ForceDisabled', the User-Agent string will not freeze the
-major version.
-
-This policy is temporary and will be deprecated in the future. Note that
-if this policy and
-User-Agent Reduction are
-both enabled, the User-Agent version string will always be 99.0.0.0.
-
-Policy options mapping:
-
-* Default (0) = Default to browser settings for User-Agent string version.
-
-* ForceDisabled (1) = The User-Agent string will not freeze the major version.
-
-* ForceEnabled (2) = The User-Agent string will freeze the major version as 99 and include the browser's major version in the minor position.
-
-Use the preceding information when configuring this policy.</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 117.</p>
+<p>This policy was removed in Microsoft Edge 118 and is ignored if configured.</p>
+<p>This policy controls whether the User-Agent string major<br>version should be frozen at 99.</p>
+<p>The User-Agent request header lets websites identify the application,<br>operating system, vendor, and/or version of the requesting user agent.<br>Some websites make assumptions about how this header is formatted and may<br>encounter issues with version strings that include three digits in the<br>major position (for example, 100.0.0.0).</p>
+<p>If you set this policy to &#x27;Default&#x27; or don&#x27;t configure it, then it defaults to<br>browser settings for the User-Agent string major version.<br>If you set this policy to &#x27;ForceEnabled&#x27;, the User-Agent string will always report the<br>major version as 99 and include the browser&#x27;s major version in the minor<br>position. For example, browser version 101.0.0.0 would send a User-Agent<br>request header that reports version 99.101.0.0.<br>If you set this policy to &#x27;ForceDisabled&#x27;, the User-Agent string won&#x27;t freeze the<br>major version.</p>
+<p>This policy is temporary and will be deprecated in the future. If this policy and<br>User-Agent Reduction are<br>both enabled, the User-Agent version string will always be 99.0.0.0.</p>
+<p>Policy options mapping:</p>
+<p>* Default (0) = Default to browser settings for User-Agent string version.</p>
+<p>* ForceDisabled (1) = The User-Agent string won&#x27;t freeze the major version.</p>
+<p>* ForceEnabled (2) = The User-Agent string will freeze the major version as 99 and include the browser&#x27;s major version in the minor position.</p>
+<p>Use the preceding information when configuring this policy.</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/ForceMajorVersionToMinorPositionInUserAgent.html">Freeze User-Agent string major version at 99</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Enable or disable freezing the User-Agent string at major version 99 (obsolete)</td><td>Freeze User-Agent string major version at 99</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>ForceMajorVersionToMinorPositionInUserAgent</td><td>ForceMajorVersionToMinorPositionInUserAgent</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>0 (Default to browser settings for User-Agent string version.), 1 (The User-Agent string won&#x27;t freeze the major version.), 2 (The User-Agent string will freeze the major version as 99 and include the browser&#x27;s major version in the minor position.)</td><td>0 (Default to browser settings for User-Agent string version.), 1 (The User-Agent string will not freeze the major version.), 2 (The User-Agent string will freeze the major version as 99 and include the browser&#x27;s major version in the minor position.)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 99-117, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/ForceMajorVersionToMinorPositionInUserAgent.html">Freeze User-Agent string major version at 99</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Enable or disable freezing the User-Agent string at major version 99 (obsolete)</td><td>Freeze User-Agent string major version at 99</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>ForceMajorVersionToMinorPositionInUserAgent</td><td>ForceMajorVersionToMinorPositionInUserAgent</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>0 (Default to browser settings for User-Agent string version.), 1 (The User-Agent string won&#x27;t freeze the major version.), 2 (The User-Agent string will freeze the major version as 99 and include the browser&#x27;s major version in the minor position.)</td><td>0 (Default to browser settings for User-Agent string version.), 1 (The User-Agent string will not freeze the major version.), 2 (The User-Agent string will freeze the major version as 99 and include the browser&#x27;s major version in the minor position.)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 99-117, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="NetworkPredictionOptions.html">Enable network prediction</a><div class="snip">Enables network prediction and prevents users from changing this setting. This controls DNS prefetching, TCP…</div></li><li><a href="EnableOnlineRevocationChecks.html">Enable online OCSP/CRL checks</a><div class="snip">Online revocation checks don&#x27;t provide a significant security benefit and are disabled by default. If you ena…</div></li><li><a href="DataUrlInWebWorkerOpaqueOriginEnabled.html">Enable opaque origins for data URLs in Web Workers</a><div class="snip">This policy controls whether Web Workers created from data URLs are assigned a unique opaque origin. Web Work…</div></li><li><a href="EdgeOpenInSidebarEnabled.html">Enable open in sidebar</a><div class="snip">Allow/Disallow user open a website or an app to the sidebar. If you enable or don&#x27;t configure this policy, us…</div></li><li><a href="UserAgentReduction.html">Enable or disable the User-Agent Reduction (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 144. The User-Agent HTTP request head…</div></li><li><a href="PictureInPictureOverlayEnabled.html">Enable Picture in Picture overlay feature on supported webpages in Microsoft Edge</a><div class="snip">This policy lets you configure the Picture in Picture floating overlay button in Microsoft Edge. The Picture…</div></li><li><a href="PostQuantumKeyAgreementEnabled.html">Enable post-quantum key agreement for TLS (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 146. This policy configures whether M…</div></li><li><a href="ProactiveAuthEnabled.html">Enable Proactive Authentication (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 90. This policy is obsolete because i…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

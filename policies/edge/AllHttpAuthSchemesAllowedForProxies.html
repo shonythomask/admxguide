@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>List of proxy servers that allow all HTTP authentication schemes | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Set this policy to specify which proxy servers allow all the HTTP authentication schemes Microsoft Edge supports, regardless of the &#x27;AuthSchemes&#x27; (Support…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/AllHttpAuthSchemesAllowedForProxies.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="List of proxy servers that allow all HTTP authentication schemes | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Set this policy to specify which proxy servers allow all the HTTP authentication schemes Microsoft Edge supports, regardless of the &#x27;AuthSchemes&#x27; (Support…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/AllHttpAuthSchemesAllowedForProxies.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="List of proxy servers that allow all HTTP authentication schemes | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="List of proxy servers that allow all HTTP authentication schemes | Microsoft Edge policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "List of proxy servers that allow all HTTP authentication schemes", "description": "Set this policy to specify which proxy servers allow all the HTTP authentication schemes Microsoft Edge supports, regardless of the 'AuthSchemes' (Support…", "url": "https://admxguide.com/policies/edge/AllHttpAuthSchemesAllowedForProxies.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "HTTP authentication", "item": "https://admxguide.com/browse/edge/microsoft-edge--http-authentication.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--http-authentication.html">HTTP authentication</a></div>
+<h1>List of proxy servers that allow all HTTP authentication schemes</h1>
+
+<p><a class="open-link" href="../../apps/edge.html#AllHttpAuthSchemesAllowedForProxies">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>AllHttpAuthSchemesAllowedForProxies</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--http-authentication.html">Microsoft Edge › HTTP authentication</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › HTTP authentication</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › HTTP authentication</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 157, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>List of proxy servers that allow all HTTP authentication schemes</td><td>—<div class="sub">Key: <code>Software\Policies\Microsoft\Edge\AllHttpAuthSchemesAllowedForProxies</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# List of proxy servers that allow all HTTP authentication schemes
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\AllHttpAuthSchemesAllowedForProxies&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\AllHttpAuthSchemesAllowedForProxies&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\AllHttpAuthSchemesAllowedForProxies&#x27; -Force | Out-Null
+
+# Set the option(s)
+# List of proxy servers that allow all HTTP authentication schemes
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\AllHttpAuthSchemesAllowedForProxies&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Set this policy to specify which proxy servers allow all the HTTP authentication schemes Microsoft Edge supports, regardless of the &#x27;AuthSchemes&#x27; (Supported authentication schemes) policy.</p>
+<p>Format the proxy server pattern according to the URL blocklist filter format (https://go.microsoft.com/fwlink/?linkid=2095322). Up to 1,000 exceptions can be defined. Invalid patterns are ignored.<br>Wildcards are allowed for the host component (for example, &#x27;*:8080&#x27; matches all proxies on port 8080). A hostname (for example, &#x27;proxy.example.com&#x27;) also matches its subdomains. To match a host exactly and exclude its subdomains, prepend it with a dot (for example, &#x27;.proxy.example.com&#x27;).</p>
+<p>If you configure this policy with an empty list, no exceptions apply to proxy authentication.</p>
+<p>If you don&#x27;t configure this policy, in versions earlier than 161, exceptions in &#x27;AllHttpAuthSchemesAllowedForOrigins&#x27; (List of origins that allow all HTTP authentication) also apply to proxy authentication. Starting in version 161, those exceptions don&#x27;t apply to proxy authentication.</p>
+<p>For proxy servers that match an applicable exception, all supported HTTP authentication schemes are allowed. For proxy servers that don&#x27;t match an applicable exception, only the schemes specified in &#x27;AuthSchemes&#x27; are supported. If that policy isn&#x27;t configured, the default schemes are supported instead.</p>
+<p>Example value:</p>
+<p>https://proxy.example.com:8443<br>proxy.example.com:8080<br>*.corp.example.com:8080</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/AllHttpAuthSchemesAllowedForProxies.html">List of proxy servers allowing all HTTP authentication schemes</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>List of proxy servers that allow all HTTP authentication schemes</td><td>List of proxy servers allowing all HTTP authentication schemes</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 157, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/AllHttpAuthSchemesAllowedForProxies.html">List of proxy servers allowing all HTTP authentication schemes</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>List of proxy servers that allow all HTTP authentication schemes</td><td>List of proxy servers allowing all HTTP authentication schemes</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 157, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="AuthServerAllowlist.html">Configure list of allowed authentication servers</a><div class="snip">Specifies which servers to enable for integrated authentication. Integrated authentication is only enabled wh…</div></li><li><a href="DisableAuthNegotiateCnameLookup.html">Disable CNAME lookup when negotiating Kerberos authentication</a><div class="snip">Determines whether the generated Kerberos SPN is based on the canonical DNS name (CNAME) or on the original n…</div></li><li><a href="EnableAuthNegotiatePort.html">Include non-standard port in Kerberos SPN</a><div class="snip">Specifies whether the generated Kerberos service principal name (SPN) should include a nonstandard port. If y…</div></li><li><a href="AllHttpAuthSchemesAllowedForOrigins.html">List of origins that allow all HTTP authentication</a><div class="snip">Set this policy to specify which origins allow all the HTTP authentication schemes Microsoft Edge supports re…</div></li><li><a href="AuthNegotiateDelegateAllowlist.html">Specifies a list of servers that Microsoft Edge can delegate user credentials to</a><div class="snip">Configure the list of servers that Microsoft Edge can delegate to. Separate multiple server names with commas…</div></li><li><a href="AuthSchemes.html">Supported authentication schemes</a><div class="snip">Specifies which HTTP authentication schemes are supported. You can configure the policy by using these values…</div></li><li><a href="WindowsHelloForHTTPAuthEnabled.html">Windows Hello For HTTP Auth Enabled</a><div class="snip">This policy controls whether Windows Credential UI is used to respond to NTLM and Negotiate authentication ch…</div></li></ul><p>All 10 policies in <a href="../../browse/edge/microsoft-edge--http-authentication.html">HTTP authentication</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

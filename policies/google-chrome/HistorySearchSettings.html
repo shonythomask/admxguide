@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Settings for AI-powered History Search | Google Chrome policy | ADMX Guide</title>
+<meta name="description" content="AI History Search is a feature that allows users to search their browsing history and receive generated answers based on page contents and not just the pa…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/google-chrome/HistorySearchSettings.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Settings for AI-powered History Search | Google Chrome policy | ADMX Guide">
+<meta property="og:description" content="AI History Search is a feature that allows users to search their browsing history and receive generated answers based on page contents and not just the pa…">
+<meta property="og:url" content="https://admxguide.com/policies/google-chrome/HistorySearchSettings.html">
+<meta property="og:image" content="https://admxguide.com/social/google-chrome.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Settings for AI-powered History Search | Google Chrome policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/google-chrome.png">
+<meta name="twitter:image:alt" content="Settings for AI-powered History Search | Google Chrome policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Settings for AI-powered History Search", "description": "AI History Search is a feature that allows users to search their browsing history and receive generated answers based on page contents and not just the pa…", "url": "https://admxguide.com/policies/google-chrome/HistorySearchSettings.html", "about": "Google Chrome", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/index.html"}, {"@type": "ListItem", "position": 3, "name": "Google", "item": "https://admxguide.com/browse/google-chrome/google.html"}, {"@type": "ListItem", "position": 4, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/google--google-chrome.html"}, {"@type": "ListItem", "position": 5, "name": "Generative AI", "item": "https://admxguide.com/browse/google-chrome/google--google-chrome--generative-ai.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/google-chrome/index.html">Google Chrome</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/google-chrome/index.html">Google Chrome</a> › <a href="../../browse/google-chrome/google.html">Google</a> › <a href="../../browse/google-chrome/google--google-chrome.html">Google Chrome</a> › <a href="../../browse/google-chrome/google--google-chrome--generative-ai.html">Generative AI</a></div>
+<h1>Settings for AI-powered History Search</h1>
+
+<p><a class="open-link" href="../../apps/google-chrome.html#HistorySearchSettings">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>HistorySearchSettings</code></td></tr><tr><th>Category</th><td><a href="../../browse/google-chrome/google--google-chrome--generative-ai.html">Google › Google Chrome › Generative AI</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Google › Google Chrome › Generative AI</code><br><code>User Configuration › Policies › Administrative Templates › Google › Google Chrome › Generative AI</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>chrome.admx</code> (template version 158.0.8127.89)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Google\Chrome</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Google\Chrome</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Settings for AI-powered History Search</td><td><code>HistorySearchSettings</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Allow AI History Search and improve AI models.</li><li><code>1</code> — Allow AI History Search without improving AI models.</li><li><code>2</code> — Do not allow AI History Search.</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Settings for AI-powered History Search
+#   0 = Allow AI History Search and improve AI models.
+#   1 = Allow AI History Search without improving AI models.
+#   2 = Do not allow AI History Search.
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome&#x27; -ValueName &#x27;HistorySearchSettings&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome&#x27; -ValueName &#x27;HistorySearchSettings&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Google\Chrome&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Settings for AI-powered History Search
+#   0 = Allow AI History Search and improve AI models.
+#   1 = Allow AI History Search without improving AI models.
+#   2 = Do not allow AI History Search.
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Google\Chrome&#x27; -Name &#x27;HistorySearchSettings&#x27; -Type DWord -Value 0
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>AI History Search is a feature that allows users to search their browsing history and receive generated answers based on page contents and not just the page title and URL.</p>
+<p>0 = Allow the feature to be used, while allowing Google to use relevant data to improve its AI models. Relevant data may include prompts, inputs, outputs, source materials, and written feedback, depending on the feature. It may also be reviewed by humans to improve AI models. 0 is the default value, except when noted below.</p>
+<p>1 = Allow the feature to be used, but does not allow Google to improve models using users&#x27; content (including prompts, inputs, outputs, source materials, and written feedback). 1 is the default value for Enterprise users managed by Google Admin console and for Education accounts managed by Google Workspace.</p>
+<p>2 = Do not allow the feature.</p>
+<p>If the policy is unset, its behavior is determined by the GenAiDefaultSettings policy.</p>
+<p>For more information on data handling for generative AI features, please see https://support.google.com/chrome/a?p=generative_ai_settings.</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/HistorySearchSettings.html">Settings for AI-powered History Search</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Google Chrome</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Google\Chrome</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>HistorySearchSettings</td><td>HistorySearchSettings</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>0 (Allow AI History Search and improve AI models.), 1 (Allow AI History Search without improving AI models.), 2 (Do not allow AI History Search.)</td><td>0 (Allow AI History Search and improve AI models.), 1 (Allow AI History Search without improving AI models.), 2 (Do not allow AI History Search.)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="GeminiSparkSettings.html">Allows Gemini Spark to connect to Google Chrome and use auto browse via Gemini in Chrome</a><div class="snip">Controls if the Gemini Spark agent is allowed to connect to Google Chrome and use auto browse. Gemini Spark m…</div></li><li><a href="GeminiActOnWebBlockedForURLs.html">Block Gemini app integrations to directly act on specified sites</a><div class="snip">Allows to set a list of URL patterns that specify on which sites Gemini app integrations cannot directly act…</div></li><li><a href="SearchContentSharingSettings.html">Enable content sharing with Google AI Mode and Lens integrations</a><div class="snip">This policy controls sharing of page and file content with Google AI Mode and Lens through Google Chrome side…</div></li><li><a href="ThirdPartyAiChatSettings.html">Settings for 3rd party AI Mode integrations in the address bar and New Tab page search box.</a><div class="snip">This policy controls 3rd party AI Mode integrations in the address bar and the New Tab page search box. To ac…</div></li><li><a href="DevToolsGenAiSettings.html">Settings for Chrome DevTools Generative AI Features</a><div class="snip">These features in Chrome DevTools employ generative AI models to provide additional debugging information. To…</div></li><li><a href="ChromeSuggestionsSettings.html">Settings for ChromeSuggestions</a><div class="snip">This setting allows Chrome to suggest AI capabilities at relevant moments. 0/unset = Chrome suggestions will…</div></li><li><a href="CreateThemesSettings.html">Settings for Create Themes with AI</a><div class="snip">Create Themes with AI lets users create custom themes/wallpapers by preselecting from a list of options. 0 =…</div></li><li><a href="GeminiSettings.html">Settings for Gemini integration</a><div class="snip">This setting allows Gemini app integrations. 0 = Gemini integration will be available for users. 1 = Gemini i…</div></li></ul><p>All 19 policies in <a href="../../browse/google-chrome/google--google-chrome--generative-ai.html">Generative AI</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

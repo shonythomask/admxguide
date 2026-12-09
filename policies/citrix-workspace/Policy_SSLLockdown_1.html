@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TLS and Compliance Mode Configuration (Policy_SSLLockdown_1) | Citrix WorkSpace policy | ADMX Guide</title>
+<meta name="description" content="This option enables Citrix Workspace to identify secure connections and encrypt communication within the server. Following are the type of TLS secure conn…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/citrix-workspace/Policy_SSLLockdown_1.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="TLS and Compliance Mode Configuration (Policy_SSLLockdown_1) | Citrix WorkSpace policy | ADMX Guide">
+<meta property="og:description" content="This option enables Citrix Workspace to identify secure connections and encrypt communication within the server. Following are the type of TLS secure conn…">
+<meta property="og:url" content="https://admxguide.com/policies/citrix-workspace/Policy_SSLLockdown_1.html">
+<meta property="og:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TLS and Compliance Mode Configuration (Policy_SSLLockdown_1) | Citrix WorkSpace policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta name="twitter:image:alt" content="TLS and Compliance Mode Configuration (Policy_SSLLockdown_1) | Citrix WorkSpace policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "TLS and Compliance Mode Configuration", "description": "This option enables Citrix Workspace to identify secure connections and encrypt communication within the server. Following are the type of TLS secure conn…", "url": "https://admxguide.com/policies/citrix-workspace/Policy_SSLLockdown_1.html", "about": "Citrix WorkSpace", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Citrix WorkSpace", "item": "https://admxguide.com/browse/citrix-workspace/index.html"}, {"@type": "ListItem", "position": 3, "name": "Citrix Components", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components.html"}, {"@type": "ListItem", "position": 4, "name": "Citrix Workspace", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace.html"}, {"@type": "ListItem", "position": 5, "name": "Network routing", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace--network-routing.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a> › <a href="../../browse/citrix-workspace/citrix-components.html">Citrix Components</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace.html">Citrix Workspace</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--network-routing.html">Network routing</a></div>
+<h1>TLS and Compliance Mode Configuration</h1>
+
+<p><a class="open-link" href="../../apps/citrix-workspace.html#Policy_SSLLockdown_1">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>Policy_SSLLockdown_1</code></td></tr><tr><th>Category</th><td><a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--network-routing.html">Citrix Components › Citrix Workspace › Network routing</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Citrix Components › Citrix Workspace › Network routing</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>All Citrix Workspace supported platforms</td></tr><tr><th>Source</th><td><code>receiver.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Require TLS for all connections</td><td><code>SSLEnable</code></td><td><span class="vtype">REG_SZ</span></td><td>Checked → <code>&quot;true&quot;</code>, unchecked → <code>&quot;*&quot;</code></td></tr><tr><td>Security Compliance Mode</td><td><code>SSLSecurityComplianceMode</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;NONE&quot;</code> — NONE</li><li><code>&quot;SP800-52&quot;</code> — SP800-52</li><li><code>&quot;FIPS&quot;</code> — FIPS</li></ul></td></tr><tr><td>Allowed TLS servers</td><td><code>SSLProxyHost</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr><tr><td>TLS version</td><td><code>SecureChannelProtocol</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;TLS13&quot;</code> — TLS1.3</li><li><code>&quot;TLS12_TLS13&quot;</code> — TLS1.2 | TLS1.3</li><li><code>&quot;TLS12&quot;</code> — TLS1.2</li><li><code>&quot;TLS11_TLS12&quot;</code> — TLS1.1 | TLS1.2</li><li><code>&quot;TLS10_TLS11_TLS12&quot;</code> — TLS1.0 | TLS1.1 | TLS1.2</li></ul></td></tr><tr><td>TLS cipher suite</td><td><code>SSLCiphers</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;&quot;</code> — Any</li><li><code>&quot;GOV&quot;</code> — Government</li><li><code>&quot;COM&quot;</code> — Commercial</li></ul></td></tr><tr><td>Certificate Revocation Check Policy</td><td><code>SSLCertificateRevocationCheckPolicy</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;NoCheck&quot;</code> — NoCheck</li><li><code>&quot;CheckNoNetworkAccess&quot;</code> — Check with no network access</li><li><code>&quot;FullAccessCheck&quot;</code> — Full Access Check</li><li><code>&quot;FullAccessCheckAndCrlRequired&quot;</code> — Full access check and CRL required</li><li><code>&quot;FullAccessCheckAndCrlRequiredAll&quot;</code> — Full access check and CRL required All</li></ul></td></tr><tr><td>Policy Extension OID</td><td><code>SSLPolicyExtensionOID</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr><tr><td>Client Authentication</td><td><code>SSLClientAuthentication</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;&quot;</code> — Not Configured</li><li><code>&quot;AlwaysPromptUser&quot;</code> — Display certificate selector</li><li><code>&quot;Off&quot;</code> — Disabled</li><li><code>&quot;On&quot;</code> — Use specified certificate</li><li><code>&quot;PromptUser&quot;</code> — Select automatically if possible</li></ul></td></tr><tr><td>Client Certificate</td><td><code>SSLClientCertificate</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Require TLS for all connections (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -ValueName &#x27;SSLEnable&#x27; -Type String -Value &#x27;true&#x27;
+# Security Compliance Mode
+#   &quot;NONE&quot; = NONE
+#   &quot;SP800-52&quot; = SP800-52
+#   &quot;FIPS&quot; = FIPS
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -ValueName &#x27;SSLSecurityComplianceMode&#x27; -Type String -Value &#x27;NONE&#x27;
+# Allowed TLS servers (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -ValueName &#x27;SSLProxyHost&#x27; -Type String -Value &#x27;your value&#x27;
+# TLS version
+#   &quot;TLS13&quot; = TLS1.3
+#   &quot;TLS12_TLS13&quot; = TLS1.2 | TLS1.3
+#   &quot;TLS12&quot; = TLS1.2
+#   &quot;TLS11_TLS12&quot; = TLS1.1 | TLS1.2
+#   &quot;TLS10_TLS11_TLS12&quot; = TLS1.0 | TLS1.1 | TLS1.2
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -ValueName &#x27;SecureChannelProtocol&#x27; -Type String -Value &#x27;TLS13&#x27;
+# TLS cipher suite
+#   &quot;&quot; = Any
+#   &quot;GOV&quot; = Government
+#   &quot;COM&quot; = Commercial
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -ValueName &#x27;SSLCiphers&#x27; -Type String -Value &#x27;&#x27;
+# Certificate Revocation Check Policy
+#   &quot;NoCheck&quot; = NoCheck
+#   &quot;CheckNoNetworkAccess&quot; = Check with no network access
+#   &quot;FullAccessCheck&quot; = Full Access Check
+#   &quot;FullAccessCheckAndCrlRequired&quot; = Full access check and CRL required
+#   &quot;FullAccessCheckAndCrlRequiredAll&quot; = Full access check and CRL required All
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -ValueName &#x27;SSLCertificateRevocationCheckPolicy&#x27; -Type String -Value &#x27;NoCheck&#x27;
+# Policy Extension OID (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -ValueName &#x27;SSLPolicyExtensionOID&#x27; -Type String -Value &#x27;your value&#x27;
+# Client Authentication
+#   &quot;&quot; = Not Configured
+#   &quot;AlwaysPromptUser&quot; = Display certificate selector
+#   &quot;Off&quot; = Disabled
+#   &quot;On&quot; = Use specified certificate
+#   &quot;PromptUser&quot; = Select automatically if possible
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -ValueName &#x27;SSLClientAuthentication&#x27; -Type String -Value &#x27;&#x27;
+# Client Certificate (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -ValueName &#x27;SSLClientCertificate&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -ValueName &#x27;SSLEnable&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -ValueName &#x27;SSLSecurityComplianceMode&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -ValueName &#x27;SSLProxyHost&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -ValueName &#x27;SecureChannelProtocol&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -ValueName &#x27;SSLCiphers&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -ValueName &#x27;SSLCertificateRevocationCheckPolicy&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -ValueName &#x27;SSLPolicyExtensionOID&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -ValueName &#x27;SSLClientAuthentication&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -ValueName &#x27;SSLClientCertificate&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Require TLS for all connections (checked)
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -Name &#x27;SSLEnable&#x27; -Type String -Value &#x27;true&#x27;
+# Security Compliance Mode
+#   &quot;NONE&quot; = NONE
+#   &quot;SP800-52&quot; = SP800-52
+#   &quot;FIPS&quot; = FIPS
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -Name &#x27;SSLSecurityComplianceMode&#x27; -Type String -Value &#x27;NONE&#x27;
+# Allowed TLS servers (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -Name &#x27;SSLProxyHost&#x27; -Type String -Value &#x27;your value&#x27;
+# TLS version
+#   &quot;TLS13&quot; = TLS1.3
+#   &quot;TLS12_TLS13&quot; = TLS1.2 | TLS1.3
+#   &quot;TLS12&quot; = TLS1.2
+#   &quot;TLS11_TLS12&quot; = TLS1.1 | TLS1.2
+#   &quot;TLS10_TLS11_TLS12&quot; = TLS1.0 | TLS1.1 | TLS1.2
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -Name &#x27;SecureChannelProtocol&#x27; -Type String -Value &#x27;TLS13&#x27;
+# TLS cipher suite
+#   &quot;&quot; = Any
+#   &quot;GOV&quot; = Government
+#   &quot;COM&quot; = Commercial
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -Name &#x27;SSLCiphers&#x27; -Type String -Value &#x27;&#x27;
+# Certificate Revocation Check Policy
+#   &quot;NoCheck&quot; = NoCheck
+#   &quot;CheckNoNetworkAccess&quot; = Check with no network access
+#   &quot;FullAccessCheck&quot; = Full Access Check
+#   &quot;FullAccessCheckAndCrlRequired&quot; = Full access check and CRL required
+#   &quot;FullAccessCheckAndCrlRequiredAll&quot; = Full access check and CRL required All
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -Name &#x27;SSLCertificateRevocationCheckPolicy&#x27; -Type String -Value &#x27;NoCheck&#x27;
+# Policy Extension OID (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -Name &#x27;SSLPolicyExtensionOID&#x27; -Type String -Value &#x27;your value&#x27;
+# Client Authentication
+#   &quot;&quot; = Not Configured
+#   &quot;AlwaysPromptUser&quot; = Display certificate selector
+#   &quot;Off&quot; = Disabled
+#   &quot;On&quot; = Use specified certificate
+#   &quot;PromptUser&quot; = Select automatically if possible
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -Name &#x27;SSLClientAuthentication&#x27; -Type String -Value &#x27;&#x27;
+# Client Certificate (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKCU:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\SSL&#x27; -Name &#x27;SSLClientCertificate&#x27; -Type String -Value &#x27;your value&#x27;
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This option enables Citrix Workspace to identify secure connections and encrypt communication within the server. </p>
+<p>Following  are the type of TLS secure connection between Citrix Workspace and XenApp and XenDesktop that Citrix supports:<br>1. TLS 1.2<br>2. TLS 1.3</p>
+<p>TLS 1.0 and 1.1 support has been dropped, but the options are still offered via the policy for compatibility purposes.</p>
+<p>The Security Compliance Mode values are:<br>- FIPS - Enabling FIPS mode forces Windows operating system and its sub-systems to use only FIPS-validated cryptographic algorithms.<br>- None - No compliance mode is enforced.<br>- SP800-52 - NIST SP800-52r1 compliance is enforced.<br>When you select SP800-52 from the Security Compliance Mode drop down , the following Certificate Revocation Check Policy (CRCP) is allowed:<br>-Full Access Check And CRL Required. This is the default option.<br>-Full Access Check And CRL Required All </p>
+<p>You can restrict Citrix Workspace to connect only to a specified server/s  by a comma separated list in the Allowed TLS servers option  Wildcards and port numbers can be specified here, for example, *.citrix.com:4433 allows connection to any server whose common name ends with .citrix.com on port 4433. The accuracy of the information in a security certificate is asserted by the certificate&#x27;s issuer.  If Citrix Workspace does not recognize and trust a certificate&#x27;s issuer, the connection is rejected.</p>
+<p>The TLS version can be restricted to any combination of:</p>
+<p>- TLS 1.2 or TLS 1.3 (Any supported TLS)<br>- TLS 1.2 only<br>- TLS 1.3 only</p>
+<p>TLS cipher set is a group of cipher suites allowed by the client. The TLS cipher set can be configured to one of the following: <br>Note: The TLS_RSA_* cipher suites can be disabled using the Deprecated cipher suites policy.<br>- Any : When &quot;Any&quot; is set, the following cipher suites are allowed in the NONE compliance  mode by default:<br>*	TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384<br>*	TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384<br>*	TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA<br>*	TLS_EMPTY_RENEGOTIATION_INFO_SCSV</p>
+<p>- Commercial: When &quot;Commercial&quot; is set only the following cipher suites are allowed:<br>*	TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA<br>*	TLS_EMPTY_RENEGOTIATION_INFO_SCSV</p>
+<p>- Government: When &quot;Government&quot; is set only the following cipher suites are allowed:<br>*	TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384<br>*	TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384<br>*	TLS_EMPTY_RENEGOTIATION_INFO_SCSV</p>
+<p>The Certificate Revocation Check is used to improve the cryptographic authentication of the Citrix server and improves the overall security of the TLS connections between a client and a server. <br>Note: Certificate Revocation Check is valid only when SP800-52 Security Compliance mode is set.<br>When you enable this setting, the client checks whether or not the server’s certificate is revoked. There are several levels to checking certificate revocation list.  For example, the client can be configured to check only its local certificate list, or to check the local and network certificate lists. In addition, certificate checking can be configured to allow users to log on only if all Certificate Revocation lists are verified.<br>Certificate Revocation Check is an advanced feature supported by some certificate issuers. It allows an administrator to revoke security certificates (invalidated before their expiry date) in the case of compromise of the certificate private key.<br>Applicable values for this setting are:</p>
+<p>- NoCheck - No Certificate Revocation check is performed.<br>- Check With No Network Access - Certificate revocation check is performed. Only Stores in the local certificate revocation list are used. All distribution points are ignored. Finding a Certificate Revocation List is not critical for verification of the server certificate presented by the target SSL Relay/Secure Gateway server.<br>- Full Access Check - Certificate Revocation check is performed. Local Certificate Revocation List stores and all distribution points are used. If revocation information for a certificate is found, the connection will be rejected. Finding a Certificate Revocation List is not critical for verification of the server certificate presented by the target server. <br>- Full Access Check And CRL Required - Certificate Revocation List check is performed, excluding the root CA. Local Certificate Revocation List stores and all distribution points are used. If revocation information for a certificate is found, the connection will be rejected. Finding all required Certificate Revocation Lists is critical for verification.<br>- Full Access Check And CRL Required All - Certificate Revocation List check is performed, including the root CA. Local Certificate Revocation List stores and all distribution points are used. If revocation information for a certificate is found, the connection will be rejected. Finding all required Certificate Revocation Lists is critical for verification.<br>Organizations that configure TLS for a range of products can choose to identify servers intended for Citrix Workspace by specifying a Certificate Policy Extension OID as part of the security certificate.  If a Policy Extension OID is configured here, Citrix Workspace accepts only certificates that declare a compatible policy.</p>
+<p>When connecting using TLS, the server may be configured to require Citrix Workspace to provide a security certificate identifying itself.  Use the &quot;Client Authentication&quot; setting to configure whether or not identification is provided automatically or if the user is notified. Options include:</p>
+<p>- Disabled - Client Authentication is disabled<br>- Display certificate selector - Always prompt the user to select a certificate.<br>- Select automatically if possible - Prompt the user only if there a choice of certificate to supply<br>never supply identification<br>-Not configured - Client Authentication is not configured. Default behaviour is applied.<br>- Use specified certificate - Use the Client Certificate specified in the setting below</p>
+<p>Use the &quot;Client Certificate&quot; setting to specify the identifying certificate&#x27;s thumbprint to avoid prompting the user unnecessarily.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="Policy_ConfigureClientSelectiveTrust_x86.html">Configure trusted server configuration for x86 machines</a><div class="snip">Use this policy to control how the client identifies the published application or desktop it is connecting to…</div></li><li><a href="Policy_ClientAutoReconnect.html">Session reliability and automatic reconnection</a><div class="snip">&quot;This policy configures client behaviour in case of network failure. To set the reconnection to , select: Ena…</div></li><li><a href="Policy_ClientAutoReconnect_1.html">Session reliability and automatic reconnection</a><div class="snip">&quot;This policy configures client behaviour in case of network failure. To set the reconnection to , select: Ena…</div></li><li><a href="Policy_SSLLockdown.html">TLS and Compliance Mode Configuration</a><div class="snip">This option enables Citrix Workspace to identify secure connections and encrypt communication within the serv…</div></li><li><a href="Policy_TransportProtocal.html">Transport protocol for Citrix Workspace</a><div class="snip">Off: Use TCP only. Preferred: Try UDP first, fallback to TCP. On: Force UDP, no fallback to TCP.</div></li></ul><p>All 9 policies in <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--network-routing.html">Network routing</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

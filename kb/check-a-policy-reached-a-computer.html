@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to check that a Group Policy setting reached a computer | ADMX Guide</title>
+<meta name="description" content="Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/check-a-policy-reached-a-computer.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="How to check that a Group Policy setting reached a computer | ADMX Guide">
+<meta property="og:description" content="Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.">
+<meta property="og:url" content="https://admxguide.com/kb/check-a-policy-reached-a-computer.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to check that a Group Policy setting reached a computer | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="How to check that a Group Policy setting reached a computer | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How to check that a Group Policy setting reached a computer", "description": "Refresh policy, read the Group Policy results report, check the registry and use the browser's own policy page.", "url": "https://admxguide.com/kb/check-a-policy-reached-a-computer.html", "mainEntityOfPage": "https://admxguide.com/kb/check-a-policy-reached-a-computer.html", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "How to check that a Group Policy setting reached a computer", "item": "https://admxguide.com/kb/check-a-policy-reached-a-computer.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>How to check that a Group Policy setting reached a computer</h1>
+<p class="article-meta">Published 1 December 2026 · How-to guides · 1 min read</p>
+<div class="article-body">
+<p>When a setting does not seem to work, first confirm that it actually reached the computer. These steps go from the quickest check to the most detailed.</p>
+<h2 id="1-refresh-policy">1. Refresh policy</h2>
+<p>Open a command prompt (as an administrator for computer settings) and run:</p>
+<pre><code>gpupdate /force</code></pre>
+<p>This reapplies policy now instead of waiting for the next background refresh. Some settings only take effect after a restart or a sign-out, and the command tells you when one is needed.</p>
+<h2 id="2-read-the-results-report">2. Read the results report</h2>
+<p>Create an HTML report of what was applied:</p>
+<pre><code>gpresult /h C:\Temp\gpreport.html</code></pre>
+<p>Open the report and check that your Group Policy object is listed under <em>Applied GPOs</em>, in the <strong>Computer Details</strong> or <strong>User Details</strong> section depending on the setting. If it is listed under <em>Denied GPOs</em>, the report gives the reason, for example a security filter or a disabled link.</p>
+<h2 id="3-look-at-the-registry">3. Look at the registry</h2>
+<p>Open <code>regedit</code> and go to the key shown in the policy&#x27;s <strong>Registry</strong> section, for example <code>HKLM\Software\Policies\Microsoft\Edge</code>. The value name should be there with the data you expect. If the key is missing entirely, the policy did not apply to this computer or user.</p>
+<h2 id="4-ask-the-application">4. Ask the application</h2>
+<p>Browsers report which policies they actually read:</p>
+<ul><li>Microsoft Edge: open <code>edge://policy</code>.</li><li>Google Chrome: open <code>chrome://policy</code>.</li></ul>
+<p>The page lists every policy with its value, its source (machine or user, mandatory or recommended) and any error. A policy the browser does not recognise is flagged as unknown, which usually means the browser or the template is too old for that setting.</p>
+<h2 id="if-it-still-does-not-work">If it still does not work</h2>
+<p>Go through the checklist in <a href="../blog/why-a-group-policy-setting-does-not-apply.html">Why a Group Policy setting stops applying</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li><li><a href="audit-obsolete-and-deprecated-browser-policies.html">Obsolete, deprecated and removed browser policies: how to audit your GPOs</a><div class="snip">Old browser policies keep sitting in Group Policy objects long after they stop working. How to find them in Edge and Chrome, and what to do…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

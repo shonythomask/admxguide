@@ -1,54 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Configure whether Microsoft Edge should automatically select a certificate when there are multiple certificate matches for a site configured with "AutoSelectCertificateForUrls" (deprecated) | ADMX Guide</title>
-
-<meta name="description" content="Configure whether Microsoft Edge should automatically select a certificate when there are multiple certificate matches for a site configured with "AutoSelectCertificateForUrls" (deprecated) ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Configure whether Microsoft Edge should automatically select a certificate when there are multiple certificate matches for a site configured with &quot;AutoSelectCertificateForUrls&quot; (deprecated) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release. This policy is deprecated because we are mo…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/ForceCertificatePromptsOnMultipleMatches.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configure whether Microsoft Edge should automatically select a certificate when there are multiple certificate matches for a site configured with &quot;AutoSelectCertificateForUrls&quot; (deprecated) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release. This policy is deprecated because we are mo…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/ForceCertificatePromptsOnMultipleMatches.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configure whether Microsoft Edge should automatically select a certificate when there are multiple certificate matches for a site configured with &quot;AutoSelectCertificateForUrls&quot; (deprecated) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Configure whether Microsoft Edge should automatically select a certificate when there are multiple certificate matches for a site configured with &quot;AutoSelectCertificateForUrls&quot; (deprecated) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configure whether Microsoft Edge should automatically select a certificate when there are multiple certificate matches for a site configured with \"AutoSelectCertificateForUrls\" (deprecated)", "description": "DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release. This policy is deprecated because we are mo…", "url": "https://admxguide.com/policies/edge/ForceCertificatePromptsOnMultipleMatches.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
+<h1>Configure whether Microsoft Edge should automatically select a certificate when there are multiple certificate matches for a site configured with &quot;AutoSelectCertificateForUrls&quot; (deprecated)</h1>
 
-<div style="padding:40px;max-width:900px;margin:auto">
+<p><a class="open-link" href="../../apps/edge.html#ForceCertificatePromptsOnMultipleMatches">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>ForceCertificatePromptsOnMultipleMatches</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 81, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value name</th><td><code>ForceCertificatePromptsOnMultipleMatches</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
 
-<h1>Configure whether Microsoft Edge should automatically select a certificate when there are multiple certificate matches for a site configured with "AutoSelectCertificateForUrls" (deprecated)</h1>
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Category</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;ForceCertificatePromptsOnMultipleMatches&quot;=dword:00000001
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;ForceCertificatePromptsOnMultipleMatches&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Scope</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;ForceCertificatePromptsOnMultipleMatches&quot;=dword:00000000
 
-<p>Both</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;ForceCertificatePromptsOnMultipleMatches&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Registry Key</h3>
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ForceCertificatePromptsOnMultipleMatches&#x27; -Type DWord -Value 1
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ForceCertificatePromptsOnMultipleMatches&#x27; -Type DWord -Value 0
 
-<h3>Description</h3>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ForceCertificatePromptsOnMultipleMatches&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<p>DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release.
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;ForceCertificatePromptsOnMultipleMatches&#x27; -Type DWord -Value 1
 
-This policy is deprecated because we are moving to a new policy. It won't work in Microsoft Edge version 104. The new policy to use is 'PromptOnMultipleMatchingCertificates' (Prompt the user to select a certificate when multiple certificates match).
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;ForceCertificatePromptsOnMultipleMatches&#x27; -Type DWord -Value 0
 
-Toggles whether users are prompted to select a certificate if there are multiple certificates available and a site is configured with 'AutoSelectCertificateForUrls' (Automatically select client certificates for these sites). If you don't configure 'AutoSelectCertificateForUrls' for a site, the user will always be prompted to select a certificate.
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>DEPRECATED: This policy is deprecated. It is currently supported but will become obsolete in a future release.</p>
+<p>This policy is deprecated because we are moving to a new policy. It won&#x27;t work in Microsoft Edge version 104. The new policy to use is &#x27;PromptOnMultipleMatchingCertificates&#x27; (Prompt the user to select a certificate when multiple certificates match).</p>
+<p>Toggles whether users are prompted to select a certificate if there are multiple certificates available and a site is configured with &#x27;AutoSelectCertificateForUrls&#x27; (Automatically select client certificates for these sites). If you don&#x27;t configure &#x27;AutoSelectCertificateForUrls&#x27; for a site, the user is always prompted to select a certificate.</p>
+<p>If you enable this policy, Microsoft Edge prompts a user to select a certificate for sites on the list defined in &#x27;AutoSelectCertificateForUrls&#x27; if and only if there&#x27;s more than one certificate.</p>
+<p>If you disable or don&#x27;t configure this policy, Microsoft Edge automatically selects a certificate even if there are multiple matches for a certificate. The user won&#x27;t be prompted to select a certificate for sites on the list defined in &#x27;AutoSelectCertificateForUrls&#x27;.</p></div>
 
-If you set this policy to True, Microsoft Edge will prompt a user to select a certificate for sites on the list defined in 'AutoSelectCertificateForUrls' if and only if there is more than one certificate.
-
-If you set this policy to False or don't configure it, Microsoft Edge will automatically select a certificate even if there are multiple matches for a certificate. The user will not be prompted to select a certificate for sites on the list defined in 'AutoSelectCertificateForUrls'.</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="AllowTrackingForUrls.html">Configure tracking prevention exceptions for specific sites</a><div class="snip">Configure the list of URL patterns that are excluded from tracking prevention. If you configure this policy,…</div></li><li><a href="WebContentFilteringBlockedCategories.html">Configure Web Content Filtering</a><div class="snip">Configure this policy to block access to specific categories of websites in Microsoft Edge on Windows devices…</div></li><li><a href="NonRemovableProfileEnabled.html">Configure whether a user always has a default profile automatically signed in with their work or school account</a><div class="snip">This policy determines if a user can remove the Microsoft Edge profile automatically signed in with a user&#x27;s…</div></li><li><a href="InternetExplorerIntegrationComplexNavDataTypes.html">Configure whether form data and HTTP headers will be sent when entering or exiting Internet Explorer mode</a><div class="snip">From Microsoft Edge version 96, navigations that switch between Internet Explorer mode and Microsoft Edge inc…</div></li><li><a href="VerticalTabsAllowed.html">Configures availability of a vertical layout for tabs on the side of the browser</a><div class="snip">Configures whether a user can access an alternative layout where tabs are vertically aligned on the side of t…</div></li><li><a href="BackgroundModeEnabled.html">Continue running background apps after Microsoft Edge closes</a><div class="snip">Allows Microsoft Edge processes to start at OS sign-in and keep running after the last browser window is clos…</div></li><li><a href="EdgeHistoryAISearchEnabled.html">Control access to AI-enhanced search in History</a><div class="snip">This policy controls whether users can use AI-enhanced search in their browsing history in Microsoft Edge. Wh…</div></li><li><a href="ComposeInlineEnabled.html">Control access to Microsoft 365 Copilot writing assistance in Microsoft Edge for Business</a><div class="snip">This policy controls whether users can use writing support features in Microsoft Edge for Business, such as R…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

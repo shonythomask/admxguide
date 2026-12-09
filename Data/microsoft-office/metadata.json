@@ -1,0 +1,22 @@
+{
+  "appId": "microsoft-office",
+  "displayName": "Microsoft Office",
+  "vendor": "Microsoft",
+  "policyCount": 2420,
+  "sourceVersion": null,
+  "sourceFiles": [
+    "access16.admx",
+    "excel16.admx",
+    "lync16.admx",
+    "office16.admx",
+    "onent16.admx",
+    "outlk16.admx",
+    "ppt16.admx",
+    "proj16.admx",
+    "pub16.admx",
+    "teams16.admx",
+    "visio16.admx",
+    "word16.admx"
+  ],
+  "lastUpdated": "2026-12-02"
+}

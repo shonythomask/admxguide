@@ -1,74 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Configure the sticky print preview settings | ADMX Guide</title>
-
-<meta name="description" content="Configure the sticky print preview settings ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Configure the sticky print preview settings (PrintPreviewStickySettings) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Configuring this policy sets the print preview settings as the most recent choice in Print Preview instead of the default print preview settings. Each ite…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/PrintPreviewStickySettings.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configure the sticky print preview settings (PrintPreviewStickySettings) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Configuring this policy sets the print preview settings as the most recent choice in Print Preview instead of the default print preview settings. Each ite…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/PrintPreviewStickySettings.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configure the sticky print preview settings (PrintPreviewStickySettings) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Configure the sticky print preview settings (PrintPreviewStickySettings) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configure the sticky print preview settings", "description": "Configuring this policy sets the print preview settings as the most recent choice in Print Preview instead of the default print preview settings. Each ite…", "url": "https://admxguide.com/policies/edge/PrintPreviewStickySettings.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Printing", "item": "https://admxguide.com/browse/edge/microsoft-edge--printing.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--printing.html">Printing</a></div>
 <h1>Configure the sticky print preview settings</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#PrintPreviewStickySettings">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>PrintPreviewStickySettings</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--printing.html">Microsoft Edge › Printing</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › Printing</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › Printing</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 110, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Configure the sticky print preview settings</td><td><code>PrintPreviewStickySettings</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 1000000</td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge > Printing</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Configure the sticky print preview settings (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;PrintPreviewStickySettings&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;PrintPreviewStickySettings&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Configure the sticky print preview settings (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;PrintPreviewStickySettings&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Configuring this policy sets the print preview settings as the most recent choice in Print Preview instead of the default print preview settings.</p>
+<p>Each item of this policy expects a boolean:</p>
+<p>Layout specifies if the webpage layout should be kept sticky or not in print preview settings. If you set this to True, the webpage layout uses the recent choice; otherwise, it sets to default value.</p>
+<p>Size specifies if the page size should be kept sticky or not in print preview settings. If you set this to True, the page size uses the recent choice; otherwise, it sets to default value.</p>
+<p>Scale Type specifies if the scaling percentage and scale type should be kept sticky or not in print preview settings. If you set this to True, the scale percentage and scale type both use the recent choice; otherwise, it will set to default value.</p>
+<p>Margins specifies if the page margin should be kept sticky or not in print preview settings. If you set this to True, the page margins use the recent choice; otherwise, it sets to default value.</p>
+<p>If you enable this policy, the selected values use the most recent choice in Print Preview.</p>
+<p>If you disable or don&#x27;t configure this policy, print preview settings aren&#x27;t impacted.</p>
+<p>Example value:</p>
+<p>{<br>  &quot;layout&quot;: false,<br>  &quot;margins&quot;: true,<br>  &quot;scaleType&quot;: false,<br>  &quot;size&quot;: true<br>}</p>
+<p>Compact example value:</p>
+<p>{&quot;layout&quot;: false, &quot;margins&quot;: true, &quot;scaleType&quot;: false, &quot;size&quot;: true}</p></div>
 
-<h3>Description</h3>
-
-<p>Configuring this policy sets the print preview settings as the most recent choice in Print Preview instead of the default print preview settings.
-
-Each item of this policy expects a boolean:
-
-Layout specifies if the webpage layout should be kept sticky or not in print preview settings. If we set this to True the webpage layout uses the recent choice otherwise it will set to default value.
-
-Size specifies if the page size should be kept sticky or not in print preview settings. If we set this to True the page size uses the recent choice otherwise it will set to default value.
-
-Scale Type specifies if the scaling percentage and scale type should be kept sticky or not in print preview settings. If we set this to True the scale percentage and scale type both uses the recent choice oherwise it will set to default value.
-
-Margins specifies if the page margin should be kept sticky or not in print preview settings. If we set this to True the page margins uses the recent choice otherwise it will set to default value.
-
-If you enable this policy, the selected values will use the most recent choice in Print Preview.
-
-If you disable or don't configure this policy, print preview settings will not be impacted.
-
-Example value:
-
-{
-  "layout": false,
-  "margins": true,
-  "scaleType": false,
-  "size": true
-}
-
-
-Compact example value:
-
-{"layout": false, "margins": true, "scaleType": false, "size": true}</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="PrintingBackgroundGraphicsDefault.html">Default background graphics printing mode</a><div class="snip">Overrides the last used setting for printing background graphics. If you enable this setting, background grap…</div></li><li><a href="DefaultPrinterSelection.html">Default printer selection rules</a><div class="snip">Overrides Microsoft Edge default printer selection rules. This policy determines the rules for selecting the…</div></li><li><a href="PrintingPaperSizeDefault.html">Default printing page size</a><div class="snip">Overrides default printing page size. Name should contain one of the listed formats or &#x27;custom&#x27; if required p…</div></li><li><a href="PrinterTypeDenyList.html">Disable printer types on the deny list</a><div class="snip">The printer types on the deny list aren&#x27;t discovered or have their capabilities fetched. Placing all printer…</div></li></ul><p>All 18 policies in <a href="../../browse/edge/microsoft-edge--printing.html">Printing</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

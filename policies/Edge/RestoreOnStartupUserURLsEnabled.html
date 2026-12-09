@@ -1,49 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Allow users to add and remove their own sites during startup when the RestoreOnStartupURLs policy is configured | ADMX Guide</title>
-
-<meta name="description" content="Allow users to add and remove their own sites during startup when the RestoreOnStartupURLs policy is configured ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Allow users to add and remove their own sites during startup when the RestoreOnStartupURLs policy is configured. | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="This policy only works if you set the &#x27;RestoreOnStartup&#x27; (Action to take on Microsoft Edge startup) policy to &#x27;Open a list of URLs&#x27; (4) and the RestoreOnS…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/RestoreOnStartupUserURLsEnabled.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Allow users to add and remove their own sites during startup when the RestoreOnStartupURLs policy is configured. | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="This policy only works if you set the &#x27;RestoreOnStartup&#x27; (Action to take on Microsoft Edge startup) policy to &#x27;Open a list of URLs&#x27; (4) and the RestoreOnS…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/RestoreOnStartupUserURLsEnabled.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Allow users to add and remove their own sites during startup when the RestoreOnStartupURLs policy is configured. | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Allow users to add and remove their own sites during startup when the RestoreOnStartupURLs policy is configured. | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Allow users to add and remove their own sites during startup when the RestoreOnStartupURLs policy is configured.", "description": "This policy only works if you set the 'RestoreOnStartup' (Action to take on Microsoft Edge startup) policy to 'Open a list of URLs' (4) and the RestoreOnS…", "url": "https://admxguide.com/policies/edge/RestoreOnStartupUserURLsEnabled.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Startup, home page and new tab page", "item": "https://admxguide.com/browse/edge/microsoft-edge--startup-home-page-and-new-tab-page.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--startup-home-page-and-new-tab-page.html">Startup, home page and new tab page</a></div>
+<h1>Allow users to add and remove their own sites during startup when the RestoreOnStartupURLs policy is configured.</h1>
 
-<div style="padding:40px;max-width:900px;margin:auto">
+<p><a class="open-link" href="../../apps/edge.html#RestoreOnStartupUserURLsEnabled">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>RestoreOnStartupUserURLsEnabled</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--startup-home-page-and-new-tab-page.html">Microsoft Edge › Startup, home page and new tab page</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › Startup, home page and new tab page</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › Startup, home page and new tab page</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 107, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value name</th><td><code>RestoreOnStartupUserURLsEnabled</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
 
-<h1>Allow users to add and remove their own sites during startup when the RestoreOnStartupURLs policy is configured</h1>
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Category</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;RestoreOnStartupUserURLsEnabled&quot;=dword:00000001
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge > Startup, home page and new tab page</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;RestoreOnStartupUserURLsEnabled&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Scope</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;RestoreOnStartupUserURLsEnabled&quot;=dword:00000000
 
-<p>Both</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;RestoreOnStartupUserURLsEnabled&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Registry Key</h3>
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;RestoreOnStartupUserURLsEnabled&#x27; -Type DWord -Value 1
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;RestoreOnStartupUserURLsEnabled&#x27; -Type DWord -Value 0
 
-<h3>Description</h3>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;RestoreOnStartupUserURLsEnabled&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<p>This policy only works if you set the 'RestoreOnStartup' (Action to take on Microsoft Edge startup) policy to 'Open a list of URLs' (4) and the 'RestoreOnStartupURLs' (Sites to open when the browser starts) policy as mandatory.
-If you enable this policy, users are allowed to add and remove their own URLs to open when starting Edge while maintaining the admin specified mandatory list of sites specified by setting 'RestoreOnStartup' policy to open a list of URLS and providing the list of sites in the 'RestoreOnStartupURLs' policy.
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;RestoreOnStartupUserURLsEnabled&#x27; -Type DWord -Value 1
 
-If you disable or don't configure this policy, there is no change to how the 'RestoreOnStartup' and 'RestoreOnStartupURLs' policies work.</p>
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;RestoreOnStartupUserURLsEnabled&#x27; -Type DWord -Value 0
 
-</div>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy only works if you set the &#x27;RestoreOnStartup&#x27; (Action to take on Microsoft Edge startup) policy to &#x27;Open a list of URLs&#x27; (4) and the RestoreOnStartupURLs policy as mandatory.<br>If you enable this policy, users are allowed to add and remove their own URLs to open when starting Microsoft Edge while maintaining the admin specified mandatory list of sites specified by setting &#x27;RestoreOnStartup&#x27; policy to open a list of URLS and providing the list of sites in the RestoreOnStartupURLs policy.</p>
+<p>If you disable or don&#x27;t configure this policy, there&#x27;s no change to how the &#x27;RestoreOnStartup&#x27; and RestoreOnStartupURLs policies work.</p></div>
 
+<h2>Related policies</h2><ul class="plist"><li><a href="RestoreOnStartup.html">Action to take on Microsoft Edge startup</a><div class="snip">Specify how Microsoft Edge behaves when it starts. If you want a new tab to always open on startup, choose &#x27;R…</div></li><li><a href="NewTabPageContentEnabled.html">Allow Microsoft content on the new tab page</a><div class="snip">This policy applies for Microsoft Edge to all profile types, namely unsigned local user profiles, profiles si…</div></li><li><a href="NewTabPageQuickLinksEnabled.html">Allow quick links on the new tab page</a><div class="snip">If you enable or don&#x27;t configure this policy, Microsoft Edge displays quick links on the new tab page, and th…</div></li><li><a href="NewTabPageAllowedBackgroundTypes.html">Configure the background types allowed for the new tab page layout</a><div class="snip">You can configure which types of background image that are allowed on the new tab page layout in Microsoft Ed…</div></li><li><a href="HomepageLocation.html">Configure the home page URL</a><div class="snip">Configures the default home page URL in Microsoft Edge. The home page is the page opened by the Home button.…</div></li><li><a href="NewTabPageSetFeedType.html">Configure the Microsoft Edge new tab page experience (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 92. This policy is obsolete because t…</div></li><li><a href="NewTabPageLocation.html">Configure the new tab page URL</a><div class="snip">Configures the default URL for the new tab page. The recommended version of this policy doesn&#x27;t currently wor…</div></li></ul><p>All 21 policies in <a href="../../browse/edge/microsoft-edge--startup-home-page-and-new-tab-page.html">Startup, home page and new tab page</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

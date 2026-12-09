@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disable Slide Update | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting controls whether users can link slides in a presentation with their counterparts in a PowerPoint Slide Library. If you enable this pol…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_DisableSlideUpdate.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Disable Slide Update | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting controls whether users can link slides in a presentation with their counterparts in a PowerPoint Slide Library. If you enable this pol…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_DisableSlideUpdate.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Disable Slide Update | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Disable Slide Update | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Disable Slide Update", "description": "This policy setting controls whether users can link slides in a presentation with their counterparts in a PowerPoint Slide Library. If you enable this pol…", "url": "https://admxguide.com/policies/microsoft-office/L_DisableSlideUpdate.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft PowerPoint 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-powerpoint-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Miscellaneous", "item": "https://admxguide.com/browse/microsoft-office/microsoft-powerpoint-2016--miscellaneous.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-powerpoint-2016.html">Microsoft PowerPoint 2016</a> › <a href="../../browse/microsoft-office/microsoft-powerpoint-2016--miscellaneous.html">Miscellaneous</a></div>
+<h1>Disable Slide Update</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_DisableSlideUpdate">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_DisableSlideUpdate</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-powerpoint-2016--miscellaneous.html">Microsoft PowerPoint 2016 › Miscellaneous</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft PowerPoint 2016 › Miscellaneous</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>ppt16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\powerpoint\slide libraries</code></td></tr><tr><th>Value name</th><td><code>disableslideupdate</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\powerpoint\slide libraries]
+&quot;disableslideupdate&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\powerpoint\slide libraries]
+&quot;disableslideupdate&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\powerpoint\slide libraries&#x27; -ValueName &#x27;disableslideupdate&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\powerpoint\slide libraries&#x27; -ValueName &#x27;disableslideupdate&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\powerpoint\slide libraries&#x27; -ValueName &#x27;disableslideupdate&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\powerpoint\slide libraries&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\powerpoint\slide libraries&#x27; -Name &#x27;disableslideupdate&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\powerpoint\slide libraries&#x27; -Name &#x27;disableslideupdate&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting controls whether users can link slides in a presentation with their counterparts in a PowerPoint Slide Library.</p>
+<p>If you enable this policy setting, PowerPoint cannot check the status of a slide in a Slide Library when a presentation with Slide Update data is opened.</p>
+<p>If you disable or do not configure this policy setting, each time users open a presentation that contains a shared slide, PowerPoint notifies them if the slide has been updated and provides them with the opportunity to ignore the update, append a new slide to the outdated slide, or replace the outdated slide with the updated one.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_BlockAllUnmanagedAddins__ppt16.html">Block all unmanaged add-ins</a><div class="snip">This policy setting blocks all add-ins that are not managed by the &quot;List of managed add-ins&quot; policy setting.…</div></li><li><a href="L_DisableOfficeStartPowerPoint.html">Disable the Office Start screen for PowerPoint</a><div class="snip">This policy setting controls whether the Office Start screen appears on boot for PowerPoint. If you enable th…</div></li><li><a href="L_ListOfManagedAddins__ppt16.html">List of managed add-ins</a><div class="snip">This policy setting allows you to specify which add-ins are always enabled, always disabled (blocked), or con…</div></li><li><a href="L_PersonalTemplatesPath__ppt16.html">Personal templates path for PowerPoint</a><div class="snip">This policy setting specifies the location of a user&#x27;s personal templates. If you enable this policy setting,…</div></li><li><a href="L_DefaultCustomTab__ppt16.html">Show custom templates tab by default in PowerPoint on the Office Start screen and in File | New</a><div class="snip">This policy setting controls whether custom templates (when they exist) show as the default tab in PowerPoint…</div></li></ul><p>All 6 policies in <a href="../../browse/microsoft-office/microsoft-powerpoint-2016--miscellaneous.html">Miscellaneous</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

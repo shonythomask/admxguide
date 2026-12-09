@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allow Chrome to block navigations toward external protocols in sandboxed iframes | Brave policy | ADMX Guide</title>
+<meta name="description" content="Chrome will block navigations toward external protocols inside sandboxed iframe. See https://chromestatus.com/features/5680742077038592. When True, this l…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/brave/SandboxExternalProtocolBlocked.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Allow Chrome to block navigations toward external protocols in sandboxed iframes | Brave policy | ADMX Guide">
+<meta property="og:description" content="Chrome will block navigations toward external protocols inside sandboxed iframe. See https://chromestatus.com/features/5680742077038592. When True, this l…">
+<meta property="og:url" content="https://admxguide.com/policies/brave/SandboxExternalProtocolBlocked.html">
+<meta property="og:image" content="https://admxguide.com/social/brave.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Allow Chrome to block navigations toward external protocols in sandboxed iframes | Brave policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/brave.png">
+<meta name="twitter:image:alt" content="Allow Chrome to block navigations toward external protocols in sandboxed iframes | Brave policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Allow Chrome to block navigations toward external protocols in sandboxed iframes", "description": "Chrome will block navigations toward external protocols inside sandboxed iframe. See https://chromestatus.com/features/5680742077038592. When True, this l…", "url": "https://admxguide.com/policies/brave/SandboxExternalProtocolBlocked.html", "about": "Brave", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Brave", "item": "https://admxguide.com/browse/brave/index.html"}, {"@type": "ListItem", "position": 3, "name": "Brave Software", "item": "https://admxguide.com/browse/brave/brave-software.html"}, {"@type": "ListItem", "position": 4, "name": "Brave", "item": "https://admxguide.com/browse/brave/brave-software--brave.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/brave/index.html">Brave</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/brave/index.html">Brave</a> › <a href="../../browse/brave/brave-software.html">Brave Software</a> › <a href="../../browse/brave/brave-software--brave.html">Brave</a></div>
+<h1>Allow Chrome to block navigations toward external protocols in sandboxed iframes</h1>
+
+<p><a class="open-link" href="../../apps/brave.html#SandboxExternalProtocolBlocked">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>SandboxExternalProtocolBlocked</code></td></tr><tr><th>Category</th><td><a href="../../browse/brave/brave-software--brave.html">Brave Software › Brave</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Brave Software › Brave</code><br><code>User Configuration › Policies › Administrative Templates › Brave Software › Brave</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>brave.admx</code> (template version 159.1.103.7)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Value name</th><td><code>SandboxExternalProtocolBlocked</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Policies\BraveSoftware\Brave]
+&quot;SandboxExternalProtocolBlocked&quot;=dword:00000001
+
+[HKEY_CURRENT_USER\Software\Policies\BraveSoftware\Brave]
+&quot;SandboxExternalProtocolBlocked&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Policies\BraveSoftware\Brave]
+&quot;SandboxExternalProtocolBlocked&quot;=dword:00000000
+
+[HKEY_CURRENT_USER\Software\Policies\BraveSoftware\Brave]
+&quot;SandboxExternalProtocolBlocked&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave&#x27; -ValueName &#x27;SandboxExternalProtocolBlocked&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave&#x27; -ValueName &#x27;SandboxExternalProtocolBlocked&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave&#x27; -ValueName &#x27;SandboxExternalProtocolBlocked&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave&#x27; -Name &#x27;SandboxExternalProtocolBlocked&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave&#x27; -Name &#x27;SandboxExternalProtocolBlocked&#x27; -Type DWord -Value 0
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Chrome will block navigations toward external protocols inside<br>sandboxed iframe. See https://chromestatus.com/features/5680742077038592.</p>
+<p>When True, this lets Chrome blocks those navigations.</p>
+<p>When False, this prevents Chrome from blocking those navigations.</p>
+<p>This defaults to True: security feature enabled.</p>
+<p>This can be used by administrators who need more time to update their internal website affected by this new restriction. This Enterprise policy is temporary; it&#x27;s intended to be removed after Brave version 117.</p></div>
+<h2>Also in Microsoft Edge</h2><p>This policy exists under the same name in Microsoft Edge: <a href="../edge/SandboxExternalProtocolBlocked.html">Allow Microsoft Edge to block navigations to external protocols in a sandboxed iframe</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Brave</th><th>Microsoft Edge</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Allow Chrome to block navigations toward external protocols in sandboxed iframes</td><td>Allow Microsoft Edge to block navigations to external protocols in a sandboxed iframe</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\BraveSoftware\Brave</td><td>HKLM\Software\Policies\Microsoft\Edge</td></tr><tr class=""><th>Value name</th><td>SandboxExternalProtocolBlocked</td><td>SandboxExternalProtocolBlocked</td></tr><tr class=""><th>Kind of setting</th><td>On/off switch</td><td>On/off switch</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Edge version 99, Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/SandboxExternalProtocolBlocked.html">Allow Chrome to block navigations toward external protocols in sandboxed iframes</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Brave</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\BraveSoftware\Brave</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>SandboxExternalProtocolBlocked</td><td>SandboxExternalProtocolBlocked</td></tr><tr class=""><th>Kind of setting</th><td>On/off switch</td><td>On/off switch</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="AdsSettingForIntrusiveAdsSites.html">Ads setting for sites with intrusive ads</a><div class="snip">Unless SafeBrowsingEnabled is set to False, then setting AdsSettingForIntrusiveAdsSites to 1 or leaving it un…</div></li><li><a href="URLAllowlist.html">Allow access to a list of URLs</a><div class="snip">Setting the policy provides access to the listed URLs, as exceptions to URLBlocklist. See that policy&#x27;s descr…</div></li><li><a href="IncognitoModeUrlAllowlist.html">Allow access to a list of URLs in Incognito mode.</a><div class="snip">Setting the policy provides access to the listed URLs in Incognito mode. Use it to open exceptions to certain…</div></li><li><a href="ChromeForTestingAllowed.html">Allow Chrome for Testing</a><div class="snip">Controls whether users may use Chrome for Testing. If this policy is set to Enabled or not set, users may ins…</div></li><li><a href="WebRtcEventLogCollectionAllowed.html">Allow collection of WebRTC event logs from Google services</a><div class="snip">Setting the policy to Enabled means Brave can collect WebRTC event logs from Google services such as Hangouts…</div></li><li><a href="DefaultSearchProviderContextMenuAccessAllowed.html">Allow default search provider context menu search access</a><div class="snip">Enables the use of a default search provider on the context menu. If you set this policy to disabled the sear…</div></li><li><a href="AllowDinosaurEasterEgg.html">Allow Dinosaur Easter Egg Game</a><div class="snip">Setting the policy to True allows users to play the dinosaur game. Setting the policy to False means users ca…</div></li><li><a href="AdditionalDnsQueryTypesEnabled.html">Allow DNS queries for additional DNS record types</a><div class="snip">This policy controls whether Brave may query additional DNS record types when making insecure DNS requests. T…</div></li></ul><p>All 233 policies in <a href="../../browse/brave/brave-software--brave.html">Brave</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

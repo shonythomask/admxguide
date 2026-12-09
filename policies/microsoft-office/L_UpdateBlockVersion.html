@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prevent Office from being updated to a specific version | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting allows you to prevent Office from being updated to a specific version, and instead have Office be updated to a different version that…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_UpdateBlockVersion.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Prevent Office from being updated to a specific version | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting allows you to prevent Office from being updated to a specific version, and instead have Office be updated to a different version that…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_UpdateBlockVersion.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prevent Office from being updated to a specific version | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Prevent Office from being updated to a specific version | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Prevent Office from being updated to a specific version", "description": "This policy setting allows you to prevent Office from being updated to a specific version, and instead have Office be updated to a different version that…", "url": "https://admxguide.com/policies/microsoft-office/L_UpdateBlockVersion.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016 (Machine)", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016-machine.html"}, {"@type": "ListItem", "position": 4, "name": "Updates", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016-machine--updates.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016-machine.html">Microsoft Office 2016 (Machine)</a> › <a href="../../browse/microsoft-office/microsoft-office-2016-machine--updates.html">Updates</a></div>
+<h1>Prevent Office from being updated to a specific version</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_UpdateBlockVersion">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_UpdateBlockVersion</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016-machine--updates.html">Microsoft Office 2016 (Machine) › Updates</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Office 2016 (Machine) › Updates</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\software\policies\microsoft\office\16.0\common\officeupdate</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Block version:</td><td><code>blockversion</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Block version: (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -ValueName &#x27;blockversion&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -ValueName &#x27;blockversion&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Block version: (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -Name &#x27;blockversion&#x27; -Type String -Value &#x27;your value&#x27;
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting allows you to prevent Office from being updated to a specific version, and instead have Office be updated to a different version that you specify.</p>
+<p>If you enable this policy setting, you need to specify both the version to block and the version to update Office to. You list the version to block first and separate the two versions with a colon. You can specify more than one version to block by separating the entries with a vertical bar.</p>
+<p>For example, if you want to block versions 16.0.10326.10000 and 16.0.10326.20000 and have Office updated to version 16.0.10328.10000 instead, you would enter 16.0.10326.10000:16.0.10328.10000|16.0.10326.20000:16.0.10328.10000.</p>
+<p>If the blocked version is already installed, Office will be updated to the other version you&#x27;ve specified.</p>
+<p>Note: if you make a mistake entering the versions, the update won&#x27;t be blocked. Also, be sure that the installation files for the version that you want to update Office to are available on the update location.</p>
+<p>If you disable or don&#x27;t configure this policy setting, Office will be updated to whichever more current version is available in the location where Office is configured to get updates from, unless youve specified a version to block by using the Office Deployment Tool.</p>
+<p>Note: This policy setting only applies to Office products that are installed by using Click-to-Run. It doesn&#x27;t apply to Office products that use Windows Installer (MSI).</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_HideUpdateNotifications.html">Hide Update Notifications</a><div class="snip">This policy setting allows you to hide notifications to users that updates to Office are available. When auto…</div></li><li><a href="L_OfficeMgmtCOM.html">Management of Microsoft 365 Apps for enterprise</a><div class="snip">This policy setting enables programmatic control of Microsoft 365 Apps for enterprise. If you enable this pol…</div></li><li><a href="L_MaxStaleDays.html">Maximum days of stale Office allowed before Windows Update remediation</a><div class="snip">This policy setting controls the maximum number of days an Office installation can go without being updated b…</div></li><li><a href="L_OnlineRepair.html">Online Repair</a><div class="snip">This policy setting controls whether users can run an online repair for an Office client, such as Microsoft 3…</div></li><li><a href="L_SetBITSasPrimary.html">Prioritize BITS</a><div class="snip">This policy setting prioritizes the use of Windows Background Interface Transfer Service (BITS) by the Office…</div></li><li><a href="L_UpdateTargetVersion.html">Target Version</a><div class="snip">This policy setting allows you to specify a version number that you want to update Office to. For a list of v…</div></li><li><a href="L_UpdateBranch.html">Update Channel</a><div class="snip">This policy setting controls which update channel Office gets updates from. If you enable this policy setting…</div></li><li><a href="L_UpdateDeadline.html">Update Deadline</a><div class="snip">This policy setting allows you to set a deadline by when updates to Office must be applied. You can set a dea…</div></li></ul><p>All 16 policies in <a href="../../browse/microsoft-office/microsoft-office-2016-machine--updates.html">Updates</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

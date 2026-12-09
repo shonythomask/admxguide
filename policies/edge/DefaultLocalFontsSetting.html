@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Default Local Fonts permission setting | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Setting this policy controls the default behavior for the local fonts permission. If you set the policy to BlockLocalFonts (value 2), access to local font…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/DefaultLocalFontsSetting.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Default Local Fonts permission setting | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Setting this policy controls the default behavior for the local fonts permission. If you set the policy to BlockLocalFonts (value 2), access to local font…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/DefaultLocalFontsSetting.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Default Local Fonts permission setting | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Default Local Fonts permission setting | Microsoft Edge policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Default Local Fonts permission setting", "description": "Setting this policy controls the default behavior for the local fonts permission. If you set the policy to BlockLocalFonts (value 2), access to local font…", "url": "https://admxguide.com/policies/edge/DefaultLocalFontsSetting.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Content settings", "item": "https://admxguide.com/browse/edge/microsoft-edge--content-settings.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--content-settings.html">Content settings</a></div>
+<h1>Default Local Fonts permission setting</h1>
+
+<p><a class="open-link" href="../../apps/edge.html#DefaultLocalFontsSetting">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>DefaultLocalFontsSetting</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--content-settings.html">Microsoft Edge › Content settings</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › Content settings</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › Content settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 149, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Default Local Fonts permission setting</td><td><code>DefaultLocalFontsSetting</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>2</code> — Denies the Local Fonts permission on all sites by default</li><li><code>3</code> — Ask every time a site wants to obtain the Local Fonts permission</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Default Local Fonts permission setting
+#   2 = Denies the Local Fonts permission on all sites by default
+#   3 = Ask every time a site wants to obtain the Local Fonts permission
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;DefaultLocalFontsSetting&#x27; -Type DWord -Value 2
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;DefaultLocalFontsSetting&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Default Local Fonts permission setting
+#   2 = Denies the Local Fonts permission on all sites by default
+#   3 = Ask every time a site wants to obtain the Local Fonts permission
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;DefaultLocalFontsSetting&#x27; -Type DWord -Value 2
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Setting this policy controls the default behavior for the local fonts permission.</p>
+<p>If you set the policy to BlockLocalFonts (value 2), access to local fonts is denied by default. Sites are prevented from accessing information about local fonts.</p>
+<p>If you set the policy to AskLocalFonts (value 3), users are prompted when a site requests access to local fonts. If permission is granted, the site can access information about local fonts.</p>
+<p>If a site is included in &#x27;LocalFontsAllowedForUrls&#x27; (Allow Local Fonts permission on these sites) or &#x27;LocalFontsBlockedForUrls&#x27; (Block Local Fonts permission on these sites), then that setting overrides the value set for this policy.</p>
+<p>If you don&#x27;t configure this policy, users are prompted by default and can change this setting.</p>
+<p>Policy options mapping:</p>
+<p>* BlockLocalFonts (2) = Denies the Local Fonts permission on all sites by default</p>
+<p>* AskLocalFonts (3) = Ask every time a site wants to obtain the Local Fonts permission</p>
+<p>Use the preceding information when configuring this policy.</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/DefaultLocalFontsSetting.html">Default Local Fonts permission setting</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>DefaultLocalFontsSetting</td><td>DefaultLocalFontsSetting</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>2 (Denies the Local Fonts permission on all sites by default), 3 (Ask every time a site wants to obtain the Local Fonts permission)</td><td>2 (Denies the Local Fonts permission on all sites by default), 3 (Ask every time a site wants obtain the Local Fonts permission)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 149, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/DefaultLocalFontsSetting.html">Default Local Fonts permission setting</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>DefaultLocalFontsSetting</td><td>DefaultLocalFontsSetting</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>2 (Denies the Local Fonts permission on all sites by default), 3 (Ask every time a site wants to obtain the Local Fonts permission)</td><td>2 (Denies the Local Fonts permission on all sites by default), 3 (Ask every time a site wants obtain the Local Fonts permission)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 149, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="DefaultGeolocationSetting.html">Default geolocation setting</a><div class="snip">Set whether websites can track users&#x27; physical locations. You can allow tracking by default (&#x27;AllowGeolocatio…</div></li><li><a href="DefaultIdleDetectionSetting.html">Default idle detection setting</a><div class="snip">Setting this policy to 1 - AllowIdleDetection allows websites to use the Idle Detection API without requestin…</div></li><li><a href="DefaultImagesSetting.html">Default images setting</a><div class="snip">Set whether websites can display images. You can allow images on all sites (&#x27;AllowImages&#x27;) or block them on a…</div></li><li><a href="DefaultJavaScriptSetting.html">Default JavaScript setting</a><div class="snip">Set whether websites can run JavaScript. You can allow it for all sites (&#x27;AllowJavaScript&#x27;) or block it for a…</div></li><li><a href="DefaultNotificationsSetting.html">Default notification setting</a><div class="snip">Set whether websites can display desktop notifications. You can allow them by default (&#x27;AllowNotifications&#x27;),…</div></li><li><a href="DefaultPopupsSetting.html">Default pop-up window setting</a><div class="snip">Set whether websites can show pop-up windows. You can allow them on all websites (&#x27;AllowPopups&#x27;) or block the…</div></li><li><a href="DefaultThirdPartyStoragePartitioningSetting.html">Default setting for third-party storage partitioning (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 145. This policy controls whether thi…</div></li><li><a href="DefaultWindowManagementSetting.html">Default Window Management permission setting</a><div class="snip">Setting the policy to &quot;BlockWindowManagement&quot; (value 2) automatically denies the window management permission…</div></li></ul><p>All 75 policies in <a href="../../browse/edge/microsoft-edge--content-settings.html">Content settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

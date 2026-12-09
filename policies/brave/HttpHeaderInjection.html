@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Configure HTTP Header Injection for specific URL patterns | Brave policy | ADMX Guide</title>
+<meta name="description" content="This policy enables defining a list of rules to inject custom HTTP headers into web requests matching specific URL patterns. Headers set by this policy ta…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/brave/HttpHeaderInjection.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configure HTTP Header Injection for specific URL patterns | Brave policy | ADMX Guide">
+<meta property="og:description" content="This policy enables defining a list of rules to inject custom HTTP headers into web requests matching specific URL patterns. Headers set by this policy ta…">
+<meta property="og:url" content="https://admxguide.com/policies/brave/HttpHeaderInjection.html">
+<meta property="og:image" content="https://admxguide.com/social/brave.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configure HTTP Header Injection for specific URL patterns | Brave policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/brave.png">
+<meta name="twitter:image:alt" content="Configure HTTP Header Injection for specific URL patterns | Brave policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configure HTTP Header Injection for specific URL patterns", "description": "This policy enables defining a list of rules to inject custom HTTP headers into web requests matching specific URL patterns. Headers set by this policy ta…", "url": "https://admxguide.com/policies/brave/HttpHeaderInjection.html", "about": "Brave", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Brave", "item": "https://admxguide.com/browse/brave/index.html"}, {"@type": "ListItem", "position": 3, "name": "Brave Software", "item": "https://admxguide.com/browse/brave/brave-software.html"}, {"@type": "ListItem", "position": 4, "name": "Brave", "item": "https://admxguide.com/browse/brave/brave-software--brave.html"}, {"@type": "ListItem", "position": 5, "name": "Network settings", "item": "https://admxguide.com/browse/brave/brave-software--brave--network-settings.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/brave/index.html">Brave</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/brave/index.html">Brave</a> › <a href="../../browse/brave/brave-software.html">Brave Software</a> › <a href="../../browse/brave/brave-software--brave.html">Brave</a> › <a href="../../browse/brave/brave-software--brave--network-settings.html">Network settings</a></div>
+<h1>Configure HTTP Header Injection for specific URL patterns</h1>
+
+<p><a class="open-link" href="../../apps/brave.html#HttpHeaderInjection">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>HttpHeaderInjection</code></td></tr><tr><th>Category</th><td><a href="../../browse/brave/brave-software--brave--network-settings.html">Brave Software › Brave › Network settings</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Brave Software › Brave › Network settings</code><br><code>User Configuration › Policies › Administrative Templates › Brave Software › Brave › Network settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>brave.admx</code> (template version 159.1.103.7)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Configure HTTP Header Injection for specific URL patterns</td><td><code>HttpHeaderInjection</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 1000000</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Configure HTTP Header Injection for specific URL patterns (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave&#x27; -ValueName &#x27;HttpHeaderInjection&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave&#x27; -ValueName &#x27;HttpHeaderInjection&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Configure HTTP Header Injection for specific URL patterns (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave&#x27; -Name &#x27;HttpHeaderInjection&#x27; -Type String -Value &#x27;your value&#x27;
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy enables defining a list of rules to inject custom HTTP headers into web requests matching specific URL patterns. Headers set by this policy take precedence over those that initially were present in the request, as well as modifications attempted by users or extensions.</p>
+<p>A common use case for this policy is to enforce tenant access controls by injecting custom headers (e.g., X-Tenant-ID).</p>
+<p>The policy accepts a list of Rules. Each Rule contains:</p>
+<p>* patterns: A list of URL patterns to match. See how to format a URL pattern ( https://support.google.com/chrome/a?p=url_blocklist_filter_format ).</p>
+<p>* headers: A list of objects representing headers to inject, each containing:</p>
+<p>* name: The name of the header to inject.</p>
+<p>* value: The value of the header to inject.</p>
+<p>If multiple rules match a request, headers from all matching rules will be applied. In case there&#x27;re multiple headers with the same name, the one with the most specific URL pattern will be applied. If patterns are equally specific, the one that appears last in the list will be applied.</p>
+<p>Header names must be compliant with RFC 2616 ( https://www.rfc-editor.org/rfc/rfc2616 ). Header values must not contain NUL, CR or LF symbols. Individual headers must not exceed 8KB in size. Invalid headers and URL patterns will be ignored.</p>
+<p>This policy is limited to a total of 500 URL patterns across all rules. Each rule can contain at most 20 headers. Patterns and headers beyond these thresholds will be ignored.</p>
+<p>Note: If a URL pattern matches unencrypted schemes (http://, ws://, or when the scheme is omitted), the configured headers might be transmitted in plain text over an unencrypted channel and may be exposed to network observers. To protect sensitive or identifying header values, restrict URL patterns to encrypted schemes (https:// or wss://).<br>See https://chromeenterprise.google/policies/?policy=HttpHeaderInjection for more information about schema and formatting.</p>
+<p>Example value:</p>
+<p>[<br>  {<br>    &quot;patterns&quot;: [<br>      &quot;https://example.com&quot;,<br>      &quot;https://.example.org&quot;<br>    ],<br>    &quot;headers&quot;: [<br>      {<br>        &quot;name&quot;: &quot;X-Tenant-ID&quot;,<br>        &quot;value&quot;: &quot;123456&quot;<br>      },<br>      {<br>        &quot;name&quot;: &quot;X-Custom-Header&quot;,<br>        &quot;value&quot;: &quot;CustomValue&quot;<br>      }<br>    ]<br>  }<br>]</p></div>
+<h2>Also in Microsoft Edge</h2><p>This policy exists under the same name in Microsoft Edge: <a href="../edge/HttpHeaderInjection.html">Configure HTTP Header Injection for specific URL patterns</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Brave</th><th>Microsoft Edge</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\BraveSoftware\Brave</td><td>HKLM\Software\Policies\Microsoft\Edge</td></tr><tr class=""><th>Value name</th><td>HttpHeaderInjection</td><td>HttpHeaderInjection</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: text box</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Edge version 153, Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/HttpHeaderInjection.html">Configure HTTP Header Injection for specific URL patterns</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Brave</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\BraveSoftware\Brave</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>HttpHeaderInjection</td><td>HttpHeaderInjection</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: text box</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="DataURLWhitespacePreservationEnabled.html">DataURL Whitespace Preservation for all media types</a><div class="snip">This policy provides a temporary opt-out for changes to how Chrome handles whitepsace in data URLS. Previousl…</div></li><li><a href="CompressionDictionaryTransportEnabled.html">Enable compression dictionary transport support</a><div class="snip">This feature enables the use of dictionary-specific content encodings in the Accept-Encoding request header (…</div></li><li><a href="IPv6ReachabilityOverrideEnabled.html">Enable IPv6 reachability check override</a><div class="snip">Setting the policy to true overrides the IPv6 reachability check. This means that the system will always quer…</div></li><li><a href="AccessControlAllowMethodsInCORSPreflightSpecConformant.html">Make Access-Control-Allow-Methods matching in CORS preflight spec conformant</a><div class="snip">This policy controls whether request methods are uppercased when matching with Access-Control-Allow-Methods r…</div></li></ul><p>All 6 policies in <a href="../../browse/brave/brave-software--brave--network-settings.html">Network settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>List of URL patterns for which developer tools are blocked | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="This policy specifies URL patterns where developer tools are blocked. For information about the URL format, see https://go.microsoft.com/fwlink/?linkid=20…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/DeveloperToolsAvailabilityBlocklist.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="List of URL patterns for which developer tools are blocked | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="This policy specifies URL patterns where developer tools are blocked. For information about the URL format, see https://go.microsoft.com/fwlink/?linkid=20…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/DeveloperToolsAvailabilityBlocklist.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="List of URL patterns for which developer tools are blocked | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="List of URL patterns for which developer tools are blocked | Microsoft Edge policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "List of URL patterns for which developer tools are blocked", "description": "This policy specifies URL patterns where developer tools are blocked. For information about the URL format, see https://go.microsoft.com/fwlink/?linkid=20…", "url": "https://admxguide.com/policies/edge/DeveloperToolsAvailabilityBlocklist.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
+<h1>List of URL patterns for which developer tools are blocked</h1>
+
+<p><a class="open-link" href="../../apps/edge.html#DeveloperToolsAvailabilityBlocklist">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>DeveloperToolsAvailabilityBlocklist</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 148, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>List of URL patterns for which developer tools are blocked</td><td>—<div class="sub">Key: <code>Software\Policies\Microsoft\Edge\DeveloperToolsAvailabilityBlocklist</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# List of URL patterns for which developer tools are blocked
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\DeveloperToolsAvailabilityBlocklist&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\DeveloperToolsAvailabilityBlocklist&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\DeveloperToolsAvailabilityBlocklist&#x27; -Force | Out-Null
+
+# Set the option(s)
+# List of URL patterns for which developer tools are blocked
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\DeveloperToolsAvailabilityBlocklist&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy specifies URL patterns where developer tools are blocked. For information about the URL format, see https://go.microsoft.com/fwlink/?linkid=2095322.</p>
+<p>Developer tools availability is evaluated for each target being inspected. URL patterns are matched against the target&#x27;s URL, such as a page, a subframe represented by a separate target, an extension, or a web application. Frames that share a target follow that target&#x27;s policy result.</p>
+<p>If you configure this policy and don&#x27;t configure the &#x27;DeveloperToolsAvailabilityAllowlist&#x27; (List of URL patterns where developer tools are allowed) policy, developer tools are blocked for targets whose URLs match a pattern in this blocklist. If a target&#x27;s URL doesn&#x27;t match, availability is determined by the &#x27;DeveloperToolsAvailability&#x27; (Control where developer tools can be used) policy. For example, a subframe represented by a separate target can&#x27;t be inspected if its URL matches this blocklist, while the main-page target remains inspectable if its URL isn&#x27;t blocklisted and the fallback policy allows inspection.</p>
+<p>If you configure both this policy and the &#x27;DeveloperToolsAvailabilityAllowlist&#x27; policy, the allowlist takes precedence. A target whose URL matches the allowlist is allowed, even if it also matches this policy. A target whose URL matches this policy but not the allowlist is blocked. If a target&#x27;s URL matches neither list, the &#x27;DeveloperToolsAvailability&#x27; policy determines availability.</p>
+<p>If you disable or don&#x27;t configure this policy, developer tools availability is determined by the &#x27;DeveloperToolsAvailabilityAllowlist&#x27; and &#x27;DeveloperToolsAvailability&#x27; policies.</p>
+<p>This policy applies to developer tools, direct Chrome DevTools Protocol (CDP) connections (for example, using --remote-debugging-port or --remote-debugging-pipe), and CDP connections through the chrome.debugger extension API. The &#x27;RemoteDebuggingAllowed&#x27; (Allow remote debugging) policy controls whether remote debugging can start. When remote debugging is allowed, this policy still restricts which targets can be inspected.</p>
+<p>This policy supports up to 1,000 entries.</p>
+<p>On Android, this policy controls inspection of targets through remote debugging. It does not enable on-device developer tools.</p>
+<p>Example value:</p>
+<p>https://contoso.com<br>contoso.com<br>https://ssl.server.com<br>contoso.com/bad_path<br>https://server.contoso.com:8080/path<br>.exact.hostname.com<br>*<br>file://*</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/DeveloperToolsAvailabilityBlocklist.html">List of URL patterns for which Chrome DevTools are blocked</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>List of URL patterns for which developer tools are blocked</td><td>List of URL patterns for which Chrome DevTools are blocked</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 148, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/DeveloperToolsAvailabilityBlocklist.html">List of URL patterns for which Chrome DevTools are blocked</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>List of URL patterns for which developer tools are blocked</td><td>List of URL patterns for which Chrome DevTools are blocked</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 148, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="AccessibilityImageLabelsEnabled.html">Let screen reader users get image descriptions from Microsoft</a><div class="snip">Lets screen reader users get descriptions of unlabeled images on the web. If you enable or don&#x27;t configure th…</div></li><li><a href="MathSolverEnabled.html">Let users snip a Math problem and get the solution with a step-by-step explanation in Microsoft Edge (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 125. This policy is obsoleted because…</div></li><li><a href="UserDataSnapshotRetentionLimit.html">Limits the number of user data snapshots retained for use in case of emergency rollback</a><div class="snip">Following each major version update, Microsoft Edge creates a snapshot of parts of the user&#x27;s browsing data t…</div></li><li><a href="AutoOpenFileTypes.html">List of file types that should be automatically opened on download</a><div class="snip">This policy sets a list of file types that should be automatically opened on download. Note: The leading sepa…</div></li><li><a href="DeveloperToolsAvailabilityAllowlist.html">List of URL patterns where developer tools are allowed</a><div class="snip">This policy controls where developer tools can be used in Microsoft Edge by specifying an allowlist of URL pa…</div></li><li><a href="LiveCaptionsAllowed.html">Live captions allowed</a><div class="snip">Allow users to turn the Live captions feature on or off. Live captions is an accessibility feature that conve…</div></li><li><a href="EdgeAutofillMlEnabled.html">Machine learning powered autofill suggestions</a><div class="snip">Allows ML technology to predict and fill in forms and text fields for better browsing. Your personal data is…</div></li><li><a href="SharedWorkerBlobURLFixEnabled.html">Make SharedWorker blob URL behavior aligned with the specification</a><div class="snip">According to Service Worker specification https://w3c.github.io/ServiceWorker/#control-and-use-worker-client,…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disable additional security checks on VBA library references that may refer to unsafe locations on the local machine | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting restricts VBA to checking project library references only against the registry and trusted zones. By default VBA performs additional c…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_DisableStrictVbaRefsSecurityPolicy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Disable additional security checks on VBA library references that may refer to unsafe locations on the local machine | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting restricts VBA to checking project library references only against the registry and trusted zones. By default VBA performs additional c…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_DisableStrictVbaRefsSecurityPolicy.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Disable additional security checks on VBA library references that may refer to unsafe locations on the local machine | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Disable additional security checks on VBA library references that may refer to unsafe locations on the local machine | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Disable additional security checks on VBA library references that may refer to unsafe locations on the local machine", "description": "This policy setting restricts VBA to checking project library references only against the registry and trusted zones. By default VBA performs additional c…", "url": "https://admxguide.com/policies/microsoft-office/L_DisableStrictVbaRefsSecurityPolicy.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Security Settings", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--security-settings.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016.html">Microsoft Office 2016</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--security-settings.html">Security Settings</a></div>
+<h1>Disable additional security checks on VBA library references that may refer to unsafe locations on the local machine</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_DisableStrictVbaRefsSecurityPolicy">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_DisableStrictVbaRefsSecurityPolicy</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016--security-settings.html">Microsoft Office 2016 › Security Settings</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Office 2016 › Security Settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows 10 0</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\vba\security</code></td></tr><tr><th>Value name</th><td><code>disablestrictvbarefssecurity</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\vba\security]
+&quot;disablestrictvbarefssecurity&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\vba\security]
+&quot;disablestrictvbarefssecurity&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\vba\security&#x27; -ValueName &#x27;disablestrictvbarefssecurity&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\vba\security&#x27; -ValueName &#x27;disablestrictvbarefssecurity&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\vba\security&#x27; -ValueName &#x27;disablestrictvbarefssecurity&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\vba\security&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\vba\security&#x27; -Name &#x27;disablestrictvbarefssecurity&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\vba\security&#x27; -Name &#x27;disablestrictvbarefssecurity&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting restricts VBA to checking project library references only against the registry and trusted zones. By default VBA performs additional checks against library paths to prevent loading references from potentially unsafe locations on the local machine as well. It is recommended that this setting remain 0 or unset to allow for the more secure default behavior. Only enable this setting if the default behavior is causing compatibility issues with critical solutions, and then, only to provide time to migrate the solutions to address the less secure behavior, at which point the setting should be turned off again.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_CheckOLEObjects.html">Check OLE objects</a><div class="snip">This policy setting determines whether Office checks that an OLE object is properly categorized before loadin…</div></li><li><a href="L_CheckOWCDataSourceProviders.html">Check OWC data source providers</a><div class="snip">This policy setting determines whether Office checks that an Office Web Components (OWC) data source provider…</div></li><li><a href="L_AuthenticationFBABehavior.html">Control how Office handles form-based sign-in prompts</a><div class="snip">This policy setting controls how Office applications handle form-based sign-in prompts.​ If you enable this p…</div></li><li><a href="L_Model3DBlockedExtensions.html">Disable 3D Model File Formats List</a><div class="snip">This policy setting allows you to specify a list of 3D model file formats that will be blocked from being loa…</div></li><li><a href="L_DisableAllActiveX.html">Disable All ActiveX</a><div class="snip">This policy setting controls whether ActiveX controls are disabled. If you enable this policy setting, Office…</div></li><li><a href="L_DisableallTrustBarnotificationsfor.html">Disable all Trust Bar notifications for security issues</a><div class="snip">This policy setting controls whether Office 2016 applications notify users when potentially unsafe features o…</div></li><li><a href="L_DisablepasswordtoopenUI.html">Disable password to open UI</a><div class="snip">This policy setting controls whether Office 2016 users can add password encryption to documents. (Users would…</div></li><li><a href="L_disablevbaforofficeapplications319.html">Disable VBA for Office applications</a><div class="snip">This policy setting will prevent Office applications from using Visual Basic for Applications (VBA). If you e…</div></li></ul><p>All 50 policies in <a href="../../browse/microsoft-office/microsoft-office-2016--security-settings.html">Security Settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

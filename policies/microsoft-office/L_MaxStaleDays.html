@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maximum days of stale Office allowed before Windows Update remediation | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting controls the maximum number of days an Office installation can go without being updated before it becomes eligible for Windows Update…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_MaxStaleDays.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Maximum days of stale Office allowed before Windows Update remediation | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting controls the maximum number of days an Office installation can go without being updated before it becomes eligible for Windows Update…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_MaxStaleDays.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Maximum days of stale Office allowed before Windows Update remediation | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Maximum days of stale Office allowed before Windows Update remediation | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Maximum days of stale Office allowed before Windows Update remediation", "description": "This policy setting controls the maximum number of days an Office installation can go without being updated before it becomes eligible for Windows Update…", "url": "https://admxguide.com/policies/microsoft-office/L_MaxStaleDays.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016 (Machine)", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016-machine.html"}, {"@type": "ListItem", "position": 4, "name": "Updates", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016-machine--updates.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016-machine.html">Microsoft Office 2016 (Machine)</a> › <a href="../../browse/microsoft-office/microsoft-office-2016-machine--updates.html">Updates</a></div>
+<h1>Maximum days of stale Office allowed before Windows Update remediation</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_MaxStaleDays">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_MaxStaleDays</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016-machine--updates.html">Microsoft Office 2016 (Machine) › Updates</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Office 2016 (Machine) › Updates</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\software\policies\microsoft\office\16.0\common\officeupdate</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Days:</td><td><code>maxstaledays</code></td><td><span class="vtype">REG_DWORD</span></td><td>Range 1 – 90</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Days: (allowed 1 to 90)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -ValueName &#x27;maxstaledays&#x27; -Type DWord -Value 1
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -ValueName &#x27;maxstaledays&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Days: (allowed 1 to 90)
+Set-ItemProperty -Path &#x27;HKLM:\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -Name &#x27;maxstaledays&#x27; -Type DWord -Value 1
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting controls the maximum number of days an Office installation can go without being updated before it becomes eligible for Windows Update remediation.</p>
+<p>This policy setting does not automatically update users. It only sets the staleness threshold that the Windows Update remediation logic uses when deciding which older Office installations to update.</p>
+<p>If you enable this policy setting, you can specify a value from 1 to 3 months. Office installations that have not been updated within the configured number of months will be considered eligible for Windows Update remediation.</p>
+<p>If you disable this policy setting, Windows Update remediation will use the default staleness threshold determined by Office.</p>
+<p>If you do not configure this policy setting, Windows Update remediation will use the default staleness threshold determined by Office.</p>
+<p>Note: This policy setting only applies to Office products that are installed by using Click-to-Run.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_EnableAutomaticUpdates.html">Enable Automatic Updates</a><div class="snip">This policy setting controls whether the Office automatic updates are enabled or disabled for all Office prod…</div></li><li><a href="L_HideEnableDisableUpdates.html">Hide option to enable or disable updates</a><div class="snip">This policy setting allows you to hide the user interface (UI) options to enable or disable Office automatic…</div></li><li><a href="L_HideUpdateNotifications.html">Hide Update Notifications</a><div class="snip">This policy setting allows you to hide notifications to users that updates to Office are available. When auto…</div></li><li><a href="L_OfficeMgmtCOM.html">Management of Microsoft 365 Apps for enterprise</a><div class="snip">This policy setting enables programmatic control of Microsoft 365 Apps for enterprise. If you enable this pol…</div></li><li><a href="L_OnlineRepair.html">Online Repair</a><div class="snip">This policy setting controls whether users can run an online repair for an Office client, such as Microsoft 3…</div></li><li><a href="L_UpdateBlockVersion.html">Prevent Office from being updated to a specific version</a><div class="snip">This policy setting allows you to prevent Office from being updated to a specific version, and instead have O…</div></li><li><a href="L_SetBITSasPrimary.html">Prioritize BITS</a><div class="snip">This policy setting prioritizes the use of Windows Background Interface Transfer Service (BITS) by the Office…</div></li><li><a href="L_UpdateTargetVersion.html">Target Version</a><div class="snip">This policy setting allows you to specify a version number that you want to update Office to. For a list of v…</div></li></ul><p>All 16 policies in <a href="../../browse/microsoft-office/microsoft-office-2016-machine--updates.html">Updates</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

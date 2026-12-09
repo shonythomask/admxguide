@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smartcard Removal Policy for x86 machine | Citrix WorkSpace policy | ADMX Guide</title>
+<meta name="description" content="Use this policy to control the behaviour for Smart Card Removal Action when User Authenticates to Citrix Web Interface 5.4 PNAgent Site with Smart Card th…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/citrix-workspace/Policy_SmartcardRemovalAction_x86.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Smartcard Removal Policy for x86 machine | Citrix WorkSpace policy | ADMX Guide">
+<meta property="og:description" content="Use this policy to control the behaviour for Smart Card Removal Action when User Authenticates to Citrix Web Interface 5.4 PNAgent Site with Smart Card th…">
+<meta property="og:url" content="https://admxguide.com/policies/citrix-workspace/Policy_SmartcardRemovalAction_x86.html">
+<meta property="og:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Smartcard Removal Policy for x86 machine | Citrix WorkSpace policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta name="twitter:image:alt" content="Smartcard Removal Policy for x86 machine | Citrix WorkSpace policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Smartcard Removal Policy for x86 machine", "description": "Use this policy to control the behaviour for Smart Card Removal Action when User Authenticates to Citrix Web Interface 5.4 PNAgent Site with Smart Card th…", "url": "https://admxguide.com/policies/citrix-workspace/Policy_SmartcardRemovalAction_x86.html", "about": "Citrix WorkSpace", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Citrix WorkSpace", "item": "https://admxguide.com/browse/citrix-workspace/index.html"}, {"@type": "ListItem", "position": 3, "name": "Citrix Components", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components.html"}, {"@type": "ListItem", "position": 4, "name": "Citrix Workspace", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace.html"}, {"@type": "ListItem", "position": 5, "name": "User authentication", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace--user-authentication.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a> › <a href="../../browse/citrix-workspace/citrix-components.html">Citrix Components</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace.html">Citrix Workspace</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--user-authentication.html">User authentication</a></div>
+<h1>Smartcard Removal Policy for x86 machine</h1>
+
+<p><a class="open-link" href="../../apps/citrix-workspace.html#Policy_SmartcardRemovalAction_x86">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>Policy_SmartcardRemovalAction_x86</code></td></tr><tr><th>Category</th><td><a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--user-authentication.html">Citrix Components › Citrix Workspace › User authentication</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Citrix Components › Citrix Workspace › User authentication</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Supported on Citrix Workspace app 4.5 and above</td></tr><tr><th>Source</th><td><code>receiver.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\SOFTWARE\Citrix\AuthManager</code></td></tr><tr><th>Value name</th><td><code>SmartCardRemovalAction</code></td></tr><tr><th>Value type</th><td>REG_SZ</td></tr><tr><th>Enabled value</th><td><code>&quot;ForceLogOff&quot;</code></td></tr><tr><th>Disabled value</th><td><code>&quot;&quot;</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Citrix\AuthManager]
+&quot;SmartCardRemovalAction&quot;=&quot;ForceLogOff&quot;
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Citrix\AuthManager]
+&quot;SmartCardRemovalAction&quot;=&quot;&quot;
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\SOFTWARE\Citrix\AuthManager&#x27; -ValueName &#x27;SmartCardRemovalAction&#x27; -Type String -Value &#x27;ForceLogOff&#x27;
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\SOFTWARE\Citrix\AuthManager&#x27; -ValueName &#x27;SmartCardRemovalAction&#x27; -Type String -Value &#x27;&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\SOFTWARE\Citrix\AuthManager&#x27; -ValueName &#x27;SmartCardRemovalAction&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\SOFTWARE\Citrix\AuthManager&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\SOFTWARE\Citrix\AuthManager&#x27; -Name &#x27;SmartCardRemovalAction&#x27; -Type String -Value &#x27;ForceLogOff&#x27;
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\SOFTWARE\Citrix\AuthManager&#x27; -Name &#x27;SmartCardRemovalAction&#x27; -Type String -Value &#x27;&#x27;
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Use this policy to control the behaviour for Smart Card Removal Action when User Authenticates to Citrix Web Interface 5.4 PNAgent Site with Smart Card through Windows Citrix Workspace app.<br>This option enables the user to set the user session behaviour on removing the Smart Card from the client. </p>
+<p>NOTE: This option is available only on 32bit Operation System. </p>
+<p>To be able to enable this policy, ensure that the Smart Card Removal option is set on WI XenApp  Services. Refer to XenApp documentation for the procedure on setting Smart Card Removal  on XenApp. When the policy is Enabled, the user will continue to be logged in to the Citrix Workspace despite removing the smart card from the client. The user, however, will be logged off from the XenApp session.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="Policy_EnableCwaToCsaSso_User.html">Single sign-on to Citrix Secure Access client</a><div class="snip">When this policy is enabled and when already signed on to Citrix Workspace app, the same user is single signe…</div></li><li><a href="Policy_Smartcard.html">Smart card authentication</a><div class="snip">Use this policy to control how the client uses smart cards attached to the client device. When enabled, this…</div></li><li><a href="Policy_Smartcard_1.html">Smart card authentication</a><div class="snip">Use this policy to control how the client uses smart cards attached to the client device. When enabled, this…</div></li><li><a href="Policy_SmartcardRemovalAction_AMD64.html">Smartcard Removal Policy for x64 machine</a><div class="snip">Use this policy to control the behaviour for Smart Card Removal Action when User Authenticates to Citrix Web…</div></li><li><a href="Policy_WITicket.html">Web Interface authentication ticket</a><div class="snip">Use this policy to control the ticketing infrastructure used when authenticating through the Web Interface. W…</div></li><li><a href="Policy_WITicket_1.html">Web Interface authentication ticket</a><div class="snip">Use this policy to control the ticketing infrastructure used when authenticating through the Web Interface. W…</div></li></ul><p>All 19 policies in <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--user-authentication.html">User authentication</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

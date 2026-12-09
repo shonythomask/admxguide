@@ -1,50 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Microsoft Edge management enabled | ADMX Guide</title>
-
-<meta name="description" content="Microsoft Edge management enabled ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Microsoft Edge management enabled | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Microsoft Edge management service in Microsoft 365 Admin Center lets you set policy and manage users through a Microsoft Edge focused cloud-based manageme…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/EdgeManagementEnabled.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Microsoft Edge management enabled | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Microsoft Edge management service in Microsoft 365 Admin Center lets you set policy and manage users through a Microsoft Edge focused cloud-based manageme…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/EdgeManagementEnabled.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Microsoft Edge management enabled | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Microsoft Edge management enabled | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Microsoft Edge management enabled", "description": "Microsoft Edge management service in Microsoft 365 Admin Center lets you set policy and manage users through a Microsoft Edge focused cloud-based manageme…", "url": "https://admxguide.com/policies/edge/EdgeManagementEnabled.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Manageability", "item": "https://admxguide.com/browse/edge/microsoft-edge--manageability.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--manageability.html">Manageability</a></div>
 <h1>Microsoft Edge management enabled</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#EdgeManagementEnabled">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>EdgeManagementEnabled</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--manageability.html">Microsoft Edge › Manageability</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › Manageability</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › Manageability</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 115, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value name</th><td><code>EdgeManagementEnabled</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge > Manageability</p>
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Scope</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;EdgeManagementEnabled&quot;=dword:00000001
 
-<p>Both</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;EdgeManagementEnabled&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Registry Key</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;EdgeManagementEnabled&quot;=dword:00000000
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;EdgeManagementEnabled&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Description</h3>
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;EdgeManagementEnabled&#x27; -Type DWord -Value 1
 
-<p>Microsoft Edge management service in Microsoft 365 Admin Center lets you set policy and manage users through a Microsoft Edge focused cloud-based management experience. This policy lets you control whether Microsoft Edge management is enabled.
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;EdgeManagementEnabled&#x27; -Type DWord -Value 0
 
-If you enable or don't configure this policy, Microsoft Edge will attempt to connect to the Microsoft Edge management service to download and apply policy assigned to the Azure AD account of the user.
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;EdgeManagementEnabled&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-If you disable this policy, Microsoft Edge will not attempt to connect to the Microsoft Edge management service.</p>
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;EdgeManagementEnabled&#x27; -Type DWord -Value 1
 
-</div>
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;EdgeManagementEnabled&#x27; -Type DWord -Value 0
 
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Microsoft Edge management service in Microsoft 365 Admin Center lets you set policy and manage users through a Microsoft Edge focused cloud-based management experience. This policy lets you control whether Microsoft Edge management is enabled.</p>
+<p>If you enable or don&#x27;t configure this policy, Microsoft Edge attempts to connect to the Microsoft Edge management service to download and apply policy assigned to the Azure AD account of the user.</p>
+<p>If you disable this policy, Microsoft Edge won&#x27;t attempt to connect to the Microsoft Edge management service.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="EdgeManagementUserPolicyOverridesCloudMachinePolicy.html">Allow cloud-based Microsoft Edge management service user policies to override local user policies.</a><div class="snip">If you enable this policy, cloud-based Microsoft Edge management service user policies take precedence if it…</div></li><li><a href="MAMWithDeviceDLPEnabled.html">Allow MAM enrollment when managed device has Purview DLP policy configured</a><div class="snip">Controls whether Microsoft Edge allows Mobile Application Management (MAM) enrollment on managed devices when…</div></li><li><a href="EdgeManagementEnrollmentToken.html">Microsoft Edge management enrollment token</a><div class="snip">Microsoft Edge management service in Microsoft 365 Admin Center lets you set policy and manage users through…</div></li><li><a href="EdgeManagementExtensionsFeedbackEnabled.html">Microsoft Edge management extensions feedback enabled</a><div class="snip">This setting controls whether Microsoft Edge sends data about blocked extensions to the Microsoft Edge manage…</div></li><li><a href="EdgeManagementPolicyOverridesPlatformPolicy.html">Microsoft Edge management service policy overrides platform policy.</a><div class="snip">If you enable this policy, the cloud-based Microsoft Edge management service policy takes precedence if it co…</div></li><li><a href="MAMEnabled.html">Mobile App Management Enabled</a><div class="snip">Allows the Microsoft Edge browser to retrieve policies from the Intune application management services and ap…</div></li></ul><p>All 7 policies in <a href="../../browse/edge/microsoft-edge--manageability.html">Manageability</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

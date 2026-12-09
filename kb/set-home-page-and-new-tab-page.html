@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to set the home page, new tab page and startup pages with Group Policy | ADMX Guide</title>
+<meta name="description" content="Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they interact.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/set-home-page-and-new-tab-page.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="How to set the home page, new tab page and startup pages with Group Policy | ADMX Guide">
+<meta property="og:description" content="Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they interact.">
+<meta property="og:url" content="https://admxguide.com/kb/set-home-page-and-new-tab-page.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to set the home page, new tab page and startup pages with Group Policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="How to set the home page, new tab page and startup pages with Group Policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How to set the home page, new tab page and startup pages with Group Policy", "description": "Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they interact.", "url": "https://admxguide.com/kb/set-home-page-and-new-tab-page.html", "mainEntityOfPage": "https://admxguide.com/kb/set-home-page-and-new-tab-page.html", "datePublished": "2026-12-01", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "How to set the home page, new tab page and startup pages with Group Policy", "item": "https://admxguide.com/kb/set-home-page-and-new-tab-page.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>How to set the home page, new tab page and startup pages with Group Policy</h1>
+<p class="article-meta">Published 1 December 2026 · Updated 2 December 2026 · How-to guides · 4 min read</p>
+<div class="article-body">
+<p>Three different things are easy to mix up in a browser: the <strong>home page</strong> (what the Home button opens), the <strong>new tab page</strong> (what a new tab shows) and the <strong>startup pages</strong> (what opens when the browser starts). Each has its own policy, and some of them override each other. This guide covers Microsoft Edge and Google Chrome, which use the same policy names for these settings but different registry keys.</p>
+<h2 id="the-policies-at-a-glance">The policies at a glance</h2>
+<table class="data-table"><thead><tr><th>What you want to control</th><th>Policy name</th><th>Type</th><th>Edge key</th><th>Chrome key</th></tr></thead><tbody><tr><td>Show the Home button</td><td><code>ShowHomeButton</code></td><td><code>REG_DWORD</code> (1 = show, 0 = hide)</td><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td><td><code>HKLM\Software\Policies\Google\Chrome</code></td></tr><tr><td>Use the new tab page as the home page</td><td><code>HomepageIsNewTabPage</code></td><td><code>REG_DWORD</code> (1 / 0)</td><td>same Edge key</td><td>same Chrome key</td></tr><tr><td>Home page address</td><td><code>HomepageLocation</code></td><td><code>REG_SZ</code> (a URL)</td><td>same Edge key</td><td>same Chrome key</td></tr><tr><td>New tab page address</td><td><code>NewTabPageLocation</code></td><td><code>REG_SZ</code> (a URL)</td><td>same Edge key</td><td>same Chrome key</td></tr><tr><td>What happens at startup</td><td><code>RestoreOnStartup</code></td><td><code>REG_DWORD</code> (see below)</td><td>same Edge key</td><td>same Chrome key</td></tr><tr><td>Pages to open at startup</td><td><code>RestoreOnStartupURLs</code></td><td>list of <code>REG_SZ</code></td><td><code>...\Edge\RestoreOnStartupURLs</code></td><td><code>...\Chrome\RestoreOnStartupURLs</code></td></tr></tbody></table>
+<p>The same policies exist for the current user under <code>HKCU</code>. Open each policy page for the full details: <a href="../policies/edge/HomepageLocation.html">Edge: Configure the home page URL</a> and <a href="../policies/google-chrome/HomepageLocation.html">Chrome: Configure the home page URL</a>.</p>
+<h2 id="1-the-home-button-and-the-home-page">1. The Home button and the home page</h2>
+<p><a href="../policies/edge/ShowHomeButton.html">Show Home button on toolbar</a> (<code>ShowHomeButton</code>) simply shows or hides the button. Enabled writes <code>1</code>, Disabled writes <code>0</code>. If you leave it unconfigured, users decide.</p>
+<p>What the button opens is set by two policies:</p>
+<ul><li><a href="../policies/edge/HomepageLocation.html"><code>HomepageLocation</code></a> is the URL. Setting it means users can no longer change their home page URL.</li><li><code>HomepageIsNewTabPage</code> (<a href="../policies/edge/HomepageIsNewTabPage.html">Edge</a>, <a href="../policies/google-chrome/HomepageIsNewTabPage.html">Chrome</a>) makes the home page the new tab page. <strong>If you enable it, <code>HomepageLocation</code> is ignored.</strong> Both vendors&#x27; descriptions say so.</li></ul>
+<p>So decide first whether the Home button should open a fixed URL or the new tab page. Set <code>HomepageLocation</code> for the first, and <code>HomepageIsNewTabPage</code> for the second; setting both only confuses whoever reads the policy later.</p>
+<h2 id="2-the-new-tab-page">2. The new tab page</h2>
+<p><a href="../policies/edge/NewTabPageLocation.html"><code>NewTabPageLocation</code></a> sets the address that new tabs and new windows open. It does <strong>not</strong> decide what opens at startup, but it does affect the home page and startup page when those are set to &quot;the new tab page&quot;.</p>
+<p>One Edge-specific detail from Microsoft&#x27;s description: the <em>recommended</em> version of this policy currently does not work and behaves exactly like the mandatory one.</p>
+<h2 id="3-what-opens-at-startup">3. What opens at startup</h2>
+<p><code>RestoreOnStartup</code> (<a href="../policies/edge/RestoreOnStartup.html">Edge</a>, <a href="../policies/google-chrome/RestoreOnStartup.html">Chrome</a>) takes one of these values:</p>
+<table class="data-table"><thead><tr><th>Value</th><th>Meaning</th></tr></thead><tbody><tr><td><code>5</code></td><td>Open a new tab</td></tr><tr><td><code>1</code></td><td>Restore the last session</td></tr><tr><td><code>4</code></td><td>Open a list of URLs</td></tr><tr><td><code>6</code></td><td>Open a list of URLs and restore the last session</td></tr></tbody></table>
+<p>The list of URLs itself comes from <a href="../policies/edge/RestoreOnStartupURLs.html"><code>RestoreOnStartupURLs</code></a>. Microsoft states that this list only works if <code>RestoreOnStartup</code> is set to <strong>4</strong> (Open a list of URLs), and Chrome&#x27;s description says the same for its equivalent. Restoring the last session also turns off some features that depend on sessions or on actions at exit, such as clearing browsing data on exit or session-only cookies, so check that before you choose it.</p>
+<p>List policies store their entries as numbered values (<code>1</code>, <code>2</code>, <code>3</code> and so on) in a subkey named after the policy. A startup list of two sites therefore looks like this for Edge:</p>
+<pre><code>Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;RestoreOnStartup&quot;=dword:00000004
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge\RestoreOnStartupURLs]
+&quot;1&quot;=&quot;https://contoso.com&quot;
+&quot;2&quot;=&quot;https://www.fabrikam.com&quot;</code></pre>
+<h2 id="4-mandatory-or-recommended">4. Mandatory or recommended</h2>
+<p>Both browsers offer a <em>recommended</em> copy of most of these policies, which sets a default that users may change. They are stored in a <code>Recommended</code> subkey, for example <code>HKLM\Software\Policies\Microsoft\Edge\Recommended</code> for Edge and <code>HKLM\Software\Policies\Google\Chrome\Recommended</code> for Chrome. Use recommended policies when you want a sensible default and mandatory ones when the setting must hold.</p>
+<h2 id="5-availability">5. Availability</h2>
+<p>For several of these policies, the vendors note that on Windows they only apply to computers that are joined to an Active Directory domain, joined to Azure Active Directory, or enrolled in management. A standalone, unmanaged PC may ignore them. Always read the description of a policy before you test it on a personal machine.</p>
+<h2 id="check-the-result">Check the result</h2>
+<p>After the policy applies, open <code>edge://policy</code> or <code>chrome://policy</code> to confirm that the browser read each value. If something is missing, follow <a href="../kb/check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="audit-obsolete-and-deprecated-browser-policies.html">Obsolete, deprecated and removed browser policies: how to audit your GPOs</a><div class="snip">Old browser policies keep sitting in Group Policy objects long after they stop working. How to find them in Edge and Chrome, and what to do…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

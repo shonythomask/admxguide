@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adaptive Gateway Selection | Citrix WorkSpace policy | ADMX Guide</title>
+<meta name="description" content="Adaptive Gateway Selection enables Citrix Workspace app to automatically detect and connect to the best Citrix Gateway Service Point of Presence (PoP) bas…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/citrix-workspace/Policy_AdaptiveGatewaySelection.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Adaptive Gateway Selection | Citrix WorkSpace policy | ADMX Guide">
+<meta property="og:description" content="Adaptive Gateway Selection enables Citrix Workspace app to automatically detect and connect to the best Citrix Gateway Service Point of Presence (PoP) bas…">
+<meta property="og:url" content="https://admxguide.com/policies/citrix-workspace/Policy_AdaptiveGatewaySelection.html">
+<meta property="og:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Adaptive Gateway Selection | Citrix WorkSpace policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta name="twitter:image:alt" content="Adaptive Gateway Selection | Citrix WorkSpace policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Adaptive Gateway Selection", "description": "Adaptive Gateway Selection enables Citrix Workspace app to automatically detect and connect to the best Citrix Gateway Service Point of Presence (PoP) bas…", "url": "https://admxguide.com/policies/citrix-workspace/Policy_AdaptiveGatewaySelection.html", "about": "Citrix WorkSpace", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Citrix WorkSpace", "item": "https://admxguide.com/browse/citrix-workspace/index.html"}, {"@type": "ListItem", "position": 3, "name": "Citrix Components", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components.html"}, {"@type": "ListItem", "position": 4, "name": "Citrix Workspace", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace.html"}, {"@type": "ListItem", "position": 5, "name": "Network routing", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace--network-routing.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a> › <a href="../../browse/citrix-workspace/citrix-components.html">Citrix Components</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace.html">Citrix Workspace</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--network-routing.html">Network routing</a></div>
+<h1>Adaptive Gateway Selection</h1>
+
+<p><a class="open-link" href="../../apps/citrix-workspace.html#Policy_AdaptiveGatewaySelection">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>Policy_AdaptiveGatewaySelection</code></td></tr><tr><th>Category</th><td><a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--network-routing.html">Citrix Components › Citrix Workspace › Network routing</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Citrix Components › Citrix Workspace › Network routing</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>All Citrix Workspace supported platforms</td></tr><tr><th>Source</th><td><code>receiver.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Citrix\ICA Client\Engine</code></td></tr><tr><th>Value name</th><td><code>AdaptiveGatewaySelection_Enabled</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr><tr><th>When enabled, also writes</th><td><code>Software\Policies\Citrix\ICA Client\Engine</code> → <code>AdaptiveGatewaySelection_ThresholdHighLatency</code> = <code>300</code></td></tr><tr><th>When enabled, also writes</th><td><code>Software\Policies\Citrix\ICA Client\Engine</code> → <code>AdaptiveGatewaySelection_ThresholdMinTime</code> = <code>30</code></td></tr><tr><th>When enabled, also writes</th><td><code>Software\Policies\Citrix\ICA Client\Engine</code> → <code>AdaptiveGatewaySelection_ThresholdWifiSignalStrength</code> = <code>30</code></td></tr><tr><th>When disabled, also writes</th><td><code>Software\Policies\Citrix\ICA Client\Engine</code> → <code>AdaptiveGatewaySelection_ThresholdHighLatency</code> = <code>(value deleted)</code></td></tr><tr><th>When disabled, also writes</th><td><code>Software\Policies\Citrix\ICA Client\Engine</code> → <code>AdaptiveGatewaySelection_ThresholdMinTime</code> = <code>(value deleted)</code></td></tr><tr><th>When disabled, also writes</th><td><code>Software\Policies\Citrix\ICA Client\Engine</code> → <code>AdaptiveGatewaySelection_ThresholdWifiSignalStrength</code> = <code>(value deleted)</code></td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Latency Threshold</td><td><code>AdaptiveGatewaySelection_ThresholdHighLatency</code></td><td><span class="vtype">REG_DWORD</span></td><td>Range 1 – 5000; default 300</td></tr><tr><td>Latency Breach Duration</td><td><code>AdaptiveGatewaySelection_ThresholdMinTime</code></td><td><span class="vtype">REG_DWORD</span></td><td>Range 0 – 3600; default 30</td></tr><tr><td>Wi-Fi Signal Strength Threshold</td><td><code>AdaptiveGatewaySelection_ThresholdWifiSignalStrength</code></td><td><span class="vtype">REG_DWORD</span></td><td>Range 0 – 100; default 30</td></tr></tbody></table>
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Citrix\ICA Client\Engine]
+&quot;AdaptiveGatewaySelection_Enabled&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Citrix\ICA Client\Engine]
+&quot;AdaptiveGatewaySelection_Enabled&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine&#x27; -ValueName &#x27;AdaptiveGatewaySelection_Enabled&#x27; -Type DWord -Value 1
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine&#x27; -ValueName &#x27;AdaptiveGatewaySelection_ThresholdHighLatency&#x27; -Type DWord -Value 300
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine&#x27; -ValueName &#x27;AdaptiveGatewaySelection_ThresholdMinTime&#x27; -Type DWord -Value 30
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine&#x27; -ValueName &#x27;AdaptiveGatewaySelection_ThresholdWifiSignalStrength&#x27; -Type DWord -Value 30
+# Latency Threshold (allowed 1 to 5000)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine&#x27; -ValueName &#x27;AdaptiveGatewaySelection_ThresholdHighLatency&#x27; -Type DWord -Value 300
+# Latency Breach Duration (allowed 0 to 3600)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine&#x27; -ValueName &#x27;AdaptiveGatewaySelection_ThresholdMinTime&#x27; -Type DWord -Value 30
+# Wi-Fi Signal Strength Threshold (allowed 0 to 100)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine&#x27; -ValueName &#x27;AdaptiveGatewaySelection_ThresholdWifiSignalStrength&#x27; -Type DWord -Value 30
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine&#x27; -ValueName &#x27;AdaptiveGatewaySelection_Enabled&#x27; -Type DWord -Value 0
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine&#x27; -ValueName &#x27;AdaptiveGatewaySelection_ThresholdHighLatency&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine&#x27; -ValueName &#x27;AdaptiveGatewaySelection_ThresholdMinTime&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine&#x27; -ValueName &#x27;AdaptiveGatewaySelection_ThresholdWifiSignalStrength&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine&#x27; -ValueName &#x27;AdaptiveGatewaySelection_Enabled&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine&#x27; -ValueName &#x27;AdaptiveGatewaySelection_ThresholdHighLatency&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine&#x27; -ValueName &#x27;AdaptiveGatewaySelection_ThresholdMinTime&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine&#x27; -ValueName &#x27;AdaptiveGatewaySelection_ThresholdWifiSignalStrength&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine&#x27; -Name &#x27;AdaptiveGatewaySelection_Enabled&#x27; -Type DWord -Value 1
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine&#x27; -Name &#x27;AdaptiveGatewaySelection_ThresholdHighLatency&#x27; -Type DWord -Value 300
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine&#x27; -Name &#x27;AdaptiveGatewaySelection_ThresholdMinTime&#x27; -Type DWord -Value 30
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine&#x27; -Name &#x27;AdaptiveGatewaySelection_ThresholdWifiSignalStrength&#x27; -Type DWord -Value 30
+# Latency Threshold (allowed 1 to 5000)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine&#x27; -Name &#x27;AdaptiveGatewaySelection_ThresholdHighLatency&#x27; -Type DWord -Value 300
+# Latency Breach Duration (allowed 0 to 3600)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine&#x27; -Name &#x27;AdaptiveGatewaySelection_ThresholdMinTime&#x27; -Type DWord -Value 30
+# Wi-Fi Signal Strength Threshold (allowed 0 to 100)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine&#x27; -Name &#x27;AdaptiveGatewaySelection_ThresholdWifiSignalStrength&#x27; -Type DWord -Value 30
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine&#x27; -Name &#x27;AdaptiveGatewaySelection_Enabled&#x27; -Type DWord -Value 0
+Remove-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine&#x27; -Name &#x27;AdaptiveGatewaySelection_ThresholdHighLatency&#x27; -ErrorAction SilentlyContinue
+Remove-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine&#x27; -Name &#x27;AdaptiveGatewaySelection_ThresholdMinTime&#x27; -ErrorAction SilentlyContinue
+Remove-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine&#x27; -Name &#x27;AdaptiveGatewaySelection_ThresholdWifiSignalStrength&#x27; -ErrorAction SilentlyContinue
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Adaptive Gateway Selection enables Citrix Workspace app to automatically detect and connect to the best Citrix Gateway Service Point of Presence (PoP) based on current connection conditions.</p>
+<p>If latency exceeds the Latency Threshold (expressed in milliseconds) for longer than the Latency Breach Duration (expressed in seconds), the app initiates a new Gateway Selection.</p>
+<p>The Wi-Fi Signal Strength Threshold defines the minimum signal needed to perform a gateway selection (expressed as a percentage). If the signal falls below this level, gateway selection will not occur.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="Policy_ConfigureClientSelectiveTrust_1.html">Configure trusted server configuration</a><div class="snip">Use this policy to control how the client identifies the published application or desktop it is connecting to…</div></li><li><a href="Policy_ConfigureClientSelectiveTrust_x64.html">Configure trusted server configuration for x64 machines</a><div class="snip">Use this policy to control how the client identifies the published application or desktop it is connecting to…</div></li><li><a href="Policy_ConfigureClientSelectiveTrust_x86.html">Configure trusted server configuration for x86 machines</a><div class="snip">Use this policy to control how the client identifies the published application or desktop it is connecting to…</div></li><li><a href="Policy_ClientAutoReconnect.html">Session reliability and automatic reconnection</a><div class="snip">&quot;This policy configures client behaviour in case of network failure. To set the reconnection to , select: Ena…</div></li></ul><p>All 9 policies in <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--network-routing.html">Network routing</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

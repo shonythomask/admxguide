@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Default sheet direction | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This setting controls the default sheet direction, which is either &quot;Left to Right&quot; or &quot;Right to Left&quot;.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_Defaultdirection__excel16.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Default sheet direction | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This setting controls the default sheet direction, which is either &quot;Left to Right&quot; or &quot;Right to Left&quot;.">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_Defaultdirection__excel16.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Default sheet direction | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Default sheet direction | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Default sheet direction", "description": "This setting controls the default sheet direction, which is either \"Left to Right\" or \"Right to Left\".", "url": "https://admxguide.com/policies/microsoft-office/L_Defaultdirection__excel16.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Excel 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-excel-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Excel Options", "item": "https://admxguide.com/browse/microsoft-office/microsoft-excel-2016--excel-options.html"}, {"@type": "ListItem", "position": 5, "name": "Advanced", "item": "https://admxguide.com/browse/microsoft-office/microsoft-excel-2016--excel-options--advanced.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-excel-2016.html">Microsoft Excel 2016</a> › <a href="../../browse/microsoft-office/microsoft-excel-2016--excel-options.html">Excel Options</a> › <a href="../../browse/microsoft-office/microsoft-excel-2016--excel-options--advanced.html">Advanced</a></div>
+<h1>Default sheet direction</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_Defaultdirection__excel16">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_Defaultdirection</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-excel-2016--excel-options--advanced.html">Microsoft Excel 2016 › Excel Options › Advanced</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Excel 2016 › Excel Options › Advanced</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>excel16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\excel\options</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Default sheet direction</td><td><code>defaultsheetr2l</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>1</code> — Right-to-Left</li><li><code>0</code> — Left-to-Right</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Default sheet direction
+#   1 = Right-to-Left
+#   0 = Left-to-Right
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\excel\options&#x27; -ValueName &#x27;defaultsheetr2l&#x27; -Type DWord -Value 1
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\excel\options&#x27; -ValueName &#x27;defaultsheetr2l&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\excel\options&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Default sheet direction
+#   1 = Right-to-Left
+#   0 = Left-to-Right
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\excel\options&#x27; -Name &#x27;defaultsheetr2l&#x27; -Type DWord -Value 1
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This setting controls the default sheet direction, which is either &quot;Left to Right&quot; or &quot;Right to Left&quot;.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_Automaticallyinsertadecimalpoint.html">Automatically insert a decimal point</a><div class="snip">This policy setting allows you to configure the &quot;Automatically insert a decimal point&quot; option. If you enable…</div></li><li><a href="L_Comments.html">Comments</a><div class="snip">Determines how comments are displayed on the worksheet.</div></li><li><a href="L_Cursormovement__excel16.html">Cursor movement</a><div class="snip">Determines how the insertion point moves through bi-directional text. Possible values are Logical or Visual a…</div></li><li><a href="L_CutAndCopyObjectsWithCells.html">Cut and copy objects with cells</a><div class="snip">This policy setting sets the &quot;Cut, copy, and sort inserted objects with their parent cells&quot; option found unde…</div></li><li><a href="L_Editdirectlyincell.html">Edit directly in cell</a><div class="snip">This policy setting sets the &quot;Edit directly in cell&quot; option found under File tab | Options | Advanced | Editi…</div></li><li><a href="L_EnableAutoCompleteforcellvalues.html">Enable AutoComplete for cell values</a><div class="snip">This policy setting sets the &quot;Enable AutoComplete for cell values&quot; option found under File tab | Options | Ad…</div></li><li><a href="L_Enableautomaticpercententry.html">Enable automatic percent entry</a><div class="snip">Enabling this policy selects the Advanced (Editing options) user option to &quot;Enable automatic percent entry&quot;.</div></li><li><a href="L_EnableFillHandleAndCellDragAndDrop.html">Enable fill handle and cell drag-and-drop</a><div class="snip">This policy setting sets the &quot;Enable fill handle and cell drag-and-drop&quot; option found under File tab | Option…</div></li></ul><p>All 33 policies in <a href="../../browse/microsoft-office/microsoft-excel-2016--excel-options--advanced.html">Advanced</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

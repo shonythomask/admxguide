@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Control Blogging | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting controls whether users can compose and post blog entries from Word. If you enable this policy setting, you can choose from three optio…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_ControlBlogging.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Control Blogging | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting controls whether users can compose and post blog entries from Word. If you enable this policy setting, you can choose from three optio…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_ControlBlogging.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Control Blogging | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Control Blogging | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Control Blogging", "description": "This policy setting controls whether users can compose and post blog entries from Word. If you enable this policy setting, you can choose from three optio…", "url": "https://admxguide.com/policies/microsoft-office/L_ControlBlogging.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Miscellaneous", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--miscellaneous.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016.html">Microsoft Office 2016</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--miscellaneous.html">Miscellaneous</a></div>
+<h1>Control Blogging</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_ControlBlogging">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_ControlBlogging</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016--miscellaneous.html">Microsoft Office 2016 › Miscellaneous</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Office 2016 › Miscellaneous</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\common\blog</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>L_empty503</td><td><code>disableblog</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Enabled</li><li><code>1</code> — Only SharePoint blogs allowed</li><li><code>2</code> — All blogging disabled</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# L_empty503
+#   0 = Enabled
+#   1 = Only SharePoint blogs allowed
+#   2 = All blogging disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\common\blog&#x27; -ValueName &#x27;disableblog&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\common\blog&#x27; -ValueName &#x27;disableblog&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\common\blog&#x27; -Force | Out-Null
+
+# Set the option(s)
+# L_empty503
+#   0 = Enabled
+#   1 = Only SharePoint blogs allowed
+#   2 = All blogging disabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\common\blog&#x27; -Name &#x27;disableblog&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting controls whether users can compose and post blog entries from Word.</p>
+<p>If you enable this policy setting, you can choose from three options for controlling blogging: </p>
+<p>* Enabled - Users may compose and post blog entries from Word to any available blog provider. This is the default configuration in Word. </p>
+<p>* Only SharePoint blogs allowed - Users can only post blog entries to SharePoint sites. </p>
+<p>* Disabled - The blogging feature in Word is disabled entirely. </p>
+<p>If you disable or do not configure this policy setting, the behavior is the equivalent of setting the policy to Enabled-Enabled.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_AgeOutPolicyIncludingFilesPendingUpload.html">Age out documents older than n days Including documents with pending uploads</a><div class="snip">This policy controls when locally cached Office documents are aged out of the Office Document Cache including…</div></li><li><a href="L_EvictServerVersionsPolicy.html">Age out the locally cached copies of server document versions that are more than n days old</a><div class="snip">This policy controls when locally cached Office version documents from the server are aged out of the local c…</div></li><li><a href="L_SignInOptions.html">Block signing into Office</a><div class="snip">This policy setting controls whether users can provide credentials to Office using either their Microsoft Acc…</div></li><li><a href="L_ChangeDestinationURLForSharePointHyperlink.html">Change destination URL for SharePoint hyperlink</a><div class="snip">This policy setting changes the destination URL of the Learn more about SharePoint hyperlink located on the S…</div></li><li><a href="L_DisableResourceIDNameMapping.html">Disable caching when opening server-only files.</a><div class="snip">This policy setting controls disabling caching when opening server-only files. Caching files helps Office spe…</div></li><li><a href="L_DisableClipboardToolbartriggers.html">Disable Clipboard Toolbar triggers</a><div class="snip">Checked: Prevents the Office Clipboard from automatically appearing when multiple Copy commands are performed…</div></li><li><a href="L_DisableLastMileInAppMessaging.html">Disable Last-Mile In-App Messages</a><div class="snip">This policy setting prevents Office from displaying bizbar messages to the user about last-mile (environmenta…</div></li><li><a href="L_MicrosoftOfficeshareddrawingcode.html">Disable Microsoft Office shared drawing code for blip caching</a><div class="snip">Disables blip (an image representation) caching in the shared drawing code GEL. Caching can speed up certain…</div></li></ul><p>All 59 policies in <a href="../../browse/microsoft-office/microsoft-office-2016--miscellaneous.html">Miscellaneous</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

@@ -1,129 +1,72 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Microsoft Edge Policies | ADMX Guide</title>
-<meta name="description" content="Complete reference of Microsoft Edge Administrative Template (ADMX) policies. View policy descriptions, registry paths, and configuration details for enterprise administrators.">
-<meta name="keywords" content="Microsoft Edge ADMX, Edge ADMX policies, Group Policy Office, Microsoft Edge administrative templates, Edge registry policies, ADMX Guide">
-<meta name="author" content="ADMX Guide">
+<title>Microsoft Edge ADMX policies | ADMX Guide</title>
+<meta name="description" content="Searchable reference of Microsoft Edge, Edge Update and Edge WebView2 Administrative Template (ADMX) policies with registry keys, values and descriptions.">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://www.admxguide.com/apps/edge.html">
-<meta property="og:title" content="Microsoft Edge Administrative Template Policies | ADMX Guide">
-<meta property="og:description" content="Explore all Microsoft Edge ADMX policies including registry paths and configuration options for enterprise administrators.">
+<link rel="canonical" href="https://admxguide.com/apps/edge.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://www.admxguide.com/apps/office.html">
 <meta property="og:site_name" content="ADMX Guide">
-<meta property="og:title" content="Microsoft Edge Administrative Template Policies | ADMX Guide">
-<meta property="og:description" content="Explore all Microsoft Edge ADMX policies including registry paths and configuration options for enterprise administrators.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://admxguide.com/apps/office.html">
-<meta property="og:site_name" content="ADMX Guide">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Microsoft Edge ADMX Policies | ADMX Guide">
-<meta name="twitter:description" content="Complete administrative template reference for Microsoft Edge policies.">
-<link rel="icon" type="image/png" href="../favicon.png">
+<meta property="og:title" content="Microsoft Edge ADMX policies | ADMX Guide">
+<meta property="og:description" content="Searchable reference of Microsoft Edge, Edge Update and Edge WebView2 Administrative Template (ADMX) policies with registry keys, values and descriptions.">
+<meta property="og:url" content="https://admxguide.com/apps/edge.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Microsoft Edge ADMX policies | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Microsoft Edge ADMX policies | ADMX Guide">
 <link rel="stylesheet" href="../style.css">
-
+<link rel="stylesheet" href="../extra.css">
 </head>
-
-
 <body>
-
-
 <header class="top-bar">
-
   <div class="header-left">
-
     <div class="page-title">
-
-      <a href="../index.html" class="logo">
-        Microsoft Edge for Enterprise | ADMX Guide
-      </a>
-
-      <div class="page-subtitle">
-        Administrative template reference for Microsoft Edge including all available Group Policy settings and registry paths.
-      </div>
-
+      <a href="../index.html" class="logo">Microsoft Edge | ADMX Guide</a>
+      <div class="page-subtitle">917 policies · browse by category or search names, descriptions and registry values</div>
     </div>
-
   </div>
-
-
   <div class="header-right">
-
-    <nav class="main-nav">
-      <a href="../index.html">Home</a>
-      <a href="../index.html#about">About</a>
-    </nav>
-
+    <nav class="main-nav"><a href="../index.html">Home</a><a href="../browse/edge/index.html">All categories</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav>
     <div class="header-tools">
-
-      <input
-        id="searchInput"
-        type="text"
-        placeholder="Search policies..."
-        autocomplete="off"
-      >
-
+      <input id="searchInput" type="search" placeholder="Search policies..." autocomplete="off" aria-label="Search policies">
+      <select id="scopeFilter" aria-label="Scope filter">
+        <option value="">All scopes</option>
+        <option value="Computer">Computer</option>
+        <option value="User">User</option>
+      </select>
       <button id="expandAll">Expand All</button>
       <button id="collapseAll">Collapse All</button>
-
     </div>
-
   </div>
-
 </header>
-
-
+<noscript><p class="noscript">This interactive browser needs JavaScript. You can read every policy without it:
+<a href="../browse/edge/index.html">browse all Microsoft Edge policies by category</a>.</p></noscript>
 <div class="container">
-
-
-<!-- LEFT PANE -->
-<div class="pane left">
-
-  <div id="categoryTree"></div>
-
+  <div class="pane left"><div id="categoryTree" role="tree"></div></div>
+  <div class="pane middle" id="policyList"><div class="intro">
+    <h2>Microsoft Edge Group Policy settings</h2>
+    <p>This reference lists all 917 Administrative Template (ADMX) policies for Microsoft Edge. For each one you get the
+    registry key, value name and value type, the values written when the policy is enabled or disabled, the allowed options,
+    and the vendor's own description.</p>
+    <p>Pick a category in the tree on the left to browse, or type in the search box to find a setting by its name, its
+    description or its registry value.</p>
+    
+    <p>Prefer plain pages? <a href="../browse/edge/index.html">Browse all Microsoft Edge policies by category</a>
+    without JavaScript.</p></div></div>
+  <div class="pane right" id="policyDetails"><h2>Policy details</h2><p>Select a policy to view its registry settings.</p></div>
 </div>
-
-
-<!-- MIDDLE PANE -->
-<div class="pane middle" id="policyList">
-
-<p>Select a category or search.</p>
-
-</div>
-
-
-<!-- RIGHT PANE -->
-<div class="pane right" id="policyDetails">
-
-<h2>Policy Details</h2>
-
-<p>Select a policy to view details.</p>
-
-</div>
-
-
-</div>
-
-
-<footer id="footerBar">
-
-ADMX Guide – Administrative Template Reference | Microsoft, Microsoft Edge, Windows, and related names are trademarks of Microsoft Corporation. This site is an independent, unofficial reference for ADMX/ADML policies and is not affiliated with or endorsed by Microsoft.
-
-</footer>
-
-
-<script>
-const APP_ID = "Edge";
-</script>
-
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+<script>const APP_ID = "edge";</script>
 <script src="../app.js"></script>
-
-
 </body>
 </html>

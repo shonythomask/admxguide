@@ -1,0 +1,12 @@
+{
+  "appId": "citrix-workspace",
+  "displayName": "Citrix WorkSpace",
+  "vendor": "Citrix Systems",
+  "policyCount": 172,
+  "sourceVersion": null,
+  "sourceFiles": [
+    "CitrixBase.admx",
+    "receiver.admx"
+  ],
+  "lastUpdated": "2026-12-09"
+}

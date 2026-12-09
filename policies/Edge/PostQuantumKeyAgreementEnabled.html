@@ -1,56 +1,98 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Enable post-quantum key agreement for TLS | ADMX Guide</title>
-
-<meta name="description" content="Enable post-quantum key agreement for TLS ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Enable post-quantum key agreement for TLS (obsolete) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 146. This policy configures whether Microsoft Edge offers a post-quantum key agree…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/PostQuantumKeyAgreementEnabled.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Enable post-quantum key agreement for TLS (obsolete) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 146. This policy configures whether Microsoft Edge offers a post-quantum key agree…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/PostQuantumKeyAgreementEnabled.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Enable post-quantum key agreement for TLS (obsolete) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Enable post-quantum key agreement for TLS (obsolete) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Enable post-quantum key agreement for TLS (obsolete)", "description": "OBSOLETE: This policy is obsolete and doesn't work after Microsoft Edge 146. This policy configures whether Microsoft Edge offers a post-quantum key agree…", "url": "https://admxguide.com/policies/edge/PostQuantumKeyAgreementEnabled.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
+<h1>Enable post-quantum key agreement for TLS (obsolete)</h1>
 
-<div style="padding:40px;max-width:900px;margin:auto">
+<p><a class="open-link" href="../../apps/edge.html#PostQuantumKeyAgreementEnabled">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>PostQuantumKeyAgreementEnabled</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 120-146, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value name</th><td><code>PostQuantumKeyAgreementEnabled</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
 
-<h1>Enable post-quantum key agreement for TLS</h1>
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Category</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;PostQuantumKeyAgreementEnabled&quot;=dword:00000001
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;PostQuantumKeyAgreementEnabled&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Scope</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;PostQuantumKeyAgreementEnabled&quot;=dword:00000000
 
-<p>Both</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;PostQuantumKeyAgreementEnabled&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Registry Key</h3>
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;PostQuantumKeyAgreementEnabled&#x27; -Type DWord -Value 1
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;PostQuantumKeyAgreementEnabled&#x27; -Type DWord -Value 0
 
-<h3>Description</h3>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;PostQuantumKeyAgreementEnabled&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<p>This policy configures whether Microsoft Edge offers a post-quantum key agreement algorithm in TLS. This lets supporting servers protect user traffic from being decrypted by quantum computers.
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;PostQuantumKeyAgreementEnabled&#x27; -Type DWord -Value 1
 
-If you enable or don't configure this policy, Microsoft Edge offers a post-quantum key agreement in TLS connections. TLS connections are protected from quantum computers when communicating with compatible servers.
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;PostQuantumKeyAgreementEnabled&#x27; -Type DWord -Value 0
 
-If you disable this policy, Microsoft Edge will not offer a post-quantum key agreement in TLS connections. User traffic is unprotected from decryption by quantum computers.
-
-Offering a post-quantum key agreement is backwards-compatible. Existing TLS servers and networking middleware are expected to ignore the new option and continue selecting previous options.
-
-However, devices that don't implement TLS correctly may malfunction when offered the new option. For example, they might disconnect in response to unrecognized options or the resulting larger messages. These devices aren't post-quantum-ready and will interfere with an enterprise's post-quantum transition. If this issue is encountered, administrators should contact the vendor for a fix.
-
-This policy is a temporary measure and will be removed in future versions of Microsoft Edge. You can enable it to test for issues and you can disable it while you resolve issues.</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 146.</p>
+<p>This policy configures whether Microsoft Edge offers a post-quantum key agreement algorithm in TLS. This lets supporting servers protect user traffic from being decrypted by quantum computers.</p>
+<p>If you enable or don&#x27;t configure this policy, Microsoft Edge offers a post-quantum key agreement in TLS connections. TLS connections are protected from quantum computers when communicating with compatible servers.</p>
+<p>If you disable this policy, Microsoft Edge won&#x27;t offer a post-quantum key agreement in TLS connections. User traffic is unprotected from decryption by quantum computers.</p>
+<p>Offering a post-quantum key agreement is backwards-compatible. Existing TLS servers and networking middleware are expected to ignore the new option and continue selecting previous options.</p>
+<p>However, devices that don&#x27;t implement TLS correctly may malfunction when offered the new option. For example, they might disconnect in response to unrecognized options or the resulting larger messages. These devices aren&#x27;t post-quantum-ready and will interfere with an enterprise&#x27;s post-quantum transition. If this issue is encountered, administrators should contact the vendor for a fix.</p>
+<p>This policy has been removed starting in Microsoft Edge version 147. Post-quantum key agreement is now enabled by default and cannot be disabled. Enterprises should work with device vendors to obtain fixes for proper post-quantum support.</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/PostQuantumKeyAgreementEnabled.html">Enable post-quantum key agreement for TLS</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Enable post-quantum key agreement for TLS (obsolete)</td><td>Enable post-quantum key agreement for TLS</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>PostQuantumKeyAgreementEnabled</td><td>PostQuantumKeyAgreementEnabled</td></tr><tr class=""><th>Kind of setting</th><td>On/off switch</td><td>On/off switch</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 120-146, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Mozilla Firefox</h2><p>This policy exists under the same name in Mozilla Firefox: <a href="../firefox/PostQuantumKeyAgreementEnabled.html">Enable post-quantum key agreement</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Mozilla Firefox</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Enable post-quantum key agreement for TLS (obsolete)</td><td>Enable post-quantum key agreement</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Mozilla\Firefox</td></tr><tr class=""><th>Value name</th><td>PostQuantumKeyAgreementEnabled</td><td>PostQuantumKeyAgreementEnabled</td></tr><tr class=""><th>Kind of setting</th><td>On/off switch</td><td>On/off switch</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 120-146, Windows 7 or later</td><td>Firefox 127 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/PostQuantumKeyAgreementEnabled.html">Enable post-quantum key agreement for TLS</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Enable post-quantum key agreement for TLS (obsolete)</td><td>Enable post-quantum key agreement for TLS</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>PostQuantumKeyAgreementEnabled</td><td>PostQuantumKeyAgreementEnabled</td></tr><tr class=""><th>Kind of setting</th><td>On/off switch</td><td>On/off switch</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 120-146, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="EdgeOpenInSidebarEnabled.html">Enable open in sidebar</a><div class="snip">Allow/Disallow user open a website or an app to the sidebar. If you enable or don&#x27;t configure this policy, us…</div></li><li><a href="ForceMajorVersionToMinorPositionInUserAgent.html">Enable or disable freezing the User-Agent string at major version 99 (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 117. This policy was removed in Micro…</div></li><li><a href="UserAgentReduction.html">Enable or disable the User-Agent Reduction (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 144. The User-Agent HTTP request head…</div></li><li><a href="PictureInPictureOverlayEnabled.html">Enable Picture in Picture overlay feature on supported webpages in Microsoft Edge</a><div class="snip">This policy lets you configure the Picture in Picture floating overlay button in Microsoft Edge. The Picture…</div></li><li><a href="ProactiveAuthEnabled.html">Enable Proactive Authentication (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 90. This policy is obsolete because i…</div></li><li><a href="ProcessIsolationEnabled.html">Enable Process Isolation</a><div class="snip">This policy controls Process Isolation in Microsoft Edge. When this policy is enabled, Microsoft Edge uses Pr…</div></li><li><a href="BrowserAddProfileEnabled.html">Enable profile creation from the Identity flyout menu or the Settings page</a><div class="snip">Allows users to create new profiles, using the **Add profile** option. If you enable this policy or don&#x27;t con…</div></li><li><a href="QRCodeGeneratorEnabled.html">Enable QR Code Generator</a><div class="snip">This policy enables the QR Code generator feature in Microsoft Edge. If you enable this policy or don&#x27;t confi…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

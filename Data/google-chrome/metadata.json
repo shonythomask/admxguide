@@ -1,0 +1,16 @@
+{
+  "appId": "google-chrome",
+  "displayName": "Google Chrome",
+  "vendor": "Google Inc",
+  "policyCount": 1146,
+  "sourceVersion": "158.0.8127.89",
+  "sourceFiles": [
+    "chrome.admx",
+    "ChromeUASwitcher.admx",
+    "google.admx",
+    "GoogleUpdate.admx",
+    "LegacyBrowserSupport.admx",
+    "PasswordAlert.admx"
+  ],
+  "lastUpdated": "2026-12-01"
+}

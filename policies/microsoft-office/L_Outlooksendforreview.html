@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Outlook: &#x27;send for review&#x27; | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="&quot;Enable &#x27;send for review&quot;&#x27;: Enables the Send For Review feature. | &quot;Exclude author&#x27;s e-mail in documents&quot;: Enables the Send For Review feature, but the au…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_Outlooksendforreview.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Outlook: &#x27;send for review&#x27; | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="&quot;Enable &#x27;send for review&quot;&#x27;: Enables the Send For Review feature. | &quot;Exclude author&#x27;s e-mail in documents&quot;: Enables the Send For Review feature, but the au…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_Outlooksendforreview.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Outlook: &#x27;send for review&#x27; | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Outlook: &#x27;send for review&#x27; | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Outlook: 'send for review'", "description": "\"Enable 'send for review\"': Enables the Send For Review feature. | \"Exclude author's e-mail in documents\": Enables the Send For Review feature, but the au…", "url": "https://admxguide.com/policies/microsoft-office/L_Outlooksendforreview.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Collaboration Settings", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--collaboration-settings.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016.html">Microsoft Office 2016</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--collaboration-settings.html">Collaboration Settings</a></div>
+<h1>Outlook: &#x27;send for review&#x27;</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_Outlooksendforreview">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_Outlooksendforreview</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016--collaboration-settings.html">Microsoft Office 2016 › Collaboration Settings</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Office 2016 › Collaboration Settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\outlook\options\mail</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>L_empty399</td><td><code>explicitreviewbehavior</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Enable &#x27;send for review&#x27;</li><li><code>2</code> — Exclude author&#x27;s e-mail in documents</li><li><code>1</code> — Disable &#x27;send for review&#x27;</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# L_empty399
+#   0 = Enable &#x27;send for review&#x27;
+#   2 = Exclude author&#x27;s e-mail in documents
+#   1 = Disable &#x27;send for review&#x27;
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\options\mail&#x27; -ValueName &#x27;explicitreviewbehavior&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\options\mail&#x27; -ValueName &#x27;explicitreviewbehavior&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\options\mail&#x27; -Force | Out-Null
+
+# Set the option(s)
+# L_empty399
+#   0 = Enable &#x27;send for review&#x27;
+#   2 = Exclude author&#x27;s e-mail in documents
+#   1 = Disable &#x27;send for review&#x27;
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\options\mail&#x27; -Name &#x27;explicitreviewbehavior&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>&quot;Enable &#x27;send for review&quot;&#x27;: Enables the Send For Review feature. | &quot;Exclude author&#x27;s e-mail in documents&quot;: Enables the Send For Review feature, but the authors e-mail is not recorded on the sent document. | &quot;Disable &#x27;send for review&quot;&#x27;: Disables the Send For Review feature.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_Defaultsubjectforareviewrequest.html">Default subject for a review request</a><div class="snip">Defines the default subject text for a review request.</div></li><li><a href="L_DonotpromptuserstoshareExcelworkbookswhensendingforreview.html">Do not prompt users to share Excel workbooks when sending for review</a><div class="snip">Checked: Do not prompt the user to share Excel workbooks when sending them for review. | Unchecked: Prompt th…</div></li><li><a href="L_Maxnumberofdocumentsbeingreviewedusingsendforreview.html">Max number of documents being reviewed using &#x27;send for review&#x27;</a><div class="snip">Sets the total number of documents that can be sent for review by a user before reusing registry entries from…</div></li><li><a href="L_Maxnumberofdocumentsbeingreviewedusingadhocreview.html">Max number of documents being reviewed using ad hoc review</a><div class="snip">Sets the total number of documents that can be sent for review by a user using ad-hoc review before reusing r…</div></li><li><a href="L_OutlookAdhocreviewing.html">Outlook: Ad hoc reviewing</a><div class="snip">&quot;Enable ad hoc reviewing&quot;: Enables the ad-hoc review feature. | &quot;Exclude author&#x27;s e-mail in documents&quot;: Enabl…</div></li><li><a href="L_Promptforsendingrevieweddocumenttoauthor.html">Prompt for sending reviewed document to author</a><div class="snip">&quot;Never ask user&quot;: Do not ask users if they want to send back changes to the author. | &quot;Prompt for &#x27;send for r…</div></li><li><a href="L_WhenchoosingSendforReview.html">When choosing &#x27;Send for Review...&#x27;</a><div class="snip">&quot;Send link and attachment&quot;: When choosing Send for Review for a document on a server, send both a link and an…</div></li></ul><p>All 9 policies in <a href="../../browse/microsoft-office/microsoft-office-2016--collaboration-settings.html">Collaboration Settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

@@ -1,85 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Disable SmartScreen AppRep based warnings for specified file types on specified domains | ADMX Guide</title>
-
-<meta name="description" content="Disable SmartScreen AppRep based warnings for specified file types on specified domains ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Disable SmartScreen AppRep based warnings for specified file types on specified domains | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="You can enable this policy to create a dictionary of file type extensions with a corresponding list of domains that are exempted from SmartScreen AppRep w…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/ExemptSmartScreenDownloadWarnings.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Disable SmartScreen AppRep based warnings for specified file types on specified domains | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="You can enable this policy to create a dictionary of file type extensions with a corresponding list of domains that are exempted from SmartScreen AppRep w…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/ExemptSmartScreenDownloadWarnings.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Disable SmartScreen AppRep based warnings for specified file types on specified domains | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Disable SmartScreen AppRep based warnings for specified file types on specified domains | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Disable SmartScreen AppRep based warnings for specified file types on specified domains", "description": "You can enable this policy to create a dictionary of file type extensions with a corresponding list of domains that are exempted from SmartScreen AppRep w…", "url": "https://admxguide.com/policies/edge/ExemptSmartScreenDownloadWarnings.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "SmartScreen settings", "item": "https://admxguide.com/browse/edge/microsoft-edge--smartscreen-settings.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--smartscreen-settings.html">SmartScreen settings</a></div>
 <h1>Disable SmartScreen AppRep based warnings for specified file types on specified domains</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#ExemptSmartScreenDownloadWarnings">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>ExemptSmartScreenDownloadWarnings</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--smartscreen-settings.html">Microsoft Edge › SmartScreen settings</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › SmartScreen settings</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › SmartScreen settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 118, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Disable SmartScreen AppRep based warnings for specified file types on specified domains</td><td><code>ExemptSmartScreenDownloadWarnings</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 1000000</td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge > SmartScreen settings</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Disable SmartScreen AppRep based warnings for specified file types on specified domains (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ExemptSmartScreenDownloadWarnings&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ExemptSmartScreenDownloadWarnings&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Disable SmartScreen AppRep based warnings for specified file types on specified domains (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;ExemptSmartScreenDownloadWarnings&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>You can enable this policy to create a dictionary of file type extensions with a corresponding list of domains that are exempted from SmartScreen AppRep warnings. For example, if the `vbe` extension is associated with &quot;contoso.com,&quot; users can&#x27;t see a SmartScreen AppRep warning when downloading `vbe` files from &quot;contoso.com.&quot; They can, however, see a download warning when downloading `vbe` files from &quot;fabrikam.com.&quot;</p>
+<p>Files with file type extensions specified for domains identified by this policy are still subject to file type extension-based security warnings and mixed-content download warnings.</p>
+<p>If you disable this policy or don&#x27;t configure it, files that trigger SmartScreen AppRep download warnings show warnings to the user.</p>
+<p>If you enable this policy:</p>
+<p>* The URL pattern should be formatted according to https://go.microsoft.com/fwlink/?linkid=2095322.<br>* The file type extension entered must be in lower-cased ASCII. The leading separator shouldn&#x27;t be included when listing the file type extension; so, `vbe` should be used instead of `.vbe`.</p>
+<p>Example:</p>
+<p>The following example prevents SmartScreen AppRep warnings on msi, exe, and vbe extensions for *.contoso.com domains. It might show the user a SmartScreen AppRep warning on any other domain for exe and msi files but not for vbe files.</p>
+<p>[<br>  { &quot;file_extension&quot;: &quot;msi&quot;, &quot;domains&quot;: [&quot;contoso.com&quot;] },<br>  { &quot;file_extension&quot;: &quot;exe&quot;, &quot;domains&quot;: [&quot;contoso.com&quot;] },<br>  { &quot;file_extension&quot;: &quot;vbe&quot;, &quot;domains&quot;: [&quot;*&quot;] }<br>]</p>
+<p>Note: While the preceding example shows the suppression of SmartScreen AppRep download warnings for `vbe` files for all domains, applying suppression of such warnings for all domains isn&#x27;t recommended due to security concerns. The ability to suppress warnings for all domains is shown in the example merely to demonstrate the ability to do so.</p>
+<p>Example value:</p>
+<p>[<br>  {<br>    &quot;domains&quot;: [<br>      &quot;https://contoso.com&quot;,<br>      &quot;contoso2.com&quot;<br>    ],<br>    &quot;file_extension&quot;: &quot;msi&quot;<br>  },<br>  {<br>    &quot;domains&quot;: [<br>      &quot;*&quot;<br>    ],<br>    &quot;file_extension&quot;: &quot;vbe&quot;<br>  }<br>]</p></div>
 
-<h3>Description</h3>
-
-<p>You can enable this policy to create a dictionary of file type extensions with a corresponding list of domains that are exempted from SmartScreen AppRep warnings. For example, if the `vbe` extension is associated with "contoso.com," users wouldn't see a SmartScreen AppRep warning when downloading `vbe` files from "contoso.com." They might, however, see a download warning when downloading `vbe` files from "fabrikam.com."
-
-Files with file type extensions specified for domains identified by this policy are still subject to file type extension-based security warnings and mixed-content download warnings.
-
-If you disable this policy or don't configure it, files that trigger SmartScreen AppRep download warnings show warnings to the user.
-
-If you enable this policy:
-
-* The URL pattern should be formatted according to https://go.microsoft.com/fwlink/?linkid=2095322.
-* The file type extension entered must be in lower-cased ASCII. The leading separator shouldn't be included when listing the file type extension, so `vbe` should be used instead of `.vbe`.
-
-Example:
-
-The following example would prevent SmartScreen AppRep warnings on msi, exe, and vbe extensions for *.contoso.com domains. It might show the user a SmartScreen AppRep warning on any other domain for exe and msi files, but not for vbe files.
-
-[
-  { "file_extension": "msi", "domains": ["contoso.com"] },
-  { "file_extension": "exe", "domains": ["contoso.com"] },
-  { "file_extension": "vbe", "domains": ["*"] }
-]
-
-Note: While the preceding example shows the suppression of SmartScreen AppRep download warnings for `vbe` files for all domains, applying suppression of such warnings for all domains isn't recommended due to security concerns. The ability to suppress warnings for all domains is shown in the example merely to demonstrate the ability to do so.
-
-Example value:
-
-[
-  {
-    "domains": [
-      "https://contoso.com",
-      "contoso2.com"
-    ],
-    "file_extension": "msi"
-  },
-  {
-    "domains": [
-      "*"
-    ],
-    "file_extension": "vbe"
-  }
-]</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="SmartScreenEnabled.html">Configure Microsoft Defender SmartScreen</a><div class="snip">This policy setting lets you configure whether to turn on Microsoft Defender SmartScreen. Microsoft Defender…</div></li><li><a href="SmartScreenPuaEnabled.html">Configure Microsoft Defender SmartScreen to block potentially unwanted apps</a><div class="snip">This policy setting lets you configure whether to turn on blocking for potentially unwanted apps with Microso…</div></li><li><a href="SmartScreenAllowListDomains.html">Configure the list of domains for which Microsoft Defender SmartScreen won&#x27;t trigger warnings</a><div class="snip">Configures the list of Microsoft Defender SmartScreen trusted domains. This means: - Microsoft Defender Smart…</div></li><li><a href="SmartScreenDnsRequestsEnabled.html">Enable Microsoft Defender SmartScreen DNS requests</a><div class="snip">This policy lets you configure whether to enable DNS requests made by Microsoft Defender SmartScreen. Note: D…</div></li><li><a href="NewSmartScreenLibraryEnabled.html">Enable new SmartScreen library (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 107. This policy doesn&#x27;t work because…</div></li><li><a href="SmartScreenForTrustedDownloadsEnabled.html">Force Microsoft Defender SmartScreen checks on downloads from trusted sources</a><div class="snip">This policy setting lets you configure whether Microsoft Defender SmartScreen checks download reputation from…</div></li><li><a href="PreventSmartScreenPromptOverride.html">Prevent bypassing Microsoft Defender SmartScreen prompts for sites</a><div class="snip">This policy setting lets you decide whether users can override the Microsoft Defender SmartScreen warnings ab…</div></li></ul><p>All 9 policies in <a href="../../browse/edge/microsoft-edge--smartscreen-settings.html">SmartScreen settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

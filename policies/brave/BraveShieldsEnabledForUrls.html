@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enable Brave Shields for URLs | Brave policy | ADMX Guide</title>
+<meta name="description" content="Forces the shields in Brave to be enabled for specific web sites. You can use special syntax to wildcard a domain. Example value: [*.]brave.com https://ww…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/brave/BraveShieldsEnabledForUrls.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Enable Brave Shields for URLs | Brave policy | ADMX Guide">
+<meta property="og:description" content="Forces the shields in Brave to be enabled for specific web sites. You can use special syntax to wildcard a domain. Example value: [*.]brave.com https://ww…">
+<meta property="og:url" content="https://admxguide.com/policies/brave/BraveShieldsEnabledForUrls.html">
+<meta property="og:image" content="https://admxguide.com/social/brave.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Enable Brave Shields for URLs | Brave policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/brave.png">
+<meta name="twitter:image:alt" content="Enable Brave Shields for URLs | Brave policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Enable Brave Shields for URLs", "description": "Forces the shields in Brave to be enabled for specific web sites. You can use special syntax to wildcard a domain. Example value: [*.]brave.com https://ww…", "url": "https://admxguide.com/policies/brave/BraveShieldsEnabledForUrls.html", "about": "Brave", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Brave", "item": "https://admxguide.com/browse/brave/index.html"}, {"@type": "ListItem", "position": 3, "name": "Brave Software", "item": "https://admxguide.com/browse/brave/brave-software.html"}, {"@type": "ListItem", "position": 4, "name": "Brave", "item": "https://admxguide.com/browse/brave/brave-software--brave.html"}, {"@type": "ListItem", "position": 5, "name": "Brave Software settings", "item": "https://admxguide.com/browse/brave/brave-software--brave--brave-software-settings.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/brave/index.html">Brave</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/brave/index.html">Brave</a> › <a href="../../browse/brave/brave-software.html">Brave Software</a> › <a href="../../browse/brave/brave-software--brave.html">Brave</a> › <a href="../../browse/brave/brave-software--brave--brave-software-settings.html">Brave Software settings</a></div>
+<h1>Enable Brave Shields for URLs</h1>
+
+<p><a class="open-link" href="../../apps/brave.html#BraveShieldsEnabledForUrls">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>BraveShieldsEnabledForUrls</code></td></tr><tr><th>Category</th><td><a href="../../browse/brave/brave-software--brave--brave-software-settings.html">Brave Software › Brave › Brave Software settings</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Brave Software › Brave › Brave Software settings</code><br><code>User Configuration › Policies › Administrative Templates › Brave Software › Brave › Brave Software settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>brave.admx</code> (template version 159.1.103.7)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Enable Brave Shields for URLs</td><td>—<div class="sub">Key: <code>Software\Policies\BraveSoftware\Brave\BraveShieldsEnabledForUrls</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Enable Brave Shields for URLs
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave\BraveShieldsEnabledForUrls&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave\BraveShieldsEnabledForUrls&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave\BraveShieldsEnabledForUrls&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Enable Brave Shields for URLs
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave\BraveShieldsEnabledForUrls&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Forces the shields in Brave to be enabled for specific web sites.</p>
+<p>You can use special syntax to wildcard a domain.</p>
+<p>Example value:</p>
+<p>[*.]brave.com<br>https://www.example.com</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="BraveWalletDisabled.html">Disable Brave Wallet</a><div class="snip">Disable Brave Wallet in Brave. The secure, built-in crypto wallet that supercharges your browser for Web3. Ge…</div></li><li><a href="TorDisabled.html">Disable Tor Connectivity</a><div class="snip">Disable Tor connectivity in Brave. Using Tor connectivity in Private Windows makes it more difficult for site…</div></li><li><a href="BraveAIChatEnabled.html">Enable AI Chat</a><div class="snip">Enable AI Chat in Brave. The smart AI assistant built right into your browser. Ask questions, summarize pages…</div></li><li><a href="BravePlaylistEnabled.html">Enable Brave Playlist</a><div class="snip">Enable Brave Playlist functionality. Brave Playlist allows users to save videos and audio from web pages to p…</div></li><li><a href="EmailAliasesEnabled.html">Enable Email Aliases</a><div class="snip">Enable Email Aliases in Brave. Email Aliases is a feature that allows users to sign up for services anonymous…</div></li><li><a href="BraveLocalAIEnabled.html">Enable Local AI</a><div class="snip">Master switch for Brave&#x27;s local AI features (history embeddings and any future on-device AI surfaces). When t…</div></li><li><a href="BraveP3AEnabled.html">Enable Privacy Preserving Product Analytics (P3A)</a><div class="snip">Enable Privacy Preserving Product Analytics in Brave. Privacy Preserving Product Analytics (P3A) is an opt-in…</div></li><li><a href="PsstEnabled.html">Enable Privacy Settings Tuning Tool</a><div class="snip">Enable Privacy Settings Tuning Tool in Brave. Privacy Settings Tuning Tool is a feature that allows Brave to…</div></li></ul><p>All 29 policies in <a href="../../browse/brave/brave-software--brave--brave-software-settings.html">Brave Software settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

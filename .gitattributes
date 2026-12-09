@@ -1,0 +1,4 @@
+# Generated site: keep LF line endings so GitHub Desktop shows only real changes.
+* text=auto eol=lf
+*.png binary
+*.ico binary

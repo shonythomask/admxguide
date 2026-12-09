@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Error Severity Level | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="Specify the severity level of errors included in the log file created when loading layouts for SmartArt graphic layouts. Choosing Errors only will result…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_ErrorSeverityLevel.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Error Severity Level | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="Specify the severity level of errors included in the log file created when loading layouts for SmartArt graphic layouts. Choosing Errors only will result…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_ErrorSeverityLevel.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Error Severity Level | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Error Severity Level | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Error Severity Level", "description": "Specify the severity level of errors included in the log file created when loading layouts for SmartArt graphic layouts. Choosing Errors only will result…", "url": "https://admxguide.com/policies/microsoft-office/L_ErrorSeverityLevel.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Microsoft Office SmartArt", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--microsoft-office-smartart.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016.html">Microsoft Office 2016</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--microsoft-office-smartart.html">Microsoft Office SmartArt</a></div>
+<h1>Error Severity Level</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_ErrorSeverityLevel">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_ErrorSeverityLevel</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016--microsoft-office-smartart.html">Microsoft Office 2016 › Microsoft Office SmartArt</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Office 2016 › Microsoft Office SmartArt</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\common\smartart graphics</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Error Severity Level</td><td><code>logfileseveritylevel</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Errors only</li><li><code>1</code> — Level 1 warnings and below</li><li><code>2</code> — Level 2 warnings and below</li><li><code>3</code> — Level 3 warnings and below</li><li><code>4</code> — All</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Error Severity Level
+#   0 = Errors only
+#   1 = Level 1 warnings and below
+#   2 = Level 2 warnings and below
+#   3 = Level 3 warnings and below
+#   4 = All
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\smartart graphics&#x27; -ValueName &#x27;logfileseveritylevel&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\smartart graphics&#x27; -ValueName &#x27;logfileseveritylevel&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\smartart graphics&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Error Severity Level
+#   0 = Errors only
+#   1 = Level 1 warnings and below
+#   2 = Level 2 warnings and below
+#   3 = Level 3 warnings and below
+#   4 = All
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\smartart graphics&#x27; -Name &#x27;logfileseveritylevel&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Specify the severity level of errors included in the log file created when loading layouts for SmartArt graphic layouts. Choosing Errors only will result in the smallest possible log file and choosing All will result in the largest log file.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_Disablebuiltincolorvariations.html">Disable built-in color variations</a><div class="snip">Specify whether or not to show the built-in color variations.</div></li><li><a href="L_DisableBuiltinIGXGraphics.html">Disable built-in graphics</a><div class="snip">Specify whether or not to show the built-in SmartArt Graphics.</div></li><li><a href="L_DisablebuiltinQuickStyles.html">Disable Built-in Quick Styles</a><div class="snip">Specify whether or not to show the built-in Quick Styles.</div></li><li><a href="L_LogFileEntriesNumber.html">Log File Entries Number</a><div class="snip">Specify the number of log entries to be removed from the log file when the maximum size limit is exceeded. (1…</div></li><li><a href="L_LogFileMaximumsize.html">Log File Maximum Size</a><div class="snip">Specify the maximum size in bytes for the log file created when loading custom layouts. (Maximum = 100000)</div></li></ul><p>All 6 policies in <a href="../../browse/microsoft-office/microsoft-office-2016--microsoft-office-smartart.html">Microsoft Office SmartArt</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

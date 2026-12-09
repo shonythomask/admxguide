@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Site search settings | Google Chrome policy | ADMX Guide</title>
+<meta name="description" content="This policy provides a list of sites that users can quickly search using shortcuts in the address bar. Users can initiate a search by typing the shortcut…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/google-chrome/SiteSearchSettings.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Site search settings | Google Chrome policy | ADMX Guide">
+<meta property="og:description" content="This policy provides a list of sites that users can quickly search using shortcuts in the address bar. Users can initiate a search by typing the shortcut…">
+<meta property="og:url" content="https://admxguide.com/policies/google-chrome/SiteSearchSettings.html">
+<meta property="og:image" content="https://admxguide.com/social/google-chrome.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Site search settings | Google Chrome policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/google-chrome.png">
+<meta name="twitter:image:alt" content="Site search settings | Google Chrome policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Site search settings", "description": "This policy provides a list of sites that users can quickly search using shortcuts in the address bar. Users can initiate a search by typing the shortcut…", "url": "https://admxguide.com/policies/google-chrome/SiteSearchSettings.html", "about": "Google Chrome", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/index.html"}, {"@type": "ListItem", "position": 3, "name": "Google", "item": "https://admxguide.com/browse/google-chrome/google.html"}, {"@type": "ListItem", "position": 4, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/google--google-chrome.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/google-chrome/index.html">Google Chrome</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/google-chrome/index.html">Google Chrome</a> › <a href="../../browse/google-chrome/google.html">Google</a> › <a href="../../browse/google-chrome/google--google-chrome.html">Google Chrome</a></div>
+<h1>Site search settings</h1>
+
+<p><a class="open-link" href="../../apps/google-chrome.html#SiteSearchSettings">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>SiteSearchSettings</code></td></tr><tr><th>Category</th><td><a href="../../browse/google-chrome/google--google-chrome.html">Google › Google Chrome</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Google › Google Chrome</code><br><code>User Configuration › Policies › Administrative Templates › Google › Google Chrome</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>chrome.admx</code> (template version 158.0.8127.89)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Google\Chrome</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Google\Chrome</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Site search settings</td><td><code>SiteSearchSettings</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 1000000</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Site search settings (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome&#x27; -ValueName &#x27;SiteSearchSettings&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome&#x27; -ValueName &#x27;SiteSearchSettings&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Google\Chrome&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Site search settings (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Google\Chrome&#x27; -Name &#x27;SiteSearchSettings&#x27; -Type String -Value &#x27;your value&#x27;
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy provides a list of sites that users can quickly search using shortcuts in the address bar. Users can initiate a search by typing the shortcut or @shortcut (e.g. @work), followed by Space or Tab, in the address bar.</p>
+<p>The following fields are required for each site: name, shortcut, url.</p>
+<p>The name field corresponds to the site or search engine name to be shown to the user in the address bar.</p>
+<p>The shortcut can include plain words and characters, but cannot include spaces or start with the @ symbol. Shortcuts must also be unique.</p>
+<p>For each entry, the url field specifies the URL of the search engine used during a search with the corresponding keyword. The URL must include the string &#x27;{searchTerms}&#x27;, replaced in the query by the user&#x27;s search terms. Invalid entries and entries with duplicate shortcuts are ignored.</p>
+<p>Site search entries configured as featured are displayed in the address bar when the user types &quot;@&quot;. Up to three entries can be selected as featured.</p>
+<p>For a site search entry where allow_user_override is true, users have the ability to edit or disable that entry. However, featured engines (beginning with &quot;@&quot;) can only be disabled. If a user modifies an entry that was initially created by this policy, it will no longer be managed by policy and will be treated like a user-created shortcut. When allow_user_override is false or unspecified for a site search entry, users cannot edit or disable that entry. The setting to allow user override is only supported on M139 and later; earlier versions will default to disabling user override.</p>
+<p>Users cannot create new site search entries with a shortcut previously created via this policy unless allow_user_override is set to true for the site search entry.</p>
+<p>In case of a conflict with a shortcut previously created by the user, the user setting takes precedence. However, users can still trigger the option created by the policy by typing &quot;@&quot; in the search bar. For example, if the user already defined &quot;work&quot; as a shortcut to URL1 and the policy defines &quot;work&quot; as a shortcut to URL2, then typing &quot;work&quot; in the search bar will trigger a search to URL1, but typing &quot;@work&quot; in the search bar will trigger a search to URL2.</p>
+<p>On Microsoft® Windows®, this policy is only available on instances that are joined to a Microsoft® Active Directory® domain, joined to Microsoft® Azure® Active Directory® or enrolled in Chrome Enterprise Core.</p>
+<p>On macOS, this policy is only available on instances that are managed via MDM, joined to a domain via MCX or enrolled in Chrome Enterprise Core.<br>See https://chromeenterprise.google/policies/?policy=SiteSearchSettings for more information about schema and formatting.</p>
+<p>Example value:</p>
+<p>[<br>  {<br>    &quot;featured&quot;: true,<br>    &quot;name&quot;: &quot;Google Wikipedia&quot;,<br>    &quot;shortcut&quot;: &quot;wikipedia&quot;,<br>    &quot;url&quot;: &quot;https://www.google.com/search?q=site%3Awikipedia.com+%s&quot;<br>  },<br>  {<br>    &quot;name&quot;: &quot;YouTube&quot;,<br>    &quot;shortcut&quot;: &quot;youtube&quot;,<br>    &quot;url&quot;: &quot;https://www.youtube.com/results?search_query=%s&quot;<br>  },<br>  {<br>    &quot;name&quot;: &quot;Google Drive&quot;,<br>    &quot;shortcut&quot;: &quot;drive&quot;,<br>    &quot;url&quot;: &quot;https://drive.google.com/?q=%s&quot;,<br>    &quot;allow_user_override&quot;: true<br>  }<br>]</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/SiteSearchSettings.html">Site search settings</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Google Chrome</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Google\Chrome</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>SiteSearchSettings</td><td>SiteSearchSettings</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: text box</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="ShowFullUrlsInAddressBar.html">Show Full URLs</a><div class="snip">This feature enables display of the full URL in the address bar. If this policy is set to True, then the full…</div></li><li><a href="NTPOutlookCardVisible.html">Show Outlook Calendar card on the New Tab Page</a><div class="snip">This policy controls the visibility of the Outlook Card on the New Tab Page. The card will only be displayed…</div></li><li><a href="NTPSharepointCardVisible.html">Show SharePoint and OneDrive File Card on the New Tab Page</a><div class="snip">This policy controls the visibility of the SharePoint and OneDrive File Card on the New Tab Page. The card wi…</div></li><li><a href="ShowAppsShortcutInBookmarkBar.html">Show the apps shortcut in the bookmark bar</a><div class="snip">Setting the policy to True displays the apps shortcut. Setting the policy to False means this shortcut never…</div></li><li><a href="FeedbackSurveysEnabled.html">Specifies whether in-product Google Chrome surveys are shown to users.</a><div class="snip">Google Chrome in-product surveys collect user feedback for the browser. Survey responses are not associated w…</div></li><li><a href="SharedArrayBufferUnrestrictedAccessAllowed.html">Specifies whether SharedArrayBuffers can be used in a non cross-origin-isolated context</a><div class="snip">Specifies whether SharedArrayBuffers can be used in a non cross-origin-isolated context. Google Chrome will r…</div></li><li><a href="DnsOverHttpsTemplates.html">Specify URI template of desired DNS-over-HTTPS resolver</a><div class="snip">The URI template of the desired DNS-over-HTTPS resolver. To specify multiple DNS-over-HTTPS resolvers, separa…</div></li><li><a href="SuppressDifferentOriginSubframeDialogs.html">Suppress JavaScript Dialogs triggered from different origin subframes</a><div class="snip">As described in https://www.chromestatus.com/feature/5148698084376576 , JavaScript modal dialogs, triggered b…</div></li></ul><p>All 233 policies in <a href="../../browse/google-chrome/google--google-chrome.html">Google Chrome</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

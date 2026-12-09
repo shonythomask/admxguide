@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edge and Chrome policies compared: what they share and where they differ | ADMX Guide</title>
+<meta name="description" content="We compared the Group Policy settings of Microsoft Edge and Google Chrome by name: 325 are shared, 289 exist only in Edge and 158 only in Chrome. Of the shared ones, 322 are identical apart from the registry key.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/blog/edge-and-chrome-policies-compared.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Edge and Chrome policies compared: what they share and where they differ | ADMX Guide">
+<meta property="og:description" content="We compared the Group Policy settings of Microsoft Edge and Google Chrome by name: 325 are shared, 289 exist only in Edge and 158 only in Chrome. Of the shared ones, 322 are identical apart from the registry key.">
+<meta property="og:url" content="https://admxguide.com/blog/edge-and-chrome-policies-compared.html">
+<meta property="og:image" content="https://admxguide.com/social/blog.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Edge and Chrome policies compared: what they share and where they differ | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/blog.png">
+<meta name="twitter:image:alt" content="Edge and Chrome policies compared: what they share and where they differ | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Edge and Chrome policies compared: what they share and where they differ", "description": "We compared the Group Policy settings of Microsoft Edge and Google Chrome by name: 325 are shared, 289 exist only in Edge and 158 only in Chrome. Of the shared ones, 322 are identical apart from the registry key.", "url": "https://admxguide.com/blog/edge-and-chrome-policies-compared.html", "mainEntityOfPage": "https://admxguide.com/blog/edge-and-chrome-policies-compared.html", "datePublished": "2026-12-01", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://admxguide.com/blog/index.html"}, {"@type": "ListItem", "position": 3, "name": "Edge and Chrome policies compared: what they share and where they differ", "item": "https://admxguide.com/blog/edge-and-chrome-policies-compared.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Blog</a></div>
+<article class="article">
+<h1>Edge and Chrome policies compared: what they share and where they differ</h1>
+<p class="article-meta">Published 1 December 2026 · Updated 2 December 2026 · Analysis · 4 min read</p>
+<div class="article-body">
+<p>If you manage both Microsoft Edge and Google Chrome with Group Policy, you have probably noticed that many settings look alike. Edge and Chrome both build on the Chromium engine, and a large part of their policy sets overlaps. But how large, and where do they part ways? Because ADMX Guide holds both sets of templates, we counted.</p>
+<h2 id="how-we-counted">How we counted</h2>
+<p>We compared the <strong>internal policy names</strong> in the browsers&#x27; own ADMX files (Edge template version 158.0.4370.45, Chrome template version 158.0.8127.89). To compare like with like, we only looked at the mandatory browser policies and left out:</p>
+<ul><li>the &quot;recommended&quot; twin of each policy,</li><li>policies that the vendor marks as obsolete or deprecated (in Edge, &quot;(obsolete)&quot; or &quot;(deprecated)&quot; in the name or description),</li><li>Chrome policies filed under <em>Removed policies</em> or <em>Deprecated policies</em>.</li></ul>
+<p>That leaves <strong>614 current policies for Edge and 483 for Chrome</strong>.</p>
+<h2 id="the-headline-numbers">The headline numbers</h2>
+<table class="data-table"><thead><tr><th></th><th>Policies</th><th>Share of that browser&#x27;s set</th></tr></thead><tbody><tr><td>Same name in both browsers</td><td>325</td><td>53% of Edge, 67% of Chrome</td></tr><tr><td>Only in Edge</td><td>289</td><td>47% of Edge</td></tr><tr><td>Only in Chrome</td><td>158</td><td>33% of Chrome</td></tr></tbody></table>
+<p>Put simply: about two thirds of Chrome&#x27;s current policies also exist in Edge under the same name, while Edge has a larger set of its own.</p>
+<h2 id="where-they-overlap">Where they overlap</h2>
+<p>The largest shared groups (using Edge&#x27;s category names) are:</p>
+<ul><li><strong>Content settings</strong>: 65 shared policies, such as what sites may do with cookies, pop-ups or notifications.</li><li><strong>Network settings</strong>: 15.</li><li><strong>Printing</strong>: 14.</li><li><strong>Extensions</strong>: 10.</li><li><strong>HTTP authentication</strong>: 9.</li></ul>
+<h2 id="how-closely-do-the-shared-policies-match">How closely do the shared policies match?</h2>
+<p>Matching names say little about matching behaviour, so we went one step further and compared each of the 325 shared policies in detail: the registry value name, the kind of setting (on/off switch, text, drop-down, list, number) and the allowed values.</p>
+<p><strong>322 of the 325 are identical in all of those.</strong> The one thing that differs is the registry key: Edge uses <code>Software\Policies\Microsoft\Edge</code>, Chrome uses <code>Software\Policies\Google\Chrome</code>. <a href="../policies/edge/HomepageLocation.html">Configure the home page URL</a> is a typical example: the policy is called <code>HomepageLocation</code> in both, it is a text setting in both, and only the key changes.</p>
+<p>Three shared policies really differ, all in what they allow:</p>
+<table class="data-table"><thead><tr><th>Policy</th><th>What differs</th></tr></thead><tbody><tr><td><a href="../policies/edge/DefaultAutomaticDownloadsSetting.html">Default automatic downloads setting</a></td><td>Chrome offers a third option, <code>3</code> = &quot;Ask whenever a site wants to download multiple files automatically&quot;. Edge has only <code>1</code> and <code>2</code>.</td></tr><tr><td><a href="../policies/edge/PasswordProtectionWarningTrigger.html">Password protection warning trigger</a></td><td>Chrome adds the value <code>2</code>, &quot;triggered by password reuse on phishing page&quot;. Edge accepts <code>0</code> and <code>1</code>.</td></tr><tr><td><a href="../policies/edge/UserDataSnapshotRetentionLimit.html">Limits the number of user data snapshots</a></td><td>The template allows 0 to 5 in Edge, but 0 to 2,000,000,000 in Chrome.</td></tr></tbody></table>
+<p>Every policy page that exists in both browsers now ends with an <strong>Also in…</strong> section that sets the two side by side and highlights differences like these, so you do not have to find them yourself.</p>
+<h2 id="where-they-differ">Where they differ</h2>
+<p><strong>Edge-only policies</strong> cluster around Microsoft&#x27;s own services and features. By category, the biggest groups are <em>Identity and sign-in</em> (15), <em>Startup, home page and new tab page</em> (13), <em>SmartScreen settings</em> (8), <em>Manageability</em> (7) and <em>Performance</em> (7). Examples from the templates include &quot;Single sign-on for work or school sites using this profile enabled&quot;, &quot;Enable additional search box in browser&quot;, &quot;Configure tracking prevention exceptions for specific sites&quot; and &quot;Application Guard Container Proxy&quot;.</p>
+<p><strong>Chrome-only policies</strong> are concentrated in <em>Generative AI</em> (18), <em>Remote access</em> (15), <em>Legacy Browser Support</em> (13) and <em>Safe Browsing settings</em> (6). Examples include &quot;Enable background tab freezing&quot;, &quot;Enable Battery Saver Mode&quot; and &quot;Allow Dinosaur Easter Egg Game&quot;.</p>
+<h2 id="a-caution-about-only-in">A caution about &quot;only in&quot;</h2>
+<p>A policy that is &quot;only in Edge&quot; by name may still have a counterpart in Chrome under a different name. The same feature can be called something else in each browser, so name matching tells you where the <em>policy lists</em> differ, not necessarily where the <em>features</em> differ. Likewise, two policies with the same name can behave slightly differently, so always read both descriptions.</p>
+<h2 id="what-this-means-for-administrators">What this means for administrators</h2>
+<ol><li><strong>Start from the overlap.</strong> If you are writing one baseline for both browsers, the 325 shared policies are the safest place to start. For 322 of them the value name, kind of setting and allowed values are identical, so the same values carry over; check the three exceptions above first.</li><li><strong>Keep separate Group Policy objects per browser</strong> for the settings that exist in only one, so a policy for one browser never sits unused in the other&#x27;s object.</li><li><strong>Compare descriptions, not just names.</strong> The policy page of each browser links to the other with a comparison table; read both descriptions before you reuse a value.</li><li><strong>Remember the registry keys.</strong> A <code>.reg</code> file for one browser will not work for the other without changing the key.</li></ol>
+<h2 id="explore-it-yourself">Explore it yourself</h2>
+<p>Browse every Edge policy by category in the <a href="../browse/edge/index.html">Edge policy list</a> and every Chrome policy in the <a href="../browse/google-chrome/index.html">Chrome policy list</a>, or use the search in the interactive browsers for <a href="../apps/edge.html">Edge</a> and <a href="../apps/google-chrome.html">Chrome</a>.</p>
+<p><em>Figures are based on the template versions stated above and will change when new releases are added to the site.</em></p>
+</div>
+</article>
+<h2>More from the blog</h2><ul class="plist"><li><a href="how-group-policy-turns-a-setting-into-a-registry-value.html">How a Group Policy setting becomes a registry value</a><div class="snip">What actually happens between choosing Enabled in the Group Policy editor and the registry value that an application reads.</div></li><li><a href="why-a-group-policy-setting-does-not-apply.html">Why a Group Policy setting stops applying: a troubleshooting checklist</a><div class="snip">Eight common reasons an Administrative Template setting seems to be ignored, and how to check each one.</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

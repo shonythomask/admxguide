@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S/MIME receipt requests behavior | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting controls how Outlook handles S/MIME receipt requests. If you enable this policy setting, you can choose from four options for handling…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_SMIMEreceiptrequests.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="S/MIME receipt requests behavior | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting controls how Outlook handles S/MIME receipt requests. If you enable this policy setting, you can choose from four options for handling…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_SMIMEreceiptrequests.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="S/MIME receipt requests behavior | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="S/MIME receipt requests behavior | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "S/MIME receipt requests behavior", "description": "This policy setting controls how Outlook handles S/MIME receipt requests. If you enable this policy setting, you can choose from four options for handling…", "url": "https://admxguide.com/policies/microsoft-office/L_SMIMEreceiptrequests.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Outlook 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Security", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016--security.html"}, {"@type": "ListItem", "position": 5, "name": "Cryptography", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016--security--cryptography.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016.html">Microsoft Outlook 2016</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016--security.html">Security</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016--security--cryptography.html">Cryptography</a></div>
+<h1>S/MIME receipt requests behavior</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_SMIMEreceiptrequests">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_SMIMEreceiptrequests</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-outlook-2016--security--cryptography.html">Microsoft Outlook 2016 › Security › Cryptography</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Outlook 2016 › Security › Cryptography</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>outlk16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\outlook\security</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Handle messages with S/MIME receipt requests in the following manner:</td><td><code>respondtoreceiptrequests</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Open message if receipt can&#x27;t be sent</li><li><code>3</code> — Don&#x27;t open message if receipt can&#x27;t be sent</li><li><code>1</code> — Always prompt before sending receipt</li><li><code>2</code> — Never send S/MIME receipts</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Handle messages with S/MIME receipt requests in the following manner:
+#   0 = Open message if receipt can&#x27;t be sent
+#   3 = Don&#x27;t open message if receipt can&#x27;t be sent
+#   1 = Always prompt before sending receipt
+#   2 = Never send S/MIME receipts
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\security&#x27; -ValueName &#x27;respondtoreceiptrequests&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\security&#x27; -ValueName &#x27;respondtoreceiptrequests&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\security&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Handle messages with S/MIME receipt requests in the following manner:
+#   0 = Open message if receipt can&#x27;t be sent
+#   3 = Don&#x27;t open message if receipt can&#x27;t be sent
+#   1 = Always prompt before sending receipt
+#   2 = Never send S/MIME receipts
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\security&#x27; -Name &#x27;respondtoreceiptrequests&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting controls how Outlook handles S/MIME receipt requests.</p>
+<p>If you enable this policy setting, you can choose from four options for handling S/MIME receipt requests in Outlook:</p>
+<p>- Open message if receipt can&#x27;t be sent<br>- Don&#x27;t open message if receipt can&#x27;t be sent<br>- Always prompt before sending receipt<br>- Never send S/MIME receipts</p>
+<p>If you disable or do not configure this policy setting, when users open messages with attached receipt requests, Outlook prompts them to decide whether to send a receipt to the sender with information about the identity of the user who opened the message and the time it was opened. If Outlook cannot send the receipt, the user is still allowed to open the message.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_RequireSuiteBAlgorithmsforSMIMEoperations.html">Require SuiteB algorithms for S/MIME operations</a><div class="snip">This policy setting determines whether Outlook is required to use NSA Suite B algorithms for S/MIME operation…</div></li><li><a href="L_RequiredCertificateAuthority.html">Required Certificate Authority</a><div class="snip">This policy setting enables you to designate a required certificate authority for Outlook to use for encrypti…</div></li><li><a href="L_RuninFIPScompliantmode.html">Run in FIPS compliant mode</a><div class="snip">This policy setting controls whether Outlook is required to use FIPS-compliant algorithms when signing and en…</div></li><li><a href="L_SMIMEinteroperabilitywithexternalclients.html">S/MIME interoperability with external clients:</a><div class="snip">This policy setting controls whether Outlook decodes encrypted messages itself or passes them to an external…</div></li><li><a href="L_Sendallsignedmessagesasclearsignedmessages.html">Send all signed messages as clear signed messages</a><div class="snip">This policy setting controls whether Outlook sends signed messages as clear text signed messages. If you enab…</div></li><li><a href="L_Signallemailmessages.html">Sign all e-mail messages</a><div class="snip">This policy setting controls whether Outlook requires digital signatures on all outgoing e-mail messages. If…</div></li><li><a href="L_SignatureWarning.html">Signature Warning</a><div class="snip">This policy setting controls how Outlook warns users about messages with invalid digital signatures. If you e…</div></li><li><a href="L_URLforSMIMEcertificates.html">URL for S/MIME certificates</a><div class="snip">This policy setting provides a URL at which Outlook users can obtain S/MIME certificates. If you enable this…</div></li></ul><p>All 25 policies in <a href="../../browse/microsoft-office/microsoft-outlook-2016--security--cryptography.html">Cryptography</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

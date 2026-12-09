@@ -1,62 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Specify the TLS cipher suites to disable | ADMX Guide</title>
-
-<meta name="description" content="Specify the TLS cipher suites to disable ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Specify the TLS cipher suites to disable | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Configure the list of cipher suites that are disabled for TLS connections. If you configure this policy, the list of configured cipher suites won&#x27;t be use…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/TLSCipherSuiteDenyList.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Specify the TLS cipher suites to disable | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Configure the list of cipher suites that are disabled for TLS connections. If you configure this policy, the list of configured cipher suites won&#x27;t be use…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/TLSCipherSuiteDenyList.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Specify the TLS cipher suites to disable | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Specify the TLS cipher suites to disable | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Specify the TLS cipher suites to disable", "description": "Configure the list of cipher suites that are disabled for TLS connections. If you configure this policy, the list of configured cipher suites won't be use…", "url": "https://admxguide.com/policies/edge/TLSCipherSuiteDenyList.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Specify the TLS cipher suites to disable</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#TLSCipherSuiteDenyList">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>TLSCipherSuiteDenyList</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 85, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Specify the TLS cipher suites to disable</td><td>—<div class="sub">Key: <code>Software\Policies\Microsoft\Edge\TLSCipherSuiteDenyList</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Specify the TLS cipher suites to disable
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\TLSCipherSuiteDenyList&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\TLSCipherSuiteDenyList&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\TLSCipherSuiteDenyList&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Specify the TLS cipher suites to disable
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\TLSCipherSuiteDenyList&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Configure the list of cipher suites that are disabled for TLS connections.</p>
+<p>If you configure this policy, the list of configured cipher suites won&#x27;t be used when establishing TLS connections.</p>
+<p>If you don&#x27;t configure this policy, the browser chooses which TLS cipher suites to use.</p>
+<p>Cipher suite values to be disabled are specified as 16-bit hexadecimal values. The values are assigned by the Internet Assigned Numbers Authority (IANA) registry.</p>
+<p>The TLS 1.3 cipher suite TLS_AES_128_GCM_SHA256 (0x1301) is required for TLS 1.3 and can&#x27;t be disabled by this policy.</p>
+<p>This policy does not affect QUIC-based connections. QUIC can be turned off via the &#x27;QuicAllowed&#x27; (Allow QUIC protocol) policy.</p>
+<p>Example value:</p>
+<p>0x1303<br>0xcca8<br>0xcca9</p></div>
 
-<h3>Description</h3>
-
-<p>Configure the list of cipher suites that are disabled for TLS connections.
-
-If you configure this policy, the list of configured cipher suites will not be used when establishing TLS connections.
-
-If you don't configure this policy, the browser will choose which TLS cipher suites to use.
-
-Cipher suite values to be disabled are specified as 16-bit hexadecimal values. The values are assigned by the Internet Assigned Numbers Authority (IANA) registry.
-
-The TLS 1.3 cipher suite TLS_AES_128_GCM_SHA256 (0x1301) is required for TLS 1.3 and can't be disabled by this policy.
-
-This policy does not affect QUIC-based connections. QUIC can be turned off via the 'QuicAllowed' (Allow QUIC protocol) policy.
-
-Example value:
-
-0x1303
-0xcca8
-0xcca9</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="CustomHelpLink.html">Specify custom help link</a><div class="snip">Specify a link for the Help menu or the F1 key. If you enable this policy, an admin can specify a link for th…</div></li><li><a href="InternetExplorerIntegrationSiteRedirect.html">Specify how &quot;in-page&quot; navigations to unconfigured sites behave when started from Internet Explorer mode pages</a><div class="snip">An &quot;in-page&quot; navigation is started from a link, a script, or a form on the current page. It can also be a ser…</div></li><li><a href="RequireOnlineRevocationChecksForLocalAnchors.html">Specify if online OCSP/CRL checks are required for local trust anchors</a><div class="snip">Control whether online revocation checks (OCSP/CRL checks) are required. If Microsoft Edge can&#x27;t get revocati…</div></li><li><a href="InternetExplorerIntegrationLocalSiteListExpirationDays.html">Specify the number of days that a site remains on the local IE mode site list</a><div class="snip">If the &#x27;InternetExplorerIntegrationReloadInIEModeAllowed&#x27; (Allow unconfigured sites to be reloaded in Interne…</div></li><li><a href="DnsOverHttpsTemplates.html">Specify URI template of desired DNS-over-HTTPS resolver</a><div class="snip">The URI template of the desired DNS-over-HTTPS resolver. To specify multiple DNS-over-HTTPS resolvers, separa…</div></li><li><a href="MicrosoftEditorProofingEnabled.html">Spell checking provided by Microsoft Editor</a><div class="snip">The Microsoft Editor service provides enhanced spell and grammar checking for editable text fields on web pag…</div></li><li><a href="StandaloneHubsSidebarEnabled.html">Standalone Sidebar Enabled</a><div class="snip">Standalone Sidebar is an optional mode for the Sidebar in Microsoft Edge. When this mode is activated by a us…</div></li><li><a href="AlternateErrorPagesEnabled.html">Suggest similar pages when a webpage can&#x27;t be found</a><div class="snip">Allow Microsoft Edge to issue a connection to a web service to generate URL and search suggestions for connec…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Archive encoding | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="&quot;Use 8 bit content-transfer-encoding&quot;: Use a content-transfer-encoding of 8bit for all parts in a Web Archive file. | &quot;Use 8 bit only for encoding text pa…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_WebArchiveencoding.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Web Archive encoding | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="&quot;Use 8 bit content-transfer-encoding&quot;: Use a content-transfer-encoding of 8bit for all parts in a Web Archive file. | &quot;Use 8 bit only for encoding text pa…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_WebArchiveencoding.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Web Archive encoding | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Web Archive encoding | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Web Archive encoding", "description": "\"Use 8 bit content-transfer-encoding\": Use a content-transfer-encoding of 8bit for all parts in a Web Archive file. | \"Use 8 bit only for encoding text pa…", "url": "https://admxguide.com/policies/microsoft-office/L_WebArchiveencoding.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Web Archives", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--web-archives.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016.html">Microsoft Office 2016</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--web-archives.html">Web Archives</a></div>
+<h1>Web Archive encoding</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_WebArchiveencoding">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_WebArchiveencoding</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016--web-archives.html">Microsoft Office 2016 › Web Archives</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Office 2016 › Web Archives</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\common\internet</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Web Archive encoding</td><td><code>allow8bitmime</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>2</code> — Use 8 bit content-transfer-encoding</li><li><code>1</code> — Use 8 bit only for encoding text parts</li><li><code>0</code> — Use RFC-approved encoding</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Web Archive encoding
+#   2 = Use 8 bit content-transfer-encoding
+#   1 = Use 8 bit only for encoding text parts
+#   0 = Use RFC-approved encoding
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\internet&#x27; -ValueName &#x27;allow8bitmime&#x27; -Type DWord -Value 2
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\internet&#x27; -ValueName &#x27;allow8bitmime&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\internet&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Web Archive encoding
+#   2 = Use 8 bit content-transfer-encoding
+#   1 = Use 8 bit only for encoding text parts
+#   0 = Use RFC-approved encoding
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\internet&#x27; -Name &#x27;allow8bitmime&#x27; -Type DWord -Value 2
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>&quot;Use 8 bit content-transfer-encoding&quot;: Use a content-transfer-encoding of 8bit for all parts in a Web Archive file. | &quot;Use 8 bit only for encoding text parts&quot;: Use a content-transfer-encoding of 8bit only for text parts. | &quot;Use RFC-approved encoding&quot;: Always use RFC-approved encodings.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_DefaultformatforPublish.html">Default format for &#x27;Publish&#x27;</a><div class="snip">&quot;Web Archive (*.mht)&quot;: The Publish command creates a Web Archive file. | &quot;Web Page (*.htm)&quot;: The Publish comm…</div></li><li><a href="L_PowerPointwebpageformatcompatibility.html">PowerPoint:  web page format compatibility</a><div class="snip">&quot;All browsers&quot;: Save new PowerPoint web pages in a format that is compatible with all browsers. | &quot;Windows In…</div></li><li><a href="L_PowerPointSaveanadditionalversionofthepresentationforolderbr.html">PowerPoint: Save an additional version of the presentation for older browsers</a><div class="snip">Checked: PowerPoint publishes Web Archive presentations that contain a version of the presentation that is co…</div></li><li><a href="L_SavenewWebpagesasWebarchives.html">Save new Web pages as Web archives</a><div class="snip">Checked: Use Web Archive (*.mht) as the default format for the Save as Web Page command (File menu). | Unchec…</div></li></ul><p>All 6 policies in <a href="../../browse/microsoft-office/microsoft-office-2016--web-archives.html">Web Archives</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

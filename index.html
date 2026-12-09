@@ -1,97 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>ADMX Guide – Administrative Template Policy Reference</title>
-
-<meta name="description" content="ADMX Guide is an independent reference platform for Windows Administrative Template (ADMX/ADML) policies. These policies are used by system administrators to configure security, behavior, and features across Windows, Microsoft 365, browsers, and enterprise applications using Group Policy, Microsoft Intune, and other device management platforms.
-
-The goal of this site is to make policy definitions easy to browse, understand, and implement by presenting them in a clean, searchable interface with direct visibility into their underlying registry settings.">
-
+<meta name="description" content="ADMX Guide is an independent reference for Windows Administrative Template (ADMX/ADML) policies: search policies and see the registry keys and values behind them.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="ADMX Guide – Administrative Template Policy Reference">
+<meta property="og:description" content="ADMX Guide is an independent reference for Windows Administrative Template (ADMX/ADML) policies: search policies and see the registry keys and values behind them.">
+<meta property="og:url" content="https://admxguide.com/">
+<meta property="og:image" content="https://admxguide.com/social/default.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ADMX Guide – Administrative Template Policy Reference">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/default.png">
+<meta name="twitter:image:alt" content="ADMX Guide – Administrative Template Policy Reference">
 <link rel="stylesheet" href="style.css">
-
+<link rel="stylesheet" href="extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com/"}</script>
 </head>
-
-
 <body class="home-page">
-
-
 <header class="top-bar">
-
   <div class="header-left">
-
-    <a href="index.html" class="logo">
-      ADMX Guide
-    </a>
-
-    <nav class="main-nav">
-      <a href="index.html">Home</a>
-      <a href="#about">About</a>
-    </nav>
-
+    <a href="index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="index.html">Home</a><a href="blog/index.html">Blog</a><a href="kb/index.html">Knowledge base</a><a href="faq.html">FAQ</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy Policy</a></nav>
   </div>
-
 </header>
-
-
-<p style="padding:20px;font-size:16px;">
-Select the application whose Administrative Template policies you want to explore.
-</p>
-
-
-<section class="about-tile">
-
-<h2>What is ADMX Guide?</h2>
-
-<p>
-<strong>ADMX Guide</strong> is an independent reference platform for Windows Administrative Template (ADMX/ADML) policies.
-These policies are used by system administrators to configure security, behavior, and features across Windows,
-Microsoft 365, browsers, and enterprise applications using Group Policy, Microsoft Intune, and other device
-management platforms.
-</p>
-
-<p>
-The goal of this site is to make policy definitions easy to browse, understand, and implement by presenting them
-in a clean, searchable interface with direct visibility into their underlying registry settings.
-</p>
-
-</section>
-
-
-
+<h1 class="home-h1">Windows Administrative Template (ADMX) policy reference</h1>
+<p class="home-lead">Select the application whose Administrative Template policies you want to explore.</p>
 <div class="app-grid">
-
-<a href="apps/office.html" class="app-tile">
-Microsoft 365
-</a>
-
-<a href="apps/edge.html" class="app-tile">
-Microsoft Edge
-</a>
-
-<a href="apps/chrome.html" class="app-tile">
-Google Chrome
-</a>
-
-<a href="apps/mozila.html" class="app-tile">
-Mozilla Firefox
-</a>
-
-<a href="apps/citrix.html" class="app-tile">
-Citrix
-</a>
-
+<div class="app-card"><a href="apps/edge.html" class="app-tile">Microsoft Edge<span class="tile-count">917 policies</span></a><a class="tile-sub" href="browse/edge/index.html">Browse Microsoft Edge by category</a></div>
+<div class="app-card"><a href="apps/google-chrome.html" class="app-tile">Google Chrome<span class="tile-count">1146 policies</span></a><a class="tile-sub" href="browse/google-chrome/index.html">Browse Google Chrome by category</a></div>
+<div class="app-card"><a href="apps/microsoft-office.html" class="app-tile">Microsoft Office<span class="tile-count">2420 policies</span></a><a class="tile-sub" href="browse/microsoft-office/index.html">Browse Microsoft Office by category</a></div>
+<div class="app-card"><a href="apps/firefox.html" class="app-tile">Mozilla Firefox<span class="tile-count">424 policies</span></a><a class="tile-sub" href="browse/firefox/index.html">Browse Mozilla Firefox by category</a></div>
+<div class="app-card"><a href="apps/brave.html" class="app-tile">Brave<span class="tile-count">775 policies</span></a><a class="tile-sub" href="browse/brave/index.html">Browse Brave by category</a></div>
+<div class="app-card"><a href="apps/visual-studio.html" class="app-tile">Visual Studio<span class="tile-count">34 policies</span></a><a class="tile-sub" href="browse/visual-studio/index.html">Browse Visual Studio by category</a></div>
+<div class="app-card"><a href="apps/visual-studio-code.html" class="app-tile">Visual Studio Code<span class="tile-count">64 policies</span></a><a class="tile-sub" href="browse/visual-studio-code/index.html">Browse Visual Studio Code by category</a></div>
+<div class="app-card"><a href="apps/windows-package-manager.html" class="app-tile">Windows Package Manager<span class="tile-count">10 policies</span></a><a class="tile-sub" href="browse/windows-package-manager/index.html">Browse Windows Package Manager by category</a></div>
+<div class="app-card"><a href="apps/windows-terminal.html" class="app-tile">Windows Terminal<span class="tile-count">2 policies</span></a><a class="tile-sub" href="browse/windows-terminal/index.html">Browse Windows Terminal by category</a></div>
+<div class="app-card"><a href="apps/fslogix.html" class="app-tile">FSLogix<span class="tile-count">115 policies</span></a><a class="tile-sub" href="browse/fslogix/index.html">Browse FSLogix by category</a></div>
+<div class="app-card"><a href="apps/finereader-pdf-for-windows.html" class="app-tile">FineReader PDF for Windows<span class="tile-count">1 policies</span></a><a class="tile-sub" href="browse/finereader-pdf-for-windows/index.html">Browse FineReader PDF for Windows by category</a></div>
+<div class="app-card"><a href="apps/collabora-office-libreoffice.html" class="app-tile">Collabora Office / LibreOffice<span class="tile-count">338 policies</span></a><a class="tile-sub" href="browse/collabora-office-libreoffice/index.html">Browse Collabora Office / LibreOffice by category</a></div>
+<div class="app-card"><a href="apps/citrix-workspace.html" class="app-tile">Citrix WorkSpace<span class="tile-count">172 policies</span></a><a class="tile-sub" href="browse/citrix-workspace/index.html">Browse Citrix WorkSpace by category</a></div>
 </div>
-
-
-<footer id="footerBar">
-ADMX Guide – Independent administrative template reference
-</footer>
-
-
+<section class="about-tile latest"><h2>Latest articles</h2><ul class="plist"><li><a href="kb/set-up-the-central-store.html">How to set up the central store for ADMX files</a><span class="count">1 December 2026</span><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="kb/set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><span class="count">1 December 2026</span><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they interact.</div></li><li><a href="blog/how-group-policy-turns-a-setting-into-a-registry-value.html">How a Group Policy setting becomes a registry value</a><span class="count">1 December 2026</span><div class="snip">What actually happens between choosing Enabled in the Group Policy editor and the registry value that an application reads.</div></li></ul></section>
+<section class="about-tile" id="about">
+<h2>What is ADMX Guide?</h2>
+<p><strong>ADMX Guide</strong> is an independent reference for Windows Administrative Template (ADMX/ADML) policies.
+These policies configure security, behaviour and features of Windows, Microsoft 365, browsers and enterprise
+applications through Group Policy, Microsoft Intune and other management platforms.</p>
+<p>The site presents policy definitions in a searchable, Group Policy Editor-style interface, with direct visibility
+of the underlying registry keys, value names, types and allowed values. All data is generated by parsing the
+vendors' own ADMX and ADML files. <a href="about.html">More about how this site works</a>.</p>
+</section>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="blog/index.html">Blog</a><a href="kb/index.html">Knowledge base</a><a href="faq.html">FAQ</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

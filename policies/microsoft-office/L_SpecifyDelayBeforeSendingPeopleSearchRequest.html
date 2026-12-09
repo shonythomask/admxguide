@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Specify delay before sending people search request | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy is used to set the delay for sending people search requests from the Find a Contact box in Outlook and the Related People section that appears…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_SpecifyDelayBeforeSendingPeopleSearchRequest.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Specify delay before sending people search request | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy is used to set the delay for sending people search requests from the Find a Contact box in Outlook and the Related People section that appears…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_SpecifyDelayBeforeSendingPeopleSearchRequest.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Specify delay before sending people search request | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Specify delay before sending people search request | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Specify delay before sending people search request", "description": "This policy is used to set the delay for sending people search requests from the Find a Contact box in Outlook and the Related People section that appears…", "url": "https://admxguide.com/policies/microsoft-office/L_SpecifyDelayBeforeSendingPeopleSearchRequest.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Outlook 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Miscellaneous", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016--miscellaneous.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016.html">Microsoft Outlook 2016</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016--miscellaneous.html">Miscellaneous</a></div>
+<h1>Specify delay before sending people search request</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_SpecifyDelayBeforeSendingPeopleSearchRequest">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_SpecifyDelayBeforeSendingPeopleSearchRequest</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-outlook-2016--miscellaneous.html">Microsoft Outlook 2016 › Miscellaneous</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Outlook 2016 › Miscellaneous</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>outlk16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\common\im</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>in milliseconds</td><td><code>presencecontactfastsearchdelay</code></td><td><span class="vtype">REG_DWORD</span></td><td>Range 1 – 100000000; default 200</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# in milliseconds (allowed 1 to 100000000)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\im&#x27; -ValueName &#x27;presencecontactfastsearchdelay&#x27; -Type DWord -Value 200
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\im&#x27; -ValueName &#x27;presencecontactfastsearchdelay&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\im&#x27; -Force | Out-Null
+
+# Set the option(s)
+# in milliseconds (allowed 1 to 100000000)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\im&#x27; -Name &#x27;presencecontactfastsearchdelay&#x27; -Type DWord -Value 200
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy is used to set the delay for sending people search requests from the Find a Contact box in Outlook and the Related People section that appears in the Backstage view (Info tab) of Office applications.</p>
+<p>If you enable this policy setting, you can specify the delay in milliseconds between when the user stops (or pauses) typing in the search box and when the application sends a search request.</p>
+<p>If you disable or do not configure this policy setting, the default delay is 200 milliseconds (0.20 seconds).</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_Preventusersfromaddingemailaccounttypes.html">Prevent users from adding e-mail account types</a><div class="snip">Disables/Enables the option for adding e-mail account of the associated type in the Server Types page of the…</div></li><li><a href="L_PreventusersfrommakingchangestoOutlookprofiles.html">Prevent users from making changes to Outlook profiles</a><div class="snip">This policy setting allows you to prevent users from accessing profile or account configuration tools through…</div></li><li><a href="L_DisableSimpleMapiSendWithoutOutlook.html">Running Outlook for Simple MAPI Mail Sending</a><div class="snip">This policy setting determines whether users can send mail through Simple MAPI when Outlook is not active. If…</div></li><li><a href="L_SpecifyOutlookPeopleSearchTimeout.html">Set the time-out interval for Outlook people search</a><div class="snip">This policy setting controls the time-out interval of Outlook people search. Outlook returns as many people s…</div></li></ul><p>All 19 policies in <a href="../../browse/microsoft-office/microsoft-outlook-2016--miscellaneous.html">Miscellaneous</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

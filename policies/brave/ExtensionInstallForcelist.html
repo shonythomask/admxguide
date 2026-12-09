@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Configure the list of force-installed apps and extensions | Brave policy | ADMX Guide</title>
+<meta name="description" content="Setting the policy specifies a list of apps and extensions that install silently, without user interaction, and which users can&#x27;t uninstall or turn off th…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/brave/ExtensionInstallForcelist.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configure the list of force-installed apps and extensions | Brave policy | ADMX Guide">
+<meta property="og:description" content="Setting the policy specifies a list of apps and extensions that install silently, without user interaction, and which users can&#x27;t uninstall or turn off th…">
+<meta property="og:url" content="https://admxguide.com/policies/brave/ExtensionInstallForcelist.html">
+<meta property="og:image" content="https://admxguide.com/social/brave.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configure the list of force-installed apps and extensions | Brave policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/brave.png">
+<meta name="twitter:image:alt" content="Configure the list of force-installed apps and extensions | Brave policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configure the list of force-installed apps and extensions", "description": "Setting the policy specifies a list of apps and extensions that install silently, without user interaction, and which users can't uninstall or turn off th…", "url": "https://admxguide.com/policies/brave/ExtensionInstallForcelist.html", "about": "Brave", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Brave", "item": "https://admxguide.com/browse/brave/index.html"}, {"@type": "ListItem", "position": 3, "name": "Brave Software", "item": "https://admxguide.com/browse/brave/brave-software.html"}, {"@type": "ListItem", "position": 4, "name": "Brave", "item": "https://admxguide.com/browse/brave/brave-software--brave.html"}, {"@type": "ListItem", "position": 5, "name": "Extensions", "item": "https://admxguide.com/browse/brave/brave-software--brave--extensions.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/brave/index.html">Brave</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/brave/index.html">Brave</a> › <a href="../../browse/brave/brave-software.html">Brave Software</a> › <a href="../../browse/brave/brave-software--brave.html">Brave</a> › <a href="../../browse/brave/brave-software--brave--extensions.html">Extensions</a></div>
+<h1>Configure the list of force-installed apps and extensions</h1>
+
+<p><a class="open-link" href="../../apps/brave.html#ExtensionInstallForcelist">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>ExtensionInstallForcelist</code></td></tr><tr><th>Category</th><td><a href="../../browse/brave/brave-software--brave--extensions.html">Brave Software › Brave › Extensions</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Brave Software › Brave › Extensions</code><br><code>User Configuration › Policies › Administrative Templates › Brave Software › Brave › Extensions</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>brave.admx</code> (template version 159.1.103.7)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\BraveSoftware\Brave</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Extension/App IDs and update URLs to be silently installed</td><td>—<div class="sub">Key: <code>Software\Policies\BraveSoftware\Brave\ExtensionInstallForcelist</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Extension/App IDs and update URLs to be silently installed
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave\ExtensionInstallForcelist&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\BraveSoftware\Brave\ExtensionInstallForcelist&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave\ExtensionInstallForcelist&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Extension/App IDs and update URLs to be silently installed
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\BraveSoftware\Brave\ExtensionInstallForcelist&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Setting the policy specifies a list of apps and extensions that install silently, without user interaction, and which users can&#x27;t uninstall or turn off through the Brave interface. Permissions are granted implicitly, including for the enterprise.deviceAttributes and enterprise.platformKeys extension APIs. (These 2 APIs aren&#x27;t available to apps and extensions that aren&#x27;t force-installed.)</p>
+<p>Although Brave aims to prevent users from uninstalling these extensions, some operating systems make it impossible for Brave to defend robustly against extensions being modified externally, so this prevention is best efforts.</p>
+<p>Leaving the policy unset means no apps or extensions are autoinstalled, and users can uninstall any app or extension in Brave.</p>
+<p>This policy supersedes ExtensionInstallBlocklist policy. If a previously force-installed app or extension is removed from this list, Brave automatically uninstalls it.</p>
+<p>The source code of any extension may be altered by users through developer tools, potentially rendering the extension dysfunctional. If this is a concern, set the DeveloperToolsDisabled policy.</p>
+<p>Each list item of the policy is a string that contains an extension ID and, optionally, an update URL separated by a semicolon (;). The extension ID is the 32-letter string found, for example, on chrome://extensions when in Developer mode. If specified, the update URL should point to an Update Manifest XML document ( https://developer.chrome.com/extensions/autoupdate ). The update URL should use one of the following schemes: http, https or file. By default, the Chrome Web Store&#x27;s update URL is used. The update URL set in this policy is only used for the initial installation; subsequent updates of the extension use the update URL in the extension&#x27;s manifest. The update url for subsequent updates can be overridden using the ExtensionSettings policy, see http://support.google.com/chrome/a?p=Configure_ExtensionSettings_policy.</p>
+<p>On Microsoft® Windows® instances, apps and extensions from outside the Chrome Web Store can only be forced installed if the instance is joined to a Microsoft® Active Directory® domain, joined to Microsoft® Azure® Active Directory® or enrolled in Chrome Enterprise Core.</p>
+<p>On macOS instances, apps and extensions from outside the Chrome Web Store can only be force installed if the instance is managed via MDM, joined to a domain via MCX or enrolled in Chrome Enterprise Core.</p>
+<p>Note: This policy doesn&#x27;t apply to Incognito mode. Read about hosting extensions ( https://developer.chrome.com/extensions/hosting ).</p>
+<p>Note: This policy only applies to platforms that support extensions.</p>
+<p>Example value:</p>
+<p>aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa;https://clients2.google.com/service/update2/crx<br>abcdefghijklmnopabcdefghijklmnop</p></div>
+<h2>Also in Microsoft Edge</h2><p>This policy exists under the same name in Microsoft Edge: <a href="../edge/ExtensionInstallForcelist.html">Control which extensions are installed silently</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Brave</th><th>Microsoft Edge</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Configure the list of force-installed apps and extensions</td><td>Control which extensions are installed silently</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\BraveSoftware\Brave</td><td>HKLM\Software\Policies\Microsoft\Edge</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Edge version 77, Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/ExtensionInstallForcelist.html">Configure the list of force-installed apps and extensions</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Brave</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\BraveSoftware\Brave</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>(list, one value per entry)</td><td>(list, one value per entry)</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: list</td><td>Setting with options: list</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="ExtensionAllowedTypes.html">Configure allowed app/extension types</a><div class="snip">Setting the policy controls which apps and extensions may be installed in Brave, which hosts they can interac…</div></li><li><a href="ExtensionInstallAllowlist.html">Configure extension installation allow list</a><div class="snip">Setting the policy specifies which extensions are not subject to the blocklist. A blocklist value of * means…</div></li><li><a href="ExtensionInstallBlocklist.html">Configure extension installation blocklist</a><div class="snip">Allows you to specify which extensions the users can NOT install. Extensions already installed will be disabl…</div></li><li><a href="ExtensionInstallSources.html">Configure extension, app, and user script install sources</a><div class="snip">Setting the policy specifies which URLs may install extensions, apps, and themes. Before Brave 21, users coul…</div></li><li><a href="ExtensionUnpublishedAvailability.html">Control availability of extensions unpublished on the Chrome Web Store.</a><div class="snip">If this policy is enabled, extensions that are unpublished on the Chrome Web Store will be disabled in Brave.…</div></li><li><a href="ExtensionReviewPromptsEnabled.html">Control extension review prompts and rating links</a><div class="snip">Controls whether native review prompts and rating links (such as &quot;Rate it&quot;) for installed Chrome extensions a…</div></li><li><a href="ExtensionDeveloperModeSettings.html">Control the availability of developer mode on extensions page</a><div class="snip">Control if users can turn on Developer Mode on chrome://extensions. If the policy is not set, users can turn…</div></li><li><a href="ExtensionForceInstallWithSearchOrNewTabOverridesEnabled.html">Enable policy-installed extensions that override default search or New Tab Page settings</a><div class="snip">Controls whether policy-installed extensions (force-installed or recommended) that override the default searc…</div></li></ul><p>All 13 policies in <a href="../../browse/brave/brave-software--brave--extensions.html">Extensions</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

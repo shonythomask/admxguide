@@ -1,62 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Enable default legacy SameSite cookie behavior setting (obsolete) | ADMX Guide</title>
-
-<meta name="description" content="Enable default legacy SameSite cookie behavior setting (obsolete) ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Enable default legacy SameSite cookie behavior setting (obsolete) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 94. This policy doesn&#x27;t work because it was only intended to serve only as a short…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/LegacySameSiteCookieBehaviorEnabled.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Enable default legacy SameSite cookie behavior setting (obsolete) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 94. This policy doesn&#x27;t work because it was only intended to serve only as a short…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/LegacySameSiteCookieBehaviorEnabled.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Enable default legacy SameSite cookie behavior setting (obsolete) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Enable default legacy SameSite cookie behavior setting (obsolete) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Enable default legacy SameSite cookie behavior setting (obsolete)", "description": "OBSOLETE: This policy is obsolete and doesn't work after Microsoft Edge 94. This policy doesn't work because it was only intended to serve only as a short…", "url": "https://admxguide.com/policies/edge/LegacySameSiteCookieBehaviorEnabled.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Content settings", "item": "https://admxguide.com/browse/edge/microsoft-edge--content-settings.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--content-settings.html">Content settings</a></div>
 <h1>Enable default legacy SameSite cookie behavior setting (obsolete)</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#LegacySameSiteCookieBehaviorEnabled">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>LegacySameSiteCookieBehaviorEnabled</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--content-settings.html">Microsoft Edge › Content settings</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › Content settings</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › Content settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 80-94, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Enable default legacy SameSite cookie behavior setting</td><td><code>LegacySameSiteCookieBehaviorEnabled</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>1</code> — Revert to legacy SameSite behavior for cookies on all sites</li><li><code>2</code> — Use SameSite-by-default behavior for cookies on all sites</li></ul></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge > Content settings</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Enable default legacy SameSite cookie behavior setting
+#   1 = Revert to legacy SameSite behavior for cookies on all sites
+#   2 = Use SameSite-by-default behavior for cookies on all sites
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;LegacySameSiteCookieBehaviorEnabled&#x27; -Type DWord -Value 1
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;LegacySameSiteCookieBehaviorEnabled&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Enable default legacy SameSite cookie behavior setting
+#   1 = Revert to legacy SameSite behavior for cookies on all sites
+#   2 = Use SameSite-by-default behavior for cookies on all sites
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;LegacySameSiteCookieBehaviorEnabled&#x27; -Type DWord -Value 1
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>OBSOLETE: This policy is obsolete and doesn't work after Microsoft Edge 94.
-
-This policy doesn't work because it was only intended to serve only as a short-term mechanism to give enterprises more time to update their environments if they were found to be incompatible with the SameSite behavior change.
-
-If you still require legacy cookie behavior, please use 'LegacySameSiteCookieBehaviorEnabledForDomainList' (Revert to legacy SameSite behavior for cookies on specified sites) to configure behavior on a per-domain basis.
-
-Lets you revert all cookies to legacy SameSite behavior. Reverting to legacy behavior causes cookies that don't specify a SameSite attribute to be treated as if they were "SameSite=None", removes the requirement for "SameSite=None" cookies to carry the "Secure" attribute, and skips the scheme comparison when evaluating if two sites are same-site.
-
-If you don't set this policy, the default SameSite behavior for cookies will depend on other configuration sources for the SameSite-by-default feature, the Cookies-without-SameSite-must-be-secure feature, and the Schemeful Same-Site feature. These features can also be configured by a field trial or the same-site-by-default-cookies flag, the cookies-without-same-site-must-be-secure flag, or the schemeful-same-site flag in edge://flags.
-
-Policy options mapping:
-
-* DefaultToLegacySameSiteCookieBehavior (1) = Revert to legacy SameSite behavior for cookies on all sites
-
-* DefaultToSameSiteByDefaultCookieBehavior (2) = Use SameSite-by-default behavior for cookies on all sites
-
-Use the preceding information when configuring this policy.</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 94.</p>
+<p>This policy doesn&#x27;t work because it was only intended to serve only as a short-term mechanism to give enterprises more time to update their environments if they were found to be incompatible with the SameSite behavior change.</p>
+<p>If you still require legacy cookie behavior, please use &#x27;LegacySameSiteCookieBehaviorEnabledForDomainList&#x27; (Revert to legacy SameSite behavior for cookies on specified sites) to configure behavior on a per-domain basis.</p>
+<p>Lets you revert all cookies to legacy SameSite behavior. Reverting to legacy behavior causes cookies that don&#x27;t specify a SameSite attribute to be treated as if they were &quot;SameSite=None&quot;, removes the requirement for &quot;SameSite=None&quot; cookies to carry the &quot;Secure&quot; attribute, and skips the scheme comparison when evaluating if two sites are same-site.</p>
+<p>If you don&#x27;t set this policy, the default SameSite behavior for cookies will depend on other configuration sources for the SameSite-by-default feature, the Cookies-without-SameSite-must-be-secure feature, and the Schemeful Same-Site feature. These features can also be configured by a field trial or the same-site-by-default-cookies flag, the cookies-without-same-site-must-be-secure flag, or the schemeful-same-site flag in edge://flags.</p>
+<p>Policy options mapping:</p>
+<p>* DefaultToLegacySameSiteCookieBehavior (1) = Revert to legacy SameSite behavior for cookies on all sites</p>
+<p>* DefaultToSameSiteByDefaultCookieBehavior (2) = Use SameSite-by-default behavior for cookies on all sites</p>
+<p>Use the preceding information when configuring this policy.</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/LegacySameSiteCookieBehaviorEnabled.html">Default legacy SameSite cookie behavior setting</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Enable default legacy SameSite cookie behavior setting (obsolete)</td><td>Default legacy SameSite cookie behavior setting</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>LegacySameSiteCookieBehaviorEnabled</td><td>LegacySameSiteCookieBehaviorEnabled</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>1 (Revert to legacy SameSite behavior for cookies on all sites), 2 (Use SameSite-by-default behavior for cookies on all sites)</td><td>1 (Revert to legacy SameSite behavior for cookies on all sites), 2 (Use SameSite-by-default behavior for cookies on all sites)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 80-94, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Mozilla Firefox</h2><p>This policy exists under the same name in Mozilla Firefox: <a href="../firefox/LegacySameSiteCookieBehaviorEnabled.html">Revert to legacy SameSite behavior</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Mozilla Firefox</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Enable default legacy SameSite cookie behavior setting (obsolete)</td><td>Revert to legacy SameSite behavior</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Mozilla\Firefox</td></tr><tr class=""><th>Value name</th><td>LegacySameSiteCookieBehaviorEnabled</td><td>LegacySameSiteCookieBehaviorEnabled</td></tr><tr class="diff"><th>Kind of setting</th><td>Setting with options: drop-down</td><td>On/off switch</td></tr><tr class="diff"><th>Allowed values</th><td>1 (Revert to legacy SameSite behavior for cookies on all sites), 2 (Use SameSite-by-default behavior for cookies on all sites)</td><td>–</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 80-94, Windows 7 or later</td><td>Firefox 96 or later</td></tr></tbody></table><p class="sub"><strong>Differences to check:</strong> the kind of setting; allowed values (only in Microsoft Edge: 1, 2). Read both descriptions before you reuse values from one browser in the other.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/LegacySameSiteCookieBehaviorEnabled.html">Default legacy SameSite cookie behavior setting</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Enable default legacy SameSite cookie behavior setting (obsolete)</td><td>Default legacy SameSite cookie behavior setting</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>LegacySameSiteCookieBehaviorEnabled</td><td>LegacySameSiteCookieBehaviorEnabled</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>1 (Revert to legacy SameSite behavior for cookies on all sites), 2 (Use SameSite-by-default behavior for cookies on all sites)</td><td>1 (Revert to legacy SameSite behavior for cookies on all sites), 2 (Use SameSite-by-default behavior for cookies on all sites)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 80-94, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="DefaultPopupsSetting.html">Default pop-up window setting</a><div class="snip">Set whether websites can show pop-up windows. You can allow them on all websites (&#x27;AllowPopups&#x27;) or block the…</div></li><li><a href="DefaultThirdPartyStoragePartitioningSetting.html">Default setting for third-party storage partitioning (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 145. This policy controls whether thi…</div></li><li><a href="DefaultWindowManagementSetting.html">Default Window Management permission setting</a><div class="snip">Setting the policy to &quot;BlockWindowManagement&quot; (value 2) automatically denies the window management permission…</div></li><li><a href="ThirdPartyStoragePartitioningBlockedForOrigins.html">Disable third-party storage partitioning for specific top-level origins (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 145. This policy lets you set a list…</div></li><li><a href="WebUsbAllowDevicesForUrls.html">Grant access to specific sites to connect to specific USB devices</a><div class="snip">Allows you to set a list of URLs that specify which sites will automatically be granted permission to access…</div></li><li><a href="CookiesSessionOnlyForUrls.html">Limit cookies from specific websites to the current session</a><div class="snip">Cookies created by websites that match a URL pattern you define are deleted when the session ends (when the w…</div></li><li><a href="PartitionedBlobUrlUsage.html">Manage Blob URL Partitioning During Fetching and Navigation</a><div class="snip">The &#x27;PartitionedBlobUrlUsage&#x27; (Manage Blob URL Partitioning During Fetching and Navigation) policy controls w…</div></li><li><a href="LegacySameSiteCookieBehaviorEnabledForDomainList.html">Revert to legacy SameSite behavior for cookies on specified sites (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 132. Cookies set for domains match sp…</div></li></ul><p>All 75 policies in <a href="../../browse/edge/microsoft-edge--content-settings.html">Content settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

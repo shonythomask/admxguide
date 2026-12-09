@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Configure client proxy settings (Policy_ProxyLockdown) | Citrix WorkSpace policy | ADMX Guide</title>
+<meta name="description" content="Enable this policy to configure the primary network proxies that the client can use to connect to remote application or desktop. From the Proxy Type drop-…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/citrix-workspace/Policy_ProxyLockdown.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configure client proxy settings (Policy_ProxyLockdown) | Citrix WorkSpace policy | ADMX Guide">
+<meta property="og:description" content="Enable this policy to configure the primary network proxies that the client can use to connect to remote application or desktop. From the Proxy Type drop-…">
+<meta property="og:url" content="https://admxguide.com/policies/citrix-workspace/Policy_ProxyLockdown.html">
+<meta property="og:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configure client proxy settings (Policy_ProxyLockdown) | Citrix WorkSpace policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta name="twitter:image:alt" content="Configure client proxy settings (Policy_ProxyLockdown) | Citrix WorkSpace policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configure client proxy settings", "description": "Enable this policy to configure the primary network proxies that the client can use to connect to remote application or desktop. From the Proxy Type drop-…", "url": "https://admxguide.com/policies/citrix-workspace/Policy_ProxyLockdown.html", "about": "Citrix WorkSpace", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Citrix WorkSpace", "item": "https://admxguide.com/browse/citrix-workspace/index.html"}, {"@type": "ListItem", "position": 3, "name": "Citrix Components", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components.html"}, {"@type": "ListItem", "position": 4, "name": "Citrix Workspace", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace.html"}, {"@type": "ListItem", "position": 5, "name": "Network routing", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace--network-routing.html"}, {"@type": "ListItem", "position": 6, "name": "Proxy", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace--network-routing--proxy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a> › <a href="../../browse/citrix-workspace/citrix-components.html">Citrix Components</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace.html">Citrix Workspace</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--network-routing.html">Network routing</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--network-routing--proxy.html">Proxy</a></div>
+<h1>Configure client proxy settings</h1>
+
+<p><a class="open-link" href="../../apps/citrix-workspace.html#Policy_ProxyLockdown">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>Policy_ProxyLockdown</code></td></tr><tr><th>Category</th><td><a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--network-routing--proxy.html">Citrix Components › Citrix Workspace › Network routing › Proxy</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Citrix Components › Citrix Workspace › Network routing › Proxy</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>All Citrix Workspace supported platforms</td></tr><tr><th>Source</th><td><code>receiver.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Proxy types</td><td><code>ProxyType</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;Auto&quot;</code> — Auto</li><li><code>&quot;None&quot;</code> — None</li><li><code>&quot;SOCKS&quot;</code> — SOCKS</li><li><code>&quot;SOCKSv4&quot;</code> — SOCKSv4</li><li><code>&quot;SOCKSv5&quot;</code> — SOCKSv5</li><li><code>&quot;Secure&quot;</code> — Secure</li><li><code>&quot;Script&quot;</code> — Script</li></ul></td></tr><tr><td>Proxy host names</td><td><code>ProxyHost</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr><tr><td>Proxy ports</td><td><code>ProxyPort</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr><tr><td>Proxy script URLs</td><td><code>ProxyAutoConfigUrl</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr><tr><td>Bypass server list</td><td><code>ProxyBypassList</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Proxy types
+#   &quot;Auto&quot; = Auto
+#   &quot;None&quot; = None
+#   &quot;SOCKS&quot; = SOCKS
+#   &quot;SOCKSv4&quot; = SOCKSv4
+#   &quot;SOCKSv5&quot; = SOCKSv5
+#   &quot;Secure&quot; = Secure
+#   &quot;Script&quot; = Script
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;ProxyType&#x27; -Type String -Value &#x27;Auto&#x27;
+# Proxy host names (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;ProxyHost&#x27; -Type String -Value &#x27;your value&#x27;
+# Proxy ports (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;ProxyPort&#x27; -Type String -Value &#x27;your value&#x27;
+# Proxy script URLs (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;ProxyAutoConfigUrl&#x27; -Type String -Value &#x27;your value&#x27;
+# Bypass server list (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;ProxyBypassList&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;ProxyType&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;ProxyHost&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;ProxyPort&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;ProxyAutoConfigUrl&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -ValueName &#x27;ProxyBypassList&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Proxy types
+#   &quot;Auto&quot; = Auto
+#   &quot;None&quot; = None
+#   &quot;SOCKS&quot; = SOCKS
+#   &quot;SOCKSv4&quot; = SOCKSv4
+#   &quot;SOCKSv5&quot; = SOCKSv5
+#   &quot;Secure&quot; = Secure
+#   &quot;Script&quot; = Script
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -Name &#x27;ProxyType&#x27; -Type String -Value &#x27;Auto&#x27;
+# Proxy host names (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -Name &#x27;ProxyHost&#x27; -Type String -Value &#x27;your value&#x27;
+# Proxy ports (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -Name &#x27;ProxyPort&#x27; -Type String -Value &#x27;your value&#x27;
+# Proxy script URLs (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -Name &#x27;ProxyAutoConfigUrl&#x27; -Type String -Value &#x27;your value&#x27;
+# Bypass server list (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Citrix\ICA Client\Engine\Lockdown Profiles\All Regions\Lockdown\Network\Proxy&#x27; -Name &#x27;ProxyBypassList&#x27; -Type String -Value &#x27;your value&#x27;
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Enable this policy to configure the primary network proxies that the client can use to connect to remote application or desktop.<br>From the Proxy Type drop-down menu, select:<br>- Auto: To enable the client to use the local machine settings to determine the proxy server.<br>- None: To enable the client to connect to the server directly without using a proxy server. <br>- Script: To enable the client to retrieve a Java based .pac file from the URL  specified in the proxy script URLs. The .pac file is executed to identify the proxy server used for connection. <br>- Secure: When &quot;Secure&quot; is selected, the client will contact the proxy identified by the &quot;Proxy host names&quot; and &quot;Proxy ports&quot; settings. The negotiation protocol will use a &quot;HTTP CONNECT&quot; header request specifying the desired destination address. This proxy protocol is commonly used for HTTP based traffic, and supports GSSAPI proxy authentication.<br>- SOCKS/SOCKS V4/SOCKS V5: When a &quot;SOCKS&quot; proxy is selected, the client will perform a SOCKS V4 or SOCKS V5 handshake to the proxy identified by the &quot;Proxy hostnames&quot; and &quot;Proxy ports&quot; settings. The &quot;SOCKS&quot; option will detect and use the correct version of Socks.</p>
+<p>To enable proxy server bypass, select Bypass Server list. </p>
+<p>Troubleshooting:<br>Some client platforms do not support the &quot;Auto&quot; proxy type due to operating system limitations.  See the appropriate Administrator&#x27;s Guide for details.  For these platforms, the proxy settings should be manually set on the client device.  </p>
+<p>When configuring the Web Interface server, an appropriate proxy server can be indicated for the particular location of the client.  When configuring proxies via Group Policy, it is important to avoid overriding these settings.  Where multiple proxies can be chosen, simply use a comma-separated list of options with the first being the default.  </p>
+<p>Most Intranet client deployments should use the &quot;None&quot; option for the proxy type, otherwise the client may attempt to connect over the Internet.  For more advanced deployments the &quot;Bypass server list&quot; option can be used, alternatively &quot;.pac&quot; scripts or Trusted Server Configuration are available to suit the network topology.  </p>
+<p>Some proxy servers will automatically disconnect connections that are idle for a certain length of time.  This can cause client sessions to be disconnected when not in use.  A server-side option &quot;ICA Keep-Alive&quot; is available to send extra data packets during periods of inactivity that can be used prevent proxies closing connections.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="Policy_AltProxyLockdown.html">Configure Client failover proxy settings</a><div class="snip">Use this policy to configure alternative network proxies that the client can use if the primary network proxy…</div></li><li><a href="Policy_AltProxyLockdown_1.html">Configure Client failover proxy settings</a><div class="snip">Use this policy to configure alternative network proxies that the client can use if the primary network proxy…</div></li><li><a href="Policy_ProxyLockdown_1.html">Configure client proxy settings</a><div class="snip">Enable this policy to configure the primary network proxies that the client can use to connect to remote appl…</div></li><li><a href="POL_CONFIGURE_LAN_PROXY_MANUALLY.html">Configure NetScaler LAN proxy manually</a><div class="snip">Citrix Workspace app supports session launches using the NetScaler LAN proxy. If both static proxy and dynami…</div></li><li><a href="POL_CONFIGURE_LAN_PROXY_DLL.html">Configure NetScaler LAN proxy using DLL</a><div class="snip">Citrix Workspace app supports session launches using the NetScaler LAN proxy. If both static proxy and dynami…</div></li><li><a href="Policy_ProxyAuthentication.html">Configure proxy authentication</a><div class="snip">Use this policy to control the authentication mechanisms that the client uses when connecting to a proxy serv…</div></li></ul><p>All 10 policies in <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--network-routing--proxy.html">Proxy</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Default or specific encoding | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="When enabled, either default encoding or a specified encoding will be used.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_Defaultorspecificencoding.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Default or specific encoding | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="When enabled, either default encoding or a specified encoding will be used.">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_Defaultorspecificencoding.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Default or specific encoding | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Default or specific encoding | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Default or specific encoding", "description": "When enabled, either default encoding or a specified encoding will be used.", "url": "https://admxguide.com/policies/microsoft-office/L_Defaultorspecificencoding.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Tools | Options | General | Web Options...", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--tools-options-general-web-options.html"}, {"@type": "ListItem", "position": 5, "name": "Encoding", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--tools-options-general-web-options--encoding.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016.html">Microsoft Office 2016</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--tools-options-general-web-options.html">Tools | Options | General | Web Options...</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--tools-options-general-web-options--encoding.html">Encoding</a></div>
+<h1>Default or specific encoding</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_Defaultorspecificencoding">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_Defaultorspecificencoding</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016--tools-options-general-web-options--encoding.html">Microsoft Office 2016 › Tools | Options | General | Web Options... › Encoding</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Office 2016 › Tools | Options | General | Web Options... › Encoding</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\common\internet</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Always save Web pages in the default encoding.</td><td><code>alwayssaveindefaultencoding</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>Save this document as</td><td><code>encoding</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>1256</code> — Arabic Alphabet (Windows)</li><li><code>28594</code> — Baltic Alphabet (ISO)</li><li><code>1257</code> — Baltic Alphabet (Windows)</li><li><code>852</code> — Central European (DOS)</li><li><code>28592</code> — Central European Alphabet (ISO)</li><li><code>1250</code> — Central European Alphabet (Windows)</li><li><code>936</code> — Chinese Simplified (GB2312)</li><li><code>52936</code> — Chinese Simplified (HZ)</li><li><code>950</code> — Chinese Traditional (Big 5)</li><li><code>866</code> — Cyrillic Alphabet (DOS)</li><li><code>28595</code> — Cyrillic Alphabet (ISO)</li><li><code>20866</code> — Cyrillic Alphabet (KOI8-R)</li><li><code>1251</code> — Cyrillic Alphabet (Windows)</li><li><code>28597</code> — Greek Alphabet (ISO)</li><li><code>1253</code> — Greek Alphabet (Windows)</li><li><code>1255</code> — Hebrew Alphabet (Windows)</li><li><code>51932</code> — Japanese (EUC)</li><li><code>50220</code> — Japanese (JIS)</li><li><code>50222</code> — Japanese (JIS-Allow 1 byte Kana - SO/SI)</li><li><code>50221</code> — Japanese (JIS-Allow 1 byte Kana)</li><li><code>932</code> — Japanese (Shift-JIS)</li><li><code>949</code> — Korean</li><li><code>28593</code> — Latin 3 Alphabet (ISO)</li><li><code>874</code> — Thai (Windows)</li><li><code>1254</code> — Turkish Alphabet</li><li><code>21866</code> — Ukrainian Alphabet (KOI8-RU)</li><li><code>1200</code> — Universal Alphabet</li><li><code>1201</code> — Universal Alphabet (Big-Endian)</li><li><code>65001</code> — Universal Alphabet (UTF-8)</li><li><code>1258</code> — Vietnamese Alphabet (Windows)</li><li><code>28598</code> — Visual Hebrew (ISO)</li><li><code>1252</code> — Western Alphabet (Windows)</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Always save Web pages in the default encoding. (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\internet&#x27; -ValueName &#x27;alwayssaveindefaultencoding&#x27; -Type DWord -Value 1
+# Save this document as
+#   1256 = Arabic Alphabet (Windows)
+#   28594 = Baltic Alphabet (ISO)
+#   1257 = Baltic Alphabet (Windows)
+#   852 = Central European (DOS)
+#   28592 = Central European Alphabet (ISO)
+#   1250 = Central European Alphabet (Windows)
+#   936 = Chinese Simplified (GB2312)
+#   52936 = Chinese Simplified (HZ)
+#   950 = Chinese Traditional (Big 5)
+#   866 = Cyrillic Alphabet (DOS)
+#   28595 = Cyrillic Alphabet (ISO)
+#   20866 = Cyrillic Alphabet (KOI8-R)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\internet&#x27; -ValueName &#x27;encoding&#x27; -Type DWord -Value 1256
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\internet&#x27; -ValueName &#x27;alwayssaveindefaultencoding&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\internet&#x27; -ValueName &#x27;encoding&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\internet&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Always save Web pages in the default encoding. (checked)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\internet&#x27; -Name &#x27;alwayssaveindefaultencoding&#x27; -Type DWord -Value 1
+# Save this document as
+#   1256 = Arabic Alphabet (Windows)
+#   28594 = Baltic Alphabet (ISO)
+#   1257 = Baltic Alphabet (Windows)
+#   852 = Central European (DOS)
+#   28592 = Central European Alphabet (ISO)
+#   1250 = Central European Alphabet (Windows)
+#   936 = Chinese Simplified (GB2312)
+#   52936 = Chinese Simplified (HZ)
+#   950 = Chinese Traditional (Big 5)
+#   866 = Cyrillic Alphabet (DOS)
+#   28595 = Cyrillic Alphabet (ISO)
+#   20866 = Cyrillic Alphabet (KOI8-R)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\internet&#x27; -Name &#x27;encoding&#x27; -Type DWord -Value 1256
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>When enabled, either default encoding or a specified encoding will be used.</p></div>
+
+
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

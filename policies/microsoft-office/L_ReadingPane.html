@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reading Pane | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="Checks/Unchecks the option &quot;Mark items as read when viewed in the Reading Pane&quot; in the Reading Pane dialog box.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_ReadingPane.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Reading Pane | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="Checks/Unchecks the option &quot;Mark items as read when viewed in the Reading Pane&quot; in the Reading Pane dialog box.">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_ReadingPane.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Reading Pane | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Reading Pane | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Reading Pane", "description": "Checks/Unchecks the option \"Mark items as read when viewed in the Reading Pane\" in the Reading Pane dialog box.", "url": "https://admxguide.com/policies/microsoft-office/L_ReadingPane.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Outlook 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Outlook Options", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016--outlook-options.html"}, {"@type": "ListItem", "position": 5, "name": "Other", "item": "https://admxguide.com/browse/microsoft-office/microsoft-outlook-2016--outlook-options--other.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016.html">Microsoft Outlook 2016</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016--outlook-options.html">Outlook Options</a> › <a href="../../browse/microsoft-office/microsoft-outlook-2016--outlook-options--other.html">Other</a></div>
+<h1>Reading Pane</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_ReadingPane">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_ReadingPane</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-outlook-2016--outlook-options--other.html">Microsoft Outlook 2016 › Outlook Options › Other</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Outlook 2016 › Outlook Options › Other</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>outlk16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\outlook\preferences</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Mark messages as read in reading window</td><td><code>previewmarkmessage</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>Wait xxx seconds before marking items as read:</td><td><code>previewwaitseconds</code></td><td><span class="vtype">REG_DWORD</span></td><td>Range 1 – 999; default 5</td></tr><tr><td>Mark item as read when selection changes</td><td><code>previewdontmarkuntilchange</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>Single key reading using spacebar</td><td><code>singlekeyreading</code><div class="sub">Key: <code>software\policies\microsoft\office\16.0\outlook\options\general</code></div></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Mark messages as read in reading window (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\preferences&#x27; -ValueName &#x27;previewmarkmessage&#x27; -Type DWord -Value 1
+# Wait xxx seconds before marking items as read: (allowed 1 to 999)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\preferences&#x27; -ValueName &#x27;previewwaitseconds&#x27; -Type DWord -Value 5
+# Mark item as read when selection changes (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\preferences&#x27; -ValueName &#x27;previewdontmarkuntilchange&#x27; -Type DWord -Value 1
+# Single key reading using spacebar (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\options\general&#x27; -ValueName &#x27;singlekeyreading&#x27; -Type DWord -Value 1
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\preferences&#x27; -ValueName &#x27;previewmarkmessage&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\preferences&#x27; -ValueName &#x27;previewwaitseconds&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\preferences&#x27; -ValueName &#x27;previewdontmarkuntilchange&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\outlook\options\general&#x27; -ValueName &#x27;singlekeyreading&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\preferences&#x27; -Force | Out-Null
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\options\general&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Mark messages as read in reading window (checked)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\preferences&#x27; -Name &#x27;previewmarkmessage&#x27; -Type DWord -Value 1
+# Wait xxx seconds before marking items as read: (allowed 1 to 999)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\preferences&#x27; -Name &#x27;previewwaitseconds&#x27; -Type DWord -Value 5
+# Mark item as read when selection changes (checked)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\preferences&#x27; -Name &#x27;previewdontmarkuntilchange&#x27; -Type DWord -Value 1
+# Single key reading using spacebar (checked)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\outlook\options\general&#x27; -Name &#x27;singlekeyreading&#x27; -Type DWord -Value 1
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Checks/Unchecks the option &quot;Mark items as read when viewed in the Reading Pane&quot; in the Reading Pane dialog box.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_NewOutlookAutoMigrationRetryIntervals.html">Interval between new Outlook migration attempts</a><div class="snip">This policy setting controls the interval between new Outlook migration attempts. If you don&#x27;t set this or se…</div></li><li><a href="L_MakeOutlookthedefaultprogramforEmailContactsandCalendar.html">Make Outlook the default program for E-mail, Contacts, and Calendar</a><div class="snip">This policy setting controls whether Outlook is the default program for e-mail, contacts, and calendar servic…</div></li><li><a href="L_NewOutlookAutomaticSetupUserSetting.html">Manage automatic setup of classic Outlook accounts in new Outlook</a><div class="snip">This policy setting allows you to manage whether classic Outlook automatically sets up user accounts and sett…</div></li><li><a href="L_NewOutlookMigrationUserSetting.html">Manage user setting for new Outlook automatic migration</a><div class="snip">This policy allows you to manage the user setting for enabling or disabling automatic migration to the new Ou…</div></li><li><a href="L_RecommendOutlookExtension.html">Recommend the Microsoft Outlook Extension</a><div class="snip">This policy setting controls whether Windows 10 users of the Outlook app and the Outlook web app will see a r…</div></li><li><a href="L_NewOutlookForWindowsCloudType.html">Select the cloud environment for the new Outlook application</a><div class="snip">This policy controls which Microsoft 365 cloud the new Outlook application will load from. If you don&#x27;t enabl…</div></li><li><a href="L_AllowSelectionFloaties__outlk16.html">Show Mini Toolbar on selection</a><div class="snip">Disabling this policy setting will result in Mini Toolbar not being displayed on text selection. By default,…</div></li><li><a href="L_SortFoldersAlphabetically.html">Sort folders alphabetically</a><div class="snip">This policy setting controls whether users can rearrange their folders in Outlook. If you enable this policy…</div></li></ul><p>All 25 policies in <a href="../../browse/microsoft-office/microsoft-outlook-2016--outlook-options--other.html">Other</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

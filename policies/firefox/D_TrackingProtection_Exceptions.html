@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exceptions (D_TrackingProtection_Exceptions) | Mozilla Firefox policy | ADMX Guide</title>
+<meta name="description" content="If this policy is enabled, you can specify origins where tracking protection is not enabled. If this policy is disabled or not configured, tracking protec…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/firefox/D_TrackingProtection_Exceptions.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Exceptions (D_TrackingProtection_Exceptions) | Mozilla Firefox policy | ADMX Guide">
+<meta property="og:description" content="If this policy is enabled, you can specify origins where tracking protection is not enabled. If this policy is disabled or not configured, tracking protec…">
+<meta property="og:url" content="https://admxguide.com/policies/firefox/D_TrackingProtection_Exceptions.html">
+<meta property="og:image" content="https://admxguide.com/social/firefox.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Exceptions (D_TrackingProtection_Exceptions) | Mozilla Firefox policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/firefox.png">
+<meta name="twitter:image:alt" content="Exceptions (D_TrackingProtection_Exceptions) | Mozilla Firefox policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Exceptions", "description": "If this policy is enabled, you can specify origins where tracking protection is not enabled. If this policy is disabled or not configured, tracking protec…", "url": "https://admxguide.com/policies/firefox/D_TrackingProtection_Exceptions.html", "about": "Mozilla Firefox", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Mozilla Firefox", "item": "https://admxguide.com/browse/firefox/index.html"}, {"@type": "ListItem", "position": 3, "name": "Mozilla", "item": "https://admxguide.com/browse/firefox/mozilla.html"}, {"@type": "ListItem", "position": 4, "name": "Firefox", "item": "https://admxguide.com/browse/firefox/mozilla--firefox.html"}, {"@type": "ListItem", "position": 5, "name": "Tracking Protection", "item": "https://admxguide.com/browse/firefox/mozilla--firefox--tracking-protection.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/firefox/index.html">Mozilla Firefox</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/firefox/index.html">Mozilla Firefox</a> › <a href="../../browse/firefox/mozilla.html">Mozilla</a> › <a href="../../browse/firefox/mozilla--firefox.html">Firefox</a> › <a href="../../browse/firefox/mozilla--firefox--tracking-protection.html">Tracking Protection</a></div>
+<h1>Exceptions</h1>
+
+<p><a class="open-link" href="../../apps/firefox.html#D_TrackingProtection_Exceptions">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>D_TrackingProtection_Exceptions</code></td></tr><tr><th>Category</th><td><a href="../../browse/firefox/mozilla--firefox--tracking-protection.html">Mozilla › Firefox › Tracking Protection</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Mozilla › Firefox › Tracking Protection</code><br><code>User Configuration › Policies › Administrative Templates › Mozilla › Firefox › Tracking Protection</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Firefox 74 or later, Firefox 68.6 ESR or later</td></tr><tr><th>Source</th><td><code>firefox.admx</code> (template version 8.4)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Mozilla\Firefox\EnableTrackingProtection</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Mozilla\Firefox\EnableTrackingProtection</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>TrackingProtection_Exceptions</td><td>—<div class="sub">Key: <code>Software\Policies\Mozilla\Firefox\EnableTrackingProtection\Exceptions</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# TrackingProtection_Exceptions
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Mozilla\Firefox\EnableTrackingProtection\Exceptions&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Mozilla\Firefox\EnableTrackingProtection\Exceptions&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Mozilla\Firefox\EnableTrackingProtection\Exceptions&#x27; -Force | Out-Null
+
+# Set the option(s)
+# TrackingProtection_Exceptions
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Mozilla\Firefox\EnableTrackingProtection\Exceptions&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>If this policy is enabled, you can specify origins where tracking protection is not enabled.</p>
+<p>If this policy is disabled or not configured, tracking protection is enabled for all websites.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="B_TrackingProtection_Cryptomining.html">Cryptomining</a><div class="snip">If this policy is enabled, scripts that use cryptomining are blocked. If this policy is disabled or not confi…</div></li><li><a href="E_TrackingProtection_Locked.html">Do not allow tracking protection preferences to be changed</a><div class="snip">If this policy is enabled, tracking protection preferences cannot be changed by the user. If this policy is d…</div></li><li><a href="F_TrackingProtection_EmailTracking.html">Email Tracking</a><div class="snip">If this policy is enabled, hidden email tracking pixels and scripts on websites are blocked. If this policy i…</div></li><li><a href="A_TrackingProtection_Value.html">Enabled</a><div class="snip">If this policy is enabled, tracking protection is enabled. If this policy is disabled, tracking protection is…</div></li><li><a href="C_TrackingProtection_Fingerprinting.html">Fingerprinting</a><div class="snip">If this policy is enabled, scripts that use fingerprinting are blocked. If this policy is disabled or not con…</div></li><li><a href="H_TrackingProtection_SuspectedFingerprinting.html">Suspected Fingerprinting</a><div class="snip">If this policy is enabled, Firefox reduces the amount of information exposed to websites to protect against p…</div></li><li><a href="G_TrackingProtection_Category.html">Tracking Protection Mode</a><div class="snip">If this policy is enabled, the tracking protection mode can be set to either Standard or Strict, and the user…</div></li></ul><p>All 10 policies in <a href="../../browse/firefox/mozilla--firefox--tracking-protection.html">Tracking Protection</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Firefox is a trademark of the Mozilla Foundation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

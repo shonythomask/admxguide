@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enable App Installer Hash Override | Windows Package Manager policy | ADMX Guide</title>
+<meta name="description" content="This policy controls whether or not the Windows Package Manager can be configured to enable the ability override the SHA256 security validation in setting…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/windows-package-manager/EnableHashOverride.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Enable App Installer Hash Override | Windows Package Manager policy | ADMX Guide">
+<meta property="og:description" content="This policy controls whether or not the Windows Package Manager can be configured to enable the ability override the SHA256 security validation in setting…">
+<meta property="og:url" content="https://admxguide.com/policies/windows-package-manager/EnableHashOverride.html">
+<meta property="og:image" content="https://admxguide.com/social/windows-package-manager.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Enable App Installer Hash Override | Windows Package Manager policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/windows-package-manager.png">
+<meta name="twitter:image:alt" content="Enable App Installer Hash Override | Windows Package Manager policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Enable App Installer Hash Override", "description": "This policy controls whether or not the Windows Package Manager can be configured to enable the ability override the SHA256 security validation in setting…", "url": "https://admxguide.com/policies/windows-package-manager/EnableHashOverride.html", "about": "Windows Package Manager", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Windows Package Manager", "item": "https://admxguide.com/browse/windows-package-manager/index.html"}, {"@type": "ListItem", "position": 3, "name": "Windows Components", "item": "https://admxguide.com/browse/windows-package-manager/windows-components.html"}, {"@type": "ListItem", "position": 4, "name": "Desktop App Installer", "item": "https://admxguide.com/browse/windows-package-manager/windows-components--desktop-app-installer.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/windows-package-manager/index.html">Windows Package Manager</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/windows-package-manager/index.html">Windows Package Manager</a> › <a href="../../browse/windows-package-manager/windows-components.html">Windows Components</a> › <a href="../../browse/windows-package-manager/windows-components--desktop-app-installer.html">Desktop App Installer</a></div>
+<h1>Enable App Installer Hash Override</h1>
+
+<p><a class="open-link" href="../../apps/windows-package-manager.html#EnableHashOverride">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>EnableHashOverride</code></td></tr><tr><th>Category</th><td><a href="../../browse/windows-package-manager/windows-components--desktop-app-installer.html">Windows Components › Desktop App Installer</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Windows Components › Desktop App Installer</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows 10 0 RS3</td></tr><tr><th>Source</th><td><code>DesktopAppInstaller.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Windows\AppInstaller</code></td></tr><tr><th>Value name</th><td><code>EnableHashOverride</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Windows\AppInstaller]
+&quot;EnableHashOverride&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Windows\AppInstaller]
+&quot;EnableHashOverride&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Windows\AppInstaller&#x27; -ValueName &#x27;EnableHashOverride&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Windows\AppInstaller&#x27; -ValueName &#x27;EnableHashOverride&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Windows\AppInstaller&#x27; -ValueName &#x27;EnableHashOverride&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Windows\AppInstaller&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Windows\AppInstaller&#x27; -Name &#x27;EnableHashOverride&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Windows\AppInstaller&#x27; -Name &#x27;EnableHashOverride&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy controls whether or not the Windows Package Manager can be configured to enable the ability override the SHA256 security validation in settings.</p>
+<p>If you enable or do not configure this policy, users will be able to enable the ability override the SHA256 security validation in the Windows Package Manager settings.</p>
+<p>If you disable this policy, users will not be able to enable the ability override the SHA256 security validation in the Windows Package Manager settings.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="EnableAdditionalSources.html">Enable App Installer Additional Sources</a><div class="snip">This policy controls additional sources provided by the enterprise IT administrator. If you do not configure…</div></li><li><a href="EnableAllowedSources.html">Enable App Installer Allowed Sources</a><div class="snip">This policy controls additional sources allowed by the enterprise IT administrator. If you do not configure t…</div></li><li><a href="EnableDefaultSource.html">Enable App Installer Default Source</a><div class="snip">This policy controls the default source included with the Windows Package Manager. If you do not configure th…</div></li><li><a href="EnableExperimentalFeatures.html">Enable App Installer Experimental Features</a><div class="snip">This policy controls whether users can enable experimental features in the Windows Package Manager. If you en…</div></li><li><a href="EnableLocalManifestFiles.html">Enable App Installer Local Manifest Files</a><div class="snip">This policy controls whether users can install packages with local manifest files. If you enable or do not co…</div></li><li><a href="EnableMicrosoftStoreSource.html">Enable App Installer Microsoft Store Source</a><div class="snip">This policy controls the Microsoft Store source included with the Windows Package Manager. If you do not conf…</div></li><li><a href="EnableSettings.html">Enable App Installer Settings</a><div class="snip">This policy controls whether users can change their settings. If you enable or do not configure this setting,…</div></li><li><a href="SourceAutoUpdateIntervalInMinutes.html">Set App Installer Source Auto Update Interval In Minutes</a><div class="snip">This policy controls the auto update interval for package-based sources. If you disable or do not configure t…</div></li></ul><p>All 10 policies in <a href="../../browse/windows-package-manager/windows-components--desktop-app-installer.html">Desktop App Installer</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

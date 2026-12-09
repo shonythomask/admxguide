@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hide Microsoft cloud-based file locations in the Backstage view | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting allows you to hide Microsoft cloud-based file locations in the Backstage view in Office. This helps prevent users from opening, saving…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_OnlineStorageFilter.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Hide Microsoft cloud-based file locations in the Backstage view | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting allows you to hide Microsoft cloud-based file locations in the Backstage view in Office. This helps prevent users from opening, saving…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_OnlineStorageFilter.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hide Microsoft cloud-based file locations in the Backstage view | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Hide Microsoft cloud-based file locations in the Backstage view | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Hide Microsoft cloud-based file locations in the Backstage view", "description": "This policy setting allows you to hide Microsoft cloud-based file locations in the Backstage view in Office. This helps prevent users from opening, saving…", "url": "https://admxguide.com/policies/microsoft-office/L_OnlineStorageFilter.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Miscellaneous", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--miscellaneous.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016.html">Microsoft Office 2016</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--miscellaneous.html">Miscellaneous</a></div>
+<h1>Hide Microsoft cloud-based file locations in the Backstage view</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_OnlineStorageFilter">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_OnlineStorageFilter</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016--miscellaneous.html">Microsoft Office 2016 › Miscellaneous</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Office 2016 › Miscellaneous</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\common\internet</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Online Storage Filter Value:</td><td><code>onlinestorage</code></td><td><span class="vtype">REG_DWORD</span></td><td>Range 0 – 4294967295; default 0</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Online Storage Filter Value: (allowed 0 to 4294967295)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\internet&#x27; -ValueName &#x27;onlinestorage&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\internet&#x27; -ValueName &#x27;onlinestorage&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\internet&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Online Storage Filter Value: (allowed 0 to 4294967295)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\internet&#x27; -Name &#x27;onlinestorage&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting allows you to hide Microsoft cloud-based file locations in the Backstage view in Office. This helps prevent users from opening, saving, or sharing cloud-based files to locations such as: OneDrive, SharePoint, or Third Party Services.</p>
+<p>This policy setting only applies to Word, PowerPoint, and Excel.</p>
+<p>To filter specific services, add the values for all services to be disabled:<br>    1 - OneDrive Personal<br>    4 - ThisPC<br>    8 - SharePoint OnPrem<br>    16 - Recent Places<br>    32 - SharePoint<br>    64 - OneDrive for Business<br>    128 - Third Party Services</p>
+<p>Special Values:<br>    0 - (Default) All services enabled.<br>    2 - (Legacy Value) Disable SharePoint and OneDrive for Business.<br>	4294967295 - All optional services disabled.</p>
+<p>For example, OneDrive Personal (1), This PC (4) and Third Party Services (128) can all be disabled with a value of 133.</p>
+<p>This value is calculated as follows: 1 + 4 + 128 = 133</p>
+<p>Common Setting Values:<br> 1 - Disable OneDrive Personal<br> 2 - Disable SharePoint Online and OneDrive for Business<br> 3 - Disable SharePoint Online, OneDrive for Business, and OneDrive Personal</p>
+<p>If you disable or don’t configure this policy setting, users can use any configured Microsoft cloud-based file location to open, save, and share files.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_FreezeDry.html">Enable Smart Resume</a><div class="snip">If Outlook, Word, Excel, or PowerPoint shuts down unexpectedly and is restarted automatically (for example, b…</div></li><li><a href="L_EnableWorkflowsonMysite.html">Enable Workflows on My Site</a><div class="snip">Allows workflows on My Site to be started from within the workflow enabled Office applications.</div></li><li><a href="L_LinksOpenRightDefaultSettingIsNative.html">File links open preference default selection as Desktop App</a><div class="snip">This policy setting controls which file links open preference is set as the default for users’ who has not ma…</div></li><li><a href="L_GraphicFilterLegacyMode.html">Graphic filter legacy mode</a><div class="snip">Controls code path used by legacy GIF/PNG/JPEG filters. The default is to use the GDI+ codecs for these image…</div></li><li><a href="L_HideTheLearnMoreAboutSharePointHyperlink.html">Hide the Learn more about SharePoint Hyperlink</a><div class="snip">This policy setting allows you to remove the Learn more about SharePoint hyperlink from the Save to SharePoin…</div></li><li><a href="L_HomeWorkflowLibrary.html">Home Workflow Library</a><div class="snip">Allows administrators to make workflows from a specified list or library available within the workflow enable…</div></li><li><a href="L_IncreaseVisibilityOfAccessibilityCheckerViolations.html">Increase the visibility of Accessibility Checker violations</a><div class="snip">This policy setting controls whether a document, workbook, or spreadsheet with accessibility errors will caus…</div></li><li><a href="L_MRUTemplateListLength__office16.html">Most Recently Used Template List Length</a><div class="snip">This setting determines the length of the recently used templates list in the New Document dialog box. The ma…</div></li></ul><p>All 59 policies in <a href="../../browse/microsoft-office/microsoft-office-2016--miscellaneous.html">Miscellaneous</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

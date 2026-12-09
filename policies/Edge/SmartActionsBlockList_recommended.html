@@ -1,72 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Block smart actions for a list of services | ADMX Guide</title>
-
-<meta name="description" content="Block smart actions for a list of services ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Block smart actions for a list of services (SmartActionsBlockList_recommended) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="List specific services, such as PDFs, and websites that don&#x27;t show smart actions. (Smart actions are actions like &quot;define&quot; which are available in full and…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/SmartActionsBlockList_recommended.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Block smart actions for a list of services (SmartActionsBlockList_recommended) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="List specific services, such as PDFs, and websites that don&#x27;t show smart actions. (Smart actions are actions like &quot;define&quot; which are available in full and…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/SmartActionsBlockList_recommended.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Block smart actions for a list of services (SmartActionsBlockList_recommended) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Block smart actions for a list of services (SmartActionsBlockList_recommended) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Block smart actions for a list of services", "description": "List specific services, such as PDFs, and websites that don't show smart actions. (Smart actions are actions like \"define\" which are available in full and…", "url": "https://admxguide.com/policies/edge/SmartActionsBlockList_recommended.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Edge - Default Settings (users can override)", "item": "https://admxguide.com/browse/edge/microsoft-edge-default-settings-users-can-override.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge-default-settings-users-can-override.html">Microsoft Edge - Default Settings (users can override)</a></div>
 <h1>Block smart actions for a list of services</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#SmartActionsBlockList_recommended">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>SmartActionsBlockList_recommended</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge-default-settings-users-can-override.html">Microsoft Edge - Default Settings (users can override)</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge - Default Settings (users can override)</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge - Default Settings (users can override)</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 89, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge\Recommended</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge\Recommended</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Block smart actions for a list of services</td><td>—<div class="sub">Key: <code>Software\Policies\Microsoft\Edge\Recommended\SmartActionsBlockList</code></div></td><td><span class="vtype">REG_SZ</span></td><td>List; entries are numbered values (1, 2, 3, …)</td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge - Default Settings (users can override)</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Block smart actions for a list of services
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\Recommended\SmartActionsBlockList&#x27; -ValueName (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge\Recommended\SmartActionsBlockList&#x27;        # removes the whole list
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\Recommended\SmartActionsBlockList&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Block smart actions for a list of services
+$entries = @(&#x27;first entry&#x27;, &#x27;second entry&#x27;)   # replace with your own entries
+for ($i = 0; $i -lt $entries.Count; $i++) {
+    Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge\Recommended\SmartActionsBlockList&#x27; -Name (&#x27;&#x27; + ($i + 1)) -Type String -Value $entries[$i]
+}
 
-<p>HKLM\Software\Policies\Microsoft\Edge\Recommended</p>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>List specific services, such as PDFs, and websites that don&#x27;t show smart actions. (Smart actions are actions like &quot;define&quot; which are available in full and mini context menus in Microsoft Edge.)</p>
+<p>If you enable the policy:<br>   - The smart action in the mini and full context menu is disabled for all profiles for services that match the given list.<br>   - Users won&#x27;t see the smart action in the mini and full context menu on text selection for services that match the given list.<br>   - In Microsoft Edge settings, the smart action in the mini and full context menu is disabled for services that match the given list.</p>
+<p>If you disable or don&#x27;t configure this policy:<br>   - The smart action in the mini and full context menu is enabled for all profiles.<br>   - Users will see the smart action in the mini and full context menu on text selection.<br>   - In Microsoft Edge settings, the smart action in the mini and full context menu is enabled.</p>
+<p>Policy options mapping:</p>
+<p>* smart_actions (smart_actions) = Smart actions in pdfs and on websites</p>
+<p>* smart_actions_website (smart_actions_website) = Smart actions on websites</p>
+<p>* smart_actions_pdf (smart_actions_pdf) = Smart actions in PDF</p>
+<p>Use the preceding information when configuring this policy.</p>
+<p>Example value:</p>
+<p>smart_actions<br>smart_actions_website<br>smart_actions_pdf</p></div>
 
-<h3>Description</h3>
-
-<p>List specific services, such as PDFs, and websites that don't show smart actions. (Smart actions are actions like "define" which are available in full and mini context menus in Microsoft Edge.)
-
-If you enable the policy:
-   - The smart action in the mini and full context menu will be disabled for all profiles for services that match the given list.
-   - Users will not see the smart action in the mini and full context menu on text selection for services that match the given list.
-   - In Microsoft Edge settings, the smart action in the mini and full context menu will be disabled for services that match the given list.
-
-If you disable or don't configure this policy:
-   - The smart action in the mini and full context menu will be enabled for all profiles.
-   - Users will see the smart action in the mini and full context menu on text selection.
-   - In Microsoft Edge settings, the smart action in the mini and full context menu will be enabled.
-
-Policy options mapping:
-
-* smart_actions (smart_actions) = Smart actions in pdfs and on websites
-
-* smart_actions_website (smart_actions_website) = Smart actions on websites
-
-* smart_actions_pdf (smart_actions_pdf) = Smart actions in PDF
-
-Use the preceding information when configuring this policy.
-
-Example value:
-
-smart_actions
-smart_actions_website
-smart_actions_pdf</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="InternetExplorerIntegrationReloadInIEModeAllowed_recommended.html">Allow unconfigured sites to be reloaded in Internet Explorer mode</a><div class="snip">This policy allows users to reload unconfigured sites (ones that aren&#x27;t configured in the Enterprise Mode Sit…</div></li><li><a href="OutlookHubMenuEnabled_recommended.html">Allow users to access the Outlook menu (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 105. This policy doesn&#x27;t work because…</div></li><li><a href="SiteSafetyServicesEnabled_recommended.html">Allow users to configure Site safety services (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 127. This policy is obsolete as the f…</div></li><li><a href="OrganizationLogoOverlayOnAppIconEnabled_recommended.html">Allow your organization&#x27;s logo from Microsoft Entra to be overlaid on the Microsoft Edge app icon of a work or school profile</a><div class="snip">Allows your organization&#x27;s logo from Entra, if any, to be overlaid on the Microsoft Edge app icon of a profil…</div></li><li><a href="BlockThirdPartyCookies_recommended.html">Block third party cookies</a><div class="snip">This policy controls whether third-party cookies are blocked in regular browsing sessions. If you enable this…</div></li><li><a href="ClearBrowsingDataOnExit_recommended.html">Clear browsing data when Microsoft Edge closes</a><div class="snip">Microsoft Edge doesn&#x27;t clear the browsing data by default when it closes. Browsing data includes information…</div></li><li><a href="ClearCachedImagesAndFilesOnExit_recommended.html">Clear cached images and files when Microsoft Edge closes</a><div class="snip">Microsoft Edge doesn&#x27;t clear cached images and files by default when it closes. If you enable this policy, ca…</div></li><li><a href="AutomaticHttpsDefault_recommended.html">Configure Automatic HTTPS (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 139. This policy lets you manage sett…</div></li></ul><p>All 68 policies in <a href="../../browse/edge/microsoft-edge-default-settings-users-can-override.html">Microsoft Edge - Default Settings (users can override)</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

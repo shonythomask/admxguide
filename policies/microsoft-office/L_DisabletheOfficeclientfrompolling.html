@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disable the Office client from polling the SharePoint Server for published links | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting controls whether Office 2016 applications can poll Office servers to retrieve lists of published links. If you enable this policy sett…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_DisabletheOfficeclientfrompolling.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Disable the Office client from polling the SharePoint Server for published links | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting controls whether Office 2016 applications can poll Office servers to retrieve lists of published links. If you enable this policy sett…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_DisabletheOfficeclientfrompolling.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Disable the Office client from polling the SharePoint Server for published links | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Disable the Office client from polling the SharePoint Server for published links | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Disable the Office client from polling the SharePoint Server for published links", "description": "This policy setting controls whether Office 2016 applications can poll Office servers to retrieve lists of published links. If you enable this policy sett…", "url": "https://admxguide.com/policies/microsoft-office/L_DisabletheOfficeclientfrompolling.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Server Settings", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--server-settings.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016.html">Microsoft Office 2016</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--server-settings.html">Server Settings</a></div>
+<h1>Disable the Office client from polling the SharePoint Server for published links</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_DisabletheOfficeclientfrompolling">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_DisabletheOfficeclientfrompolling</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016--server-settings.html">Microsoft Office 2016 › Server Settings</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Office 2016 › Server Settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\common\portal</code></td></tr><tr><th>Value name</th><td><code>linkpublishingdisabled</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\common\portal]
+&quot;linkpublishingdisabled&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\common\portal]
+&quot;linkpublishingdisabled&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\portal&#x27; -ValueName &#x27;linkpublishingdisabled&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\portal&#x27; -ValueName &#x27;linkpublishingdisabled&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\portal&#x27; -ValueName &#x27;linkpublishingdisabled&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\portal&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\portal&#x27; -Name &#x27;linkpublishingdisabled&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\portal&#x27; -Name &#x27;linkpublishingdisabled&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting controls whether Office 2016 applications can poll Office servers to retrieve lists of published links. </p>
+<p>If you enable this policy setting, Office 2016 applications cannot poll an Office server for published links. </p>
+<p>If you disable or do not configure this policy setting, users of Office 2016 applications can see and use links to Microsoft SharePoint Server sites from those applications. You can configure published links to Office applications during initial deployment, and can add or change links as part of regular operations. These links appear on the My SharePoint Sites tab of the Open, Save, and Save As dialog boxes when opening and saving documents from these applications. Links can be targeted so that they only appear to users who are members of particular audiences. </p>
+<p>Note - This policy setting applies to Microsoft SharePoint Server specifically. It does not apply to Microsoft SharePoint Foundation.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_ADAttributecontaingpersonalsiteURL.html">AD attribute containing Personal Site URL</a><div class="snip">The Office client updates the User object in the Active Directory with the URL of the user&#x27;s personal site. P…</div></li><li><a href="L_AllowFileSynchronizationViaSOAPOnlyOnDomainNetworks.html">Allow file synchronization via SOAP over HTTP only on domain networks</a><div class="snip">This policy setting controls file synchronization via SOAP over HTTP. If you enable this policy setting, file…</div></li><li><a href="L_CatalogRefreshPeriod.html">Catalog Refresh Period</a><div class="snip">This policy setting sets the apps for Office catalog refresh period, which is the amount of time (hours) Offi…</div></li><li><a href="L_DisabletheuserfromsettingthePersonalSiteURL.html">Disable the user from setting the Personal Site URL</a><div class="snip">This setting will disable the Office client applications from setting the personal site URL in the Active Dir…</div></li><li><a href="L_FoldernameforPublishedLinks.html">Folder name for Published Links</a><div class="snip">The folder name used to store network folder shortcuts published from SharePoint Server. &quot;My SharePoints&quot; (lo…</div></li><li><a href="L_Frequencyforpollingtheservertodownload.html">Frequency for polling the server to download published links</a><div class="snip">Minimum time to wait (in seconds) before polling SharePoint Server to download published links.</div></li><li><a href="L_LengthADattributecontainingPersonalSiteURL.html">Length AD Attribute containing Personal Site URL</a><div class="snip">The Office client updates the User object in the Active Directory with the URL of the user&#x27;s personal site. P…</div></li></ul><p>All 9 policies in <a href="../../browse/microsoft-office/microsoft-office-2016--server-settings.html">Server Settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

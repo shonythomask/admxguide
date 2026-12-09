@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact ADMX Guide</title>
+<meta name="description" content="Contact ADMX Guide to report a mistake in a policy page, suggest an application to cover, or ask a question.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/contact.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Contact ADMX Guide">
+<meta property="og:description" content="Contact ADMX Guide to report a mistake in a policy page, suggest an application to cover, or ask a question.">
+<meta property="og:url" content="https://admxguide.com/contact.html">
+<meta property="og:image" content="https://admxguide.com/social/default.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contact ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/default.png">
+<meta name="twitter:image:alt" content="Contact ADMX Guide">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="extra.css">
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="index.html">Home</a><a href="blog/index.html">Blog</a><a href="kb/index.html">Knowledge base</a><a href="faq.html">FAQ</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<h1>Contact Us</h1>
+<p>Have a question, found a mistake in a policy page, or want to suggest an application we should cover? Let us know.</p>
+<h2>Send a message</h2>
+<div id="form-wrap">
+<form id="contact-form" class="contact-form" action="https://formspree.io/f/xeepwnpv" method="POST">
+  <label>Your name
+    <input type="text" name="name" required maxlength="100" autocomplete="name">
+  </label>
+  <label>Your email address
+    <input type="email" name="email" required maxlength="200" autocomplete="email">
+  </label>
+  <label>Subject
+    <select name="subject"><option value="Report an error in a policy">Report an error in a policy</option><option value="Suggest a new application">Suggest a new application</option><option value="General question">General question</option><option value="Copyright or trademark concern">Copyright or trademark concern</option><option value="Privacy request">Privacy request</option><option value="Other">Other</option></select>
+  </label>
+  <label>Message
+    <textarea name="message" required rows="7" maxlength="5000"></textarea>
+  </label>
+  <input type="hidden" name="_subject" value="ADMX Guide contact form">
+  <div class="hp" aria-hidden="true"><label>Leave this field empty
+    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+  <button type="submit" class="submit-btn">Send message</button>
+  <p class="form-note">We use your name and e-mail address only to reply to you, and do not share them with anyone
+  except the form service (Formspree) that delivers the message to us. See the
+  <a href="privacy-policy.html">Privacy Policy</a>.</p>
+  <p id="form-error" class="form-error" role="alert" hidden>Sorry, your message could not be sent.</p>
+</form>
+</div>
+<div id="success-msg" class="success-msg" role="status" hidden>
+  <strong>✅ Thank you for your message!</strong>
+  <p>We have received it and will reply as soon as we can.</p>
+</div>
+<script src="contact.js" defer></script>
+
+
+<h2>What to write to us about</h2>
+<ul>
+<li><strong>A mistake on a policy page.</strong> Please include the page address, what is wrong, and the template
+version you are using, if known.</li>
+<li><strong>A missing application.</strong> Tell us which product's Administrative Templates you would like covered,
+and where the official ADMX/ADML files can be downloaded.</li>
+<li><strong>Copyright or trademark concerns.</strong> Write to us and we will respond promptly.</li>
+<li><strong>Privacy questions or requests.</strong> See the <a href="privacy-policy.html">Privacy Policy</a>.</li>
+</ul>
+<p>We read every message and aim to reply within a few business days, but we cannot provide support for deploying
+policies in your environment. For that, please refer to the vendor's documentation or support channels.</p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="blog/index.html">Blog</a><a href="kb/index.html">Knowledge base</a><a href="faq.html">FAQ</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

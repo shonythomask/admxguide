@@ -1,0 +1,17 @@
+{
+  "appId": "firefox",
+  "displayName": "Mozilla Firefox",
+  "vendor": "Mozilla",
+  "policyCount": 424,
+  "sourceVersion": "8.4",
+  "sourceFiles": [
+    "firefox.admx",
+    "mozilla.admx"
+  ],
+  "lastUpdated": "2026-12-09",
+  "versions": [
+    "8.4",
+    "8.3"
+  ],
+  "removedPolicyCount": 0
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allow HTTPS-Only Mode to be enabled (HttpsOnlyMode_recommended) | Google Chrome policy | ADMX Guide</title>
+<meta name="description" content="This policy controls whether users can enable HTTPS-Only Mode (Always Use Secure Connections) in Settings. HTTPS-Only Mode upgrades all navigations to HTT…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/google-chrome/HttpsOnlyMode_recommended.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Allow HTTPS-Only Mode to be enabled (HttpsOnlyMode_recommended) | Google Chrome policy | ADMX Guide">
+<meta property="og:description" content="This policy controls whether users can enable HTTPS-Only Mode (Always Use Secure Connections) in Settings. HTTPS-Only Mode upgrades all navigations to HTT…">
+<meta property="og:url" content="https://admxguide.com/policies/google-chrome/HttpsOnlyMode_recommended.html">
+<meta property="og:image" content="https://admxguide.com/social/google-chrome.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Allow HTTPS-Only Mode to be enabled (HttpsOnlyMode_recommended) | Google Chrome policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/google-chrome.png">
+<meta name="twitter:image:alt" content="Allow HTTPS-Only Mode to be enabled (HttpsOnlyMode_recommended) | Google Chrome policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Allow HTTPS-Only Mode to be enabled", "description": "This policy controls whether users can enable HTTPS-Only Mode (Always Use Secure Connections) in Settings. HTTPS-Only Mode upgrades all navigations to HTT…", "url": "https://admxguide.com/policies/google-chrome/HttpsOnlyMode_recommended.html", "about": "Google Chrome", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/index.html"}, {"@type": "ListItem", "position": 3, "name": "Google", "item": "https://admxguide.com/browse/google-chrome/google.html"}, {"@type": "ListItem", "position": 4, "name": "Google Chrome - Default Settings (users can override)", "item": "https://admxguide.com/browse/google-chrome/google--google-chrome-default-settings-users-can-override.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/google-chrome/index.html">Google Chrome</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/google-chrome/index.html">Google Chrome</a> › <a href="../../browse/google-chrome/google.html">Google</a> › <a href="../../browse/google-chrome/google--google-chrome-default-settings-users-can-override.html">Google Chrome - Default Settings (users can override)</a></div>
+<h1>Allow HTTPS-Only Mode to be enabled</h1>
+
+<p><a class="open-link" href="../../apps/google-chrome.html#HttpsOnlyMode_recommended">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>HttpsOnlyMode_recommended</code></td></tr><tr><th>Category</th><td><a href="../../browse/google-chrome/google--google-chrome-default-settings-users-can-override.html">Google › Google Chrome - Default Settings (users can override)</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Google › Google Chrome - Default Settings (users can override)</code><br><code>User Configuration › Policies › Administrative Templates › Google › Google Chrome - Default Settings (users can override)</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>chrome.admx</code> (template version 158.0.8127.89)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Google\Chrome\Recommended</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Google\Chrome\Recommended</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Allow HTTPS-Only Mode to be enabled</td><td><code>HttpsOnlyMode</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;allowed&quot;</code> — Do not restrict users&#x27; HTTPS-Only Mode setting</li><li><code>&quot;disallowed&quot;</code> — Disable HTTPS-Only Mode</li><li><code>&quot;force_enabled&quot;</code> — Enable HTTPS-Only Mode in Strict mode</li><li><code>&quot;force_balanced_enabled&quot;</code> — Enable HTTPS-Only Mode in Balanced Mode</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Allow HTTPS-Only Mode to be enabled
+#   &quot;allowed&quot; = Do not restrict users&#x27; HTTPS-Only Mode setting
+#   &quot;disallowed&quot; = Disable HTTPS-Only Mode
+#   &quot;force_enabled&quot; = Enable HTTPS-Only Mode in Strict mode
+#   &quot;force_balanced_enabled&quot; = Enable HTTPS-Only Mode in Balanced Mode
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome\Recommended&#x27; -ValueName &#x27;HttpsOnlyMode&#x27; -Type String -Value &#x27;allowed&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome\Recommended&#x27; -ValueName &#x27;HttpsOnlyMode&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Google\Chrome\Recommended&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Allow HTTPS-Only Mode to be enabled
+#   &quot;allowed&quot; = Do not restrict users&#x27; HTTPS-Only Mode setting
+#   &quot;disallowed&quot; = Disable HTTPS-Only Mode
+#   &quot;force_enabled&quot; = Enable HTTPS-Only Mode in Strict mode
+#   &quot;force_balanced_enabled&quot; = Enable HTTPS-Only Mode in Balanced Mode
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Google\Chrome\Recommended&#x27; -Name &#x27;HttpsOnlyMode&#x27; -Type String -Value &#x27;allowed&#x27;
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy controls whether users can enable HTTPS-Only Mode (Always Use Secure Connections) in Settings. HTTPS-Only Mode upgrades all navigations to HTTPS.</p>
+<p>If this setting is not set or set to &quot;allowed&quot;, users will be allowed to enable HTTPS-Only Mode.</p>
+<p>If this setting is set to &quot;disallowed&quot;, HTTPS-Only Mode will be disabled.</p>
+<p>If this setting is set to &quot;force_enabled&quot;, HTTPS-Only Mode will be enabled in Strict mode.</p>
+<p>If this setting is set to &quot;force_balanced_enabled&quot;, HTTPS-Only Mode will be enabled in Balanced mode.</p>
+<p>&quot;force_enabled&quot; is supported from M112 onwards, &quot;force_balanced_enabled&quot; is supported from M129 onwards.</p>
+<p>&quot;force_enabled&quot; and &quot;force_balanced_enabled&quot; can be recommended to users too.<br>HTTPS-Only Mode will be set Strict or Balanced initially but users are allowed to<br>change it.</p>
+<p>If you set this policy to a value that is not supported by the version of Chrome that receives the policy, Chrome will default to the allowed setting.</p>
+<p>The separate HttpAllowlist policy<br>can be used to exempt specific hostnames or hostname patterns from being<br>upgraded to HTTPS by this feature.</p>
+<p>Example value: disallowed</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/HttpsOnlyMode_recommended.html">Allow HTTPS-Only Mode to be enabled</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Google Chrome</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Google\Chrome\Recommended</td><td>HKLM\Software\Policies\BraveSoftware\Brave\Recommended</td></tr><tr class=""><th>Value name</th><td>HttpsOnlyMode</td><td>HttpsOnlyMode</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>&quot;allowed&quot; (Do not restrict users&#x27; HTTPS-Only Mode setting), &quot;disallowed&quot; (Disable HTTPS-Only Mode), &quot;force_enabled&quot; (Enable HTTPS-Only Mode in Strict mode), &quot;force_balanced_enabled&quot; (Enable HTTPS-Only Mode in Balanced Mode)</td><td>&quot;allowed&quot; (Do not restrict users&#x27; HTTPS-Only Mode setting), &quot;disallowed&quot; (Disable HTTPS-Only Mode), &quot;force_enabled&quot; (Enable HTTPS-Only Mode in Strict mode), &quot;force_balanced_enabled&quot; (Enable HTTPS-Only Mode in Balanced Mode)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Microsoft Edge</h2><p>This policy exists under the same name in Microsoft Edge: <a href="../edge/HttpsOnlyMode_recommended.html">Allow HTTPS-Only Mode to be enabled</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Google Chrome</th><th>Microsoft Edge</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Google\Chrome\Recommended</td><td>HKLM\Software\Policies\Microsoft\Edge\Recommended</td></tr><tr class=""><th>Value name</th><td>HttpsOnlyMode</td><td>HttpsOnlyMode</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>&quot;allowed&quot; (Do not restrict users&#x27; HTTPS-Only Mode setting), &quot;disallowed&quot; (Disable HTTPS-Only Mode), &quot;force_enabled&quot; (Enable HTTPS-Only Mode in Strict mode), &quot;force_balanced_enabled&quot; (Enable HTTPS-Only Mode in Balanced Mode)</td><td>&quot;allowed&quot; (Don&#x27;t restrict users&#x27; HTTPS-Only Mode setting), &quot;disallowed&quot; (Disable HTTPS-Only Mode), &quot;force_enabled&quot; (Force enable HTTPS-Only Mode in Strict mode), &quot;force_balanced_enabled&quot; (Force enable HTTPS-Only Mode in Balanced Mode)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Edge version 140, Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="DefaultSearchProviderContextMenuAccessAllowed_recommended.html">Allow default search provider context menu search access</a><div class="snip">Enables the use of a default search provider on the context menu. If you set this policy to disabled the sear…</div></li><li><a href="DownloadRestrictions_recommended.html">Allow download restrictions</a><div class="snip">Setting the policy means users can&#x27;t bypass download security decisions. There are many types of download war…</div></li><li><a href="DomainReliabilityAllowed_recommended.html">Allow reporting of domain reliability related data</a><div class="snip">If this policy is set false, domain reliability diagnostic data reporting is disabled and no data is sent to…</div></li><li><a href="AlwaysOpenPdfExternally_recommended.html">Always Open PDF files externally</a><div class="snip">Setting the policy to Enabled turns the internal PDF viewer off in Google Chrome, treats PDF files as a downl…</div></li><li><a href="ApplicationLocaleValue_recommended.html">Application locale</a><div class="snip">Setting the policy specifies the locale Google Chrome uses. Turning it off or leaving it unset means the loca…</div></li><li><a href="BlockThirdPartyCookies_recommended.html">Block third party cookies</a><div class="snip">Setting the policy to Enabled prevents webpage elements that aren&#x27;t from the domain that&#x27;s in the browser&#x27;s a…</div></li></ul><p>All 25 policies in <a href="../../browse/google-chrome/google--google-chrome-default-settings-users-can-override.html">Google Chrome - Default Settings (users can override)</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

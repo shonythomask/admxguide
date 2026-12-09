@@ -1,60 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Configure cookies | ADMX Guide</title>
-
-<meta name="description" content="Configure cookies ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Configure cookies | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Control whether websites can create cookies on the user&#x27;s device. This policy is all or nothing - you can let all websites create cookies, or no websites…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/DefaultCookiesSetting.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configure cookies | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Control whether websites can create cookies on the user&#x27;s device. This policy is all or nothing - you can let all websites create cookies, or no websites…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/DefaultCookiesSetting.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configure cookies | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Configure cookies | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configure cookies", "description": "Control whether websites can create cookies on the user's device. This policy is all or nothing - you can let all websites create cookies, or no websites…", "url": "https://admxguide.com/policies/edge/DefaultCookiesSetting.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Content settings", "item": "https://admxguide.com/browse/edge/microsoft-edge--content-settings.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge--content-settings.html">Content settings</a></div>
 <h1>Configure cookies</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#DefaultCookiesSetting">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>DefaultCookiesSetting</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge--content-settings.html">Microsoft Edge › Content settings</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge › Content settings</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge › Content settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Configure cookies</td><td><code>DefaultCookiesSetting</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>1</code> — Let all sites create cookies</li><li><code>2</code> — Don&#x27;t let any site create cookies</li><li><code>4</code> — Keep cookies for the duration of the session, except ones listed in &quot;SaveCookiesOnExit&quot;</li></ul></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge > Content settings</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Configure cookies
+#   1 = Let all sites create cookies
+#   2 = Don&#x27;t let any site create cookies
+#   4 = Keep cookies for the duration of the session, except ones listed in &quot;SaveCookiesOnExit&quot;
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;DefaultCookiesSetting&#x27; -Type DWord -Value 1
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;DefaultCookiesSetting&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Configure cookies
+#   1 = Let all sites create cookies
+#   2 = Don&#x27;t let any site create cookies
+#   4 = Keep cookies for the duration of the session, except ones listed in &quot;SaveCookiesOnExit&quot;
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;DefaultCookiesSetting&#x27; -Type DWord -Value 1
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>Control whether websites can create cookies on the user's device. This policy is all or nothing - you can let all websites create cookies, or no websites create cookies. You can't use this policy to enable cookies from specific websites.
-
-Set the policy to 'SessionOnly' to clear cookies when the session closes.
-
-If you don't configure this policy, the default 'AllowCookies' is used, and users can change this setting in Microsoft Edge Settings. (If you don't want users to be able to change this setting, set the policy.)
-
-Policy options mapping:
-
-* AllowCookies (1) = Let all sites create cookies
-
-* BlockCookies (2) = Don't let any site create cookies
-
-* SessionOnly (4) = Keep cookies for the duration of the session, except ones listed in 'SaveCookiesOnExit' (Save cookies when Microsoft Edge closes)
-
-Use the preceding information when configuring this policy.</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Control whether websites can create cookies on the user&#x27;s device. This policy is all or nothing - you can let all websites create cookies, or no websites create cookies. You can&#x27;t use this policy to enable cookies from specific websites.</p>
+<p>Set the policy to &#x27;SessionOnly&#x27; to clear cookies when the session closes.</p>
+<p>If you don&#x27;t configure this policy, the default &#x27;AllowCookies&#x27; is used, and users can change this setting in Microsoft Edge Settings. (If you don&#x27;t want users to be able to change this setting, set the policy.)</p>
+<p>Policy options mapping:</p>
+<p>* AllowCookies (1) = Let all sites create cookies</p>
+<p>* BlockCookies (2) = Don&#x27;t let any site create cookies</p>
+<p>* SessionOnly (4) = Keep cookies for the duration of the session, except ones listed in &#x27;SaveCookiesOnExit&#x27; (Save cookies when Microsoft Edge closes)</p>
+<p>Use the preceding information when configuring this policy.</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/DefaultCookiesSetting.html">Default cookies setting</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Configure cookies</td><td>Default cookies setting</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>DefaultCookiesSetting</td><td>DefaultCookiesSetting</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>1 (Let all sites create cookies), 2 (Don&#x27;t let any site create cookies), 4 (Keep cookies for the duration of the session, except ones listed in &quot;SaveCookiesOnExit&quot;)</td><td>1 (Allow all sites to set local data), 2 (Do not allow any site to set local data), 4 (Keep cookies for the duration of the session)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/DefaultCookiesSetting.html">Default cookies setting</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Configure cookies</td><td>Default cookies setting</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>DefaultCookiesSetting</td><td>DefaultCookiesSetting</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>1 (Let all sites create cookies), 2 (Don&#x27;t let any site create cookies), 4 (Keep cookies for the duration of the session, except ones listed in &quot;SaveCookiesOnExit&quot;)</td><td>1 (Allow all sites to set local data), 2 (Do not allow any site to set local data), 4 (Keep cookies for the duration of the session)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="WebUsbBlockedForUrls.html">Block WebUSB on specific sites</a><div class="snip">Define a list of sites, based on URL patterns, that can&#x27;t ask the user to grant them access to a USB device.…</div></li><li><a href="WindowManagementBlockedForUrls.html">Block Window Management permission on specified sites</a><div class="snip">Lets you configure a list of site URL patterns that specify sites which can automatically deny the window man…</div></li><li><a href="FileSystemWriteBlockedForUrls.html">Block write access to files and directories on these sites</a><div class="snip">If you set this policy, you can list the URL patterns that specify which sites can&#x27;t ask users to grant them…</div></li><li><a href="SpotlightExperiencesAndRecommendationsEnabled.html">Choose whether users can receive customized background images and text, suggestions, notifications, and tips for Microsoft services</a><div class="snip">Choose whether users can receive customized background images and text, suggestions, notifications, and tips…</div></li><li><a href="DefaultInsecureContentSetting.html">Control use of insecure content exceptions</a><div class="snip">Allows you to set whether users can add exceptions to allow mixed content for specific sites. This policy can…</div></li><li><a href="DefaultJavaScriptJitSetting.html">Control use of JavaScript JIT</a><div class="snip">Allows you to set whether Microsoft Edge runs the v8 JavaScript engine with JIT (Just In Time) compiler enabl…</div></li><li><a href="DefaultJavaScriptOptimizerSetting.html">Control use of JavaScript optimizers</a><div class="snip">Allows you to set whether Microsoft Edge will run the v8 JavaScript engine with more advanced JavaScript opti…</div></li><li><a href="DefaultFileSystemReadGuardSetting.html">Control use of the File System API for reading</a><div class="snip">If you set this policy to 3, websites can ask for read access to the host operating system&#x27;s filesystem using…</div></li></ul><p>All 75 policies in <a href="../../browse/edge/microsoft-edge--content-settings.html">Content settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

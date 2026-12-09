@@ -1,119 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Configure list of force-installed Web Apps | ADMX Guide</title>
-
-<meta name="description" content="Configure list of force-installed Web Apps ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Configure list of force-installed Web Apps | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Setting the policy specifies a list of web apps that install silently, without user interaction. Users can&#x27;t turn off the policy or uninstall these web ap…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/WebAppInstallForceList.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configure list of force-installed Web Apps | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Setting the policy specifies a list of web apps that install silently, without user interaction. Users can&#x27;t turn off the policy or uninstall these web ap…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/WebAppInstallForceList.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configure list of force-installed Web Apps | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Configure list of force-installed Web Apps | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configure list of force-installed Web Apps", "description": "Setting the policy specifies a list of web apps that install silently, without user interaction. Users can't turn off the policy or uninstall these web ap…", "url": "https://admxguide.com/policies/edge/WebAppInstallForceList.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Configure list of force-installed Web Apps</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#WebAppInstallForceList">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>WebAppInstallForceList</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 80, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Configure list of force-installed Web Apps</td><td><code>WebAppInstallForceList</code></td><td><span class="vtype">REG_SZ</span></td><td>Text, max length 1000000</td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Configure list of force-installed Web Apps (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;WebAppInstallForceList&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;WebAppInstallForceList&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Configure list of force-installed Web Apps (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;WebAppInstallForceList&#x27; -Type String -Value &#x27;your value&#x27;
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>Setting the policy specifies a list of web apps that install silently, without user interaction.  Users can't turn off the policy or uninstall these web apps.
-
-Each list item of the policy is an object with a mandatory member:
-url (the URL of the web app to install)
-
-and 6 optional members:
-- default_launch_container
-(for how the web app opens—a new tab is the default)
-
-- create_desktop_shortcut
-(True if you want to create Linux and
-Microsoft Windows desktop shortcuts).
-
-- fallback_app_name
-(Starting with Microsoft Edge version 90,
-lets you permanently override the app name if it is not a Progressive Web App (PWA)
-or temporarily override the app name if authentication is required before
-installation can be completed. If both
-custom_name and
-fallback_app_name are provided,
-the latter will be ignored.)
-
-- custom_name
-(Starting with Microsoft Edge version 112
-on all desktop platforms, lets you permanently override the app name for all
-web apps and PWAs.)
-
-- custom_icon
-(Starting with Microsoft Edge version 112
-on all desktop platforms, lets you to override the app icon of installed apps.
-The icons have to be square, maximal 1 MB in size, and in one of the following formats:
-jpeg, png, gif, webp, ico. The hash value has to be the SHA256 hash of the icon file.
-The url should be accessible without authentication to
-ensure the icon can be used upon app installation.)
-
-- install_as_shortcut
-(Starting with Microsoft Edge
-version 107). If enabled, the given url will be installed as a shortcut,
-as if done via the "Create Shortcut..." option in the desktop browser GUI.
-Note that when installed as a shortcut it won't be updated if the manifest in url changes.
-If disabled or unset, the web app at the given url will be installed normally.
-(This is not currently supported in Microsoft Edge.)
-
-Example value:
-
-[
-  {
-    "create_desktop_shortcut": true,
-    "default_launch_container": "window",
-    "url": "https://www.contoso.com/maps"
-  },
-  {
-    "default_launch_container": "tab",
-    "url": "https://app.contoso.edu"
-  },
-  {
-    "default_launch_container": "window",
-    "fallback_app_name": "Editor",
-    "url": "https://app.contoso.edu/editor"
-  },
-  {
-    "custom_name": "Spreadsheets",
-    "default_launch_container": "window",
-    "install_as_shortcut": true,
-    "url": "https://app.contoso.edu/sheets"
-  },
-  {
-    "custom_icon": {
-      "hash": "c28f469c450e9ab2b86ea47038d2b324c6ad3b1e9a4bd8960da13214afd0ca38",
-      "url": "https://mydomain.example.com/sunny_icon.png"
-    },
-    "url": "https://weather.example.com"
-  }
-]</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Setting the policy specifies a list of web apps that install silently, without user interaction. Users can&#x27;t turn off the policy or uninstall these web apps.</p>
+<p>Each list item of the policy is an object with a mandatory member:<br>url (the URL of the web app to install)</p>
+<p>and 6 optional members:<br>- default_launch_container<br>(for how the web app opens—a new tab is the default)</p>
+<p>- create_desktop_shortcut<br>(True if you want to create Linux and<br>Microsoft Windows desktop shortcuts).</p>
+<p>- fallback_app_name<br>(Starting with Microsoft Edge version 90,<br>you can permanently override the app name if it&#x27;s not a Progressive Web App (PWA)<br>or you can temporarily override the app name if authentication is required before<br>installation can be completed. If both<br>custom_name and<br>fallback_app_name are provided,<br>the latter is ignored.)</p>
+<p>- custom_name<br>(Starting with Microsoft Edge version 112<br>on all desktop platforms, you can permanently override the app name for all<br>web apps and PWAs.)</p>
+<p>- custom_icon<br>(Starting with Microsoft Edge version 112<br>on all desktop platforms, you can override the app icon of installed apps.<br>The icons have to be square, maximal 1 MB in size, and in one of the following formats:<br>jpeg, png, gif, webp, ico. The hash value has to be the SHA256 hash of the icon file.<br>The url should be accessible without authentication to<br>ensure that the icon can be used upon app installation.)</p>
+<p>- install_as_shortcut<br>(Starting with Microsoft Edge<br>version 107). If enabled, the given url is installed as a shortcut,<br>as if done via the &quot;Create Shortcut...&quot; option in the desktop browser GUI.<br>When installed as a shortcut, it won&#x27;t be updated if the manifest in url changes.<br>If disabled or unset, the web app at the given url is installed normally.<br>(This isn&#x27;t currently supported in Microsoft Edge.)</p>
+<p>The &#x27;WebAppInstallByUserEnabled&#x27; policy doesn&#x27;t affect this policy. Web apps specified by this policy are installed regardless of the &#x27;WebAppInstallByUserEnabled&#x27; policy setting.</p>
+<p>Example value:</p>
+<p>[<br>  {<br>    &quot;create_desktop_shortcut&quot;: true,<br>    &quot;default_launch_container&quot;: &quot;window&quot;,<br>    &quot;url&quot;: &quot;https://www.contoso.com/maps&quot;<br>  },<br>  {<br>    &quot;default_launch_container&quot;: &quot;tab&quot;,<br>    &quot;url&quot;: &quot;https://app.contoso.edu&quot;<br>  },<br>  {<br>    &quot;default_launch_container&quot;: &quot;window&quot;,<br>    &quot;fallback_app_name&quot;: &quot;Editor&quot;,<br>    &quot;url&quot;: &quot;https://app.contoso.edu/editor&quot;<br>  },<br>  {<br>    &quot;custom_name&quot;: &quot;Spreadsheets&quot;,<br>    &quot;default_launch_container&quot;: &quot;window&quot;,<br>    &quot;install_as_shortcut&quot;: true,<br>    &quot;url&quot;: &quot;https://app.contoso.edu/sheets&quot;<br>  },<br>  {<br>    &quot;custom_icon&quot;: {<br>      &quot;hash&quot;: &quot;c28f469c450e9ab2b86ea47038d2b324c6ad3b1e9a4bd8960da13214afd0ca38&quot;,<br>      &quot;url&quot;: &quot;https://mydomain.example.com/sunny_icon.png&quot;<br>    },<br>    &quot;url&quot;: &quot;https://weather.example.com&quot;<br>  }<br>]</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/WebAppInstallForceList.html">Configure list of force-installed Web Apps</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>WebAppInstallForceList</td><td>WebAppInstallForceList</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: text box</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 80, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/WebAppInstallForceList.html">Configure list of force-installed Web Apps</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>WebAppInstallForceList</td><td>WebAppInstallForceList</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: text box</td><td>Setting with options: text box</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 80, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="InternetExplorerIntegrationSiteListRefreshInterval.html">Configure how frequently the Enterprise Mode Site List is refreshed</a><div class="snip">This setting lets you specify a custom refresh interval for the Enterprise Mode Site List. The refresh interv…</div></li><li><a href="AdsTransparencyEnabled.html">Configure if the ads transparency feature is enabled</a><div class="snip">Lets you decide whether the ads transparency feature is enabled. This behavior only applies to the &quot;balanced&quot;…</div></li><li><a href="InPrivateModeAvailability.html">Configure InPrivate mode availability</a><div class="snip">Specifies whether the user can open pages in InPrivate mode in Microsoft Edge. If you don&#x27;t configure this po…</div></li><li><a href="InternetExplorerIntegrationLevel.html">Configure Internet Explorer integration</a><div class="snip">For guidance about configuring the optimal experience for Internet Explorer mode see https://go.microsoft.com…</div></li><li><a href="ConfigureOnlineTextToSpeech.html">Configure Online Text To Speech</a><div class="snip">Set whether the browser can apply Online Text to Speech voice fonts, part of Azure Cognitive Services. These…</div></li><li><a href="RelatedMatchesCloudServiceEnabled.html">Configure Related Matches in Find on Page (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 134. Specifies how the user receives…</div></li><li><a href="InternetExplorerIntegrationCloudUserSitesReporting.html">Configure reporting of IE Mode user list entries to the M365 Admin Center Site Lists app</a><div class="snip">This setting lets you enable reporting of sites that Microsoft Edge users add to their local IE Mode site lis…</div></li><li><a href="InternetExplorerIntegrationCloudNeutralSitesReporting.html">Configure reporting of potentially misconfigured neutral site URLs to the M365 Admin Center Site Lists app</a><div class="snip">This setting lets you enable reporting of sites that need to be configured as a neutral site on the Enterpris…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

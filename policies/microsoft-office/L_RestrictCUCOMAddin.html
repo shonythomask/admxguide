@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Block loading of COM/VSTO add-ins registered in HKCU | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting controls whether COM/VSTO add-ins registered only in HKEY_CURRENT_USER (HKCU) are blocked from loading. Standard users can install add…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_RestrictCUCOMAddin.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Block loading of COM/VSTO add-ins registered in HKCU | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting controls whether COM/VSTO add-ins registered only in HKEY_CURRENT_USER (HKCU) are blocked from loading. Standard users can install add…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_RestrictCUCOMAddin.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Block loading of COM/VSTO add-ins registered in HKCU | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Block loading of COM/VSTO add-ins registered in HKCU | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Block loading of COM/VSTO add-ins registered in HKCU", "description": "This policy setting controls whether COM/VSTO add-ins registered only in HKEY_CURRENT_USER (HKCU) are blocked from loading. Standard users can install add…", "url": "https://admxguide.com/policies/microsoft-office/L_RestrictCUCOMAddin.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Security Settings", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--security-settings.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016.html">Microsoft Office 2016</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--security-settings.html">Security Settings</a></div>
+<h1>Block loading of COM/VSTO add-ins registered in HKCU</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_RestrictCUCOMAddin">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_RestrictCUCOMAddin</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016--security-settings.html">Microsoft Office 2016 › Security Settings</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Office 2016 › Security Settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows 10 0</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\common\security</code></td></tr><tr><th>Value name</th><td><code>restrictcucomaddin</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\common\security]
+&quot;restrictcucomaddin&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\common\security]
+&quot;restrictcucomaddin&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\security&#x27; -ValueName &#x27;restrictcucomaddin&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\security&#x27; -ValueName &#x27;restrictcucomaddin&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common\security&#x27; -ValueName &#x27;restrictcucomaddin&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\security&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\security&#x27; -Name &#x27;restrictcucomaddin&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common\security&#x27; -Name &#x27;restrictcucomaddin&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting controls whether COM/VSTO add-ins registered only in HKEY_CURRENT_USER (HKCU) are blocked from loading.</p>
+<p>Standard users can install add-ins through ClickOnce deployment or the Office Add-ins settings, which typically register add-ins in HKCU rather than HKEY_LOCAL_MACHINE (HKLM).</p>
+<p>If you enable this policy setting, all COM/VSTO add-ins registered only in HKCU will be blocked from loading, preventing users from running add-ins they have installed without administrator privileges.</p>
+<p>If you disable or don&#x27;t configure this policy setting, COM/VSTO add-ins registered in HKCU are allowed to load normally.</p>
+<p>Note: Add-ins registered in HKLM (typically installed by administrators) are not affected by this policy setting.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_AutomationSecurity.html">Automation Security</a><div class="snip">This policy setting controls whether macros can run in an Office 2016 application that is opened programmatic…</div></li><li><a href="L_BlockedExtensions.html">Block additional file extensions for OLE embedding</a><div class="snip">This policy setting only applies to subscription versions of Office, such as Microsoft 365 Apps for enterpris…</div></li><li><a href="L_BlockMOTWMacroInTrustedOrSigned.html">Block all internet macros (ignore trusted locations or publishers)</a><div class="snip">This policy setting removes the trusted location and trusted publisher exceptions for files downloaded from t…</div></li><li><a href="L_BlockInsecureProtocols.html">Block Insecure Protocols</a><div class="snip">This policy setting allows you to control which protocols can be used when opening documents in Microsoft 365…</div></li><li><a href="L_BlockOLEGraph.html">Block OLE Graph</a><div class="snip">This policy setting allows you to control whether Object Linking and Embedding (OLE) Graph functionality runs…</div></li><li><a href="L_BlockOrgChart.html">Block OrgChart</a><div class="snip">This policy setting allows you to control whether Organization Chart (OrgChart) Add-in for Microsoft Office p…</div></li><li><a href="L_CheckActiveXObjects.html">Check ActiveX objects</a><div class="snip">This policy setting determines whether Office checks that an ActiveX object is properly categorized before lo…</div></li><li><a href="L_CheckExcelRTDServers.html">Check Excel RTD servers</a><div class="snip">This policy setting determines whether Office checks that a RealTimeData (RTD) is properly categorized before…</div></li></ul><p>All 50 policies in <a href="../../browse/microsoft-office/microsoft-office-2016--security-settings.html">Security Settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

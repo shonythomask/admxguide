@@ -1,62 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Specify uninstall behavior for Microsoft Edge | ADMX Guide</title>
-
-<meta name="description" content="Specify uninstall behavior for Microsoft Edge ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Specify uninstall behavior for Microsoft Edge | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="You can specify whether Microsoft Edge (stable channel) is uninstalled, or is blocked from being uninstalled, on domain-joined devices in the European Eco…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/Pol_UninstallEdgeMicrosoftEdge.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Specify uninstall behavior for Microsoft Edge | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="You can specify whether Microsoft Edge (stable channel) is uninstalled, or is blocked from being uninstalled, on domain-joined devices in the European Eco…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/Pol_UninstallEdgeMicrosoftEdge.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Specify uninstall behavior for Microsoft Edge | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Specify uninstall behavior for Microsoft Edge | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Specify uninstall behavior for Microsoft Edge", "description": "You can specify whether Microsoft Edge (stable channel) is uninstalled, or is blocked from being uninstalled, on domain-joined devices in the European Eco…", "url": "https://admxguide.com/policies/edge/Pol_UninstallEdgeMicrosoftEdge.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Edge Update", "item": "https://admxguide.com/browse/edge/microsoft-edge-update.html"}, {"@type": "ListItem", "position": 4, "name": "Applications", "item": "https://admxguide.com/browse/edge/microsoft-edge-update--applications.html"}, {"@type": "ListItem", "position": 5, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/microsoft-edge-update--applications--microsoft-edge.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a> › <a href="../../browse/edge/microsoft-edge-update.html">Microsoft Edge Update</a> › <a href="../../browse/edge/microsoft-edge-update--applications.html">Applications</a> › <a href="../../browse/edge/microsoft-edge-update--applications--microsoft-edge.html">Microsoft Edge</a></div>
 <h1>Specify uninstall behavior for Microsoft Edge</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#Pol_UninstallEdgeMicrosoftEdge">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>Pol_UninstallEdgeMicrosoftEdge</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge-update--applications--microsoft-edge.html">Microsoft Edge Update › Applications › Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge Update › Applications › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge Update 1.3.193.5 and later</td></tr><tr><th>Source</th><td><code>msedgeupdate.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\EdgeUpdate</code></td></tr><tr><th>Value name</th><td><code>Uninstall{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062}</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>—</code></td></tr><tr><th>Disabled value</th><td><code>—</code></td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Part_UninstallEdgePolicy</td><td><code>Uninstall{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062}</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>1</code> — Enabled</li><li><code>2</code> — Enabled and delete user data</li><li><code>3</code> — Disabled</li><li><code>0</code> — Not Configured</li></ul></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge Update > Applications > Microsoft Edge</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Part_UninstallEdgePolicy
+#   1 = Enabled
+#   2 = Enabled and delete user data
+#   3 = Disabled
+#   0 = Not Configured
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\EdgeUpdate&#x27; -ValueName &#x27;Uninstall{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062}&#x27; -Type DWord -Value 1
 
-<p>Machine</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\EdgeUpdate&#x27; -ValueName &#x27;Uninstall{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062}&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\EdgeUpdate&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Part_UninstallEdgePolicy
+#   1 = Enabled
+#   2 = Enabled and delete user data
+#   3 = Disabled
+#   0 = Not Configured
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\EdgeUpdate&#x27; -Name &#x27;Uninstall{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062}&#x27; -Type DWord -Value 1
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>You can specify whether Microsoft Edge (stable channel) is uninstalled, or is blocked from being uninstalled, on domain-joined devices in the European Economic Area (EEA).</p>
+<p>If this policy is set to &#x27;Enabled&#x27;, Microsoft Edge will be automatically uninstalled on all devices in the EEA where this policy is deployed. User data will be kept on the device. Microsoft Edge will be uninstalled the next time Microsoft Edge Update automatically checks for updates. If Microsoft Edge is uninstalled from the devices, applications, widgets (for example, News, Search, and Weather) or any other Progressive Web Applications (PWAs) that depend on Microsoft Edge will no longer be available.</p>
+<p>If this policy is set to &#x27;Enabled and delete user data&#x27; (Setting &#x27;2&#x27;), Microsoft Edge will be automatically uninstalled on all devices in the EEA where this policy is deployed, and user data will be deleted from the device.</p>
+<p>If this policy is set to &#x27;Disabled&#x27; (Setting &#x27;3&#x27;), all users in the EEA are prevented from uninstalling Microsoft Edge where this policy is deployed.</p>
+<p>If the policy is &#x27;Not configured&#x27; (default setting), a user&#x27;s Windows region setting determines whether they can uninstall Microsoft Edge on a domain-joined device. Only users in EEA countries will be able to uninstall Microsoft Edge if they choose to do so. Users outside of this area will not be able to uninstall Microsoft Edge.</p>
+<p>This policy is available only on Home, Pro, Pro Education, Pro for Workstations, Enterprise, Education, and Enterprise multi-session editions of Windows 10 22H2 and Windows 11 23H2 and later versions.</p>
+<p>This policy is available only on Windows instances that are joined to a Microsoft® Active Directory® domain.</p>
+<p>If Microsoft Edge needs to be reinstalled:<br>- You can set the &#x27;Install&#x27; Policy to Force Installs (Machine-Wide) to reinstall Microsoft Edge.<br>- If you set the Install policy to Force Installs (Machine-Wide), and also set the Uninstall policy to Enabled, the Force Installs (Machine-Wide) policy will override the Uninstall policy.</p></div>
 
-<p>HKLM\Software\Policies\Microsoft\EdgeUpdate</p>
-
-<h3>Description</h3>
-
-<p>You can specify whether Microsoft Edge (stable channel) is uninstalled, or is blocked from being uninstalled, on domain-joined devices in the European Economic Area (EEA).
-
-If this policy is set to 'Enabled', Microsoft Edge will be automatically uninstalled on all devices in the EEA where this policy is deployed. User data will be kept on the device. Microsoft Edge will be uninstalled the next time Microsoft Edge Update automatically checks for updates. If Microsoft Edge is uninstalled from the devices, applications, widgets (for example, News, Search, and Weather) or any other Progressive Web Applications (PWAs) that depend on Microsoft Edge will no longer be available.
-
-If this policy is set to 'Enabled and delete user data' (Setting '2'), Microsoft Edge will be automatically uninstalled on all devices in the EEA where this policy is deployed, and user data will be deleted from the device.
-
-If this policy is set to 'Disabled' (Setting '3'), all users in the EEA are prevented from uninstalling Microsoft Edge where this policy is deployed.
-
-If the policy is 'Not configured' (default setting), a user's Windows region setting determines whether they can uninstall Microsoft Edge on a domain-joined device. Only users in EEA countries will be able to uninstall Microsoft Edge if they choose to do so. Users outside of this area will not be able to uninstall Microsoft Edge.
-
-This policy is available only on Home, Pro, Pro Education, Pro for Workstations, Enterprise, Education, and Enterprise multi-session editions of Windows 10 22H2 and Windows 11 23H2 and later versions.
-
-This policy is available only on Windows instances that are joined to a Microsoft® Active Directory® domain.
-
-If Microsoft Edge needs to be reinstalled:
-- You can set the 'Install' Policy to Force Installs (Machine-Wide) to reinstall Microsoft Edge.
-- If you set the Install policy to Force Installs (Machine-Wide), and also set the Uninstall policy to Enabled, the Force Installs (Machine-Wide) policy will override the Uninstall policy.</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="Pol_EdgePreviewEnrollmentTypeMicrosoftEdge.html">Edge preview enrollment type</a><div class="snip">Specifies how a device is enrolled in Edge Preview. This policy is only effective if the TargetChannel policy…</div></li><li><a href="Pol_MeteredUpdatesMicrosoftEdge.html">Let users update on metered connections</a><div class="snip">Specifies whether Microsoft Edge Update will update on connections marked as metered, such as cellular connec…</div></li><li><a href="Pol_RemoveDesktopShortcutMicrosoftEdge.html">Remove Desktop Shortcuts upon update</a><div class="snip">If you set this policy to &quot;Force delete system-level Desktop Shortcuts&quot; (1), any existing system-level Micros…</div></li><li><a href="Pol_RollbackToTargetVersionMicrosoftEdge.html">Rollback to Target version</a><div class="snip">Specifies that Microsoft Edge Update should rollback installations of Microsoft Edge to the version indicated…</div></li><li><a href="Pol_TargetChannelMicrosoftEdge.html">Target Channel override</a><div class="snip">Specifies which Microsoft Edge update channel to use This policy controls which update channel Microsoft Edge…</div></li><li><a href="Pol_TargetVersionPrefixMicrosoftEdge.html">Target version override</a><div class="snip">When this policy is enabled, and auto-update is enabled, Microsoft Edge will be updated to the version specif…</div></li><li><a href="Pol_UpdatePolicyMicrosoftEdge.html">Update policy override</a><div class="snip">Specifies how Microsoft Edge Update handles available updates from Microsoft Edge. If you enable this policy,…</div></li></ul><p>All 11 policies in <a href="../../browse/edge/microsoft-edge-update--applications--microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

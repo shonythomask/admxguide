@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Control when Citrix Workspace attempts to reconnect to existing sessions | Citrix WorkSpace policy | ADMX Guide</title>
+<meta name="description" content="If you enable this policy setting, it controls Citrix Workspace app Reconnect behaviour. Citrix Workspace can look for existing, disconnected sessions via…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/citrix-workspace/Policy_ReconnectMode.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Control when Citrix Workspace attempts to reconnect to existing sessions | Citrix WorkSpace policy | ADMX Guide">
+<meta property="og:description" content="If you enable this policy setting, it controls Citrix Workspace app Reconnect behaviour. Citrix Workspace can look for existing, disconnected sessions via…">
+<meta property="og:url" content="https://admxguide.com/policies/citrix-workspace/Policy_ReconnectMode.html">
+<meta property="og:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Control when Citrix Workspace attempts to reconnect to existing sessions | Citrix WorkSpace policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/citrix-workspace.png">
+<meta name="twitter:image:alt" content="Control when Citrix Workspace attempts to reconnect to existing sessions | Citrix WorkSpace policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Control when Citrix Workspace attempts to reconnect to existing sessions", "description": "If you enable this policy setting, it controls Citrix Workspace app Reconnect behaviour. Citrix Workspace can look for existing, disconnected sessions via…", "url": "https://admxguide.com/policies/citrix-workspace/Policy_ReconnectMode.html", "about": "Citrix WorkSpace", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Citrix WorkSpace", "item": "https://admxguide.com/browse/citrix-workspace/index.html"}, {"@type": "ListItem", "position": 3, "name": "Citrix Components", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components.html"}, {"@type": "ListItem", "position": 4, "name": "Citrix Workspace", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace.html"}, {"@type": "ListItem", "position": 5, "name": "SelfService", "item": "https://admxguide.com/browse/citrix-workspace/citrix-components--citrix-workspace--selfservice.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/citrix-workspace/index.html">Citrix WorkSpace</a> › <a href="../../browse/citrix-workspace/citrix-components.html">Citrix Components</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace.html">Citrix Workspace</a> › <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--selfservice.html">SelfService</a></div>
+<h1>Control when Citrix Workspace attempts to reconnect to existing sessions</h1>
+
+<p><a class="open-link" href="../../apps/citrix-workspace.html#Policy_ReconnectMode">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>Policy_ReconnectMode</code></td></tr><tr><th>Category</th><td><a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--selfservice.html">Citrix Components › Citrix Workspace › SelfService</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Citrix Components › Citrix Workspace › SelfService</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>All Citrix Workspace supported platforms</td></tr><tr><th>Source</th><td><code>receiver.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\SOFTWARE\Policies\Citrix\Dazzle</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Choose the appropriate combination of reconnect conditions.</td><td><code>WSCReconnectMode</code></td><td><span class="vtype">REG_SZ</span></td><td><ul class="opts"><li><code>&quot;0&quot;</code> — Disabled</li><li><code>&quot;1&quot;</code> — Launch</li><li><code>&quot;2&quot;</code> — Refresh</li><li><code>&quot;3&quot;</code> — Launch, Refresh</li><li><code>&quot;4&quot;</code> — Open</li><li><code>&quot;5&quot;</code> — Launch, Open</li><li><code>&quot;6&quot;</code> — Refresh, Open</li><li><code>&quot;7&quot;</code> — Refresh, Open, Launch</li><li><code>&quot;8&quot;</code> — WinLogon</li><li><code>&quot;9&quot;</code> — WinLogon, Launch</li><li><code>&quot;10&quot;</code> — WinLogon, Refresh</li><li><code>&quot;11&quot;</code> — WinLogon, Refresh, Launch</li><li><code>&quot;12&quot;</code> — WinLogon, Open</li><li><code>&quot;13&quot;</code> — WinLogon, Open, Launch</li><li><code>&quot;14&quot;</code> — WinLogon, Open, Refresh</li><li><code>&quot;15&quot;</code> — All Options</li></ul></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Choose the appropriate combination of reconnect conditions.
+#   &quot;0&quot; = Disabled
+#   &quot;1&quot; = Launch
+#   &quot;2&quot; = Refresh
+#   &quot;3&quot; = Launch, Refresh
+#   &quot;4&quot; = Open
+#   &quot;5&quot; = Launch, Open
+#   &quot;6&quot; = Refresh, Open
+#   &quot;7&quot; = Refresh, Open, Launch
+#   &quot;8&quot; = WinLogon
+#   &quot;9&quot; = WinLogon, Launch
+#   &quot;10&quot; = WinLogon, Refresh
+#   &quot;11&quot; = WinLogon, Refresh, Launch
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\SOFTWARE\Policies\Citrix\Dazzle&#x27; -ValueName &#x27;WSCReconnectMode&#x27; -Type String -Value &#x27;0&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\SOFTWARE\Policies\Citrix\Dazzle&#x27; -ValueName &#x27;WSCReconnectMode&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\SOFTWARE\Policies\Citrix\Dazzle&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Choose the appropriate combination of reconnect conditions.
+#   &quot;0&quot; = Disabled
+#   &quot;1&quot; = Launch
+#   &quot;2&quot; = Refresh
+#   &quot;3&quot; = Launch, Refresh
+#   &quot;4&quot; = Open
+#   &quot;5&quot; = Launch, Open
+#   &quot;6&quot; = Refresh, Open
+#   &quot;7&quot; = Refresh, Open, Launch
+#   &quot;8&quot; = WinLogon
+#   &quot;9&quot; = WinLogon, Launch
+#   &quot;10&quot; = WinLogon, Refresh
+#   &quot;11&quot; = WinLogon, Refresh, Launch
+Set-ItemProperty -Path &#x27;HKLM:\SOFTWARE\Policies\Citrix\Dazzle&#x27; -Name &#x27;WSCReconnectMode&#x27; -Type String -Value &#x27;0&#x27;
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>If you enable this policy setting, it controls Citrix Workspace app Reconnect behaviour.</p>
+<p>Citrix Workspace can look for existing, disconnected sessions via the store and reconnect them to the client. It can do this automatically at various times: </p>
+<p>- Launch : Any time Citrix Workspace app is launched or opened<br>- Refresh : When the Refresh App command is issued in the UI or after logon<br>- Open : When the Citrix Workspace UI is opened<br>- Windows Logon : On First launch </p>
+<p>The default will be at Launch or Refresh. Select the appropriate combination.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="Policy_AddAccounts.html">Allow users to Add/Remove Account</a><div class="snip">Use this policy to give users option to add or remove accounts in NonSelfServiceMode</div></li><li><a href="Policy_PublishSafeContent.html">Allow/Prevent users to publish safe content</a><div class="snip">Use this policy to allow or prevent users to publish safe content.</div></li><li><a href="Policy_PublishUnsafeContent.html">Allow/Prevent users to publish unsafe content</a><div class="snip">Use this policy to allow or prevent users to publish unsafe content.</div></li><li><a href="Policy_DisableAllFTAStubCreation.html">Disable all file type association stub creation</a><div class="snip">When enabled, all stub types are not created by default when an application has a file type association. When…</div></li><li><a href="Policy_EnablePreLaunch.html">Enable application PreLaunch</a><div class="snip">Pre-launch allows the application and desktop sessions to start faster. This is done by launching the resourc…</div></li><li><a href="Policy_EnableDefaultFTA.html">Enable Default FTA</a><div class="snip">Use this option to change the default FTA (File Type Association) settings. By default, this policy is set to…</div></li><li><a href="Policy_EnableFTA.html">Enable FTA</a><div class="snip">Use this option to change the FTA (File Type Association) settings. By default, this policy is set to Not Con…</div></li></ul><p>All 20 policies in <a href="../../browse/citrix-workspace/citrix-components--citrix-workspace--selfservice.html">SelfService</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

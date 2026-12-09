@@ -1,68 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Control where developer tools can be used | ADMX Guide</title>
-
-<meta name="description" content="Control where developer tools can be used ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Control where developer tools can be used | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Controls whether users can access developer tools in Microsoft Edge. This policy also applies to direct Chrome DevTools Protocol (CDP) connections (for ex…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/DeveloperToolsAvailability.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Control where developer tools can be used | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Controls whether users can access developer tools in Microsoft Edge. This policy also applies to direct Chrome DevTools Protocol (CDP) connections (for ex…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/DeveloperToolsAvailability.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Control where developer tools can be used | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Control where developer tools can be used | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Control where developer tools can be used", "description": "Controls whether users can access developer tools in Microsoft Edge. This policy also applies to direct Chrome DevTools Protocol (CDP) connections (for ex…", "url": "https://admxguide.com/policies/edge/DeveloperToolsAvailability.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Control where developer tools can be used</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#DeveloperToolsAvailability">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>DeveloperToolsAvailability</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Control where developer tools can be used</td><td><code>DeveloperToolsAvailability</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — Block Edge DevTools on extensions installed by enterprise policy, allow in other contexts</li><li><code>1</code> — Allow using Edge DevTools</li><li><code>2</code> — Don&#x27;t allow using Edge DevTools</li></ul></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Control where developer tools can be used
+#   0 = Block Edge DevTools on extensions installed by enterprise policy, allow in other contexts
+#   1 = Allow using Edge DevTools
+#   2 = Don&#x27;t allow using Edge DevTools
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;DeveloperToolsAvailability&#x27; -Type DWord -Value 0
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;DeveloperToolsAvailability&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Control where developer tools can be used
+#   0 = Block Edge DevTools on extensions installed by enterprise policy, allow in other contexts
+#   1 = Allow using Edge DevTools
+#   2 = Don&#x27;t allow using Edge DevTools
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;DeveloperToolsAvailability&#x27; -Type DWord -Value 0
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
-
-<h3>Description</h3>
-
-<p>Control where developer tools can be used.
-
-If you set this policy to 'DeveloperToolsDisallowedForForceInstalledExtensions' (the default), users can access the developer tools and the JavaScript console in general, but not in the context of extensions installed by enterprise policy.
-
-If you set this policy to 'DeveloperToolsAllowed', users can access the developer tools and the JavaScript console in all contexts, including extensions installed by enterprise policy.
-
-If you set this policy to 'DeveloperToolsDisallowed', users can't access the developer tools or inspect website elements. Keyboard shortcuts and menu or context menu entries that open the developer tools or the JavaScript Console are disabled.
-
-As of Microsoft Edge version 99, this setting also controls entry points for the 'View page source' feature. If you set this policy to 'DeveloperToolsDisallowed', users cannot access source viewing via keyboard shortcut or the context menu. To fully block source viewing, you must also add 'view-source:*' to the 'URLBlocklist' (Block access to a list of URLs) policy.
-
-As of Microsoft Edge version 119, this setting also controls whether developer mode for Isolated Web Apps can be activated and used.
-
-As of Microsoft Edge version 128, this setting will not control developer mode on extensions page if 'ExtensionDeveloperModeSettings' (Control the availability of developer mode on extensions page) policy is set.
-
-Policy options mapping:
-
-* DeveloperToolsDisallowedForForceInstalledExtensions (0) = Block the developer tools on extensions installed by enterprise policy, allow in other contexts
-
-* DeveloperToolsAllowed (1) = Allow using the developer tools
-
-* DeveloperToolsDisallowed (2) = Don't allow using the developer tools
-
-Use the preceding information when configuring this policy.</p>
-
-</div>
-
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Controls whether users can access developer tools in Microsoft Edge.</p>
+<p>This policy also applies to direct Chrome DevTools Protocol (CDP) connections (for example, connections that use --remote-debugging-port or --remote-debugging-pipe) and CDP connections through the chrome.debugger extension API. The &#x27;RemoteDebuggingAllowed&#x27; (Allow remote debugging) policy controls whether users can use remote debugging. When remote debugging is allowed, this policy still controls which targets can be inspected.</p>
+<p>If you set this policy to &#x27;DeveloperToolsDisallowedForForceInstalledExtensions&#x27; (default), users can access developer tools and the JavaScript console, except in the context of extensions installed by enterprise policy.</p>
+<p>If you set this policy to &#x27;DeveloperToolsAllowed&#x27;, users can access developer tools and the JavaScript console in all contexts, including extensions installed by enterprise policy.</p>
+<p>If you set this policy to &#x27;DeveloperToolsDisallowed&#x27;, users cannot access developer tools or inspect website elements. Keyboard shortcuts, menu options, and context menu entries that open developer tools or the JavaScript console are disabled.</p>
+<p>As of version 99, this policy also controls access to the &#x27;View page source&#x27; feature. If you set this policy to &#x27;DeveloperToolsDisallowed&#x27;, users cannot view page source through keyboard shortcuts or the context menu. To fully block source viewing, add &#x27;view-source:*&#x27; to the &#x27;URLBlocklist&#x27; (Block access to a list of URLs) policy.</p>
+<p>As of version 119, this policy also controls whether developer mode for Isolated Web Apps can be enabled.</p>
+<p>As of version 128, this policy does not control developer mode on the extensions page if the &#x27;ExtensionDeveloperModeSettings&#x27; (Control the availability of developer mode on extensions page) policy is configured.</p>
+<p>The &#x27;DeveloperToolsAvailabilityAllowlist&#x27; (List of URL patterns where developer tools are allowed) and &#x27;DeveloperToolsAvailabilityBlocklist&#x27; (List of URL patterns for which developer tools are blocked) policies take precedence over this policy. Developer tools availability is determined by the first applicable rule below:</p>
+<p>1. If a URL matches a pattern in &#x27;DeveloperToolsAvailabilityAllowlist&#x27;, developer tools are allowed.<br>2. If the allowlist is configured and the blocklist is not, URLs not on the allowlist are blocked.<br>3. If a URL matches a pattern in &#x27;DeveloperToolsAvailabilityBlocklist&#x27;, developer tools are blocked.<br>4. Otherwise, if neither URL-list policy is configured, or if a URL matches neither list, this policy (&#x27;DeveloperToolsAvailability&#x27; (Control where developer tools can be used)) applies as the fallback.</p>
+<p>On Android, this policy controls inspection of targets through remote debugging. It does not enable on-device developer tools.</p>
+<p>Policy options mapping:</p>
+<p>* DeveloperToolsDisallowedForForceInstalledExtensions (0) = Block Edge DevTools on extensions installed by enterprise policy, allow in other contexts</p>
+<p>* DeveloperToolsAllowed (1) = Allow using Edge DevTools</p>
+<p>* DeveloperToolsDisallowed (2) = Don&#x27;t allow using Edge DevTools</p>
+<p>Use the preceding information when configuring this policy.</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/DeveloperToolsAvailability.html">Control where Chrome DevTools can be used</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Control where developer tools can be used</td><td>Control where Chrome DevTools can be used</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>DeveloperToolsAvailability</td><td>DeveloperToolsAvailability</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>0 (Block Edge DevTools on extensions installed by enterprise policy, allow in other contexts), 1 (Allow using Edge DevTools), 2 (Don&#x27;t allow using Edge DevTools)</td><td>0 (Disallow usage of Chrome DevTools on apps and extensions installed by enterprise policy or, since version 114 and if this is a managed user, extensions built into the browser. Allow usage of Chrome DevTools in other contexts), 1 (Allow usage of Chrome DevTools), 2 (Disallow usage of Chrome DevTools)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p><h2>Also in Google Chrome</h2><p>This policy exists under the same name in Google Chrome: <a href="../google-chrome/DeveloperToolsAvailability.html">Control where Chrome DevTools can be used</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Microsoft Edge</th><th>Google Chrome</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Control where developer tools can be used</td><td>Control where Chrome DevTools can be used</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Microsoft\Edge</td><td>HKLM\Software\Policies\Google\Chrome</td></tr><tr class=""><th>Value name</th><td>DeveloperToolsAvailability</td><td>DeveloperToolsAvailability</td></tr><tr class=""><th>Kind of setting</th><td>Setting with options: drop-down</td><td>Setting with options: drop-down</td></tr><tr class=""><th>Allowed values</th><td>0 (Block Edge DevTools on extensions installed by enterprise policy, allow in other contexts), 1 (Allow using Edge DevTools), 2 (Don&#x27;t allow using Edge DevTools)</td><td>0 (Disallow usage of Chrome DevTools on apps and extensions installed by enterprise policy or, since version 114 and if this is a managed user, extensions built into the browser. Allow usage of Chrome DevTools in other contexts), 1 (Allow usage of Chrome DevTools), 2 (Disallow usage of Chrome DevTools)</td></tr><tr class=""><th>Supported on</th><td>Microsoft Edge version 77, Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="SendMouseEventsDisabledFormControlsEnabled.html">Control the new behavior for event dispatching on disabled form controls (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 120. Event dispatching on disabled fo…</div></li><li><a href="UserAgentClientHintsGREASEUpdateEnabled.html">Control the User-Agent Client Hints GREASE Update feature (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 133. The User-Agent GREASE specificat…</div></li><li><a href="HeadlessModeEnabled.html">Control use of the Headless Mode</a><div class="snip">This policy setting lets you decide whether users can launch Microsoft Edge in headless mode. If you enable o…</div></li><li><a href="DefaultSerialGuardSetting.html">Control use of the Serial API</a><div class="snip">Set whether websites can access serial ports. You can completely block access or ask the user each time a web…</div></li><li><a href="OverrideSecurityRestrictionsOnInsecureOrigin.html">Control where security restrictions on insecure origins apply</a><div class="snip">Specifies a list of origins (URLs) or hostname patterns (like &quot;*.contoso.com&quot;) for which security restriction…</div></li><li><a href="WhatsNewPageForEntraProfilesEnabled.html">Control whether an informational webpage for Edge for Business is shown in the new tab after major browser updates</a><div class="snip">Starting in Microsoft Edge version 145, users with Microsoft Entra ID profiles will see an informational page…</div></li><li><a href="Microsoft365CopilotChatIconEnabled.html">Control whether Microsoft 365 Copilot Chat shows in the Microsoft Edge for Business toolbar</a><div class="snip">For users in an Entra ID Microsoft Edge profile, this policy controls whether the Microsoft 365 Copilot Chat…</div></li><li><a href="StaticStorageQuotaEnabled.html">Control whether storage quota APIs will return static values</a><div class="snip">Controls how the Storage Quota APIs report the available quota to websites. When enabled, the Storage Quota A…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

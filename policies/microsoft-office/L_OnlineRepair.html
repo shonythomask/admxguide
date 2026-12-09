@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Repair | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting controls whether users can run an online repair for an Office client, such as Microsoft 365 Apps for enterprise, that comes with an Of…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_OnlineRepair.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Online Repair | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting controls whether users can run an online repair for an Office client, such as Microsoft 365 Apps for enterprise, that comes with an Of…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_OnlineRepair.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Online Repair | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Online Repair | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Online Repair", "description": "This policy setting controls whether users can run an online repair for an Office client, such as Microsoft 365 Apps for enterprise, that comes with an Of…", "url": "https://admxguide.com/policies/microsoft-office/L_OnlineRepair.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016 (Machine)", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016-machine.html"}, {"@type": "ListItem", "position": 4, "name": "Updates", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016-machine--updates.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016-machine.html">Microsoft Office 2016 (Machine)</a> › <a href="../../browse/microsoft-office/microsoft-office-2016-machine--updates.html">Updates</a></div>
+<h1>Online Repair</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_OnlineRepair">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_OnlineRepair</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016-machine--updates.html">Microsoft Office 2016 (Machine) › Updates</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Office 2016 (Machine) › Updates</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\software\policies\microsoft\office\16.0\common\officeupdate</code></td></tr><tr><th>Value name</th><td><code>onlinerepair</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Use Office CDN (if needed)</td><td><code>fallbacktocdn</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>Location of Office Deployment Tool:</td><td><code>localodtpath</code></td><td><span class="vtype">REG_SZ</span></td><td>Text</td></tr></tbody></table>
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\software\policies\microsoft\office\16.0\common\officeupdate]
+&quot;onlinerepair&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\software\policies\microsoft\office\16.0\common\officeupdate]
+&quot;onlinerepair&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -ValueName &#x27;onlinerepair&#x27; -Type DWord -Value 1
+# Use Office CDN (if needed) (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -ValueName &#x27;fallbacktocdn&#x27; -Type DWord -Value 1
+# Location of Office Deployment Tool: (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -ValueName &#x27;localodtpath&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -ValueName &#x27;onlinerepair&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -ValueName &#x27;onlinerepair&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -ValueName &#x27;fallbacktocdn&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -ValueName &#x27;localodtpath&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -Name &#x27;onlinerepair&#x27; -Type DWord -Value 1
+# Use Office CDN (if needed) (checked)
+Set-ItemProperty -Path &#x27;HKLM:\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -Name &#x27;fallbacktocdn&#x27; -Type DWord -Value 1
+# Location of Office Deployment Tool: (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKLM:\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -Name &#x27;localodtpath&#x27; -Type String -Value &#x27;your value&#x27;
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\software\policies\microsoft\office\16.0\common\officeupdate&#x27; -Name &#x27;onlinerepair&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting controls whether users can run an online repair for an Office client, such as Microsoft 365 Apps for enterprise, that comes with an Office 365 or Microsoft 365 plan. You can also control whether the online repair only uses a local source and doesn&#x27;t use the Office Content Delivery Network (CDN) on the Internet.</p>
+<p>Note: Users must have administrative privileges on the local computer to run an online repair.</p>
+<p>If you enable or don&#x27;t configure this policy setting, users can run an online repair from &quot;Programs and Features&quot; or &quot;Add/Remove Programs&quot; in Control Panel.</p>
+<p>The online repair downloads and reinstalls Office from the Office CDN or from a local source, such a network share, depending on how Office is configured to get updates. If you aren&#x27;t using the Office CDN, the local source must contain all the required files, including language files, to perform the repair.</p>
+<p>Select &quot;Use Office CDN (if needed)&quot; if you want to use the Office CDN as an alternative location for the repair if the local source isn&#x27;t available or doesn&#x27;t contain all the necessary files.</p>
+<p>You can also use a local copy of the Office Deployment Tool (setup.exe) for the repair by entering a local path for the Office Deployment Tool. This path can be a network share. If setup.exe can&#x27;t be found in the local path specified, and &quot;Use Office CDN (if needed)&quot; is selected, then the online repair downloads a copy of setup.exe from the Office CDN. Otherwise, the online repair will fail.</p>
+<p>The repair maintains all configuration settings, including products, languages, excluded applications, and update settings.</p>
+<p>If you disable this policy setting, users can&#x27;t run an online repair, but they can still run a quick repair.</p>
+<p>Note: This policy setting only applies to subscription versions of Office, such as Microsoft 365 Apps for enterprise, and to subscription versions of Project and Visio.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_HideEnableDisableUpdates.html">Hide option to enable or disable updates</a><div class="snip">This policy setting allows you to hide the user interface (UI) options to enable or disable Office automatic…</div></li><li><a href="L_HideUpdateNotifications.html">Hide Update Notifications</a><div class="snip">This policy setting allows you to hide notifications to users that updates to Office are available. When auto…</div></li><li><a href="L_OfficeMgmtCOM.html">Management of Microsoft 365 Apps for enterprise</a><div class="snip">This policy setting enables programmatic control of Microsoft 365 Apps for enterprise. If you enable this pol…</div></li><li><a href="L_MaxStaleDays.html">Maximum days of stale Office allowed before Windows Update remediation</a><div class="snip">This policy setting controls the maximum number of days an Office installation can go without being updated b…</div></li><li><a href="L_UpdateBlockVersion.html">Prevent Office from being updated to a specific version</a><div class="snip">This policy setting allows you to prevent Office from being updated to a specific version, and instead have O…</div></li><li><a href="L_SetBITSasPrimary.html">Prioritize BITS</a><div class="snip">This policy setting prioritizes the use of Windows Background Interface Transfer Service (BITS) by the Office…</div></li><li><a href="L_UpdateTargetVersion.html">Target Version</a><div class="snip">This policy setting allows you to specify a version number that you want to update Office to. For a list of v…</div></li><li><a href="L_UpdateBranch.html">Update Channel</a><div class="snip">This policy setting controls which update channel Office gets updates from. If you enable this policy setting…</div></li></ul><p>All 16 policies in <a href="../../browse/microsoft-office/microsoft-office-2016-machine--updates.html">Updates</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Control how Office handles form-based sign-in prompts | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="This policy setting controls how Office applications handle form-based sign-in prompts.​ If you enable this policy setting, you must choose one of the fol…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_AuthenticationFBABehavior.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Control how Office handles form-based sign-in prompts | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="This policy setting controls how Office applications handle form-based sign-in prompts.​ If you enable this policy setting, you must choose one of the fol…">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_AuthenticationFBABehavior.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Control how Office handles form-based sign-in prompts | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Control how Office handles form-based sign-in prompts | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Control how Office handles form-based sign-in prompts", "description": "This policy setting controls how Office applications handle form-based sign-in prompts.​ If you enable this policy setting, you must choose one of the fol…", "url": "https://admxguide.com/policies/microsoft-office/L_AuthenticationFBABehavior.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Security Settings", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016--security-settings.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016.html">Microsoft Office 2016</a> › <a href="../../browse/microsoft-office/microsoft-office-2016--security-settings.html">Security Settings</a></div>
+<h1>Control how Office handles form-based sign-in prompts</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_AuthenticationFBABehavior">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_AuthenticationFBABehavior</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016--security-settings.html">Microsoft Office 2016 › Security Settings</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Office 2016 › Security Settings</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\common</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Behavior:</td><td><code>fbabehavior</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>1</code> — Block all prompts</li><li><code>2</code> — Ask the user what to do for each new host</li><li><code>3</code> — Show prompts only from allowed hosts</li></ul></td></tr><tr><td>Specify hosts allowed to show form-based sign-in prompts to users:</td><td><code>fbaenabledhosts</code></td><td><span class="vtype">REG_EXPAND_SZ</span></td><td>Text</td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# Behavior:
+#   1 = Block all prompts
+#   2 = Ask the user what to do for each new host
+#   3 = Show prompts only from allowed hosts
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common&#x27; -ValueName &#x27;fbabehavior&#x27; -Type DWord -Value 1
+# Specify hosts allowed to show form-based sign-in prompts to users: (replace &#x27;your value&#x27;)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common&#x27; -ValueName &#x27;fbaenabledhosts&#x27; -Type ExpandString -Value &#x27;your value&#x27;
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common&#x27; -ValueName &#x27;fbabehavior&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\common&#x27; -ValueName &#x27;fbaenabledhosts&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common&#x27; -Force | Out-Null
+
+# Set the option(s)
+# Behavior:
+#   1 = Block all prompts
+#   2 = Ask the user what to do for each new host
+#   3 = Show prompts only from allowed hosts
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common&#x27; -Name &#x27;fbabehavior&#x27; -Type DWord -Value 1
+# Specify hosts allowed to show form-based sign-in prompts to users: (replace &#x27;your value&#x27;)
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\common&#x27; -Name &#x27;fbaenabledhosts&#x27; -Type ExpandString -Value &#x27;your value&#x27;
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy setting controls how Office applications handle form-based sign-in prompts.​</p>
+<p>If you enable this policy setting, you must choose one of the following options:​</p>
+<p>Block all prompts​<br>Ask the user what to do for each new host​<br>Show prompts only from allowed hosts​</p>
+<p>If you select “Block all prompts” then no form-based sign-in prompts are shown to the user and the user is shown a message that the sign-in method isn’t allowed.​</p>
+<p>If you select “Ask the user what do for each new host” then the user is asked for each new host whether the user wants to sign-in to the host. If the user has previously signed-in to a host, a form-based sign-in prompt is shown for that host. Also, form-based sign-in prompts are shown for any hosts specified by the “Specify hosts allowed to show form-based sign-in prompts to users” setting.</p>
+<p>If you select “Show prompts only from allowed hosts” then form-based sign-in prompts are shown only from hosts that have been specified by the additional “Specify hosts allowed to show form-based sign-in prompts to users” setting. Form-based sign-in prompts from all other hosts are blocked and the user is shown a message that the sign-in method isn’t allowed.</p>
+<p>Note: If you don’t configure the “Specify hosts allowed to show form-based sign-in prompts to users” setting or don’t specify any hosts in that setting, then the behavior of the “Show prompts only from allowed hosts” option will be the same as if you selected the “Block all prompts” option.</p>
+<p>If you disable or don’t configure this policy setting, all form-based sign-in prompts are blocked and the  user is shown a message that the sign-in method isn’t allowed. But users are able to change the behavior for form-based sign-in prompts by going to File &gt; Options &gt; Trust Center &gt; Trust Center Settings &gt; Form-based sign-in.</p>
+<p>Note: This policy setting only applies to subscription versions of Office, such as Microsoft 365 Apps for enterprise, and to subscription versions of Project and Visio.​</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_CheckActiveXObjects.html">Check ActiveX objects</a><div class="snip">This policy setting determines whether Office checks that an ActiveX object is properly categorized before lo…</div></li><li><a href="L_CheckExcelRTDServers.html">Check Excel RTD servers</a><div class="snip">This policy setting determines whether Office checks that a RealTimeData (RTD) is properly categorized before…</div></li><li><a href="L_CheckOLEObjects.html">Check OLE objects</a><div class="snip">This policy setting determines whether Office checks that an OLE object is properly categorized before loadin…</div></li><li><a href="L_CheckOWCDataSourceProviders.html">Check OWC data source providers</a><div class="snip">This policy setting determines whether Office checks that an Office Web Components (OWC) data source provider…</div></li><li><a href="L_Model3DBlockedExtensions.html">Disable 3D Model File Formats List</a><div class="snip">This policy setting allows you to specify a list of 3D model file formats that will be blocked from being loa…</div></li><li><a href="L_DisableStrictVbaRefsSecurityPolicy.html">Disable additional security checks on VBA library references that may refer to unsafe locations on the local machine</a><div class="snip">This policy setting restricts VBA to checking project library references only against the registry and truste…</div></li><li><a href="L_DisableAllActiveX.html">Disable All ActiveX</a><div class="snip">This policy setting controls whether ActiveX controls are disabled. If you enable this policy setting, Office…</div></li><li><a href="L_DisableallTrustBarnotificationsfor.html">Disable all Trust Bar notifications for security issues</a><div class="snip">This policy setting controls whether Office 2016 applications notify users when potentially unsafe features o…</div></li></ul><p>All 50 policies in <a href="../../browse/microsoft-office/microsoft-office-2016--security-settings.html">Security Settings</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

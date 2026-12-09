@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Object Caching Protection | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="Object Caching">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_ObjectCachingProtection.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Object Caching Protection | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="Object Caching">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_ObjectCachingProtection.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Object Caching Protection | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Object Caching Protection | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Object Caching Protection", "description": "Object Caching", "url": "https://admxguide.com/policies/microsoft-office/L_ObjectCachingProtection.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Office 2016 (Machine)", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016-machine.html"}, {"@type": "ListItem", "position": 4, "name": "Security Settings", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016-machine--security-settings.html"}, {"@type": "ListItem", "position": 5, "name": "IE Security", "item": "https://admxguide.com/browse/microsoft-office/microsoft-office-2016-machine--security-settings--ie-security.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-office-2016-machine.html">Microsoft Office 2016 (Machine)</a> › <a href="../../browse/microsoft-office/microsoft-office-2016-machine--security-settings.html">Security Settings</a> › <a href="../../browse/microsoft-office/microsoft-office-2016-machine--security-settings--ie-security.html">IE Security</a></div>
+<h1>Object Caching Protection</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_ObjectCachingProtection">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_ObjectCachingProtection</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-office-2016-machine--security-settings--ie-security.html">Microsoft Office 2016 (Machine) › Security Settings › IE Security</a></td></tr><tr><th>Scope</th><td>Computer Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Office 2016 (Machine) › Security Settings › IE Security</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>office16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>groove.exe</td><td><code>groove.exe</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>excel.exe</td><td><code>excel.exe</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>mspub.exe</td><td><code>mspub.exe</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>powerpnt.exe</td><td><code>powerpnt.exe</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>pptview.exe</td><td><code>pptview.exe</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>visio.exe</td><td><code>visio.exe</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>winproj.exe</td><td><code>winproj.exe</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>winword.exe</td><td><code>winword.exe</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>outlook.exe</td><td><code>outlook.exe</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>spDesign.exe</td><td><code>spdesign.exe</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>exprwd.exe</td><td><code>exprwd.exe</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>msaccess.exe</td><td><code>msaccess.exe</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>onent.exe</td><td><code>onenote.exe</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr><tr><td>mse7.exe</td><td><code>mse7.exe</code></td><td><span class="vtype">REG_DWORD</span></td><td>Checked → <code>1</code>, unchecked → <code>0</code></td></tr></tbody></table>
+
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enable and set the option(s)
+# groove.exe (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;groove.exe&#x27; -Type DWord -Value 1
+# excel.exe (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;excel.exe&#x27; -Type DWord -Value 1
+# mspub.exe (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;mspub.exe&#x27; -Type DWord -Value 1
+# powerpnt.exe (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;powerpnt.exe&#x27; -Type DWord -Value 1
+# pptview.exe (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;pptview.exe&#x27; -Type DWord -Value 1
+# visio.exe (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;visio.exe&#x27; -Type DWord -Value 1
+# winproj.exe (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;winproj.exe&#x27; -Type DWord -Value 1
+# winword.exe (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;winword.exe&#x27; -Type DWord -Value 1
+# outlook.exe (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;outlook.exe&#x27; -Type DWord -Value 1
+# spDesign.exe (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;spdesign.exe&#x27; -Type DWord -Value 1
+# exprwd.exe (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;exprwd.exe&#x27; -Type DWord -Value 1
+# msaccess.exe (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;msaccess.exe&#x27; -Type DWord -Value 1
+# onent.exe (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;onenote.exe&#x27; -Type DWord -Value 1
+# mse7.exe (checked)
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;mse7.exe&#x27; -Type DWord -Value 1
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;groove.exe&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;excel.exe&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;mspub.exe&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;powerpnt.exe&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;pptview.exe&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;visio.exe&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;winproj.exe&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;winword.exe&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;outlook.exe&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;spdesign.exe&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;exprwd.exe&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;msaccess.exe&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;onenote.exe&#x27;
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -ValueName &#x27;mse7.exe&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -Force | Out-Null
+
+# Set the option(s)
+# groove.exe (checked)
+Set-ItemProperty -Path &#x27;HKLM:\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -Name &#x27;groove.exe&#x27; -Type DWord -Value 1
+# excel.exe (checked)
+Set-ItemProperty -Path &#x27;HKLM:\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -Name &#x27;excel.exe&#x27; -Type DWord -Value 1
+# mspub.exe (checked)
+Set-ItemProperty -Path &#x27;HKLM:\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -Name &#x27;mspub.exe&#x27; -Type DWord -Value 1
+# powerpnt.exe (checked)
+Set-ItemProperty -Path &#x27;HKLM:\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -Name &#x27;powerpnt.exe&#x27; -Type DWord -Value 1
+# pptview.exe (checked)
+Set-ItemProperty -Path &#x27;HKLM:\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -Name &#x27;pptview.exe&#x27; -Type DWord -Value 1
+# visio.exe (checked)
+Set-ItemProperty -Path &#x27;HKLM:\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -Name &#x27;visio.exe&#x27; -Type DWord -Value 1
+# winproj.exe (checked)
+Set-ItemProperty -Path &#x27;HKLM:\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -Name &#x27;winproj.exe&#x27; -Type DWord -Value 1
+# winword.exe (checked)
+Set-ItemProperty -Path &#x27;HKLM:\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -Name &#x27;winword.exe&#x27; -Type DWord -Value 1
+# outlook.exe (checked)
+Set-ItemProperty -Path &#x27;HKLM:\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -Name &#x27;outlook.exe&#x27; -Type DWord -Value 1
+# spDesign.exe (checked)
+Set-ItemProperty -Path &#x27;HKLM:\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -Name &#x27;spdesign.exe&#x27; -Type DWord -Value 1
+# exprwd.exe (checked)
+Set-ItemProperty -Path &#x27;HKLM:\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -Name &#x27;exprwd.exe&#x27; -Type DWord -Value 1
+# msaccess.exe (checked)
+Set-ItemProperty -Path &#x27;HKLM:\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -Name &#x27;msaccess.exe&#x27; -Type DWord -Value 1
+# onent.exe (checked)
+Set-ItemProperty -Path &#x27;HKLM:\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -Name &#x27;onenote.exe&#x27; -Type DWord -Value 1
+# mse7.exe (checked)
+Set-ItemProperty -Path &#x27;HKLM:\software\microsoft\internet explorer\main\featurecontrol\feature_object_caching&#x27; -Name &#x27;mse7.exe&#x27; -Type DWord -Value 1
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Object Caching</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_Informationbar.html">Information Bar</a><div class="snip">Security Band</div></li><li><a href="L_LocalMachineZoneLockdownSecurity.html">Local Machine Zone Lockdown Security</a><div class="snip">Local Machine Zone Lockdown</div></li><li><a href="L_MimeSniffingSafetyFature.html">Mime Sniffing Safety Feature</a><div class="snip">Mime Sniffing</div></li><li><a href="L_NavigateURL.html">Navigate URL</a><div class="snip">Block malformed navigation</div></li><li><a href="L_ProtectionFromZoneElevation.html">Protection From Zone Elevation</a><div class="snip">Zone Elevation</div></li><li><a href="L_RestrictActiveXInstall.html">Restrict ActiveX Install</a><div class="snip">Restrict ActiveX Install</div></li><li><a href="L_RestrictFileDownload.html">Restrict File Download</a><div class="snip">Restrict File Download</div></li><li><a href="L_SavedfromURL.html">Saved from URL</a><div class="snip">Saved from URL</div></li></ul><p>All 15 policies in <a href="../../browse/microsoft-office/microsoft-office-2016-machine--security-settings--ie-security.html">IE Security</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

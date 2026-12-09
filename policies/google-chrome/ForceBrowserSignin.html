@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enable force sign in for Google Chrome | Google Chrome policy | ADMX Guide</title>
+<meta name="description" content="This policy is deprecated. Its usage is discouraged. Read more at https://support.google.com/chrome/a/answer/7643500">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/google-chrome/ForceBrowserSignin.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Enable force sign in for Google Chrome | Google Chrome policy | ADMX Guide">
+<meta property="og:description" content="This policy is deprecated. Its usage is discouraged. Read more at https://support.google.com/chrome/a/answer/7643500">
+<meta property="og:url" content="https://admxguide.com/policies/google-chrome/ForceBrowserSignin.html">
+<meta property="og:image" content="https://admxguide.com/social/google-chrome.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Enable force sign in for Google Chrome | Google Chrome policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/google-chrome.png">
+<meta name="twitter:image:alt" content="Enable force sign in for Google Chrome | Google Chrome policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Enable force sign in for Google Chrome", "description": "This policy is deprecated. Its usage is discouraged. Read more at https://support.google.com/chrome/a/answer/7643500", "url": "https://admxguide.com/policies/google-chrome/ForceBrowserSignin.html", "about": "Google Chrome", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/index.html"}, {"@type": "ListItem", "position": 3, "name": "Google", "item": "https://admxguide.com/browse/google-chrome/google.html"}, {"@type": "ListItem", "position": 4, "name": "Google Chrome", "item": "https://admxguide.com/browse/google-chrome/google--google-chrome.html"}, {"@type": "ListItem", "position": 5, "name": "Deprecated policies", "item": "https://admxguide.com/browse/google-chrome/google--google-chrome--deprecated-policies.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/google-chrome/index.html">Google Chrome</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/google-chrome/index.html">Google Chrome</a> › <a href="../../browse/google-chrome/google.html">Google</a> › <a href="../../browse/google-chrome/google--google-chrome.html">Google Chrome</a> › <a href="../../browse/google-chrome/google--google-chrome--deprecated-policies.html">Deprecated policies</a></div>
+<h1>Enable force sign in for Google Chrome</h1>
+
+<p><a class="open-link" href="../../apps/google-chrome.html#ForceBrowserSignin">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>ForceBrowserSignin</code></td></tr><tr><th>Category</th><td><a href="../../browse/google-chrome/google--google-chrome--deprecated-policies.html">Google › Google Chrome › Deprecated policies</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Google › Google Chrome › Deprecated policies</code><br><code>User Configuration › Policies › Administrative Templates › Google › Google Chrome › Deprecated policies</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Windows 7 or later</td></tr><tr><th>Source</th><td><code>chrome.admx</code> (template version 158.0.8127.89)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Google\Chrome</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Google\Chrome</code></td></tr><tr><th>Value name</th><td><code>ForceBrowserSignin</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Google\Chrome]
+&quot;ForceBrowserSignin&quot;=dword:00000001
+
+[HKEY_CURRENT_USER\Software\Policies\Google\Chrome]
+&quot;ForceBrowserSignin&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Google\Chrome]
+&quot;ForceBrowserSignin&quot;=dword:00000000
+
+[HKEY_CURRENT_USER\Software\Policies\Google\Chrome]
+&quot;ForceBrowserSignin&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome&#x27; -ValueName &#x27;ForceBrowserSignin&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome&#x27; -ValueName &#x27;ForceBrowserSignin&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Google\Chrome&#x27; -ValueName &#x27;ForceBrowserSignin&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Google\Chrome&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Google\Chrome&#x27; -Name &#x27;ForceBrowserSignin&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Google\Chrome&#x27; -Name &#x27;ForceBrowserSignin&#x27; -Type DWord -Value 0
+
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>This policy is deprecated. Its usage is discouraged. Read more at https://support.google.com/chrome/a/answer/7643500</p></div>
+<h2>Also in Brave</h2><p>This policy exists under the same name in Brave: <a href="../brave/ForceBrowserSignin.html">Enable force sign in for Brave</a>.</p><table class="data-table compare"><thead><tr><th></th><th>Google Chrome</th><th>Brave</th></tr></thead><tbody><tr class=""><th>Name shown in the editor</th><td>Enable force sign in for Google Chrome</td><td>Enable force sign in for Brave</td></tr><tr class=""><th>Registry path</th><td>HKLM\Software\Policies\Google\Chrome</td><td>HKLM\Software\Policies\BraveSoftware\Brave</td></tr><tr class=""><th>Value name</th><td>ForceBrowserSignin</td><td>ForceBrowserSignin</td></tr><tr class=""><th>Kind of setting</th><td>On/off switch</td><td>On/off switch</td></tr><tr class=""><th>Supported on</th><td>Microsoft Windows 7 or later</td><td>Microsoft Windows 7 or later</td></tr></tbody></table><p class="sub">Same value name, kind of setting and allowed values; the registry path is what differs, so a .reg file or script for one needs its key changed for the other. Names matching does not guarantee identical behaviour, so still compare the two descriptions.</p>
+<h2>Related policies</h2><ul class="plist"><li><a href="DisabledSchemes.html">Disable URL protocol schemes</a><div class="snip">This policy is deprecated. Its usage is discouraged. Read more at https://support.google.com/chrome/a/answer/…</div></li><li><a href="AutoFillEnabled.html">Enable AutoFill</a><div class="snip">This policy is deprecated. Its usage is discouraged. Read more at https://support.google.com/chrome/a/answer/…</div></li><li><a href="AutofillAddressEnabled.html">Enable AutoFill for addresses</a><div class="snip">This policy is deprecated. Its usage is discouraged. Read more at https://support.google.com/chrome/a/answer/…</div></li><li><a href="AutofillCreditCardEnabled.html">Enable AutoFill for credit cards</a><div class="snip">This policy is deprecated. Its usage is discouraged. Read more at https://support.google.com/chrome/a/answer/…</div></li><li><a href="IncognitoEnabled.html">Enable Incognito mode</a><div class="snip">This policy is deprecated. Its usage is discouraged. Read more at https://support.google.com/chrome/a/answer/…</div></li><li><a href="JavascriptEnabled.html">Enable JavaScript</a><div class="snip">This policy is deprecated. Its usage is discouraged. Read more at https://support.google.com/chrome/a/answer/…</div></li><li><a href="SafeBrowsingEnabled.html">Enable Safe Browsing</a><div class="snip">This policy is deprecated. Its usage is discouraged. Read more at https://support.google.com/chrome/a/answer/…</div></li><li><a href="PromotionalTabsEnabled.html">Enable showing full-tab promotional content</a><div class="snip">This policy is deprecated. Its usage is discouraged. Read more at https://support.google.com/chrome/a/answer/…</div></li></ul><p>All 39 policies in <a href="../../browse/google-chrome/google--google-chrome--deprecated-policies.html">Deprecated policies</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

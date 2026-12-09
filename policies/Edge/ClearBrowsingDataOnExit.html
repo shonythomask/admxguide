@@ -1,55 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Clear browsing data when Microsoft Edge closes | ADMX Guide</title>
-
-<meta name="description" content="Clear browsing data when Microsoft Edge closes ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Clear browsing data when Microsoft Edge closes (ClearBrowsingDataOnExit) | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Microsoft Edge doesn&#x27;t clear the browsing data by default when it closes. Browsing data includes information entered in forms, passwords, and even the web…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/ClearBrowsingDataOnExit.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Clear browsing data when Microsoft Edge closes (ClearBrowsingDataOnExit) | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Microsoft Edge doesn&#x27;t clear the browsing data by default when it closes. Browsing data includes information entered in forms, passwords, and even the web…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/ClearBrowsingDataOnExit.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Clear browsing data when Microsoft Edge closes (ClearBrowsingDataOnExit) | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Clear browsing data when Microsoft Edge closes (ClearBrowsingDataOnExit) | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Clear browsing data when Microsoft Edge closes", "description": "Microsoft Edge doesn't clear the browsing data by default when it closes. Browsing data includes information entered in forms, passwords, and even the web…", "url": "https://admxguide.com/policies/edge/ClearBrowsingDataOnExit.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Clear browsing data when Microsoft Edge closes</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#ClearBrowsingDataOnExit">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>ClearBrowsingDataOnExit</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 78, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value name</th><td><code>ClearBrowsingDataOnExit</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Scope</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;ClearBrowsingDataOnExit&quot;=dword:00000001
 
-<p>Both</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;ClearBrowsingDataOnExit&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
 
-<h3>Registry Key</h3>
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+&quot;ClearBrowsingDataOnExit&quot;=dword:00000000
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+[HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge]
+&quot;ClearBrowsingDataOnExit&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Description</h3>
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ClearBrowsingDataOnExit&#x27; -Type DWord -Value 1
 
-<p>Microsoft Edge doesn't clear the browsing data by default when it closes. Browsing data includes information entered in forms, passwords, and even the websites visited.
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ClearBrowsingDataOnExit&#x27; -Type DWord -Value 0
 
-If you enable this policy, all browsing data is deleted each time Microsoft Edge closes. Note that if you enable this policy, it takes precedence over how you configured 'DefaultCookiesSetting' (Configure cookies)
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;ClearBrowsingDataOnExit&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-If you disable or don't configure this policy, users can configure the Clear browsing data option in Settings.
+# Enabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;ClearBrowsingDataOnExit&#x27; -Type DWord -Value 1
 
-If you enable this policy, don't configure the 'AllowDeletingBrowserHistory' (Enable deleting browser and download history) or the 'ClearCachedImagesAndFilesOnExit' (Clear cached images and files when Microsoft Edge closes) policy, because they all deal with deleting browsing data. If you configure the preceding policies and this policy, all browsing data is deleted when Microsoft Edge closes, regardless of how you configured 'AllowDeletingBrowserHistory' or 'ClearCachedImagesAndFilesOnExit'.
+# Disabled
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;ClearBrowsingDataOnExit&#x27; -Type DWord -Value 0
 
-To exclude cookies from being deleted on exit, configure the 'SaveCookiesOnExit' (Save cookies when Microsoft Edge closes) policy.
-To exclude passwords from being deleted on exit, configure the 'PasswordDeleteOnBrowserCloseEnabled' (Prevent passwords from being deleted if any Edge settings is enabled to delete browsing data when Microsoft Edge closes) policy.</p>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Microsoft Edge doesn&#x27;t clear the browsing data by default when it closes. Browsing data includes information entered in forms, passwords, and even the websites visited.</p>
+<p>If you enable this policy, all browsing data is deleted each time Microsoft Edge closes. Note that if you enable this policy, it takes precedence over how you configured &#x27;DefaultCookiesSetting&#x27; (Configure cookies)</p>
+<p>If you disable or don&#x27;t configure this policy, users can configure the Clear browsing data option in Settings.</p>
+<p>If you enable this policy, don&#x27;t configure the &#x27;AllowDeletingBrowserHistory&#x27; (Enable deleting browser and download history) or the &#x27;ClearCachedImagesAndFilesOnExit&#x27; (Clear cached images and files when Microsoft Edge closes) policy, because they all deal with deleting browsing data. If you configure the preceding policies and this policy, all browsing data is deleted when Microsoft Edge closes, regardless of how you configured &#x27;AllowDeletingBrowserHistory&#x27; or &#x27;ClearCachedImagesAndFilesOnExit&#x27;.</p>
+<p>To exclude cookies from being deleted on exit, configure the &#x27;SaveCookiesOnExit&#x27; (Save cookies when Microsoft Edge closes) policy.<br>To exclude passwords from being deleted on exit, configure the &#x27;PasswordDeleteOnBrowserCloseEnabled&#x27; (Prevent passwords from being deleted if any Edge settings is enabled to delete browsing data when Microsoft Edge closes) policy.</p></div>
 
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="BrowsingWithCopilotAllowList.html">Browsing with Copilot Allowed URLs (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 157. This policy is obsolete and has…</div></li><li><a href="BrowsingWithCopilotBlockList.html">Browsing with Copilot Blocked URLs (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 157. This policy is obsolete and has…</div></li><li><a href="CECPQ2Enabled.html">CECPQ2 post-quantum key-agreement enabled for TLS (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 113. This policy was removed in Micro…</div></li><li><a href="RSAKeyUsageForLocalAnchorsEnabled__msedge.html">Check RSA key usage for server certificates issued by local trust anchors (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 135. The X.509 key usage extension de…</div></li><li><a href="ClearCachedImagesAndFilesOnExit.html">Clear cached images and files when Microsoft Edge closes</a><div class="snip">Microsoft Edge doesn&#x27;t clear cached images and files by default when it closes. If you enable this policy, ca…</div></li><li><a href="InternetExplorerModeClearDataOnExitEnabled.html">Clear history for IE and IE mode every time you exit</a><div class="snip">This policy controls whether browsing history is deleted from Internet Explorer and Internet Explorer mode ev…</div></li><li><a href="OnBulkDataEntryEnterpriseConnector.html">Configuration policy for bulk data entry for Microsoft Edge for Business Data Loss Prevention Connectors</a><div class="snip">Specifies the list of Microsoft Edge for Business Data Loss Prevention Connector service settings that apply…</div></li><li><a href="OnFileAttachedEnterpriseConnector.html">Configuration policy for files attached for Microsoft Edge for Business Data Loss Prevention Connectors</a><div class="snip">Specifies the list of Microsoft Edge for Business Data Loss Prevention Connectors service settings that apply…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

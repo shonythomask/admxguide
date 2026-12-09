@@ -1,67 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Require that the Enterprise Mode Site List is available before tab navigation | ADMX Guide</title>
-
-<meta name="description" content="Require that the Enterprise Mode Site List is available before tab navigation ADMX policy reference including registry key, values, and configuration details.">
-
+<title>Require that the Enterprise Mode Site List is available before tab navigation | Microsoft Edge policy | ADMX Guide</title>
+<meta name="description" content="Lets you specify whether Microsoft Edge tabs wait to navigate until the browser downloaded the initial Enterprise Mode Site List. This setting is intended…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/edge/DelayNavigationsForInitialSiteListDownload.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Require that the Enterprise Mode Site List is available before tab navigation | Microsoft Edge policy | ADMX Guide">
+<meta property="og:description" content="Lets you specify whether Microsoft Edge tabs wait to navigate until the browser downloaded the initial Enterprise Mode Site List. This setting is intended…">
+<meta property="og:url" content="https://admxguide.com/policies/edge/DelayNavigationsForInitialSiteListDownload.html">
+<meta property="og:image" content="https://admxguide.com/social/edge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Require that the Enterprise Mode Site List is available before tab navigation | Microsoft Edge policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/edge.png">
+<meta name="twitter:image:alt" content="Require that the Enterprise Mode Site List is available before tab navigation | Microsoft Edge policy | ADMX Guide">
 <link rel="stylesheet" href="../../style.css">
-
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Require that the Enterprise Mode Site List is available before tab navigation", "description": "Lets you specify whether Microsoft Edge tabs wait to navigate until the browser downloaded the initial Enterprise Mode Site List. This setting is intended…", "url": "https://admxguide.com/policies/edge/DelayNavigationsForInitialSiteListDownload.html", "about": "Microsoft Edge", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Edge", "item": "https://admxguide.com/browse/edge/index.html"}]}</script>
 </head>
-
 <body>
-
 <header class="top-bar">
-<h1>ADMX Guide</h1>
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/edge/index.html">Microsoft Edge</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
 </header>
-
-<div style="padding:40px;max-width:900px;margin:auto">
-
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/edge/index.html">Microsoft Edge</a></div>
 <h1>Require that the Enterprise Mode Site List is available before tab navigation</h1>
 
-<h3>Category</h3>
+<p><a class="open-link" href="../../apps/edge.html#DelayNavigationsForInitialSiteListDownload">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>DelayNavigationsForInitialSiteListDownload</code></td></tr><tr><th>Category</th><td><a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></td></tr><tr><th>Scope</th><td>Computer and User Configuration</td></tr><tr><th>Group Policy path</th><td><code>Computer Configuration › Policies › Administrative Templates › Microsoft Edge</code><br><code>User Configuration › Policies › Administrative Templates › Microsoft Edge</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>Microsoft Edge version 84, Windows 7 or later</td></tr><tr><th>Source</th><td><code>msedge.admx</code> (template version 158.0.4370.45)</td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKLM)</th><td><code>HKLM\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Registry path (HKCU)</th><td><code>HKCU\Software\Policies\Microsoft\Edge</code></td></tr><tr><th>Value</th><td>Set through the settings listed below.</td></tr></tbody></table>
+<h2>Settings</h2><table class="data-table"><thead><tr><th>Setting</th><th>Value name</th><th>Type</th><th>Allowed values</th></tr></thead><tbody><tr><td>Require that the Enterprise Mode Site List is available before tab navigation</td><td><code>DelayNavigationsForInitialSiteListDownload</code></td><td><span class="vtype">REG_DWORD</span></td><td><ul class="opts"><li><code>0</code> — None</li><li><code>1</code> — All eligible navigations</li></ul></td></tr></tbody></table>
 
-<p>Computer Configuration > Administrative Templates > Microsoft Edge</p>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
 
-<h3>Scope</h3>
+# Enable and set the option(s)
+# Require that the Enterprise Mode Site List is available before tab navigation
+#   0 = None
+#   1 = All eligible navigations
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;DelayNavigationsForInitialSiteListDownload&#x27; -Type DWord -Value 0
 
-<p>Both</p>
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKLM\Software\Policies\Microsoft\Edge&#x27; -ValueName &#x27;DelayNavigationsForInitialSiteListDownload&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Force | Out-Null
 
-<h3>Registry Key</h3>
+# Set the option(s)
+# Require that the Enterprise Mode Site List is available before tab navigation
+#   0 = None
+#   1 = All eligible navigations
+Set-ItemProperty -Path &#x27;HKLM:\Software\Policies\Microsoft\Edge&#x27; -Name &#x27;DelayNavigationsForInitialSiteListDownload&#x27; -Type DWord -Value 0
 
-<p>HKLM\Software\Policies\Microsoft\Edge</p>
+# For the user setting, use HKCU: instead of HKLM:
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Lets you specify whether Microsoft Edge tabs wait to navigate until the browser downloaded the initial Enterprise Mode Site List. This setting is intended for the scenario where the browser home page should load in Internet Explorer (IE) mode, and it&#x27;s important that it does so on browser first run after IE mode is enabled. If this scenario doesn&#x27;t exist, we recommend not enabling this setting because it negatively impacts the performance of loading the home page. The setting only applies when Microsoft Edge doesn&#x27;t have a cached Enterprise Mode Site List, such as on browser first run after IE mode is enabled.</p>
+<p>This setting works if &#x27;InternetExplorerIntegrationLevel&#x27; (Configure Internet Explorer integration) is set to &#x27;IEMode&#x27; and if either the &#x27;InternetExplorerIntegrationSiteList&#x27; (Configure the Enterprise Mode Site List) or the &#x27;InternetExplorerIntegrationCloudSiteList&#x27; (Configure the Enterprise Mode Cloud Site List) policies be enabled, where the list has at least one entry.</p>
+<p>The timeout behavior of this policy is configured with the &#x27;NavigationDelayForInitialSiteListDownloadTimeout&#x27; (Set a timeout for delay of tab navigation for the Enterprise Mode Site List) policy.</p>
+<p>If you set this policy to &#x27;All&#x27; and when Microsoft Edge doesn&#x27;t have a cached version of the Enterprise Mode Site List, tabs delay navigating until the browser downloaded the site list. Sites configured to open in Internet Explorer mode by the site list load in Internet Explorer mode, even during the initial navigation of the browser. Sites that can&#x27;t be configured to open in Internet Explorer, such as any site with a scheme other than http:, https:, file:, or ftp: don&#x27;t delay navigating and load immediately in Microsoft Edge mode.</p>
+<p>When used with the &#x27;InternetExplorerIntegrationCloudSiteList&#x27; policy, during first launch of Microsoft Edge, there is a delay because implicit sign in needs to finish before Microsoft Edge attempts to download the site list from the Microsoft cloud since this requires authentication to the cloud service.</p>
+<p>If you set this policy to &#x27;None&#x27; or don&#x27;t configure it and when Microsoft Edge doesn&#x27;t have a cached version of the Enterprise Mode Site List, tabs navigate immediately and don&#x27;t wait for the browser to download the Enterprise Mode Site List. Sites configured to open in Internet Explorer mode by the site list open in Microsoft Edge mode until the browser finished downloading the Enterprise Mode Site List.</p>
+<p>Policy options mapping:</p>
+<p>* None (0) = None</p>
+<p>* All (1) = All eligible navigations</p>
+<p>Use the preceding information when configuring this policy.</p></div>
 
-<h3>Description</h3>
-
-<p>Lets you specify whether Microsoft Edge tabs wait to navigate until the browser has downloaded the initial Enterprise Mode Site List. This setting is intended for the scenario where the browser home page should load in Internet Explorer mode, and it is important that is does so on browser first run after IE mode is enabled. If this scenario does not exist, we recommend not enabling this setting because it can negatively impact the performance of loading the home page. The setting only applies when Microsoft Edge does not have a cached Enterprise Mode Site List, such as on browser first run after IE mode is enabled.
-
-This setting works in conjunction with:
-'InternetExplorerIntegrationLevel' (Configure Internet Explorer integration) is set to 'IEMode'
-and one of either the
-'InternetExplorerIntegrationSiteList' (Configure the Enterprise Mode Site List) or the 'InternetExplorerIntegrationCloudSiteList' (Configure the Enterprise Mode Cloud Site List) policy where the list has at least one entry.
-
-The timeout behavior of this policy can be configured with the 'NavigationDelayForInitialSiteListDownloadTimeout' (Set a timeout for delay of tab navigation for the Enterprise Mode Site List) policy.
-
-If you set this policy to 'All', when Microsoft Edge does not have a cached version of the Enterprise Mode Site List, tabs delay navigating until the browser has downloaded the site list. Sites configured to open in Internet Explorer mode by the site list will load in Internet Explorer mode, even during the initial navigation of the browser. Sites that cannot possibly be configured to open in Internet Explorer, such as any site with a scheme other than http:, https:, file:, or ftp: do not delay navigating and load immediately in Edge mode.
-
-When used in conjunction with the 'InternetExplorerIntegrationCloudSiteList' policy, during first launch of Microsoft Edge, there is a delay because implicit sign-in needs to finish before Microsoft Edge attempts to download the site list from the Microsoft cloud, since this requires authentication to the cloud service.
-
-If you set this policy to 'None' or don't configure it, when Microsoft Edge does not have a cached version of the Enterprise Mode Site List, tabs will navigate immediately, and not wait for the browser to download the Enterprise Mode Site List. Sites configured to open in Internet Explorer mode by the site list will open in Microsoft Edge mode until the browser has finished downloading the Enterprise Mode Site List.
-
-Policy options mapping:
-
-* None (0) = None
-
-* All (1) = All eligible navigations
-
-Use the preceding information when configuring this policy.</p>
-
-</div>
-
+<h2>Related policies</h2><ul class="plist"><li><a href="EnableDeprecatedWebPlatformFeatures.html">Re-enable deprecated web platform features for a limited time (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 86. This policy is obsolete because d…</div></li><li><a href="EventPathEnabled.html">Re-enable the Event.path API until Microsoft Edge version 115 (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 115. Starting in Microsoft Edge versi…</div></li><li><a href="WebComponentsV0Enabled.html">Re-enable Web Components v0 API until M84 (obsolete)</a><div class="snip">OBSOLETE: This policy is obsolete and doesn&#x27;t work after Microsoft Edge 84. This policy doesn&#x27;t work because…</div></li><li><a href="RedirectSitesFromInternetExplorerRedirectMode.html">Redirect incompatible sites from Internet Explorer to Microsoft Edge</a><div class="snip">This setting lets you specify whether Internet Explorer redirects navigations to sites that require a modern…</div></li><li><a href="RestorePdfView.html">Restore PDF view</a><div class="snip">Enables PDF View Recovery in Microsoft Edge. If you enable or don&#x27;t configure this policy, Microsoft Edge rec…</div></li><li><a href="RestrictBackgroundFetchFromServiceWorkerEnabled.html">Restrict Background Fetch API when called from a Service Worker</a><div class="snip">This policy controls whether background fetch requests from Service Workers are restricted. If a feature that…</div></li><li><a href="RestrictCoreSharingOnRenderer.html">Restrict CPU core sharing for renderer process</a><div class="snip">This policy helps mitigate side-channel cross-process memory attacks by isolating the renderer process to a d…</div></li><li><a href="WebRtcUdpPortRange.html">Restrict the range of local UDP ports used by WebRTC</a><div class="snip">Restricts the UDP port range used by WebRTC to a specified port interval (endpoints included). By configuring…</div></li></ul><p>All 443 policies in <a href="../../browse/edge/microsoft-edge.html">Microsoft Edge</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty. Microsoft Edge is a trademark of Microsoft Corporation.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
 </body>
 </html>

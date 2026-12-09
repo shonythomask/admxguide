@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allow background saves (L_Allowbackgroundsaves__word16) | Microsoft Office policy | ADMX Guide</title>
+<meta name="description" content="Checks/unchecks the corresponding UI option.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/policies/microsoft-office/L_Allowbackgroundsaves__word16.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Allow background saves (L_Allowbackgroundsaves__word16) | Microsoft Office policy | ADMX Guide">
+<meta property="og:description" content="Checks/unchecks the corresponding UI option.">
+<meta property="og:url" content="https://admxguide.com/policies/microsoft-office/L_Allowbackgroundsaves__word16.html">
+<meta property="og:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Allow background saves (L_Allowbackgroundsaves__word16) | Microsoft Office policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/microsoft-office.png">
+<meta name="twitter:image:alt" content="Allow background saves (L_Allowbackgroundsaves__word16) | Microsoft Office policy | ADMX Guide">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Allow background saves", "description": "Checks/unchecks the corresponding UI option.", "url": "https://admxguide.com/policies/microsoft-office/L_Allowbackgroundsaves__word16.html", "about": "Microsoft Office", "isPartOf": {"@type": "WebSite", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Office", "item": "https://admxguide.com/browse/microsoft-office/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Word 2016", "item": "https://admxguide.com/browse/microsoft-office/microsoft-word-2016.html"}, {"@type": "ListItem", "position": 4, "name": "Word Options", "item": "https://admxguide.com/browse/microsoft-office/microsoft-word-2016--word-options.html"}, {"@type": "ListItem", "position": 5, "name": "Advanced", "item": "https://admxguide.com/browse/microsoft-office/microsoft-word-2016--word-options--advanced.html"}]}</script>
+</head>
+<body>
+<header class="top-bar">
+  <div class="header-left">
+    <a href="../../index.html" class="logo">ADMX Guide</a>
+    <nav class="main-nav"><a href="../../index.html">Home</a><a href="../../browse/microsoft-office/index.html">Microsoft Office</a><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav>
+  </div>
+</header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../browse/microsoft-office/index.html">Microsoft Office</a> › <a href="../../browse/microsoft-office/microsoft-word-2016.html">Microsoft Word 2016</a> › <a href="../../browse/microsoft-office/microsoft-word-2016--word-options.html">Word Options</a> › <a href="../../browse/microsoft-office/microsoft-word-2016--word-options--advanced.html">Advanced</a></div>
+<h1>Allow background saves</h1>
+
+<p><a class="open-link" href="../../apps/microsoft-office.html#L_Allowbackgroundsaves__word16">Open in the interactive policy browser ›</a></p>
+<table class="kv-table"><tbody><tr><th>Policy name</th><td><code>L_Allowbackgroundsaves</code></td></tr><tr><th>Category</th><td><a href="../../browse/microsoft-office/microsoft-word-2016--word-options--advanced.html">Microsoft Word 2016 › Word Options › Advanced</a></td></tr><tr><th>Scope</th><td>User Configuration</td></tr><tr><th>Group Policy path</th><td><code>User Configuration › Policies › Administrative Templates › Microsoft Word 2016 › Word Options › Advanced</code><div class="sub">Where to find it in the Group Policy Management Editor. In the local editor (gpedit.msc) the “Policies” level is not shown.</div></td></tr><tr><th>Supported on</th><td>SUPPORTED Windows7</td></tr><tr><th>Source</th><td><code>word16.admx</code></td></tr></tbody></table>
+<h2>Registry</h2>
+<table class="kv-table"><tbody><tr><th>Registry path (HKCU)</th><td><code>HKCU\software\policies\microsoft\office\16.0\word\options</code></td></tr><tr><th>Value name</th><td><code>backgroundsave</code></td></tr><tr><th>Value type</th><td>REG_DWORD</td></tr><tr><th>Enabled value</th><td><code>1</code></td></tr><tr><th>Disabled value</th><td><code>0</code></td></tr></tbody></table>
+
+<h2>Example .reg file</h2><h4>Enabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\word\options]
+&quot;backgroundsave&quot;=dword:00000001
+</pre><h4>Disabled</h4><pre class="reg">Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\software\policies\microsoft\office\16.0\word\options]
+&quot;backgroundsave&quot;=dword:00000000
+</pre>
+<h2>Set it with PowerShell</h2><p>These examples are generated from the registry details above. Review the values before you use them, and test in a lab first.</p><h3>In a Group Policy object</h3><pre class="reg ps"># Name of an existing Group Policy object (needs the GroupPolicy module from RSAT)
+$GpoName = &#x27;My GPO&#x27;
+
+# Enabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\word\options&#x27; -ValueName &#x27;backgroundsave&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\word\options&#x27; -ValueName &#x27;backgroundsave&#x27; -Type DWord -Value 0
+
+# Back to Not configured (removes the value from the GPO)
+Remove-GPRegistryValue -Name $GpoName -Key &#x27;HKCU\software\policies\microsoft\office\16.0\word\options&#x27; -ValueName &#x27;backgroundsave&#x27;
+</pre><h3>On one computer, for testing</h3><pre class="reg ps"># Run in an elevated PowerShell. This is for testing on ONE computer: the values are not managed by Group Policy.
+New-Item -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\word\options&#x27; -Force | Out-Null
+
+# Enabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\word\options&#x27; -Name &#x27;backgroundsave&#x27; -Type DWord -Value 1
+
+# Disabled
+Set-ItemProperty -Path &#x27;HKCU:\software\policies\microsoft\office\16.0\word\options&#x27; -Name &#x27;backgroundsave&#x27; -Type DWord -Value 0
+</pre>
+<h2>Description</h2>
+<div class="policy-description"><p>Checks/unchecks the corresponding UI option.</p></div>
+
+<h2>Related policies</h2><ul class="plist"><li><a href="L_AddBiDirectionalMarkswhensavingTextfiles.html">Add Bi-Directional Marks when saving Text files</a><div class="snip">Checked: Add Bi-Directional Marks when saving Text files. | Unchecked: Do not add Bi-Directional Marks when s…</div></li><li><a href="L_AddcontrolcharactersinCutandCopy.html">Add control characters in Cut and Copy</a><div class="snip">Checks/unchecks the corresponding UI option.</div></li><li><a href="L_AdddoublequoteforHebrewalphabetnumbering.html">Add double quote for Hebrew alphabet numbering</a><div class="snip">Checks/unchecks the corresponding UI option.</div></li><li><a href="L_AllowaccenteduppercaseinFrench__word16.html">Allow accented uppercase in French</a><div class="snip">Checks/unchecks the option &#x27;&#x27;Enforce accented uppercase in French&#x27;&#x27;.</div></li><li><a href="L_ChartRefTrackingEnabled__word16.html">Allow formatting and labels to track data points</a><div class="snip">This policy setting governs how custom formatting and data labels react to data changes in a chart. If you en…</div></li><li><a href="L_Draganddroptextediting__word16.html">Allow text to be dragged and dropped</a><div class="snip">Checks/unchecks the corresponding UI option.</div></li><li><a href="L_Alwayscreatebackupcopy.html">Always create backup copy</a><div class="snip">Checks/unchecks the corresponding UI option found under File tab | Options | Advanced | Save.</div></li><li><a href="L_AsianfontsalsoapplytoLatintext.html">Asian fonts also apply to Latin text</a><div class="snip">Checks/unchecks the corresponding UI option. This option may be hidden in Word until certain editing language…</div></li></ul><p>All 66 policies in <a href="../../browse/microsoft-office/microsoft-word-2016--word-options--advanced.html">Advanced</a></p>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../../blog/index.html">Blog</a><a href="../../kb/index.html">Knowledge base</a><a href="../../faq.html">FAQ</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>
