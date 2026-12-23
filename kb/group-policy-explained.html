@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Group Policy explained: GPOs, links and how settings reach computers | ADMX Guide</title>
+<meta name="description" content="A plain-language introduction to Group Policy: what a Group Policy object is, how links decide who gets it, and how settings reach a Windows computer.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/group-policy-explained.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Group Policy explained: GPOs, links and how settings reach computers | ADMX Guide">
+<meta property="og:description" content="A plain-language introduction to Group Policy: what a Group Policy object is, how links decide who gets it, and how settings reach a Windows computer.">
+<meta property="og:url" content="https://admxguide.com/kb/group-policy-explained.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Group Policy explained: GPOs, links and how settings reach computers | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Group Policy explained: GPOs, links and how settings reach computers | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Group Policy explained: GPOs, links and how settings reach computers", "description": "A plain-language introduction to Group Policy: what a Group Policy object is, how links decide who gets it, and how settings reach a Windows computer.", "url": "https://admxguide.com/kb/group-policy-explained.html", "mainEntityOfPage": "https://admxguide.com/kb/group-policy-explained.html", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Group Policy explained: GPOs, links and how settings reach computers", "item": "https://admxguide.com/kb/group-policy-explained.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Group Policy explained: GPOs, links and how settings reach computers</h1>
+<p class="article-meta">Published 2 December 2026 · Group Policy fundamentals · 2 min read</p>
+<div class="article-body">
+<p>Group Policy is the Windows feature that lets an administrator configure many computers and users from one place instead of visiting each machine. You decide a setting once, and Windows applies it to every computer or person the policy covers. This article explains the building blocks you meet first.</p>
+<h2 id="group-policy-objects-gpos">Group Policy objects (GPOs)</h2>
+<p>A <strong>Group Policy object</strong>, or GPO, is a named collection of settings, for example &quot;Edge browser baseline&quot; or &quot;Lock screen timeout&quot;. A GPO does nothing by itself. It only takes effect where it is <strong>linked</strong>.</p>
+<h2 id="links-who-gets-the-gpo">Links: who gets the GPO</h2>
+<p>In an Active Directory domain, you link a GPO to one of three kinds of container:</p>
+<ul><li>a <strong>site</strong> (a physical network location),</li><li>the <strong>domain</strong>,</li><li>an <strong>organizational unit (OU)</strong>, which is a folder of computers and users inside the domain.</li></ul>
+<p>Every computer or user in the container receives the GPO, including those in OUs below it. Which GPO wins when two of them disagree is decided by the <a href="../kb/group-policy-processing-order.html">processing order</a>.</p>
+<h2 id="computer-configuration-and-user-configuration">Computer Configuration and User Configuration</h2>
+<p>Every GPO has two halves:</p>
+<ul><li><strong>Computer Configuration</strong> applies to the computer, whoever signs in. It is processed when the computer starts.</li><li><strong>User Configuration</strong> applies to the person, whichever computer they use. It is processed at sign-in.</li></ul>
+<p>A policy that belongs in the wrong half simply does not apply, which is one of the most common reasons a setting appears to be ignored.</p>
+<h2 id="what-kinds-of-settings-a-gpo-holds">What kinds of settings a GPO holds</h2>
+<p>Inside each half you find several areas:</p>
+<ul><li><strong>Windows Settings</strong>, such as security options, scripts and account policies.</li><li><strong>Administrative Templates</strong>, which are the registry-based settings defined by <a href="../faq.html#what-is-an-admx-file">ADMX files</a>. This is the area this site documents.</li><li><strong>Preferences</strong>, which are described in <a href="../kb/policies-vs-preferences.html">policies versus preferences</a>.</li></ul>
+<h2 id="how-a-computer-gets-its-policy">How a computer gets its policy</h2>
+<ol><li>The computer finds a domain controller and asks which GPOs apply to it and to the signed-in user.</li><li>It downloads the settings from the domain controller (they are stored on the SYSVOL share, see <a href="../kb/where-group-policy-stores-settings.html">where Group Policy stores its settings</a>).</li><li>Small programs called <strong>client-side extensions</strong> apply each type of setting. One extension writes registry values, another applies security settings, another runs scripts, and so on.</li><li>Policy is refreshed again later in the background, see <a href="../kb/group-policy-refresh-interval.html">when Group Policy applies</a>.</li></ol>
+<p>For Administrative Templates, step 3 simply writes values to the registry, usually under <code>Software\Policies</code>. The application then reads those values. Read <a href="../blog/how-group-policy-turns-a-setting-into-a-registry-value.html">how a Group Policy setting becomes a registry value</a> for an example.</p>
+<h2 id="where-you-work-with-it">Where you work with it</h2>
+<p>Administrators use the <strong>Group Policy Management Console</strong> (<code>gpmc.msc</code>) to create, link and report on GPOs, and the <strong>Group Policy Management Editor</strong> to change the settings inside one. The steps are in <a href="../kb/create-and-link-a-gpo-in-gpmc.html">how to create and link a GPO</a>.</p>
+<h2 id="and-without-a-domain">And without a domain?</h2>
+<p>A computer that is not in a domain still has a <strong>local</strong> Group Policy object. It uses the same editor and the same templates, but it only affects that one computer. See <a href="../kb/local-group-policy.html">Local Group Policy</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="group-policy-processing-order.html">Group Policy processing order: local, site, domain and OU (LSDOU)</a><div class="snip">Which Group Policy setting wins when several GPOs disagree: the LSDOU order, link order, Enforced and Block Inheritance, with a worked exam…</div></li><li><a href="policies-vs-preferences.html">Group Policy policies versus preferences: what is the difference?</a><div class="snip">Policies and Group Policy Preferences look similar in the editor but behave very differently. Learn how each is stored, enforced and remove…</div></li><li><a href="gpo-scope-security-filtering-wmi.html">Scoping a GPO: security filtering, WMI filters and item-level targeting</a><div class="snip">How to limit which computers and users receive a Group Policy object, using security filtering, WMI filters and item-level targeting, and t…</div></li><li><a href="group-policy-refresh-interval.html">When does Group Policy apply? Startup, sign-in and the background refresh</a><div class="snip">Group Policy is not applied only once: it runs at startup and sign-in and again in the background every 90 minutes or so. What that means f…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

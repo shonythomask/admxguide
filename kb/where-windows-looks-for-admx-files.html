@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Where Windows looks for ADMX files: the local folder and the central store | ADMX Guide</title>
+<meta name="description" content="The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates you are really editing with.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/where-windows-looks-for-admx-files.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Where Windows looks for ADMX files: the local folder and the central store | ADMX Guide">
+<meta property="og:description" content="The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates you are really editing with.">
+<meta property="og:url" content="https://admxguide.com/kb/where-windows-looks-for-admx-files.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Where Windows looks for ADMX files: the local folder and the central store | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Where Windows looks for ADMX files: the local folder and the central store | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Where Windows looks for ADMX files: the local folder and the central store", "description": "The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates you are really editing with.", "url": "https://admxguide.com/kb/where-windows-looks-for-admx-files.html", "mainEntityOfPage": "https://admxguide.com/kb/where-windows-looks-for-admx-files.html", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Where Windows looks for ADMX files: the local folder and the central store", "item": "https://admxguide.com/kb/where-windows-looks-for-admx-files.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Where Windows looks for ADMX files: the local folder and the central store</h1>
+<p class="article-meta">Published 2 December 2026 · Deploying and managing templates · 2 min read</p>
+<div class="article-body">
+<p>When you open the Group Policy editor and expand <strong>Administrative Templates</strong>, the tree you see is built from ADMX files. But from <em>which</em> folder? Getting this wrong is the cause of many &quot;my new template does not appear&quot; problems.</p>
+<h2 id="the-two-locations">The two locations</h2>
+<table class="data-table"><thead><tr><th>Location</th><th>Path</th><th>Used when</th></tr></thead><tbody><tr><td><strong>Local folder</strong></td><td><code>C:\Windows\PolicyDefinitions</code> (language files in a subfolder such as <code>en-US</code>)</td><td>No central store exists</td></tr><tr><td><strong>Central store</strong></td><td><code>\\&lt;domain&gt;\SYSVOL\&lt;domain&gt;\Policies\PolicyDefinitions</code></td><td>The folder exists in the domain</td></tr></tbody></table>
+<h2 id="the-rule">The rule</h2>
+<p>If a central store exists, the Group Policy editor on a domain-joined computer uses <strong>only</strong> the central store. Templates in the computer&#x27;s own <code>PolicyDefinitions</code> folder are ignored. Without a central store, each administrator&#x27;s computer uses its own local folder.</p>
+<p>It does not mix the two. If the central store lacks a file that the local folder has, that template simply does not appear.</p>
+<h2 id="why-this-causes-trouble">Why this causes trouble</h2>
+<ul><li>Windows ships with templates that match its own version. A newer Windows version on an administrator&#x27;s PC has newer templates than an older one.</li><li>Without a central store, two administrators can see <strong>different</strong> policies, and a setting configured by one may show as &quot;not found&quot; for the other.</li><li>With a central store, the templates are uniform, but only as new as what you last copied there. New Windows features do not appear until you add the updated templates.</li></ul>
+<h2 id="how-to-tell-which-one-you-are-using">How to tell which one you are using</h2>
+<ol><li>Check whether the folder <code>\\&lt;your domain&gt;\SYSVOL\&lt;your domain&gt;\Policies\PolicyDefinitions</code> exists. If it does, it is in use.</li><li>In the editor, look for a template you know only exists in one place and see whether it appears.</li><li>If the central store exists but is nearly empty, the editor shows almost no Administrative Templates. This is the usual cause of a &quot;missing&quot; tree after somebody created the folder.</li></ol>
+<h2 id="adding-third-party-templates">Adding third-party templates</h2>
+<p>Templates for Edge, Chrome, Office and other products are not part of Windows. To use them:</p>
+<ul><li><strong>With a central store:</strong> copy the <code>.admx</code> files into the central store folder and the <code>.adml</code> files into its language subfolder. See <a href="../kb/set-up-the-central-store.html">how to set up the central store</a>.</li><li><strong>Without a central store:</strong> copy them into <code>C:\Windows\PolicyDefinitions</code> and its language folder on each administrator&#x27;s computer.</li></ul>
+<h2 id="local-group-policy">Local Group Policy</h2>
+<p>The Local Group Policy Editor (<code>gpedit.msc</code>) always reads the <strong>local</strong> folder, see <a href="../kb/local-group-policy.html">Local Group Policy</a>.</p>
+<h2 id="what-the-client-computers-need">What the client computers need</h2>
+<p>The computers that <strong>receive</strong> a policy do not need the ADMX files at all. They only receive the registry values. The templates are for the administrators who edit policy. This is why you can deploy a browser policy to computers that have never had the browser&#x27;s ADMX file installed.</p>
+<h2 id="keep-it-consistent">Keep it consistent</h2>
+<p>Whichever location you use, keep the ADMX and ADML files of one product from the same release. For updating, see <a href="../kb/update-admx-templates-safely.html">how to update ADMX templates safely</a>, and for typical failures see <a href="../kb/common-admx-errors-in-the-group-policy-editor.html">common ADMX errors</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="update-admx-templates-safely.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="where-group-policy-stores-settings.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="create-and-link-a-gpo-in-gpmc.html">How to create and link a GPO in the Group Policy Management Console</a><div class="snip">Step by step: install the console, create a GPO, set a policy, link it to an OU, limit its scope and test it, with tips on naming and what…</div></li><li><a href="group-policy-powershell-cmdlets.html">Group Policy PowerShell cmdlets: a practical cheat sheet</a><div class="snip">The GroupPolicy PowerShell module in practice: list, create, link, back up and report on GPOs, set a registry-based policy, and refresh rem…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

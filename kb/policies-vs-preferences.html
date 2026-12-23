@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Group Policy policies versus preferences: what is the difference? | ADMX Guide</title>
+<meta name="description" content="Policies and Group Policy Preferences look similar in the editor but behave very differently. Learn how each is stored, enforced and removed.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/policies-vs-preferences.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Group Policy policies versus preferences: what is the difference? | ADMX Guide">
+<meta property="og:description" content="Policies and Group Policy Preferences look similar in the editor but behave very differently. Learn how each is stored, enforced and removed.">
+<meta property="og:url" content="https://admxguide.com/kb/policies-vs-preferences.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Group Policy policies versus preferences: what is the difference? | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Group Policy policies versus preferences: what is the difference? | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Group Policy policies versus preferences: what is the difference?", "description": "Policies and Group Policy Preferences look similar in the editor but behave very differently. Learn how each is stored, enforced and removed.", "url": "https://admxguide.com/kb/policies-vs-preferences.html", "mainEntityOfPage": "https://admxguide.com/kb/policies-vs-preferences.html", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Group Policy policies versus preferences: what is the difference?", "item": "https://admxguide.com/kb/policies-vs-preferences.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Group Policy policies versus preferences: what is the difference?</h1>
+<p class="article-meta">Published 2 December 2026 · Group Policy fundamentals · 2 min read</p>
+<div class="article-body">
+<p>Inside a Group Policy object you will find two kinds of settings that look alike in the editor but behave quite differently: <strong>policies</strong> and <strong>preferences</strong>. Knowing which is which explains why some settings can be changed by users and others cannot.</p>
+<h2 id="policies">Policies</h2>
+<p><strong>Policies</strong> are enforced. The Administrative Templates in this site&#x27;s reference are policies. They have these traits:</p>
+<ul><li>They write to protected <strong>policy keys</strong>, normally under <code>Software\Policies</code> in the registry.</li><li>Applications that understand them read the value and usually grey out the matching option in their own settings, so users cannot change it.</li><li>They are <strong>removed</strong> when the GPO no longer applies. If you unlink the GPO, the value disappears and the setting reverts to the application&#x27;s default.</li></ul>
+<h2 id="preferences">Preferences</h2>
+<p><strong>Group Policy Preferences</strong> (GPP) are a separate set of extensions found under the <strong>Preferences</strong> node. They set a starting configuration but do not lock it.</p>
+<ul><li>They can write to any location, including ordinary registry keys that the user may change.</li><li>Users can usually change the setting afterwards.</li><li>Many items are <strong>not removed</strong> when the GPO stops applying unless you choose the option to remove the item when it is no longer applied.</li><li>They support <strong>item-level targeting</strong>, which applies one item only to, for example, computers in a certain subnet or users in a certain group.</li><li>They can configure things that policies cannot, such as mapped drives, printers, scheduled tasks, local users and groups, files and shortcuts.</li></ul>
+<h2 id="side-by-side">Side by side</h2>
+<table class="data-table"><thead><tr><th></th><th>Policies</th><th>Preferences</th></tr></thead><tbody><tr><td>Enforced on the user</td><td>Yes</td><td>No, the user can change it</td></tr><tr><td>Registry location</td><td><code>Software\Policies</code> keys</td><td>Any location</td></tr><tr><td>Removed when GPO no longer applies</td><td>Yes</td><td>Only if configured</td></tr><tr><td>Applications grey out the option</td><td>Usually</td><td>No</td></tr><tr><td>Targeting</td><td>GPO scope, filters</td><td>Item-level targeting as well</td></tr></tbody></table>
+<h2 id="which-should-you-use">Which should you use?</h2>
+<ul><li>Choose a <strong>policy</strong> when the setting must stay as you set it, for example a security or compliance control.</li><li>Choose a <strong>preference</strong> when you only want to provide a default, or when no policy exists for what you need (drive maps, scheduled tasks).</li><li>If both exist for the same setting, remember that a policy wins because the application reads the policy key first.</li></ul>
+<h2 id="a-note-on-passwords">A note on passwords</h2>
+<p>Group Policy Preferences used to be able to store a password inside a preference item. Those passwords were stored in a way that is easy to reverse, and Microsoft closed the feature in a 2014 security update (MS14-025). Never store passwords in Group Policy Preferences, and review older GPOs for leftovers.</p>
+<h2 id="how-this-site-relates">How this site relates</h2>
+<p>ADMX Guide documents the <em>policy</em> side: Administrative Templates defined by ADMX files. For each policy page the <strong>Registry</strong> section shows the policy key it writes, for example <code>HKLM\Software\Policies\Microsoft\Edge</code>. See <a href="../kb/group-policy-explained.html">group policy explained</a> for the bigger picture.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="group-policy-explained.html">Group Policy explained: GPOs, links and how settings reach computers</a><div class="snip">A plain-language introduction to Group Policy: what a Group Policy object is, how links decide who gets it, and how settings reach a Window…</div></li><li><a href="group-policy-processing-order.html">Group Policy processing order: local, site, domain and OU (LSDOU)</a><div class="snip">Which Group Policy setting wins when several GPOs disagree: the LSDOU order, link order, Enforced and Block Inheritance, with a worked exam…</div></li><li><a href="gpo-scope-security-filtering-wmi.html">Scoping a GPO: security filtering, WMI filters and item-level targeting</a><div class="snip">How to limit which computers and users receive a Group Policy object, using security filtering, WMI filters and item-level targeting, and t…</div></li><li><a href="group-policy-refresh-interval.html">When does Group Policy apply? Startup, sign-in and the background refresh</a><div class="snip">Group Policy is not applied only once: it runs at startup and sign-in and again in the background every 90 minutes or so. What that means f…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

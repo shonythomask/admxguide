@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to create and link a GPO in the Group Policy Management Console | ADMX Guide</title>
+<meta name="description" content="Step by step: install the console, create a GPO, set a policy, link it to an OU, limit its scope and test it, with tips on naming and what to avoid.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/create-and-link-a-gpo-in-gpmc.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="How to create and link a GPO in the Group Policy Management Console | ADMX Guide">
+<meta property="og:description" content="Step by step: install the console, create a GPO, set a policy, link it to an OU, limit its scope and test it, with tips on naming and what to avoid.">
+<meta property="og:url" content="https://admxguide.com/kb/create-and-link-a-gpo-in-gpmc.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to create and link a GPO in the Group Policy Management Console | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="How to create and link a GPO in the Group Policy Management Console | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How to create and link a GPO in the Group Policy Management Console", "description": "Step by step: install the console, create a GPO, set a policy, link it to an OU, limit its scope and test it, with tips on naming and what to avoid.", "url": "https://admxguide.com/kb/create-and-link-a-gpo-in-gpmc.html", "mainEntityOfPage": "https://admxguide.com/kb/create-and-link-a-gpo-in-gpmc.html", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "How to create and link a GPO in the Group Policy Management Console", "item": "https://admxguide.com/kb/create-and-link-a-gpo-in-gpmc.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>How to create and link a GPO in the Group Policy Management Console</h1>
+<p class="article-meta">Published 2 December 2026 · Deploying and managing templates · 3 min read</p>
+<div class="article-body">
+<p>The <strong>Group Policy Management Console</strong> (GPMC) is the main tool for working with GPOs in a domain. This guide takes you from nothing to a working, linked and tested GPO.</p>
+<h2 id="before-you-start">Before you start</h2>
+<ul><li>You need permission to create GPOs (members of <strong>Group Policy Creator Owners</strong> or Domain Admins) and to link them to the container you choose.</li><li>Install the console on a Windows client or server: in Windows 10 and 11 it is the optional feature <strong>RSAT: Group Policy Management Tools</strong>. On Windows Server, add the <strong>Group Policy Management</strong> feature. Then open it by running <code>gpmc.msc</code>.</li><li>Make sure the templates you need are in place, see <a href="../kb/where-windows-looks-for-admx-files.html">where Windows looks for ADMX files</a>.</li></ul>
+<h2 id="1-create-and-link-in-one-step">1. Create and link in one step</h2>
+<ol><li>In GPMC, expand your forest and domain until you see the <strong>organizational unit (OU)</strong> that holds the computers or users you want to target.</li><li>Right-click the OU and choose <strong>Create a GPO in this domain, and Link it here</strong>.</li><li>Give it a clear name, for example <code>Edge - Start page - Computers</code>.</li></ol>
+<p>Creating the GPO this way links it straight away. The GPO is empty, so nothing changes yet.</p>
+<h2 id="2-configure-the-settings">2. Configure the settings</h2>
+<ol><li>Right-click the new GPO under the OU and choose <strong>Edit</strong>.</li><li>Browse to the setting. For a browser policy that is under <strong>Computer Configuration, Policies, Administrative Templates</strong>, then the product&#x27;s node.</li><li>Double-click the policy, choose <strong>Enabled</strong> (or <strong>Disabled</strong>), fill in any options and click <strong>OK</strong>.</li></ol>
+<p>Check the policy&#x27;s page on this site if you want to know what it writes, for example <a href="../policies/edge/ShowHomeButton.html">Show Home button on toolbar</a>.</p>
+<h2 id="3-limit-who-gets-it">3. Limit who gets it</h2>
+<p>On the GPO&#x27;s <strong>Scope</strong> tab, review the link and the security filtering. By default it applies to everything in the OU. Narrow it if you must; see <a href="../kb/gpo-scope-security-filtering-wmi.html">scoping a GPO</a>.</p>
+<h2 id="4-test-on-one-computer">4. Test on one computer</h2>
+<p>Create a <strong>test OU</strong> and put one computer in it, or link the new GPO to the test OU first. On that computer run <code>gpupdate /force</code>, restart the application and look at the result. <a href="../kb/check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a> lists the checks. Only then link the GPO to the real OU.</p>
+<h2 id="5-document-it">5. Document it</h2>
+<p>Use the <strong>Comment</strong> field on the GPO and on important settings to say what the GPO is for and who asked for it. A year from now, that note is worth more than the setting.</p>
+<h2 id="naming-and-design-tips">Naming and design tips</h2>
+<ul><li>Make a name say <strong>what, for whom and which half</strong>: a GPO that only contains Computer settings can be switched off for the User half with <strong>GPO Status</strong>, which makes processing slightly faster.</li><li>Prefer a few focused GPOs over one giant one, but do not create hundreds of tiny ones.</li><li>Do not put everyday settings in the <strong>Default Domain Policy</strong> or <strong>Default Domain Controllers Policy</strong>. Keep those for what they were built for, such as account policies, and create your own GPOs for the rest.</li><li>Remember that changes take effect on their own schedule: see <a href="../kb/group-policy-refresh-interval.html">when Group Policy applies</a>.</li></ul>
+<h2 id="undoing-a-change">Undoing a change</h2>
+<p>To stop a GPO from applying, you can disable the <strong>link</strong>, which keeps the GPO, or delete the link and the GPO. Remove a setting by setting it back to <strong>Not configured</strong>. Take a backup before significant changes: see <a href="../kb/backup-restore-and-migrate-gpos.html">backup, restore and migrate GPOs</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files: the local folder and the central store</a><div class="snip">The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates y…</div></li><li><a href="update-admx-templates-safely.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="where-group-policy-stores-settings.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="group-policy-powershell-cmdlets.html">Group Policy PowerShell cmdlets: a practical cheat sheet</a><div class="snip">The GroupPolicy PowerShell module in practice: list, create, link, back up and report on GPOs, set a registry-based policy, and refresh rem…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Common ADMX errors in the Group Policy editor and how to fix them | ADMX Guide</title>
+<meta name="description" content="The most frequent messages when opening Administrative Templates (resource not found, namespace already defined, file not found) and what each one means.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/common-admx-errors-in-the-group-policy-editor.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Common ADMX errors in the Group Policy editor and how to fix them | ADMX Guide">
+<meta property="og:description" content="The most frequent messages when opening Administrative Templates (resource not found, namespace already defined, file not found) and what each one means.">
+<meta property="og:url" content="https://admxguide.com/kb/common-admx-errors-in-the-group-policy-editor.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Common ADMX errors in the Group Policy editor and how to fix them | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Common ADMX errors in the Group Policy editor and how to fix them | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Common ADMX errors in the Group Policy editor and how to fix them", "description": "The most frequent messages when opening Administrative Templates (resource not found, namespace already defined, file not found) and what each one means.", "url": "https://admxguide.com/kb/common-admx-errors-in-the-group-policy-editor.html", "mainEntityOfPage": "https://admxguide.com/kb/common-admx-errors-in-the-group-policy-editor.html", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Common ADMX errors in the Group Policy editor and how to fix them", "item": "https://admxguide.com/kb/common-admx-errors-in-the-group-policy-editor.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Common ADMX errors in the Group Policy editor and how to fix them</h1>
+<p class="article-meta">Published 2 December 2026 · Troubleshooting · 3 min read</p>
+<div class="article-body">
+<p>When an ADMX or ADML file has a problem, the Group Policy Management Editor reports it when you open a GPO. The wording differs slightly between Windows versions, but the causes are few. Here are the most common ones and how to solve them.</p>
+<h2 id="1-resource-referenced-in-attribute-could-not-be-found">1. &quot;Resource ... referenced in attribute ... could not be found&quot;</h2>
+<p>A typical message looks like:</p>
+<pre><code>Resource &#x27;$(string.SomeName)&#x27; referenced in attribute displayName could not be found.</code></pre>
+<p><strong>Cause:</strong> the ADMX file refers to a text that the matching ADML file does not contain. This happens when:</p>
+<ul><li>the ADMX and ADML files come from <strong>different releases</strong> (for example a new ADMX and an old ADML),</li><li>the ADML file is <strong>missing</strong> from the language folder, or is in the wrong folder,</li><li>a file was <strong>damaged</strong> or only partly copied.</li></ul>
+<p><strong>Fix:</strong> re-download the templates and copy the ADMX and ADML files from the <strong>same</strong> release together. Check that each <code>.admx</code> has an <code>.adml</code> with the same name in the language folder, for example <code>en-US</code>. See <a href="../kb/anatomy-of-an-adml-file.html">anatomy of an ADML file</a>.</p>
+<h2 id="2-namespace-is-already-defined-as-the-target-namespace-for-another-file-in-the-store">2. &quot;Namespace ... is already defined as the target namespace for another file in the store&quot;</h2>
+<p><strong>Cause:</strong> two ADMX files in the same folder declare the <strong>same namespace</strong>. Typically someone copied a file under a <strong>different name</strong> (for example <code>chrome.admx</code> and <code>chrome-old.admx</code>, or a renamed copy), so both are loaded.</p>
+<p><strong>Fix:</strong> keep only one file per namespace. Find the duplicate by searching the folder for the namespace text from the error message, and delete or move the extra file. See <a href="../kb/anatomy-of-an-admx-file.html">anatomy of an ADMX file</a> for what a namespace is.</p>
+<h2 id="3-the-following-entry-in-the-using-section-is-not-a-valid-namespace">3. &quot;The following entry in the &lt;using&gt; section is not a valid namespace&quot;</h2>
+<p><strong>Cause:</strong> an ADMX file depends on another one that is not in the folder. Many templates declare that they use definitions from the Windows templates (the <code>&lt;using&gt;</code> lines), so a missing core file breaks them.</p>
+<p><strong>Fix:</strong> make sure the base Windows templates, such as <code>Windows.admx</code>, are present in the same folder, and from a version that matches the template that uses them.</p>
+<h2 id="4-file-not-found-for-a-template-or-a-language-folder">4. &quot;File not found&quot; for a template or a language folder</h2>
+<p><strong>Cause:</strong> the editor expects the language folder for <strong>its own display language</strong>, for example <code>en-US</code>, and you only copied another language. Or the file path in a central store is wrong.</p>
+<p><strong>Fix:</strong> copy the ADML files for the language the administrators use into the matching folder name.</p>
+<h2 id="5-the-administrative-templates-node-is-empty">5. The Administrative Templates node is empty</h2>
+<p><strong>Cause:</strong> a central store folder was created but nothing was copied into it, so the editor now reads from an empty folder. See <a href="../kb/where-windows-looks-for-admx-files.html">where Windows looks for ADMX files</a>.</p>
+<p><strong>Fix:</strong> copy the full set of ADMX and ADML files into the central store, including the Windows ones, or delete the empty <code>PolicyDefinitions</code> folder if you do not want a central store.</p>
+<h2 id="a-reliable-method">A reliable method</h2>
+<ol><li>Read the <strong>whole</strong> message, including the <strong>file name</strong> it mentions.</li><li>Open the ADMX or ADML file named in the error. Check its size and date compared with a fresh copy.</li><li>Replace the pair from a trusted download. Do not repair a damaged file by hand.</li><li>Close and reopen the editor so that it reloads the templates.</li></ol>
+<p>Prevent most of these by following <a href="../kb/update-admx-templates-safely.html">how to update ADMX templates safely</a>. If a <em>policy</em> is missing without an error, see <a href="../faq.html#why-is-a-policy-missing-from-the-editor">Why is a policy missing from the Group Policy editor?</a></p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="group-policy-not-applying-infrastructure-checks.html">Group Policy not applying: infrastructure checks (DNS, time, SYSVOL and logs)</a><div class="snip">When settings never arrive at all, the cause is often not the GPO but the plumbing: DNS, domain controller access, clock skew, SYSVOL repli…</div></li><li><a href="where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files: the local folder and the central store</a><div class="snip">The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates y…</div></li><li><a href="update-admx-templates-safely.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="where-group-policy-stores-settings.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

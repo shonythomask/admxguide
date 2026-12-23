@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anatomy of an ADML file: strings, presentations and language folders | ADMX Guide</title>
+<meta name="description" content="How the language file that goes with an ADMX file is built: the string table, the presentation table and how the two files refer to each other.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/anatomy-of-an-adml-file.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Anatomy of an ADML file: strings, presentations and language folders | ADMX Guide">
+<meta property="og:description" content="How the language file that goes with an ADMX file is built: the string table, the presentation table and how the two files refer to each other.">
+<meta property="og:url" content="https://admxguide.com/kb/anatomy-of-an-adml-file.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Anatomy of an ADML file: strings, presentations and language folders | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Anatomy of an ADML file: strings, presentations and language folders | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Anatomy of an ADML file: strings, presentations and language folders", "description": "How the language file that goes with an ADMX file is built: the string table, the presentation table and how the two files refer to each other.", "url": "https://admxguide.com/kb/anatomy-of-an-adml-file.html", "mainEntityOfPage": "https://admxguide.com/kb/anatomy-of-an-adml-file.html", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Anatomy of an ADML file: strings, presentations and language folders", "item": "https://admxguide.com/kb/anatomy-of-an-adml-file.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Anatomy of an ADML file: strings, presentations and language folders</h1>
+<p class="article-meta">Published 2 December 2026 · Understanding ADMX and ADML files · 2 min read</p>
+<div class="article-body">
+<p>The <strong>ADML file</strong> is the human-readable half of an Administrative Template. The <a href="../kb/anatomy-of-an-admx-file.html">ADMX file</a> holds the logic (keys, values, categories) and the ADML file holds the words: names, descriptions and the layout of each settings dialog. This article shows how they fit together, using real entries from Microsoft Edge&#x27;s templates.</p>
+<h2 id="same-name-language-folder">Same name, language folder</h2>
+<p>Each ADMX file has an ADML file with the <strong>same base name</strong> in a <strong>language folder</strong> next to it:</p>
+<pre><code>msedge.admx
+en-US\msedge.adml
+de-DE\msedge.adml</code></pre>
+<p>The editor loads the ADML file for its display language. If the matching ADML file is missing, the template cannot be displayed. See <a href="../faq.html#why-is-a-policy-missing-from-the-editor">Why is a policy missing from the Group Policy editor?</a></p>
+<h2 id="the-outline">The outline</h2>
+<pre><code>&lt;policyDefinitionResources&gt;
+  &lt;resources&gt;
+    &lt;stringTable&gt; ... &lt;/stringTable&gt;
+    &lt;presentationTable&gt; ... &lt;/presentationTable&gt;
+  &lt;/resources&gt;
+&lt;/policyDefinitionResources&gt;</code></pre>
+<h2 id="1-the-string-table">1. The string table</h2>
+<p>The string table is a long list of text with an <code>id</code>:</p>
+<pre><code>&lt;string id=&quot;ShowHomeButton&quot;&gt;Show Home button on toolbar&lt;/string&gt;
+&lt;string id=&quot;ShowHomeButton_Explain&quot;&gt;Shows the Home button on Microsoft Edge&#x27;s toolbar. ...&lt;/string&gt;
+&lt;string id=&quot;SUPPORTED_WIN7_V90&quot;&gt;Microsoft Edge version 90, Windows 7 or later&lt;/string&gt;</code></pre>
+<p>The ADMX file refers to these with <code>$(string.&lt;id&gt;)</code>. In the ADMX file the policy says <code>displayName=&quot;$(string.ShowHomeButton)&quot;</code>, and the editor looks up <code>ShowHomeButton</code> here to get &quot;Show Home button on toolbar&quot;. The same mechanism supplies category names, the <em>supported on</em> text and the labels of drop-down choices.</p>
+<p>If the ADMX file refers to an <code>id</code> that the ADML file does not contain, the editor reports an error such as <em>Resource ... could not be found</em>. This happens when the two files come from different releases. See <a href="../kb/common-admx-errors-in-the-group-policy-editor.html">common ADMX errors</a>.</p>
+<h2 id="2-the-presentation-table">2. The presentation table</h2>
+<p>A <strong>presentation</strong> describes the controls in the settings dialog of one policy. It is referred to from the ADMX file with <code>presentation=&quot;$(presentation.&lt;id&gt;)&quot;</code>. Each control links to an element in the ADMX file through a <code>refId</code>. Real examples:</p>
+<pre><code>&lt;presentation id=&quot;ShowHomeButton&quot;/&gt;
+
+&lt;presentation id=&quot;HomepageLocation&quot;&gt;
+  &lt;textBox refId=&quot;HomepageLocation&quot;&gt;&lt;label&gt;Home page URL&lt;/label&gt;&lt;/textBox&gt;
+&lt;/presentation&gt;
+
+&lt;presentation id=&quot;RestoreOnStartup&quot;&gt;
+  &lt;dropdownList refId=&quot;RestoreOnStartup&quot;&gt;Action to take on Microsoft Edge startup&lt;/dropdownList&gt;
+&lt;/presentation&gt;
+
+&lt;presentation id=&quot;RestoreOnStartupURLs&quot;&gt;
+  &lt;listBox refId=&quot;RestoreOnStartupURLsDesc&quot;&gt;Sites to open when the browser starts&lt;/listBox&gt;
+&lt;/presentation&gt;</code></pre>
+<ul><li><code>ShowHomeButton</code> has an <strong>empty</strong> presentation, because a simple Enabled or Disabled policy needs no extra controls.</li><li><code>HomepageLocation</code> shows a <strong>text box</strong> labelled &quot;Home page URL&quot;. The <code>refId</code> matches the <code>id</code> of the <code>&lt;text&gt;</code> element in the ADMX file.</li><li><code>RestoreOnStartup</code> shows a <strong>drop-down list</strong>; its choices come from the <code>&lt;enum&gt;</code> element.</li><li><code>RestoreOnStartupURLs</code> shows a <strong>list box</strong> where you add entries.</li></ul>
+<p>The controls you can meet are <code>textBox</code>, <code>decimalTextBox</code>, <code>checkBox</code>, <code>comboBox</code>, <code>dropdownList</code>, <code>listBox</code>, <code>multiTextBox</code> and plain <code>text</code> labels.</p>
+<h2 id="why-the-split-is-useful">Why the split is useful</h2>
+<p>Because the words are in a separate file, a vendor can add a new language by shipping one more ADML file, without changing a line of the ADMX logic. ADMX Guide reads the English files to build its pages, and what you read in the <strong>Description</strong> section of a policy page is the text from the <code>_Explain</code> string.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="anatomy-of-an-admx-file.html">Anatomy of an ADMX file: namespaces, categories, policies and elements</a><div class="snip">A guided tour of a real ADMX policy definition, line by line: what each attribute and element means and where its registry value comes from.</div></li><li><a href="admx-vs-adml-whats-the-difference.html">ADMX vs ADML: what is the difference?</a><div class="snip">ADMX files hold a policy&#x27;s logic, ADML files hold its text. What each one does, why they come in pairs and where to put them.</div></li><li><a href="admx-element-types-and-registry-types.html">ADMX element types and the registry types they write</a><div class="snip">A reference to the input types an ADMX policy can offer (text, number, drop-down, list, multi-line text, checkbox) and which registry type…</div></li><li><a href="enabled-and-disabled-values-in-admx.html">Enabled, Disabled and Not configured: what an ADMX policy writes</a><div class="snip">How enabledValue, disabledValue and element values work, and exactly what lands in the registry for each of the three states of a policy.</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

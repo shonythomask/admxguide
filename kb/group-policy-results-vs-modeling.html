@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Group Policy Results versus Group Policy Modeling | ADMX Guide</title>
+<meta name="description" content="Two ways to answer &#x27;what applies to this computer and user?&#x27;: Results shows what really happened, Modeling predicts what would happen. When to use each.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/group-policy-results-vs-modeling.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Group Policy Results versus Group Policy Modeling | ADMX Guide">
+<meta property="og:description" content="Two ways to answer &#x27;what applies to this computer and user?&#x27;: Results shows what really happened, Modeling predicts what would happen. When to use each.">
+<meta property="og:url" content="https://admxguide.com/kb/group-policy-results-vs-modeling.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Group Policy Results versus Group Policy Modeling | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Group Policy Results versus Group Policy Modeling | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Group Policy Results versus Group Policy Modeling", "description": "Two ways to answer 'what applies to this computer and user?': Results shows what really happened, Modeling predicts what would happen. When to use each.", "url": "https://admxguide.com/kb/group-policy-results-vs-modeling.html", "mainEntityOfPage": "https://admxguide.com/kb/group-policy-results-vs-modeling.html", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Group Policy Results versus Group Policy Modeling", "item": "https://admxguide.com/kb/group-policy-results-vs-modeling.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Group Policy Results versus Group Policy Modeling</h1>
+<p class="article-meta">Published 2 December 2026 · Deploying and managing templates · 2 min read</p>
+<div class="article-body">
+<p>The Group Policy Management Console has two reporting tools with similar names. They answer different questions, and choosing the right one saves time.</p>
+<h2 id="group-policy-results-what-really-happened">Group Policy Results: what really happened</h2>
+<p><strong>Group Policy Results</strong> reads the policy data that a real computer and user actually received. Use it when the question is &quot;why does this setting (not) apply on that machine?&quot;</p>
+<p>How to run it:</p>
+<ol><li>In the Group Policy Management Console, right-click <strong>Group Policy Results</strong>.</li><li>Choose <strong>Group Policy Results Wizard</strong>.</li><li>Select the computer, then the user who has signed in on it.</li><li>Read the report.</li></ol>
+<p>The computer must be turned on and reachable, and you need administrative rights on it. The report has tabs for <strong>Summary</strong>, <strong>Details</strong> and <strong>Policy Events</strong>.</p>
+<h3 id="on-the-computer-itself">On the computer itself</h3>
+<p>You can get the same data without the console:</p>
+<pre><code>gpresult /r
+gpresult /h C:\Temp\report.html</code></pre>
+<p><code>gpresult /r</code> prints a short summary. <code>/h</code> writes an HTML report. Run it in an elevated prompt to include the computer settings, and add <code>/scope computer</code> or <code>/scope user</code> to limit the output.</p>
+<h3 id="what-to-look-for">What to look for</h3>
+<ul><li><strong>Applied GPOs</strong> and <strong>Denied GPOs</strong>, and the reason a GPO was denied (security filter, WMI filter, disabled link).</li><li>For each setting, the <strong>Winning GPO</strong> that supplied the value, which is the quickest way to find a conflict. See <a href="../kb/group-policy-processing-order.html">processing order</a>.</li><li><strong>Extra Registry Settings</strong> that a GPO writes but no template describes.</li><li>Errors in the <strong>Policy Events</strong> section.</li></ul>
+<h2 id="group-policy-modeling-what-would-happen">Group Policy Modeling: what would happen</h2>
+<p><strong>Group Policy Modeling</strong> simulates policy without touching a real computer. You choose a computer and user location, a domain controller, and optionally filters and security groups, and it predicts which GPOs would apply.</p>
+<p>Use it for <strong>planning</strong>: &quot;if I move these computers to a new OU, which policy will they get?&quot; or &quot;what happens to a user in that group?&quot; It uses the data on the domain controller, so it is only as accurate as the information you supply.</p>
+<h2 id="which-to-use">Which to use</h2>
+<table class="data-table"><thead><tr><th>Question</th><th>Tool</th></tr></thead><tbody><tr><td>Why did the setting not arrive on PC01?</td><td>Results</td></tr><tr><td>Which GPO won for this setting?</td><td>Results</td></tr><tr><td>What would change if I move an OU or add someone to a group?</td><td>Modeling</td></tr><tr><td>Can I check a setting on a laptop I cannot reach?</td><td>Neither: use <code>gpresult</code> on the laptop itself</td></tr></tbody></table>
+<h2 id="related-checks">Related checks</h2>
+<p>Results and <code>gpresult</code> tell you what Group Policy <em>applied</em>. To confirm that the <strong>application</strong> accepted a value, check the registry, and for browsers <code>edge://policy</code> or <code>chrome://policy</code>. The whole routine is in <a href="../kb/check-a-policy-reached-a-computer.html">how to check that a Group Policy setting reached a computer</a>, and <a href="../kb/gpo-scope-security-filtering-wmi.html">scoping a GPO</a> explains the denial reasons.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files: the local folder and the central store</a><div class="snip">The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates y…</div></li><li><a href="update-admx-templates-safely.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="where-group-policy-stores-settings.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="create-and-link-a-gpo-in-gpmc.html">How to create and link a GPO in the Group Policy Management Console</a><div class="snip">Step by step: install the console, create a GPO, set a policy, link it to an OU, limit its scope and test it, with tips on naming and what…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

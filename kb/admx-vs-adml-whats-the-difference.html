@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADMX vs ADML: what is the difference? | ADMX Guide</title>
+<meta name="description" content="ADMX files hold a policy&#x27;s logic, ADML files hold its text. What each one does, why they come in pairs and where to put them.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/admx-vs-adml-whats-the-difference.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="ADMX vs ADML: what is the difference? | ADMX Guide">
+<meta property="og:description" content="ADMX files hold a policy&#x27;s logic, ADML files hold its text. What each one does, why they come in pairs and where to put them.">
+<meta property="og:url" content="https://admxguide.com/kb/admx-vs-adml-whats-the-difference.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ADMX vs ADML: what is the difference? | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="ADMX vs ADML: what is the difference? | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "ADMX vs ADML: what is the difference?", "description": "ADMX files hold a policy's logic, ADML files hold its text. What each one does, why they come in pairs and where to put them.", "url": "https://admxguide.com/kb/admx-vs-adml-whats-the-difference.html", "mainEntityOfPage": "https://admxguide.com/kb/admx-vs-adml-whats-the-difference.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "ADMX vs ADML: what is the difference?", "item": "https://admxguide.com/kb/admx-vs-adml-whats-the-difference.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>ADMX vs ADML: what is the difference?</h1>
+<p class="article-meta">Published 23 December 2026 · Understanding ADMX and ADML files · 3 min read</p>
+<div class="article-body">
+<p><strong>ADMX and ADML are the two halves of one Administrative Template.</strong> The <strong>ADMX file</strong> says <em>what a policy does</em>: which registry key and value it writes, which values are allowed, and which category it belongs to. The <strong>ADML file</strong> says <em>how it is shown</em>: the names, descriptions and dialog labels, in one language. The Group Policy editor needs both to display a policy.</p>
+<h2 id="the-short-answer">The short answer</h2>
+<table class="data-table"><thead><tr><th></th><th>ADMX</th><th>ADML</th></tr></thead><tbody><tr><td>Holds</td><td>Policy logic: registry keys, value names, types, allowed values, categories</td><td>Display text: names, descriptions, drop-down labels, dialog layout</td></tr><tr><td>Language</td><td>Neutral, one file for all languages</td><td>One file per language</td></tr><tr><td>Format</td><td>XML</td><td>XML</td></tr><tr><td>Lives in</td><td><code>PolicyDefinitions</code></td><td>A language sub-folder such as <code>PolicyDefinitions\en-US</code></td></tr><tr><td>Example</td><td><code>msedge.admx</code></td><td><code>en-US\msedge.adml</code></td></tr></tbody></table>
+<h2 id="why-two-files">Why two files?</h2>
+<p>Before Windows Vista, templates were single <code>.adm</code> text files with the logic and the English text mixed together, so every language needed its own full copy. Splitting them means a vendor ships the logic once and adds a language by adding one more small ADML file. See <a href="../faq.html#what-is-the-difference-between-admx-and-adm">What is the difference between ADMX and ADM?</a>.</p>
+<h2 id="how-they-find-each-other">How they find each other</h2>
+<p>The pairing works by <strong>file name and folder</strong>:</p>
+<pre><code>PolicyDefinitions\
+  msedge.admx
+  en-US\msedge.adml
+  de-DE\msedge.adml</code></pre>
+<p>Inside the ADMX file, a policy refers to its text with a placeholder such as <code>displayName=&quot;$(string.ShowHomeButton)&quot;</code>. The editor opens the ADML file for its display language and looks up the string <code>ShowHomeButton</code> there. The details are in <a href="../kb/anatomy-of-an-admx-file.html">Anatomy of an ADMX file</a> and <a href="../kb/anatomy-of-an-adml-file.html">Anatomy of an ADML file</a>.</p>
+<h2 id="what-you-have-to-remember-when-deploying">What you have to remember when deploying</h2>
+<ul><li><strong>Copy both files, and keep them in the same release.</strong> An ADMX file without its ADML file will not display, and an ADMX file paired with an ADML file from a different version can cause errors such as <em>Resource ... could not be found</em>. See <a href="../kb/common-admx-errors-in-the-group-policy-editor.html">common ADMX errors</a>.</li><li><strong>Match the language folder to your editor.</strong> If the editor runs in English, the <code>en-US</code> folder is what is read. A missing language folder is a common reason a policy does not appear: <a href="../faq.html#why-is-a-policy-missing-from-the-editor">Why is a policy missing from the Group Policy editor?</a></li><li><strong>Put them in the right place.</strong> Each computer reads <code>C:\Windows\PolicyDefinitions</code>, unless a domain Central Store exists. See <a href="../kb/where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files</a> and <a href="../kb/set-up-the-central-store.html">Set up the Central Store</a>.</li><li><strong>Do not edit them to change a setting.</strong> Policies are <em>configured</em> in a GPO. The files only describe what can be configured.</li></ul>
+<h2 id="which-one-do-i-need-to-read">Which one do I need to read?</h2>
+<ul><li>To find the <strong>registry key, value name and type</strong> behind a policy, read the ADMX file, or use a policy page on this site. See <a href="../kb/find-the-registry-key-behind-a-policy.html">Find the registry key behind a policy</a>.</li><li>To read the <strong>description</strong> of a policy in your own language, that text is in the ADML file.</li></ul>
+<h2 id="frequently-asked">Frequently asked</h2>
+<p><strong>Can I delete the ADML files?</strong> Not if you want to see the policies. The editor cannot display an ADMX file without its ADML file.</p>
+<p><strong>Do the ADMX and ADML files go to the clients?</strong> No. Clients only receive the resulting registry settings. The files are used where you <em>edit</em> policies, on the administrator&#x27;s computer or the Central Store.</p>
+<p><strong>What is an ADMX file?</strong> See <a href="../faq.html#what-is-an-admx-file">What is an ADMX file?</a> and <a href="../faq.html#what-is-an-adml-file">What is an ADML file?</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="anatomy-of-an-admx-file.html">Anatomy of an ADMX file: namespaces, categories, policies and elements</a><div class="snip">A guided tour of a real ADMX policy definition, line by line: what each attribute and element means and where its registry value comes from.</div></li><li><a href="anatomy-of-an-adml-file.html">Anatomy of an ADML file: strings, presentations and language folders</a><div class="snip">How the language file that goes with an ADMX file is built: the string table, the presentation table and how the two files refer to each ot…</div></li><li><a href="admx-element-types-and-registry-types.html">ADMX element types and the registry types they write</a><div class="snip">A reference to the input types an ADMX policy can offer (text, number, drop-down, list, multi-line text, checkbox) and which registry type…</div></li><li><a href="enabled-and-disabled-values-in-admx.html">Enabled, Disabled and Not configured: what an ADMX policy writes</a><div class="snip">How enabledValue, disabledValue and element values work, and exactly what lands in the registry for each of the three states of a policy.</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

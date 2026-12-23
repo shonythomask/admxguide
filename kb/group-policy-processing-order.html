@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Group Policy processing order: local, site, domain and OU (LSDOU) | ADMX Guide</title>
+<meta name="description" content="Which Group Policy setting wins when several GPOs disagree: the LSDOU order, link order, Enforced and Block Inheritance, with a worked example.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/group-policy-processing-order.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Group Policy processing order: local, site, domain and OU (LSDOU) | ADMX Guide">
+<meta property="og:description" content="Which Group Policy setting wins when several GPOs disagree: the LSDOU order, link order, Enforced and Block Inheritance, with a worked example.">
+<meta property="og:url" content="https://admxguide.com/kb/group-policy-processing-order.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Group Policy processing order: local, site, domain and OU (LSDOU) | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Group Policy processing order: local, site, domain and OU (LSDOU) | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Group Policy processing order: local, site, domain and OU (LSDOU)", "description": "Which Group Policy setting wins when several GPOs disagree: the LSDOU order, link order, Enforced and Block Inheritance, with a worked example.", "url": "https://admxguide.com/kb/group-policy-processing-order.html", "mainEntityOfPage": "https://admxguide.com/kb/group-policy-processing-order.html", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Group Policy processing order: local, site, domain and OU (LSDOU)", "item": "https://admxguide.com/kb/group-policy-processing-order.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Group Policy processing order: local, site, domain and OU (LSDOU)</h1>
+<p class="article-meta">Published 2 December 2026 · Group Policy fundamentals · 2 min read</p>
+<div class="article-body">
+<p>When several Group Policy objects (GPOs) apply to the same computer or user, Windows needs a rule for conflicts. The rule is the <strong>processing order</strong>, often abbreviated <strong>LSDOU</strong>.</p>
+<h2 id="the-order-l-s-d-ou">The order: L, S, D, OU</h2>
+<p>GPOs are applied in this sequence, and a setting applied later overrides the same setting applied earlier:</p>
+<table class="data-table"><thead><tr><th>Step</th><th>Source</th><th>Notes</th></tr></thead><tbody><tr><td>1</td><td><strong>Local</strong></td><td>The computer&#x27;s own local GPO. Weakest.</td></tr><tr><td>2</td><td><strong>Site</strong></td><td>GPOs linked to the Active Directory site.</td></tr><tr><td>3</td><td><strong>Domain</strong></td><td>GPOs linked to the domain.</td></tr><tr><td>4</td><td><strong>Organizational units</strong></td><td>Parent OU first, then each child OU down to the one that holds the computer or user. Strongest.</td></tr></tbody></table>
+<p>The GPO closest to the computer or user wins. This is why administrators put broad defaults at the domain level and exceptions in an OU.</p>
+<h2 id="only-conflicts-are-overridden">Only conflicts are overridden</h2>
+<p>Settings do not replace each other wholesale. A GPO that sets only the home page does not undo another GPO&#x27;s proxy setting. Two GPOs <em>combine</em>, and only a setting that is configured in both is a conflict, which the later one wins.</p>
+<h2 id="link-order-inside-one-container">Link order inside one container</h2>
+<p>When several GPOs are linked to the same container, their <strong>link order</strong> decides. The GPO with link order <strong>1</strong> is applied last and therefore wins. Use the up and down arrows in the Group Policy Management Console to change it.</p>
+<h2 id="enforced-and-block-inheritance">Enforced and Block Inheritance</h2>
+<p>Two switches change the normal order:</p>
+<ul><li><strong>Enforced</strong> on a link makes that GPO&#x27;s settings win over conflicting settings in GPOs below it, and it cannot be blocked. Use it sparingly for rules that must hold everywhere.</li><li><strong>Block Inheritance</strong> on an OU stops GPOs from higher levels from applying to that OU. Enforced links still get through.</li></ul>
+<h2 id="a-worked-example">A worked example</h2>
+<p>Suppose a domain-level GPO sets the Edge policy <a href="../policies/edge/ShowHomeButton.html">Show Home button on toolbar</a> to <strong>Enabled</strong>, and a GPO linked to the &quot;Kiosks&quot; OU sets it to <strong>Disabled</strong>.</p>
+<ul><li>A computer in an ordinary OU gets <code>ShowHomeButton = 1</code> from the domain GPO.</li><li>A computer in the Kiosks OU gets <code>ShowHomeButton = 0</code>, because the OU GPO is applied later and is closer.</li></ul>
+<p>If the domain link were <strong>Enforced</strong>, the kiosks would get <code>1</code>, because an enforced GPO beats a conflicting setting lower down.</p>
+<h2 id="computer-first-then-user">Computer first, then user</h2>
+<p>Computer settings are processed at startup, before anyone signs in, and user settings are processed at sign-in. Which GPOs apply to the <em>user</em> is normally decided by where the user account is, not where the computer is, unless <a href="../kb/loopback-processing.html">loopback processing</a> is on.</p>
+<h2 id="find-the-winner">Find the winner</h2>
+<p>To see which GPO supplied a setting, create a results report with <code>gpresult /h report.html</code>. The report lists the <strong>Winning GPO</strong> next to each setting. The steps are in <a href="../kb/check-a-policy-reached-a-computer.html">how to check that a Group Policy setting reached a computer</a>, and <a href="../kb/group-policy-results-vs-modeling.html">Group Policy Results versus Modeling</a> covers the console tools.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="group-policy-explained.html">Group Policy explained: GPOs, links and how settings reach computers</a><div class="snip">A plain-language introduction to Group Policy: what a Group Policy object is, how links decide who gets it, and how settings reach a Window…</div></li><li><a href="policies-vs-preferences.html">Group Policy policies versus preferences: what is the difference?</a><div class="snip">Policies and Group Policy Preferences look similar in the editor but behave very differently. Learn how each is stored, enforced and remove…</div></li><li><a href="gpo-scope-security-filtering-wmi.html">Scoping a GPO: security filtering, WMI filters and item-level targeting</a><div class="snip">How to limit which computers and users receive a Group Policy object, using security filtering, WMI filters and item-level targeting, and t…</div></li><li><a href="group-policy-refresh-interval.html">When does Group Policy apply? Startup, sign-in and the background refresh</a><div class="snip">Group Policy is not applied only once: it runs at startup and sign-in and again in the background every 90 minutes or so. What that means f…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

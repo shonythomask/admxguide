@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Microsoft Security Guide ADMX (SecGuide.admx): what it is and how to install it | ADMX Guide</title>
+<meta name="description" content="SecGuide.admx adds the MS Security Guide category used by Microsoft&#x27;s security baselines. What it contains, where to get it and how to install it.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/microsoft-security-guide-admx-secguide.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Microsoft Security Guide ADMX (SecGuide.admx): what it is and how to install it | ADMX Guide">
+<meta property="og:description" content="SecGuide.admx adds the MS Security Guide category used by Microsoft&#x27;s security baselines. What it contains, where to get it and how to install it.">
+<meta property="og:url" content="https://admxguide.com/kb/microsoft-security-guide-admx-secguide.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Microsoft Security Guide ADMX (SecGuide.admx): what it is and how to install it | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Microsoft Security Guide ADMX (SecGuide.admx): what it is and how to install it | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Microsoft Security Guide ADMX (SecGuide.admx): what it is and how to install it", "description": "SecGuide.admx adds the MS Security Guide category used by Microsoft's security baselines. What it contains, where to get it and how to install it.", "url": "https://admxguide.com/kb/microsoft-security-guide-admx-secguide.html", "mainEntityOfPage": "https://admxguide.com/kb/microsoft-security-guide-admx-secguide.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Security Guide ADMX (SecGuide.admx): what it is and how to install it", "item": "https://admxguide.com/kb/microsoft-security-guide-admx-secguide.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Microsoft Security Guide ADMX (SecGuide.admx): what it is and how to install it</h1>
+<p class="article-meta">Published 23 December 2026 · Deploying and managing templates · 3 min read</p>
+<div class="article-body">
+<p><strong>SecGuide.admx</strong> is a custom Administrative Template that Microsoft ships with its <strong>security baselines</strong>. It adds a category called <strong>MS Security Guide</strong> to the Group Policy editor, so a handful of security settings that have no built-in policy can be set as ordinary policies. It is not part of Windows itself, which is why many administrators first meet it as a &quot;missing&quot; template when they import a baseline GPO.</p>
+<h2 id="where-it-comes-from">Where it comes from</h2>
+<p>The file pair is included in the <strong>Microsoft Security Compliance Toolkit</strong> download, in the <code>Templates</code> folder of each Windows baseline package (look for a <code>SecGuide.admx</code> and an <code>en-US\SecGuide.adml</code>). The same folder normally also holds <code>MSS-legacy.admx</code> and its ADML file, which adds the older &quot;MSS (Legacy)&quot; settings. Always take the files from the baseline release you are deploying, so the templates match the baseline&#x27;s GPO backups.</p>
+<h2 id="where-the-settings-appear">Where the settings appear</h2>
+<p>In the editor, under <strong>Computer Configuration → Policies → Administrative Templates → MS Security Guide</strong>. Typical settings in this category write these registry values (check the exact list in the version you downloaded, because it changes between baseline releases):</p>
+<table class="data-table"><thead><tr><th>Setting</th><th>Registry location</th></tr></thead><tbody><tr><td>Apply UAC restrictions to local accounts on network logons</td><td><code>HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System</code> · <code>LocalAccountTokenFilterPolicy</code></td></tr><tr><td>Configure SMB v1 client driver</td><td><code>HKLM\SYSTEM\CurrentControlSet\Services\mrxsmb10</code> · <code>Start</code></td></tr><tr><td>Configure SMB v1 server</td><td><code>HKLM\SYSTEM\CurrentControlSet\Services\LanmanServer\Parameters</code> · <code>SMB1</code></td></tr><tr><td>WDigest Authentication (disabling may require KB2871997)</td><td><code>HKLM\SYSTEM\CurrentControlSet\Control\SecurityProviders\WDigest</code> · <code>UseLogonCredential</code></td></tr><tr><td>Enable Structured Exception Handling Overwrite Protection (SEHOP)</td><td><code>HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\kernel</code> · <code>DisableExceptionChainValidation</code></td></tr></tbody></table>
+<p>These are ordinary registry-based policies, so everything in <a href="../kb/find-the-registry-key-behind-a-policy.html">Find the registry key behind a policy</a> applies to them.</p>
+<h2 id="how-to-install-it">How to install it</h2>
+<ol><li>Download the Security Compliance Toolkit and unzip the baseline package for your Windows version.</li><li>Copy <code>SecGuide.admx</code> (and <code>MSS-legacy.admx</code> if you use it) to your template location: <code>C:\Windows\PolicyDefinitions</code> on a single computer, or the <strong>Central Store</strong> in a domain.</li><li>Copy the matching <code>SecGuide.adml</code> (and <code>MSS-legacy.adml</code>) into the <code>en-US</code> sub-folder (or your language folder) next to it.</li><li>Close and reopen the Group Policy Management Editor. <strong>MS Security Guide</strong> should now appear under Administrative Templates.</li></ol>
+<p>Step-by-step guidance for the domain case is in <a href="../kb/set-up-the-central-store.html">Set up the Central Store</a>, and the rules for where the editor looks are in <a href="../kb/where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files</a>. If you are replacing older copies, follow <a href="../kb/update-admx-templates-safely.html">Update ADMX templates safely</a>.</p>
+<h2 id="why-the-baseline-gpos-show-extra-registry-settings">Why the baseline GPOs show &quot;extra registry settings&quot;</h2>
+<p>If you import a Microsoft baseline GPO without installing SecGuide first, the settings still apply, but the editor shows them as <strong>Extra Registry Settings</strong> instead of named policies, because it has no template to explain those registry values. Installing the template fixes the display. It does not change what is applied.</p>
+<h2 id="do-the-two-files-have-to-match">Do the two files have to match?</h2>
+<p>Yes. As with every template, the ADMX file and its ADML file must come from the same release, or the editor can report missing resources. See <a href="../kb/admx-vs-adml-whats-the-difference.html">ADMX vs ADML: what is the difference?</a> and <a href="../kb/common-admx-errors-in-the-group-policy-editor.html">common ADMX errors</a>.</p>
+<h2 id="is-it-safe-to-keep-installed">Is it safe to keep installed?</h2>
+<p>Installing a template file only makes settings <em>visible</em> in the editor. Nothing is configured until you enable a policy in a GPO. It is also fine to leave the template installed when you are not using the baseline.</p>
+<p><em>ADMX Guide is an independent reference and is not affiliated with Microsoft. Check the baseline documentation that comes with your download for the authoritative list of settings.</em></p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files: the local folder and the central store</a><div class="snip">The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates y…</div></li><li><a href="update-admx-templates-safely.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="where-group-policy-stores-settings.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="create-and-link-a-gpo-in-gpmc.html">How to create and link a GPO in the Group Policy Management Console</a><div class="snip">Step by step: install the console, create a GPO, set a policy, link it to an OU, limit its scope and test it, with tips on naming and what…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

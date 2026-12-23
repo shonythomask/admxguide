@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Group Policy PowerShell cmdlets: a practical cheat sheet | ADMX Guide</title>
+<meta name="description" content="The GroupPolicy PowerShell module in practice: list, create, link, back up and report on GPOs, set a registry-based policy, and refresh remote computers.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/group-policy-powershell-cmdlets.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Group Policy PowerShell cmdlets: a practical cheat sheet | ADMX Guide">
+<meta property="og:description" content="The GroupPolicy PowerShell module in practice: list, create, link, back up and report on GPOs, set a registry-based policy, and refresh remote computers.">
+<meta property="og:url" content="https://admxguide.com/kb/group-policy-powershell-cmdlets.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Group Policy PowerShell cmdlets: a practical cheat sheet | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Group Policy PowerShell cmdlets: a practical cheat sheet | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Group Policy PowerShell cmdlets: a practical cheat sheet", "description": "The GroupPolicy PowerShell module in practice: list, create, link, back up and report on GPOs, set a registry-based policy, and refresh remote computers.", "url": "https://admxguide.com/kb/group-policy-powershell-cmdlets.html", "mainEntityOfPage": "https://admxguide.com/kb/group-policy-powershell-cmdlets.html", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Group Policy PowerShell cmdlets: a practical cheat sheet", "item": "https://admxguide.com/kb/group-policy-powershell-cmdlets.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Group Policy PowerShell cmdlets: a practical cheat sheet</h1>
+<p class="article-meta">Published 2 December 2026 · Deploying and managing templates · 2 min read</p>
+<div class="article-body">
+<p>Everything you can do in the Group Policy Management Console you can also script with the <strong>GroupPolicy</strong> PowerShell module. Scripts are repeatable, reviewable and easy to document, which makes them good for baselines and migrations.</p>
+<h2 id="get-the-module">Get the module</h2>
+<p>The module comes with the <strong>RSAT: Group Policy Management Tools</strong> (Windows client) or the Group Policy Management feature (Windows Server). Then:</p>
+<pre><code>Import-Module GroupPolicy
+Get-Command -Module GroupPolicy</code></pre>
+<h2 id="the-cmdlets-you-will-use-most">The cmdlets you will use most</h2>
+<table class="data-table"><thead><tr><th>Task</th><th>Cmdlet</th></tr></thead><tbody><tr><td>List or look up GPOs</td><td><code>Get-GPO -All</code>, <code>Get-GPO -Name &quot;Edge - Start page&quot;</code></td></tr><tr><td>Create a GPO</td><td><code>New-GPO -Name &quot;Edge - Start page&quot;</code></td></tr><tr><td>Link a GPO</td><td><code>New-GPLink</code>, <code>Set-GPLink</code></td></tr><tr><td>Set a registry-based policy</td><td><code>Set-GPRegistryValue</code></td></tr><tr><td>Read or remove one</td><td><code>Get-GPRegistryValue</code>, <code>Remove-GPRegistryValue</code></td></tr><tr><td>Report</td><td><code>Get-GPOReport</code></td></tr><tr><td>Back up and restore</td><td><code>Backup-GPO</code>, <code>Restore-GPO</code>, <code>Import-GPO</code>, <code>Copy-GPO</code></td></tr><tr><td>Show inheritance</td><td><code>Get-GPInheritance</code></td></tr><tr><td>Refresh a computer</td><td><code>Invoke-GPUpdate</code></td></tr><tr><td>Resultant policy of a computer</td><td><code>Get-GPResultantSetOfPolicy</code></td></tr></tbody></table>
+<h2 id="create-and-link-a-gpo">Create and link a GPO</h2>
+<pre><code>New-GPO -Name &quot;Edge - Start page&quot; |
+    New-GPLink -Target &quot;OU=Workstations,DC=contoso,DC=com&quot;</code></pre>
+<h2 id="set-a-policy-value">Set a policy value</h2>
+<p>An Administrative Template setting is just a registry value under a policy key, so you can write it with <code>Set-GPRegistryValue</code>. This enables Edge&#x27;s <a href="../policies/edge/ShowHomeButton.html">Show Home button on toolbar</a>, which writes <code>ShowHomeButton</code> as a <code>REG_DWORD</code> with value <code>1</code>:</p>
+<pre><code>Set-GPRegistryValue -Name &quot;Edge - Start page&quot; `
+    -Key &quot;HKLM\Software\Policies\Microsoft\Edge&quot; `
+    -ValueName &quot;ShowHomeButton&quot; -Type DWord -Value 1</code></pre>
+<p>The key, value name and type come from the policy&#x27;s <strong>Registry</strong> section on this site. A text policy such as <code>HomepageLocation</code> uses <code>-Type String -Value &quot;https://contoso.com&quot;</code>.</p>
+<p>Two cautions:</p>
+<ul><li>Values written under a <strong>policy key</strong> (<code>Software\Policies</code>) behave like normal policies and are removed when the GPO stops applying. Values in other keys are written too, but are <strong>not</strong> cleaned up automatically.</li><li>The editor shows a setting by reading the ADMX template. A value you add by script appears under the right policy in the editor only if the key, value name and data match what the template defines.</li></ul>
+<h2 id="report-on-your-gpos">Report on your GPOs</h2>
+<pre><code>Get-GPOReport -All -ReportType Html -Path C:\Temp\all-gpos.html
+Get-GPOReport -Name &quot;Edge - Start page&quot; -ReportType Xml -Path C:\Temp\edge.xml</code></pre>
+<h2 id="back-up-all-gpos">Back up all GPOs</h2>
+<pre><code>Backup-GPO -All -Path D:\GPOBackups</code></pre>
+<p>More in <a href="../kb/backup-restore-and-migrate-gpos.html">backup, restore and migrate GPOs</a>.</p>
+<h2 id="refresh-a-remote-computer">Refresh a remote computer</h2>
+<pre><code>Invoke-GPUpdate -Computer PC01 -Force</code></pre>
+<h2 id="habits-that-pay-off">Habits that pay off</h2>
+<ul><li>Use <code>-WhatIf</code> on cmdlets that support it, and test in a lab domain first.</li><li>Keep scripts in version control, with the policy value names and a comment saying where each came from.</li><li>Never hard-code passwords or secrets in a GPO or a script.</li></ul>
+<p>For the console equivalent see <a href="../kb/create-and-link-a-gpo-in-gpmc.html">how to create and link a GPO</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files: the local folder and the central store</a><div class="snip">The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates y…</div></li><li><a href="update-admx-templates-safely.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="where-group-policy-stores-settings.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="create-and-link-a-gpo-in-gpmc.html">How to create and link a GPO in the Group Policy Management Console</a><div class="snip">Step by step: install the console, create a GPO, set a policy, link it to an OU, limit its scope and test it, with tips on naming and what…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

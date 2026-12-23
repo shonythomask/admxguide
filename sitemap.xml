@@ -3153,7 +3153,27 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/admx-element-types-and-registry-types.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/admx-vs-adml-whats-the-difference.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/anatomy-of-an-adml-file.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/anatomy-of-an-admx-file.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/audit-obsolete-and-deprecated-browser-policies.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/backup-restore-and-migrate-gpos.html</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -3161,11 +3181,67 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/common-admx-errors-in-the-group-policy-editor.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/create-and-link-a-gpo-in-gpmc.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/enabled-and-disabled-values-in-admx.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/find-the-registry-key-behind-a-policy.html</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/gpo-scope-security-filtering-wmi.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/group-policy-explained.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/group-policy-not-applying-infrastructure-checks.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/group-policy-powershell-cmdlets.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/group-policy-processing-order.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/group-policy-refresh-interval.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/group-policy-results-vs-modeling.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/index.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/local-group-policy.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/loopback-processing.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/microsoft-security-guide-admx-secguide.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/policies-vs-preferences.html</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -3175,6 +3251,18 @@
   <url>
     <loc>https://admxguide.com/kb/set-up-the-central-store.html</loc>
     <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/update-admx-templates-safely.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/where-group-policy-stores-settings.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/where-windows-looks-for-admx-files.html</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://admxguide.com/policies/brave/AIModeSettings.html</loc>

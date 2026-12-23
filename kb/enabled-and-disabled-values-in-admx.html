@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enabled, Disabled and Not configured: what an ADMX policy writes | ADMX Guide</title>
+<meta name="description" content="How enabledValue, disabledValue and element values work, and exactly what lands in the registry for each of the three states of a policy.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/enabled-and-disabled-values-in-admx.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Enabled, Disabled and Not configured: what an ADMX policy writes | ADMX Guide">
+<meta property="og:description" content="How enabledValue, disabledValue and element values work, and exactly what lands in the registry for each of the three states of a policy.">
+<meta property="og:url" content="https://admxguide.com/kb/enabled-and-disabled-values-in-admx.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Enabled, Disabled and Not configured: what an ADMX policy writes | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Enabled, Disabled and Not configured: what an ADMX policy writes | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Enabled, Disabled and Not configured: what an ADMX policy writes", "description": "How enabledValue, disabledValue and element values work, and exactly what lands in the registry for each of the three states of a policy.", "url": "https://admxguide.com/kb/enabled-and-disabled-values-in-admx.html", "mainEntityOfPage": "https://admxguide.com/kb/enabled-and-disabled-values-in-admx.html", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Enabled, Disabled and Not configured: what an ADMX policy writes", "item": "https://admxguide.com/kb/enabled-and-disabled-values-in-admx.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Enabled, Disabled and Not configured: what an ADMX policy writes</h1>
+<p class="article-meta">Published 2 December 2026 · Understanding ADMX and ADML files · 2 min read</p>
+<div class="article-body">
+<p>In the Group Policy editor every policy has three states: <strong>Not configured</strong>, <strong>Enabled</strong> and <strong>Disabled</strong>. Choosing one changes what Group Policy writes. The rules come from the ADMX file, and they are the same for every vendor.</p>
+<h2 id="not-configured">Not configured</h2>
+<p>Nothing is written. The policy has no effect from this GPO. If this GPO wrote a value earlier, Group Policy removes it when the setting is no longer configured, so the application falls back to its own default or to another GPO&#x27;s value.</p>
+<h2 id="simple-on-off-policies">Simple on-off policies</h2>
+<p>A simple policy defines a <code>valueName</code> and, usually, an <code>enabledValue</code> and a <code>disabledValue</code>. For Edge&#x27;s <a href="../policies/edge/ShowHomeButton.html">Show Home button on toolbar</a>:</p>
+<pre><code>valueName = ShowHomeButton
+enabledValue  = decimal 1
+disabledValue = decimal 0</code></pre>
+<table class="data-table"><thead><tr><th>State</th><th>Registry result</th></tr></thead><tbody><tr><td>Enabled</td><td><code>ShowHomeButton</code> = <code>1</code> (<code>REG_DWORD</code>)</td></tr><tr><td>Disabled</td><td><code>ShowHomeButton</code> = <code>0</code> (<code>REG_DWORD</code>)</td></tr><tr><td>Not configured</td><td>nothing</td></tr></tbody></table>
+<p>The value type follows the kind of value the ADMX file uses: <code>decimal</code> is a <code>REG_DWORD</code>, a <code>string</code> is a <code>REG_SZ</code>.</p>
+<h2 id="deleting-a-value">Deleting a value</h2>
+<p>The ADMX file may say that Enabled or Disabled should <strong>delete</strong> the value, using a <code>&lt;delete/&gt;</code> element. The policy page shows this as &quot;(value deleted)&quot;. It is used when the application treats a missing value as the opposite state.</p>
+<h2 id="policies-with-elements">Policies with elements</h2>
+<p>A policy with input fields has no single enabled value. It defines <strong>elements</strong>, each with its own <code>valueName</code> and type, and the policy usually has no <code>valueName</code> of its own. For <a href="../policies/edge/HomepageLocation.html">Configure the home page URL</a>:</p>
+<table class="data-table"><thead><tr><th>State</th><th>Registry result</th></tr></thead><tbody><tr><td>Enabled</td><td><code>HomepageLocation</code> = the text you entered (<code>REG_SZ</code>)</td></tr><tr><td>Disabled</td><td>the value is removed, so nothing is written</td></tr><tr><td>Not configured</td><td>nothing</td></tr></tbody></table>
+<p>This is the normal pattern for policies with elements: <strong>Disabled</strong> removes the values instead of writing a &quot;disabled&quot; value. Always read the policy&#x27;s description, because the vendor says what Disabled means for that setting.</p>
+<h2 id="extra-values-written-alongside">Extra values written alongside</h2>
+<p>Some policies also write more values when they are enabled or disabled, using <code>enabledList</code> or <code>disabledList</code>. These appear on the policy page under &quot;When enabled, also writes&quot;.</p>
+<h2 id="why-the-wording-matters">Why the wording matters</h2>
+<p>The state names describe <strong>what Group Policy does</strong>, not necessarily what the user sees. A policy named &quot;Disable the thing&quot; with <strong>Enabled</strong> turns the feature off. Likewise, <strong>Disabled</strong> is not the same as <strong>Not configured</strong>: with Disabled the policy writes a value that actively overrides the application&#x27;s default or another GPO.</p>
+<h2 id="see-it-on-a-policy-page">See it on a policy page</h2>
+<p>Every policy page on this site has a <strong>Registry</strong> section with these values, and for simple policies an <strong>Example .reg file</strong> for Enabled and Disabled. The underlying XML is described in <a href="../kb/anatomy-of-an-admx-file.html">anatomy of an ADMX file</a>, and the three states are also covered in the FAQ: <a href="../faq.html#what-do-enabled-disabled-and-not-configured-mean">What do Enabled, Disabled and Not configured mean?</a></p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="anatomy-of-an-admx-file.html">Anatomy of an ADMX file: namespaces, categories, policies and elements</a><div class="snip">A guided tour of a real ADMX policy definition, line by line: what each attribute and element means and where its registry value comes from.</div></li><li><a href="admx-vs-adml-whats-the-difference.html">ADMX vs ADML: what is the difference?</a><div class="snip">ADMX files hold a policy&#x27;s logic, ADML files hold its text. What each one does, why they come in pairs and where to put them.</div></li><li><a href="anatomy-of-an-adml-file.html">Anatomy of an ADML file: strings, presentations and language folders</a><div class="snip">How the language file that goes with an ADMX file is built: the string table, the presentation table and how the two files refer to each ot…</div></li><li><a href="admx-element-types-and-registry-types.html">ADMX element types and the registry types they write</a><div class="snip">A reference to the input types an ADMX policy can offer (text, number, drop-down, list, multi-line text, checkbox) and which registry type…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

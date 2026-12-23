@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Group Policy loopback processing: replace and merge modes | ADMX Guide</title>
+<meta name="description" content="Loopback processing makes user settings follow the computer instead of the person. Learn when to use Replace or Merge, and how to set it up.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/loopback-processing.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Group Policy loopback processing: replace and merge modes | ADMX Guide">
+<meta property="og:description" content="Loopback processing makes user settings follow the computer instead of the person. Learn when to use Replace or Merge, and how to set it up.">
+<meta property="og:url" content="https://admxguide.com/kb/loopback-processing.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Group Policy loopback processing: replace and merge modes | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Group Policy loopback processing: replace and merge modes | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Group Policy loopback processing: replace and merge modes", "description": "Loopback processing makes user settings follow the computer instead of the person. Learn when to use Replace or Merge, and how to set it up.", "url": "https://admxguide.com/kb/loopback-processing.html", "mainEntityOfPage": "https://admxguide.com/kb/loopback-processing.html", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Group Policy loopback processing: replace and merge modes", "item": "https://admxguide.com/kb/loopback-processing.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Group Policy loopback processing: replace and merge modes</h1>
+<p class="article-meta">Published 2 December 2026 · Group Policy fundamentals · 2 min read</p>
+<div class="article-body">
+<p>Normally the <strong>user</strong> settings that apply to someone depend on where their <em>user account</em> sits in Active Directory. That is not always what you want. In a classroom, on a kiosk or on a shared terminal server you want certain user settings to depend on <strong>the computer</strong> instead. That is what <strong>loopback processing</strong> does.</p>
+<h2 id="what-problem-it-solves">What problem it solves</h2>
+<p>Imagine a lab computer in the &quot;Lab computers&quot; OU. A student signs in, and their account lives in the &quot;Students&quot; OU. The student&#x27;s user settings come from GPOs that apply to the Students OU, whichever computer they use. If you want every user on lab computers to get a locked-down desktop, you would have to change the policy for every account. With loopback you instead create one GPO for the lab computers that contains <strong>user settings</strong>, and Windows applies it to whoever signs in there.</p>
+<h2 id="how-to-turn-it-on">How to turn it on</h2>
+<p>Loopback is a <strong>computer</strong> setting. Create or open a GPO linked to the OU that holds the computers and enable:</p>
+<p><strong>Computer Configuration, Policies, Administrative Templates, System, Group Policy, Configure user Group Policy loopback processing mode</strong></p>
+<p>Choose the mode.</p>
+<h2 id="replace-mode">Replace mode</h2>
+<p>In <strong>Replace</strong> mode the user&#x27;s own list of GPOs is ignored. Only the user settings of the GPOs that apply to the <em>computer</em> are used. Use it for kiosks and shared devices where the computer decides everything.</p>
+<h2 id="merge-mode">Merge mode</h2>
+<p>In <strong>Merge</strong> mode Windows applies the user&#x27;s normal GPOs first and then the user settings from the computer&#x27;s GPOs on top. When both set the same value, the <strong>computer&#x27;s</strong> GPO wins, because it is applied last. Use it when you want a person to keep their ordinary settings with a few restrictions added on a certain machine.</p>
+<table class="data-table"><thead><tr><th></th><th>Replace</th><th>Merge</th></tr></thead><tbody><tr><td>User&#x27;s own GPOs applied</td><td>No</td><td>Yes</td></tr><tr><td>User settings from the computer&#x27;s GPOs</td><td>Yes</td><td>Yes, and they win a conflict</td></tr><tr><td>Typical use</td><td>Kiosks, labs, public machines</td><td>Terminal servers, shared workstations</td></tr></tbody></table>
+<h2 id="things-to-remember">Things to remember</h2>
+<ul><li>Loopback only affects <strong>User Configuration</strong> settings. The computer settings behave as usual.</li><li>The GPO that contains the user settings must apply to the <em>computer</em> (linked to the computer&#x27;s OU, with the computer in its security filter).</li><li>Make sure the user can still read the GPO: see the permission note in <a href="../kb/gpo-scope-security-filtering-wmi.html">scoping a GPO</a>.</li><li>Many browser policies exist in both halves, so loopback is one way to set a user-level browser policy for everyone on a particular machine.</li></ul>
+<h2 id="check-that-it-works">Check that it works</h2>
+<p>Sign in as a user on the computer and run <code>gpresult /h report.html</code>. In the report, the user section should list the GPOs coming from the computer&#x27;s OU. <a href="../kb/group-policy-results-vs-modeling.html">Group Policy Results versus Modeling</a> describes the tools, and the order of application is explained in <a href="../kb/group-policy-processing-order.html">processing order</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="group-policy-explained.html">Group Policy explained: GPOs, links and how settings reach computers</a><div class="snip">A plain-language introduction to Group Policy: what a Group Policy object is, how links decide who gets it, and how settings reach a Window…</div></li><li><a href="group-policy-processing-order.html">Group Policy processing order: local, site, domain and OU (LSDOU)</a><div class="snip">Which Group Policy setting wins when several GPOs disagree: the LSDOU order, link order, Enforced and Block Inheritance, with a worked exam…</div></li><li><a href="policies-vs-preferences.html">Group Policy policies versus preferences: what is the difference?</a><div class="snip">Policies and Group Policy Preferences look similar in the editor but behave very differently. Learn how each is stored, enforced and remove…</div></li><li><a href="gpo-scope-security-filtering-wmi.html">Scoping a GPO: security filtering, WMI filters and item-level targeting</a><div class="snip">How to limit which computers and users receive a Group Policy object, using security filtering, WMI filters and item-level targeting, and t…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

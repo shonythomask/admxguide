@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local Group Policy: gpedit.msc and the local GPO | ADMX Guide</title>
+<meta name="description" content="Every Windows computer has local Group Policy. How to open the editor, where the settings are stored, and how it ranks against domain policy.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/local-group-policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Local Group Policy: gpedit.msc and the local GPO | ADMX Guide">
+<meta property="og:description" content="Every Windows computer has local Group Policy. How to open the editor, where the settings are stored, and how it ranks against domain policy.">
+<meta property="og:url" content="https://admxguide.com/kb/local-group-policy.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Local Group Policy: gpedit.msc and the local GPO | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Local Group Policy: gpedit.msc and the local GPO | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Local Group Policy: gpedit.msc and the local GPO", "description": "Every Windows computer has local Group Policy. How to open the editor, where the settings are stored, and how it ranks against domain policy.", "url": "https://admxguide.com/kb/local-group-policy.html", "mainEntityOfPage": "https://admxguide.com/kb/local-group-policy.html", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Local Group Policy: gpedit.msc and the local GPO", "item": "https://admxguide.com/kb/local-group-policy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Local Group Policy: gpedit.msc and the local GPO</h1>
+<p class="article-meta">Published 2 December 2026 · Group Policy fundamentals · 2 min read</p>
+<div class="article-body">
+<p>You do not need a domain to use Group Policy. Every Windows computer has a <strong>local Group Policy object</strong>, and the same Administrative Templates that a domain uses work on it. This is handy for a standalone PC, a lab machine or a test.</p>
+<h2 id="open-the-local-group-policy-editor">Open the Local Group Policy Editor</h2>
+<p>Press Windows key + R, type <code>gpedit.msc</code> and press Enter. You will see the same two halves as in a domain: <strong>Computer Configuration</strong> and <strong>User Configuration</strong>.</p>
+<p>The editor is <strong>not included in Windows Home editions</strong>. It is available in Pro, Enterprise and Education editions.</p>
+<h2 id="where-the-templates-come-from">Where the templates come from</h2>
+<p>The local editor reads Administrative Templates from the local folder <code>C:\Windows\PolicyDefinitions</code>, with the language files in a language folder such as <code>en-US</code>. To add templates for an application, copy its ADMX file into that folder and its ADML file into the language subfolder. See <a href="../kb/where-windows-looks-for-admx-files.html">where Windows looks for ADMX files</a>.</p>
+<h2 id="where-the-settings-are-stored">Where the settings are stored</h2>
+<p>The local GPO lives in the folder <code>C:\Windows\System32\GroupPolicy</code>. Inside it, <code>Machine</code> and <code>User</code> folders hold a file named <code>Registry.pol</code> with the Administrative Template settings. Groups of settings that you do not set are simply absent.</p>
+<h2 id="more-than-one-local-gpo">More than one local GPO</h2>
+<p>Since Windows Vista there can be several local GPOs:</p>
+<ol><li>The standard <strong>local GPO</strong>, which applies to everyone.</li><li>A GPO for the <strong>Administrators</strong> group.</li><li>A GPO for <strong>Non-Administrators</strong>.</li><li>A GPO for a <strong>specific local user</strong>.</li></ol>
+<p>The last three are only for user settings. You reach them by adding the <em>Group Policy Object Editor</em> snap-in to a Microsoft Management Console and browsing to the Users tab. Most computers never need them.</p>
+<h2 id="how-it-ranks">How it ranks</h2>
+<p>The local GPO is processed <strong>first</strong>, so it is the weakest. Any setting in a site, domain or OU GPO overrides it. See <a href="../kb/group-policy-processing-order.html">processing order</a>. On a computer that is joined to a domain, the local policy still applies; it only loses a conflict.</p>
+<h2 id="using-local-policy-for-testing">Using local policy for testing</h2>
+<p>Local Group Policy is a useful safe place to learn what a setting does:</p>
+<ol><li>Open <code>gpedit.msc</code> on a test computer.</li><li>Configure the setting, for example <a href="../policies/edge/ShowHomeButton.html">Show Home button on toolbar</a> after installing the Edge templates.</li><li>Run <code>gpupdate /force</code> and check the registry key shown in the policy&#x27;s <strong>Registry</strong> section.</li></ol>
+<h2 id="resetting-local-policy">Resetting local policy</h2>
+<p>To clear local settings, set each one back to <strong>Not configured</strong>, or delete the contents of the <code>GroupPolicy</code> folder and run <code>gpupdate /force</code>. Take a copy first. Microsoft&#x27;s <strong>LGPO.exe</strong> tool, which is part of its Security Compliance Toolkit, can also export and import local policy from the command line.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="group-policy-explained.html">Group Policy explained: GPOs, links and how settings reach computers</a><div class="snip">A plain-language introduction to Group Policy: what a Group Policy object is, how links decide who gets it, and how settings reach a Window…</div></li><li><a href="group-policy-processing-order.html">Group Policy processing order: local, site, domain and OU (LSDOU)</a><div class="snip">Which Group Policy setting wins when several GPOs disagree: the LSDOU order, link order, Enforced and Block Inheritance, with a worked exam…</div></li><li><a href="policies-vs-preferences.html">Group Policy policies versus preferences: what is the difference?</a><div class="snip">Policies and Group Policy Preferences look similar in the editor but behave very differently. Learn how each is stored, enforced and remove…</div></li><li><a href="gpo-scope-security-filtering-wmi.html">Scoping a GPO: security filtering, WMI filters and item-level targeting</a><div class="snip">How to limit which computers and users receive a Group Policy object, using security filtering, WMI filters and item-level targeting, and t…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

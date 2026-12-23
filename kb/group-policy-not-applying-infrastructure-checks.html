@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Group Policy not applying: infrastructure checks (DNS, time, SYSVOL and logs) | ADMX Guide</title>
+<meta name="description" content="When settings never arrive at all, the cause is often not the GPO but the plumbing: DNS, domain controller access, clock skew, SYSVOL replication or the network at start-up.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/group-policy-not-applying-infrastructure-checks.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Group Policy not applying: infrastructure checks (DNS, time, SYSVOL and logs) | ADMX Guide">
+<meta property="og:description" content="When settings never arrive at all, the cause is often not the GPO but the plumbing: DNS, domain controller access, clock skew, SYSVOL replication or the network at start-up.">
+<meta property="og:url" content="https://admxguide.com/kb/group-policy-not-applying-infrastructure-checks.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Group Policy not applying: infrastructure checks (DNS, time, SYSVOL and logs) | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Group Policy not applying: infrastructure checks (DNS, time, SYSVOL and logs) | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Group Policy not applying: infrastructure checks (DNS, time, SYSVOL and logs)", "description": "When settings never arrive at all, the cause is often not the GPO but the plumbing: DNS, domain controller access, clock skew, SYSVOL replication or the network at start-up.", "url": "https://admxguide.com/kb/group-policy-not-applying-infrastructure-checks.html", "mainEntityOfPage": "https://admxguide.com/kb/group-policy-not-applying-infrastructure-checks.html", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Group Policy not applying: infrastructure checks (DNS, time, SYSVOL and logs)", "item": "https://admxguide.com/kb/group-policy-not-applying-infrastructure-checks.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Group Policy not applying: infrastructure checks (DNS, time, SYSVOL and logs)</h1>
+<p class="article-meta">Published 2 December 2026 · Troubleshooting · 2 min read</p>
+<div class="article-body">
+<p>If a policy is correct but <strong>no</strong> Group Policy reaches a computer, or only some computers are affected, look at the infrastructure before the GPO. The checks below go from the cheapest to the most thorough. The <a href="../blog/why-a-group-policy-setting-does-not-apply.html">troubleshooting checklist</a> covers the settings themselves.</p>
+<h2 id="1-can-the-computer-reach-a-domain-controller">1. Can the computer reach a domain controller?</h2>
+<p>Run on the affected computer:</p>
+<pre><code>nltest /dsgetdc:contoso.com</code></pre>
+<p>This should return a domain controller. If it fails, the computer cannot locate one, and Group Policy cannot be downloaded.</p>
+<h2 id="2-is-dns-pointing-at-active-directory">2. Is DNS pointing at Active Directory?</h2>
+<p>Domain-joined computers must use a DNS server that holds the Active Directory records (normally the domain controllers). If a computer uses a public DNS server, it cannot find its domain controller. Run <code>ipconfig /all</code> and check the DNS servers.</p>
+<h2 id="3-is-the-clock-right">3. Is the clock right?</h2>
+<p>Authentication uses Kerberos, which tolerates only a small time difference between a computer and the domain controller (five minutes by default). Check with:</p>
+<pre><code>w32tm /query /status</code></pre>
+<p>A computer with the wrong time may fail to authenticate and miss policy.</p>
+<h2 id="4-did-policy-run-at-all">4. Did policy run at all?</h2>
+<p>Create a report with <code>gpresult /h report.html</code> and check the <strong>Applied GPOs</strong> list. Then open the Event Viewer and read:</p>
+<p><strong>Applications and Services Logs, Microsoft, Windows, GroupPolicy, Operational</strong></p>
+<p>This log shows each processing run, the domain controller used, the GPOs found and any errors. The <strong>System</strong> log also contains Group Policy messages from the source <em>GroupPolicy</em>.</p>
+<h2 id="5-is-sysvol-healthy">5. Is SYSVOL healthy?</h2>
+<p>Group Policy files are read from SYSVOL. If SYSVOL replication between domain controllers is broken, some domain controllers hold old or no policy files. On a domain controller:</p>
+<pre><code>dcdiag /test:sysvolcheck /test:advertising
+dfsrmig /getglobalstate</code></pre>
+<p>The first command checks that SYSVOL is shared and the controller advertises itself. The second shows the replication state of SYSVOL (FRS or DFS Replication). A GPO whose version number differs between Active Directory and the SYSVOL files is another warning sign: see <a href="../kb/where-group-policy-stores-settings.html">where Group Policy stores its settings</a>.</p>
+<h2 id="6-what-about-start-up-timing">6. What about start-up timing?</h2>
+<p>At start-up, Windows may process policy before the network is ready, especially with fast start-up and Wi-Fi. A setting named <em>Always wait for the network at computer startup and logon</em> (under <strong>Computer Configuration, Administrative Templates, System, Logon</strong>) makes the computer wait, at the cost of slower sign-in.</p>
+<h2 id="7-slow-links-and-remote-computers">7. Slow links and remote computers</h2>
+<p>A laptop at home cannot reach a domain controller unless a VPN is connected, so it keeps the last policy it received. Test after connecting. Very slow links make Group Policy skip some extensions. See <a href="../kb/group-policy-refresh-interval.html">when Group Policy applies</a>.</p>
+<h2 id="narrowing-it-down">Narrowing it down</h2>
+<table class="data-table"><thead><tr><th>Symptom</th><th>Likely area</th></tr></thead><tbody><tr><td>No GPOs at all on one computer</td><td>DNS, domain controller access, secure channel</td></tr><tr><td>Many computers affected, same site</td><td>SYSVOL replication or the local domain controller</td></tr><tr><td>Only a particular GPO missing</td><td>Scope: filters and permissions, see <a href="../kb/gpo-scope-security-filtering-wmi.html">scoping a GPO</a></td></tr><tr><td>Setting arrives but the application ignores it</td><td>Template or application version, see <a href="../kb/check-a-policy-reached-a-computer.html">how to check that a setting reached a computer</a></td></tr></tbody></table>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="common-admx-errors-in-the-group-policy-editor.html">Common ADMX errors in the Group Policy editor and how to fix them</a><div class="snip">The most frequent messages when opening Administrative Templates (resource not found, namespace already defined, file not found) and what e…</div></li><li><a href="where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files: the local folder and the central store</a><div class="snip">The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates y…</div></li><li><a href="update-admx-templates-safely.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="where-group-policy-stores-settings.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anatomy of an ADMX file: namespaces, categories, policies and elements | ADMX Guide</title>
+<meta name="description" content="A guided tour of a real ADMX policy definition, line by line: what each attribute and element means and where its registry value comes from.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/anatomy-of-an-admx-file.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Anatomy of an ADMX file: namespaces, categories, policies and elements | ADMX Guide">
+<meta property="og:description" content="A guided tour of a real ADMX policy definition, line by line: what each attribute and element means and where its registry value comes from.">
+<meta property="og:url" content="https://admxguide.com/kb/anatomy-of-an-admx-file.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Anatomy of an ADMX file: namespaces, categories, policies and elements | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Anatomy of an ADMX file: namespaces, categories, policies and elements | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Anatomy of an ADMX file: namespaces, categories, policies and elements", "description": "A guided tour of a real ADMX policy definition, line by line: what each attribute and element means and where its registry value comes from.", "url": "https://admxguide.com/kb/anatomy-of-an-admx-file.html", "mainEntityOfPage": "https://admxguide.com/kb/anatomy-of-an-admx-file.html", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Anatomy of an ADMX file: namespaces, categories, policies and elements", "item": "https://admxguide.com/kb/anatomy-of-an-admx-file.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Anatomy of an ADMX file: namespaces, categories, policies and elements</h1>
+<p class="article-meta">Published 2 December 2026 · Understanding ADMX and ADML files · 2 min read</p>
+<div class="article-body">
+<p>An ADMX file looks intimidating at first, but it has a small, regular structure. This guide walks through a real policy from Microsoft Edge&#x27;s templates, <strong>Show Home button on toolbar</strong>, and explains each part. The same structure is used by every vendor.</p>
+<h2 id="the-outline">The outline</h2>
+<pre><code>&lt;policyDefinitions&gt;
+  &lt;policyNamespaces&gt; ... &lt;/policyNamespaces&gt;
+  &lt;resources minRequiredRevision=&quot;1.0&quot;/&gt;
+  &lt;supportedOn&gt; ... &lt;/supportedOn&gt;
+  &lt;categories&gt; ... &lt;/categories&gt;
+  &lt;policies&gt; ... &lt;/policies&gt;
+&lt;/policyDefinitions&gt;</code></pre>
+<h2 id="1-namespaces">1. Namespaces</h2>
+<pre><code>&lt;policyNamespaces&gt;
+  &lt;target namespace=&quot;Microsoft.Policies.Edge&quot; prefix=&quot;microsoft_edge&quot;/&gt;
+  &lt;using namespace=&quot;Microsoft.Policies.Windows&quot; prefix=&quot;windows&quot;/&gt;
+&lt;/policyNamespaces&gt;</code></pre>
+<p>The <strong>target</strong> gives this file&#x27;s own unique namespace and a short prefix. Each <strong>using</strong> line says that the file refers to definitions from another ADMX file, here the Windows ones. Namespaces are why two vendors can use the same category name without clashing.</p>
+<h2 id="2-supported-on">2. Supported on</h2>
+<pre><code>&lt;definition displayName=&quot;$(string.SUPPORTED_WIN7_V77)&quot; name=&quot;SUPPORTED_WIN7_V77&quot;/&gt;</code></pre>
+<p>A <strong>supported on</strong> definition describes the product versions where a policy works. The visible text comes from the ADML file. Our page for this policy shows it as &quot;Microsoft Edge version 77, Windows 7 or later&quot;.</p>
+<h2 id="3-categories">3. Categories</h2>
+<pre><code>&lt;category displayName=&quot;$(string.Startup_group)&quot; name=&quot;Startup&quot;&gt;
+  &lt;parentCategory ref=&quot;microsoft_edge&quot;/&gt;
+&lt;/category&gt;</code></pre>
+<p>Categories form the folder tree you see in the Group Policy editor. Each one names its <strong>parent</strong>, so the tree is built from these references. A parent may be defined in another file, which is why the namespaces matter.</p>
+<h2 id="4-the-policy-itself">4. The policy itself</h2>
+<pre><code>&lt;policy class=&quot;Both&quot;
+        displayName=&quot;$(string.ShowHomeButton)&quot;
+        explainText=&quot;$(string.ShowHomeButton_Explain)&quot;
+        key=&quot;Software\Policies\Microsoft\Edge&quot;
+        name=&quot;ShowHomeButton&quot;
+        presentation=&quot;$(presentation.ShowHomeButton)&quot;
+        valueName=&quot;ShowHomeButton&quot;&gt;
+  &lt;parentCategory ref=&quot;Startup&quot;/&gt;
+  &lt;supportedOn ref=&quot;SUPPORTED_WIN7_V77&quot;/&gt;
+  &lt;enabledValue&gt;&lt;decimal value=&quot;1&quot;/&gt;&lt;/enabledValue&gt;
+  &lt;disabledValue&gt;&lt;decimal value=&quot;0&quot;/&gt;&lt;/disabledValue&gt;
+&lt;/policy&gt;</code></pre>
+<table class="data-table"><thead><tr><th>Attribute</th><th>Meaning</th></tr></thead><tbody><tr><td><code>name</code></td><td>The internal, language-neutral name.</td></tr><tr><td><code>class</code></td><td>Where it applies: <code>Machine</code>, <code>User</code> or <code>Both</code>.</td></tr><tr><td><code>displayName</code>, <code>explainText</code></td><td>References to the name and description in the ADML file.</td></tr><tr><td><code>key</code></td><td>The registry key it writes, here <code>Software\Policies\Microsoft\Edge</code>. The hive is <code>HKLM</code> for computer policies and <code>HKCU</code> for user policies.</td></tr><tr><td><code>valueName</code></td><td>The registry value it writes.</td></tr><tr><td><code>presentation</code></td><td>The layout of the settings dialog, defined in the ADML file.</td></tr></tbody></table>
+<p>The children say which category it belongs to, which versions support it, and what is written when it is <strong>Enabled</strong> (<code>1</code>) and <strong>Disabled</strong> (<code>0</code>). That explains the entry on its policy page: the key, the value name <code>ShowHomeButton</code>, type <code>REG_DWORD</code>, enabled value <code>1</code>, disabled value <code>0</code>. See <a href="../kb/enabled-and-disabled-values-in-admx.html">enabled and disabled values in ADMX</a>.</p>
+<h2 id="5-elements-policies-with-options">5. Elements: policies with options</h2>
+<p>A policy that needs input contains an <code>&lt;elements&gt;</code> block instead of enabled and disabled values, for example:</p>
+<pre><code>&lt;elements&gt;
+  &lt;text id=&quot;HomepageLocation&quot; maxLength=&quot;1000000&quot; valueName=&quot;HomepageLocation&quot;/&gt;
+&lt;/elements&gt;</code></pre>
+<p>Each element has an <code>id</code>, which the ADML file refers to, and writes its own registry value. The kinds of element are explained in <a href="../kb/admx-element-types-and-registry-types.html">ADMX element types and registry types</a>.</p>
+<h2 id="how-admx-guide-uses-this">How ADMX Guide uses this</h2>
+<p>This site reads these files and turns each <code>policy</code> into a page. The registry table on the page is built from <code>key</code>, <code>valueName</code>, <code>enabledValue</code>, <code>disabledValue</code> and the elements. The text comes from the <a href="../kb/anatomy-of-an-adml-file.html">ADML file</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="admx-vs-adml-whats-the-difference.html">ADMX vs ADML: what is the difference?</a><div class="snip">ADMX files hold a policy&#x27;s logic, ADML files hold its text. What each one does, why they come in pairs and where to put them.</div></li><li><a href="anatomy-of-an-adml-file.html">Anatomy of an ADML file: strings, presentations and language folders</a><div class="snip">How the language file that goes with an ADMX file is built: the string table, the presentation table and how the two files refer to each ot…</div></li><li><a href="admx-element-types-and-registry-types.html">ADMX element types and the registry types they write</a><div class="snip">A reference to the input types an ADMX policy can offer (text, number, drop-down, list, multi-line text, checkbox) and which registry type…</div></li><li><a href="enabled-and-disabled-values-in-admx.html">Enabled, Disabled and Not configured: what an ADMX policy writes</a><div class="snip">How enabledValue, disabledValue and element values work, and exactly what lands in the registry for each of the three states of a policy.</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to update ADMX templates safely: a checklist | ADMX Guide</title>
+<meta name="description" content="A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to roll back.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/update-admx-templates-safely.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="How to update ADMX templates safely: a checklist | ADMX Guide">
+<meta property="og:description" content="A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to roll back.">
+<meta property="og:url" content="https://admxguide.com/kb/update-admx-templates-safely.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to update ADMX templates safely: a checklist | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="How to update ADMX templates safely: a checklist | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How to update ADMX templates safely: a checklist", "description": "A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to roll back.", "url": "https://admxguide.com/kb/update-admx-templates-safely.html", "mainEntityOfPage": "https://admxguide.com/kb/update-admx-templates-safely.html", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "How to update ADMX templates safely: a checklist", "item": "https://admxguide.com/kb/update-admx-templates-safely.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>How to update ADMX templates safely: a checklist</h1>
+<p class="article-meta">Published 2 December 2026 · Deploying and managing templates · 3 min read</p>
+<div class="article-body">
+<p>New Windows and browser releases bring new Group Policy settings, and they arrive as updated ADMX and ADML files. Copying files into a shared folder is easy, but a mistake affects every administrator, so it is worth a routine.</p>
+<h2 id="1-read-what-changed">1. Read what changed</h2>
+<p>Before you download anything, check the vendor&#x27;s release notes for new, changed and removed policies. Watch for <strong>removed</strong> and <strong>obsolete</strong> policies, since GPOs that still use them silently stop doing anything. See <a href="../kb/audit-obsolete-and-deprecated-browser-policies.html">obsolete, deprecated and removed browser policies</a>.</p>
+<h2 id="2-download-and-keep-the-release-together">2. Download and keep the release together</h2>
+<p>Download the templates from the vendor, not from a third-party site. Unpack them into a <strong>versioned folder</strong> of your own, for example <code>Templates\Edge-158</code>, so you always know which release you used. Keep the ADMX and ADML files of one product from the <strong>same release</strong>: mixing them causes errors like those in <a href="../kb/common-admx-errors-in-the-group-policy-editor.html">common ADMX errors</a>.</p>
+<h2 id="3-test-in-a-lab-first">3. Test in a lab first</h2>
+<p>Copy the new files into a lab central store or the local <code>PolicyDefinitions</code> folder of a test administrator PC. Open the editor, expand the product&#x27;s node, and confirm that it loads without an error and that a few policies you know are present.</p>
+<h2 id="4-back-up-the-current-central-store">4. Back up the current central store</h2>
+<p>Copy the whole <code>PolicyDefinitions</code> folder to a dated backup before you change it:</p>
+<pre><code>robocopy &quot;\\contoso.com\SYSVOL\contoso.com\Policies\PolicyDefinitions&quot; &quot;D:\Backups\PolicyDefinitions-2026-12-02&quot; /E</code></pre>
+<p>The backup lets you roll back in minutes.</p>
+<h2 id="5-copy-the-new-files">5. Copy the new files</h2>
+<p>Copy the <code>.admx</code> files into the central store folder and the <code>.adml</code> files into the language subfolder, replacing the older versions:</p>
+<pre><code>robocopy &quot;D:\Templates\Edge-158\admx&quot; &quot;\\contoso.com\SYSVOL\contoso.com\Policies\PolicyDefinitions&quot; *.admx
+robocopy &quot;D:\Templates\Edge-158\admx\en-US&quot; &quot;\\contoso.com\SYSVOL\contoso.com\Policies\PolicyDefinitions\en-US&quot; *.adml</code></pre>
+<p>Avoid <code>/MIR</code> or <code>/PURGE</code> here: they delete anything in the target that is not in the source, which would remove the other products&#x27; templates.</p>
+<h2 id="6-let-sysvol-replicate-and-verify">6. Let SYSVOL replicate and verify</h2>
+<p>SYSVOL is replicated between domain controllers, so the new files appear everywhere after a short delay. Then open the Group Policy Management Editor from an administrative PC and check that the product&#x27;s node opens without an error.</p>
+<h2 id="7-check-your-existing-gpos">7. Check your existing GPOs</h2>
+<p>New templates do not change existing settings, but a renamed or removed policy can show as an <strong>Extra Registry Settings</strong> entry in a GPO report, which means the registry value is in the GPO but no template describes it any more. Review those.</p>
+<h2 id="8-roll-back-if-needed">8. Roll back if needed</h2>
+<p>If the editor shows errors, copy the files from your backup folder back over the central store. Keep the old version until the new one has proved itself for a few days.</p>
+<h2 id="make-it-routine">Make it routine</h2>
+<p>Add a calendar reminder for each major browser and Windows release. The ADMX Guide admin console compares the old and new release when you import templates and shows which policies were <strong>added, removed or changed</strong>, which makes step 1 faster. See also <a href="../kb/where-windows-looks-for-admx-files.html">where Windows looks for ADMX files</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files: the local folder and the central store</a><div class="snip">The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates y…</div></li><li><a href="where-group-policy-stores-settings.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="create-and-link-a-gpo-in-gpmc.html">How to create and link a GPO in the Group Policy Management Console</a><div class="snip">Step by step: install the console, create a GPO, set a policy, link it to an OU, limit its scope and test it, with tips on naming and what…</div></li><li><a href="group-policy-powershell-cmdlets.html">Group Policy PowerShell cmdlets: a practical cheat sheet</a><div class="snip">The GroupPolicy PowerShell module in practice: list, create, link, back up and report on GPOs, set a registry-based policy, and refresh rem…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>
