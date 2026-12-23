@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chrome policies that also work in Brave: how to translate them | ADMX Guide</title>
+<meta name="description" content="Brave is built on Chromium and supports many Chrome policies under a different registry key. How to reuse your Chrome GPO settings for Brave.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/chrome-policies-that-also-work-in-brave.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Chrome policies that also work in Brave: how to translate them | ADMX Guide">
+<meta property="og:description" content="Brave is built on Chromium and supports many Chrome policies under a different registry key. How to reuse your Chrome GPO settings for Brave.">
+<meta property="og:url" content="https://admxguide.com/kb/chrome-policies-that-also-work-in-brave.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chrome policies that also work in Brave: how to translate them | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Chrome policies that also work in Brave: how to translate them | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Chrome policies that also work in Brave: how to translate them", "description": "Brave is built on Chromium and supports many Chrome policies under a different registry key. How to reuse your Chrome GPO settings for Brave.", "url": "https://admxguide.com/kb/chrome-policies-that-also-work-in-brave.html", "mainEntityOfPage": "https://admxguide.com/kb/chrome-policies-that-also-work-in-brave.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Chrome policies that also work in Brave: how to translate them", "item": "https://admxguide.com/kb/chrome-policies-that-also-work-in-brave.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Chrome policies that also work in Brave: how to translate them</h1>
+<p class="article-meta">Published 23 December 2026 · Brave · 2 min read</p>
+<div class="article-body">
+<p>If you already manage Google Chrome with Group Policy, you do not have to start from scratch for Brave. Brave is built on Chromium, so it reads most of the same policies, by the same names and with the same values. They are simply stored under a <strong>different registry key</strong>, and configured from a <strong>different template</strong>.</p>
+<h2 id="the-key-difference">The key difference</h2>
+<table class="data-table"><thead><tr><th></th><th>Chrome</th><th>Brave</th></tr></thead><tbody><tr><td>Template</td><td><code>chrome.admx</code> and <code>google.admx</code></td><td><code>brave.admx</code></td></tr><tr><td>Group Policy folder</td><td>Google → Google Chrome</td><td>Brave Software → Brave</td></tr><tr><td>Registry key</td><td><code>HKLM\Software\Policies\Google\Chrome</code></td><td><code>HKLM\Software\Policies\BraveSoftware\Brave</code></td></tr></tbody></table>
+<p>So an example such as this one for Chrome:</p>
+<pre><code>HKLM\SOFTWARE\Policies\Google\Chrome   DeveloperToolsAvailability = 2</code></pre>
+<p>becomes, for Brave:</p>
+<pre><code>HKLM\SOFTWARE\Policies\BraveSoftware\Brave   DeveloperToolsAvailability = 2</code></pre>
+<p>The policy name, type and values are unchanged.</p>
+<h2 id="policies-that-exist-in-brave-under-the-same-name">Policies that exist in Brave under the same name</h2>
+<p>This site lists the Brave version of each. A few examples, with the Chrome-focused article that explains each one:</p>
+<table class="data-table"><thead><tr><th>Task</th><th>Brave policy</th><th>Article</th></tr></thead><tbody><tr><td>Block developer tools</td><td><a href="../policies/brave/DeveloperToolsAvailability.html">DeveloperToolsAvailability</a></td><td><a href="../kb/block-browser-developer-tools-with-group-policy.html">Block developer tools</a></td></tr><tr><td>Proxy</td><td><a href="../policies/brave/ProxySettings.html">ProxySettings</a></td><td><a href="../kb/set-browser-proxy-settings-with-group-policy.html">Proxy settings</a></td></tr><tr><td>Block and allow sites</td><td><a href="../policies/brave/URLBlocklist.html">URLBlocklist</a></td><td><a href="../kb/block-and-allow-websites-with-urlblocklist.html">URL block lists</a></td></tr><tr><td>Search engine</td><td><a href="../policies/brave/DefaultSearchProviderEnabled.html">DefaultSearchProviderEnabled</a></td><td><a href="../kb/set-default-search-engine-with-group-policy.html">Default search engine</a></td></tr><tr><td>Cookies</td><td><a href="../policies/brave/DefaultCookiesSetting.html">DefaultCookiesSetting</a></td><td><a href="../kb/manage-cookies-with-group-policy.html">Manage cookies</a></td></tr><tr><td>Pop-ups</td><td><a href="../policies/brave/DefaultPopupsSetting.html">DefaultPopupsSetting</a></td><td><a href="../kb/block-pop-ups-with-group-policy.html">Pop-ups</a></td></tr><tr><td>Downloads</td><td><a href="../policies/brave/DownloadRestrictions.html">DownloadRestrictions</a></td><td><a href="../kb/restrict-browser-downloads-with-group-policy.html">Downloads</a></td></tr><tr><td>Passwords</td><td><a href="../policies/brave/PasswordManagerEnabled.html">PasswordManagerEnabled</a></td><td><a href="../kb/disable-the-browser-password-manager.html">Password manager</a></td></tr><tr><td>Printing</td><td><a href="../policies/brave/PrintingEnabled.html">PrintingEnabled</a></td><td><a href="../kb/disable-printing-in-the-browser-with-group-policy.html">Printing</a></td></tr><tr><td>Home page and start-up</td><td><a href="../policies/brave/HomepageLocation.html">HomepageLocation</a>, <a href="../policies/brave/RestoreOnStartup.html">RestoreOnStartup</a></td><td><a href="../kb/set-home-page-and-new-tab-page.html">Home page</a></td></tr></tbody></table>
+<h2 id="cautions">Cautions</h2>
+<ul><li><strong>Check each policy page.</strong> Brave may mark a Chrome policy as unsupported, change its default, or add a Brave-only variant. The page shows the template version and the allowed values.</li><li><strong>Do not copy policies Brave lacks.</strong> Chrome Enterprise features that depend on Google services (for example Google account sign-in features) may be absent or behave differently.</li><li><strong>Do not mix keys.</strong> A value written to the Chrome key is ignored by Brave.</li><li><strong>Test with <code>brave://policy</code>.</strong> It shows whether Brave accepted each value.</li></ul>
+<h2 id="a-migration-approach">A migration approach</h2>
+<ol><li>Export your Chrome GPO settings, or list them with <code>Get-GPOReport</code>.</li><li>For each, find the Brave policy page on this site and compare the name and values.</li><li>Recreate the setting in a Brave GPO: <a href="../kb/install-brave-admx-templates.html">Install the Brave ADMX templates</a>.</li><li>Add Brave-only settings: <a href="../kb/brave-disable-rewards-wallet-vpn-news-talk-and-playlist.html">Disable Rewards, Wallet and VPN</a>, <a href="../kb/brave-shields-policies-adblock-fingerprinting-https.html">Shields</a>.</li></ol>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="install-brave-admx-templates.html">Install the Brave ADMX templates and manage Brave with Group Policy</a><div class="snip">Add Brave&#x27;s policy templates to PolicyDefinitions or the Central Store, find the Brave Software category and see the registry key Brave rea…</div></li><li><a href="brave-disable-rewards-wallet-vpn-news-talk-and-playlist.html">Disable Brave Rewards, Wallet, VPN, News, Talk and Playlist with Group Policy</a><div class="snip">Turn off Brave&#x27;s built-in extras for managed users with BraveRewardsDisabled, BraveWalletDisabled, BraveVPNDisabled, BraveNewsDisabled and…</div></li><li><a href="brave-ai-chat-and-local-ai-policies.html">Brave AI Chat and Local AI policies: allow or block them with Group Policy</a><div class="snip">Control Leo AI Chat and Brave&#x27;s on-device AI features with BraveAIChatEnabled and BraveLocalAIEnabled. Values, behaviour and registry key.</div></li><li><a href="brave-shields-policies-adblock-fingerprinting-https.html">Brave Shields policies: ad blocking, fingerprinting, HTTPS upgrades and per-site rules</a><div class="snip">Set Brave Shields behaviour centrally: ad blocking, fingerprinting protection, HTTPS upgrade mode, Global Privacy Control and per-site exce…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

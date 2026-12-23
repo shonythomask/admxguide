@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disable Firefox telemetry, studies and Pocket with Group Policy | ADMX Guide</title>
+<meta name="description" content="Turn off telemetry, SHIELD studies, Pocket and promotional messages in Firefox with DisableTelemetry, DisableFirefoxStudies and related policies.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/firefox-disable-telemetry-studies-and-pocket.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Disable Firefox telemetry, studies and Pocket with Group Policy | ADMX Guide">
+<meta property="og:description" content="Turn off telemetry, SHIELD studies, Pocket and promotional messages in Firefox with DisableTelemetry, DisableFirefoxStudies and related policies.">
+<meta property="og:url" content="https://admxguide.com/kb/firefox-disable-telemetry-studies-and-pocket.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Disable Firefox telemetry, studies and Pocket with Group Policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Disable Firefox telemetry, studies and Pocket with Group Policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Disable Firefox telemetry, studies and Pocket with Group Policy", "description": "Turn off telemetry, SHIELD studies, Pocket and promotional messages in Firefox with DisableTelemetry, DisableFirefoxStudies and related policies.", "url": "https://admxguide.com/kb/firefox-disable-telemetry-studies-and-pocket.html", "mainEntityOfPage": "https://admxguide.com/kb/firefox-disable-telemetry-studies-and-pocket.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Disable Firefox telemetry, studies and Pocket with Group Policy", "item": "https://admxguide.com/kb/firefox-disable-telemetry-studies-and-pocket.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Disable Firefox telemetry, studies and Pocket with Group Policy</h1>
+<p class="article-meta">Published 23 December 2026 · Mozilla Firefox · 1 min read</p>
+<div class="article-body">
+<p>Firefox sends usage data, runs experiments and shows suggestions from Mozilla by default. Organisations often switch these off. In Mozilla&#x27;s template the policy names start with <strong>Disable</strong>, so <em>Enabled</em> means the feature is switched <strong>off</strong>. This is the opposite of what some other policies mean, so read each carefully.</p>
+<h2 id="the-policies">The policies</h2>
+<table class="data-table"><thead><tr><th>Policy</th><th>When Enabled</th></tr></thead><tbody><tr><td><a href="../policies/firefox/DisableTelemetry.html">Disable Telemetry</a></td><td>Telemetry is not uploaded</td></tr><tr><td><a href="../policies/firefox/DisableFirefoxStudies.html">Disable Firefox Studies</a></td><td>Firefox never runs SHIELD studies or Heartbeat surveys</td></tr><tr><td><a href="../policies/firefox/DisablePocket.html">Disable Pocket</a></td><td>Pocket is not available</td></tr><tr><td><a href="../policies/firefox/DisableFirefoxAccounts.html">Disable Firefox Accounts</a></td><td>Firefox Accounts and Sync are disabled</td></tr><tr><td><a href="../policies/firefox/UserMessaging_SkipOnboarding.html">Skip onboarding</a></td><td>Onboarding messages are not shown on the new tab page</td></tr><tr><td><a href="../policies/firefox/UserMessaging_WhatsNew.html">What&#x27;s New</a></td><td>This one is the other way round: <em>Disabled</em> hides the <em>What&#x27;s new</em> icon and menu item</td></tr></tbody></table>
+<p>If a &quot;Disable ...&quot; policy is disabled or not configured, the feature stays on.</p>
+<p>Mozilla asks administrators not to disable telemetry lightly, because it helps them build a better product for business users. If your privacy rules require it, it is your decision.</p>
+<h2 id="registry-result">Registry result</h2>
+<p>All of these are DWORD values under the same key:</p>
+<pre><code>HKLM\Software\Policies\Mozilla\Firefox
+    DisableTelemetry       = 1  (DWORD)
+    DisableFirefoxStudies  = 1  (DWORD)
+    DisablePocket          = 1  (DWORD)
+    DisableFirefoxAccounts = 1  (DWORD)</code></pre>
+<p>The onboarding and <em>What&#x27;s New</em> settings are under the <code>UserMessaging</code> sub-key.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Group Policy editor → <strong>Computer Configuration → Administrative Templates → Mozilla → Firefox</strong>.</li><li>Set each policy you want to <strong>Enabled</strong> (or <em>Disabled</em> for <em>What&#x27;s New</em>).</li><li>Run <code>gpupdate /force</code> and restart Firefox.</li></ol>
+<h2 id="verify">Verify</h2>
+<p>In <code>about:policies</code>, the <strong>Active</strong> tab lists each policy as true. In <code>about:preferences#privacy</code>, the <em>Data collection</em> options are greyed out and marked as managed. See <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</p>
+<h2 id="related">Related</h2>
+<ul><li>For other browsers, compare <a href="../kb/control-browser-telemetry-and-diagnostic-data.html">Control browser telemetry in Edge and Chrome</a> and <a href="../kb/brave-telemetry-and-privacy-analytics-policies.html">Brave telemetry policies</a>.</li><li>To stop sync in other browsers: <a href="../kb/disable-browser-sync-with-group-policy.html">Disable browser sync</a>.</li></ul>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="firefox-set-homepage-and-start-page-with-group-policy.html">Set the Firefox home page and start page with Group Policy</a><div class="snip">Set and lock the Firefox home page, choose what opens at start-up, add extra home pages and skip the first-run page, with registry keys.</div></li><li><a href="firefox-lock-down-about-config-developer-tools-and-private-browsing.html">Lock down Firefox: block about:config, developer tools and private browsing</a><div class="snip">Restrict about:config, developer tools, add-ons manager, safe mode, profile import and private browsing in Firefox with Group Policy.</div></li><li><a href="firefox-manage-extensions-with-group-policy.html">Manage Firefox extensions with Group Policy: install, lock and restrict</a><div class="snip">Install extensions silently, stop users from removing them, and use the ExtensionSettings JSON policy to allow or block add-ons in Firefox.</div></li><li><a href="firefox-control-updates-with-group-policy.html">Control Firefox updates with Group Policy: disable, pin a version or require manual updates</a><div class="snip">Use DisableAppUpdate, AppAutoUpdate, ManualAppUpdateOnly, BackgroundAppUpdate and AppUpdatePin to decide how Firefox updates itself.</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

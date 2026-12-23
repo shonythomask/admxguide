@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lock down Firefox: block about:config, developer tools and private browsing | ADMX Guide</title>
+<meta name="description" content="Restrict about:config, developer tools, add-ons manager, safe mode, profile import and private browsing in Firefox with Group Policy.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/firefox-lock-down-about-config-developer-tools-and-private-browsing.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Lock down Firefox: block about:config, developer tools and private browsing | ADMX Guide">
+<meta property="og:description" content="Restrict about:config, developer tools, add-ons manager, safe mode, profile import and private browsing in Firefox with Group Policy.">
+<meta property="og:url" content="https://admxguide.com/kb/firefox-lock-down-about-config-developer-tools-and-private-browsing.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lock down Firefox: block about:config, developer tools and private browsing | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Lock down Firefox: block about:config, developer tools and private browsing | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Lock down Firefox: block about:config, developer tools and private browsing", "description": "Restrict about:config, developer tools, add-ons manager, safe mode, profile import and private browsing in Firefox with Group Policy.", "url": "https://admxguide.com/kb/firefox-lock-down-about-config-developer-tools-and-private-browsing.html", "mainEntityOfPage": "https://admxguide.com/kb/firefox-lock-down-about-config-developer-tools-and-private-browsing.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Lock down Firefox: block about:config, developer tools and private browsing", "item": "https://admxguide.com/kb/firefox-lock-down-about-config-developer-tools-and-private-browsing.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Lock down Firefox: block about:config, developer tools and private browsing</h1>
+<p class="article-meta">Published 23 December 2026 · Mozilla Firefox · 2 min read</p>
+<div class="article-body">
+<p>Firefox exposes many internal pages and tools that let a user change settings you want to control. A set of policies in the Mozilla template switches them off. They are all of the form <em>Block ...</em> or <em>Disable ...</em>: setting the policy to <strong>Enabled</strong> removes access.</p>
+<h2 id="the-policies">The policies</h2>
+<table class="data-table"><thead><tr><th>Goal</th><th>Policy</th><th>Page</th></tr></thead><tbody><tr><td>Block <code>about:config</code></td><td><code>BlockAboutConfig</code></td><td><a href="../policies/firefox/BlockAboutConfig.html">Block about:config</a></td></tr><tr><td>Block the Add-ons Manager (<code>about:addons</code>)</td><td><code>BlockAboutAddons</code></td><td><a href="../policies/firefox/BlockAboutAddons.html">Block about:addons</a></td></tr><tr><td>Block troubleshooting information (<code>about:support</code>)</td><td><code>BlockAboutSupport</code></td><td><a href="../policies/firefox/BlockAboutSupport.html">Block about:support</a></td></tr><tr><td>Remove the web developer tools</td><td><code>DisableDeveloperTools</code></td><td><a href="../policies/firefox/DisableDeveloperTools.html">Disable Developer Tools</a></td></tr><tr><td>Disable safe mode</td><td><code>DisableSafeMode</code></td><td><a href="../policies/firefox/DisableSafeMode.html">Disable Safe Mode</a></td></tr><tr><td>Stop importing data from other browsers</td><td><code>DisableProfileImport</code></td><td><a href="../policies/firefox/DisableProfileImport.html">Disable Profile Import</a></td></tr><tr><td>Disable private browsing</td><td><code>DisablePrivateBrowsing</code></td><td><a href="../policies/firefox/DisablePrivateBrowsing.html">Disable Private Browsing</a></td></tr></tbody></table>
+<h2 id="private-browsing-two-policies">Private browsing: two policies</h2>
+<p>The simple one, <code>DisablePrivateBrowsing</code>, is on/off. A second policy, <a href="../policies/firefox/PrivateBrowsingModeAvailability.html">PrivateBrowsingModeAvailability</a>, takes a number:</p>
+<table class="data-table"><thead><tr><th>Value</th><th>Meaning</th></tr></thead><tbody><tr><td><code>0</code></td><td>Private browsing is allowed</td></tr><tr><td><code>1</code></td><td>Private browsing is <strong>disabled</strong></td></tr><tr><td><code>2</code></td><td>Private browsing is <strong>forced</strong>: only private windows</td></tr></tbody></table>
+<p>Use only one of the two for the same purpose. For the same setting in other browsers, see <a href="../kb/disable-inprivate-and-incognito-mode.html">Disable InPrivate and Incognito</a>.</p>
+<h2 id="registry-result">Registry result</h2>
+<pre><code>HKLM\Software\Policies\Mozilla\Firefox
+    BlockAboutConfig       = 1  (DWORD)
+    BlockAboutAddons       = 1  (DWORD)
+    DisableDeveloperTools  = 1  (DWORD)
+    DisableSafeMode        = 1  (DWORD)
+    DisablePrivateBrowsing = 1  (DWORD)</code></pre>
+<h2 id="steps">Steps</h2>
+<ol><li>Group Policy editor → <strong>Computer Configuration → Administrative Templates → Mozilla → Firefox</strong>.</li><li>Enable the policies you need.</li><li>Run <code>gpupdate /force</code> and restart Firefox.</li></ol>
+<h2 id="what-to-expect">What to expect</h2>
+<ul><li>Blocking <code>about:config</code> is the most important one: otherwise a user can change almost any preference, including settings you set by policy in some cases.</li><li>Blocked pages show an error page. Menu entries disappear.</li><li>Do not block <code>about:support</code> if your helpdesk relies on users sending it to you.</li><li>Test with a standard user. These policies are not a barrier against someone with administrative rights on the computer.</li></ul>
+<p>To check what Firefox accepted, open <code>about:policies</code>. For wider guidance see <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>. The equivalents for Edge and Chrome are in <a href="../kb/block-browser-developer-tools-with-group-policy.html">Block developer tools</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="firefox-set-homepage-and-start-page-with-group-policy.html">Set the Firefox home page and start page with Group Policy</a><div class="snip">Set and lock the Firefox home page, choose what opens at start-up, add extra home pages and skip the first-run page, with registry keys.</div></li><li><a href="firefox-disable-telemetry-studies-and-pocket.html">Disable Firefox telemetry, studies and Pocket with Group Policy</a><div class="snip">Turn off telemetry, SHIELD studies, Pocket and promotional messages in Firefox with DisableTelemetry, DisableFirefoxStudies and related pol…</div></li><li><a href="firefox-manage-extensions-with-group-policy.html">Manage Firefox extensions with Group Policy: install, lock and restrict</a><div class="snip">Install extensions silently, stop users from removing them, and use the ExtensionSettings JSON policy to allow or block add-ons in Firefox.</div></li><li><a href="firefox-control-updates-with-group-policy.html">Control Firefox updates with Group Policy: disable, pin a version or require manual updates</a><div class="snip">Use DisableAppUpdate, AppAutoUpdate, ManualAppUpdateOnly, BackgroundAppUpdate and AppUpdatePin to decide how Firefox updates itself.</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

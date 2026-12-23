@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Firefox cookies, tracking protection and clearing data on shutdown with Group Policy | ADMX Guide</title>
+<meta name="description" content="Set Firefox cookie behaviour, tracking protection level and which data is cleared when the browser closes, with the policies and their values.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/firefox-cookies-tracking-protection-and-clear-on-shutdown.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Firefox cookies, tracking protection and clearing data on shutdown with Group Policy | ADMX Guide">
+<meta property="og:description" content="Set Firefox cookie behaviour, tracking protection level and which data is cleared when the browser closes, with the policies and their values.">
+<meta property="og:url" content="https://admxguide.com/kb/firefox-cookies-tracking-protection-and-clear-on-shutdown.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Firefox cookies, tracking protection and clearing data on shutdown with Group Policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Firefox cookies, tracking protection and clearing data on shutdown with Group Policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Firefox cookies, tracking protection and clearing data on shutdown with Group Policy", "description": "Set Firefox cookie behaviour, tracking protection level and which data is cleared when the browser closes, with the policies and their values.", "url": "https://admxguide.com/kb/firefox-cookies-tracking-protection-and-clear-on-shutdown.html", "mainEntityOfPage": "https://admxguide.com/kb/firefox-cookies-tracking-protection-and-clear-on-shutdown.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Firefox cookies, tracking protection and clearing data on shutdown with Group Policy", "item": "https://admxguide.com/kb/firefox-cookies-tracking-protection-and-clear-on-shutdown.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Firefox cookies, tracking protection and clearing data on shutdown with Group Policy</h1>
+<p class="article-meta">Published 23 December 2026 · Mozilla Firefox · 2 min read</p>
+<div class="article-body">
+<p>Firefox groups its privacy policies in three places: <strong>cookies</strong>, <strong>tracking protection</strong>, and <strong>clear data on shutdown</strong>. Together they let you decide what stays on a computer after the user closes the browser.</p>
+<h2 id="cookies">Cookies</h2>
+<p><a href="../policies/firefox/Cookies_Behavior.html">Cookie behaviour</a> takes one of these text values:</p>
+<table class="data-table"><thead><tr><th>Value</th><th>Meaning</th></tr></thead><tbody><tr><td><code>accept</code></td><td>Accept all cookies</td></tr><tr><td><code>reject-foreign</code></td><td>Reject third-party cookies</td></tr><tr><td><code>reject</code></td><td>Reject all cookies</td></tr><tr><td><code>limit-foreign</code></td><td>Reject third-party cookies for sites you have not visited</td></tr><tr><td><code>reject-tracker</code></td><td>Reject cookies from known trackers (the default when not configured)</td></tr><tr><td><code>partition-foreign</code></td><td>Partition third-party cookies</td></tr></tbody></table>
+<p>Other cookie policies add lists of sites that are always allowed (<a href="../policies/firefox/Cookies_Allow.html">Allow</a>), always blocked (<a href="../policies/firefox/Cookies_Block.html">Block</a>), or kept only for the session (<a href="../policies/firefox/Cookies_AllowSession.html">Allow Session</a>), plus <a href="../policies/firefox/Cookies_Locked.html">Lock cookie settings</a> and <a href="../policies/firefox/Cookies_ExpireAtSessionEnd.html">Expire at session end</a>.</p>
+<h2 id="tracking-protection">Tracking protection</h2>
+<ul><li><a href="../policies/firefox/A_TrackingProtection_Value.html">Tracking protection</a>: <strong>Enabled</strong> turns it on. <strong>Disabled</strong> turns it off and the user cannot change it. Not configured: standard protection, which the user can change.</li><li><a href="../policies/firefox/G_TrackingProtection_Category.html">Category</a>: <code>standard</code> or <code>strict</code>, and the user cannot change it.</li><li>Further policies in the same group cover fingerprinting, cryptomining and email trackers, plus exceptions.</li></ul>
+<h2 id="clear-data-on-shutdown">Clear data on shutdown</h2>
+<p>The policies named <em>Clear on shutdown</em> delete data when Firefox closes. Each is an on/off setting:</p>
+<table class="data-table"><thead><tr><th>Data</th><th>Policy</th></tr></thead><tbody><tr><td>Cache</td><td><a href="../policies/firefox/A_SanitizeOnShutdown_Cache.html">A_SanitizeOnShutdown_Cache</a></td></tr><tr><td>Cookies</td><td><a href="../policies/firefox/B_SanitizeOnShutdown_Cookies.html">B_SanitizeOnShutdown_Cookies</a></td></tr><tr><td>Download history</td><td><a href="../policies/firefox/C_SanitizeOnShutdown_Downloads.html">C_SanitizeOnShutdown_Downloads</a></td></tr><tr><td>Form and search history</td><td><a href="../policies/firefox/D_SanitizeOnShutdown_FormData.html">D_SanitizeOnShutdown_FormData</a></td></tr><tr><td>Browsing history</td><td><a href="../policies/firefox/E_SanitizeOnShutdown_History.html">E_SanitizeOnShutdown_History</a></td></tr><tr><td>Active logins</td><td><a href="../policies/firefox/F_SanitizeOnShutdown_Sessions.html">F_SanitizeOnShutdown_Sessions</a></td></tr><tr><td>Lock these settings</td><td><a href="../policies/firefox/I_SanitizeOnShutdown_Locked.html">I_SanitizeOnShutdown_Locked</a></td></tr></tbody></table>
+<p>They write to a sub-key:</p>
+<pre><code>HKLM\Software\Policies\Mozilla\Firefox\SanitizeOnShutdown
+    Cache    = 1  (DWORD)
+    Cookies  = 1  (DWORD)
+    History  = 1  (DWORD)
+    Locked   = 1  (DWORD)</code></pre>
+<h2 id="a-typical-shared-computer-setup">A typical shared-computer setup</h2>
+<ol><li>Cookies: <code>reject-tracker</code> or <code>limit-foreign</code>.</li><li>Tracking protection category: <code>strict</code>.</li><li>Clear on shutdown: cache, cookies, history and sessions. Lock the settings.</li></ol>
+<p>Be careful with <em>Clear sessions and cookies on exit</em>: users will have to sign in again to everything each day.</p>
+<h2 id="verify">Verify</h2>
+<p><code>about:policies</code> → <strong>Active</strong>. In <strong>Settings → Privacy &amp; Security</strong>, the controls show <em>managed by your organization</em>. See <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</p>
+<p>Equivalent settings in other browsers: <a href="../kb/manage-cookies-with-group-policy.html">Manage cookies in Edge and Chrome</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="firefox-set-homepage-and-start-page-with-group-policy.html">Set the Firefox home page and start page with Group Policy</a><div class="snip">Set and lock the Firefox home page, choose what opens at start-up, add extra home pages and skip the first-run page, with registry keys.</div></li><li><a href="firefox-disable-telemetry-studies-and-pocket.html">Disable Firefox telemetry, studies and Pocket with Group Policy</a><div class="snip">Turn off telemetry, SHIELD studies, Pocket and promotional messages in Firefox with DisableTelemetry, DisableFirefoxStudies and related pol…</div></li><li><a href="firefox-lock-down-about-config-developer-tools-and-private-browsing.html">Lock down Firefox: block about:config, developer tools and private browsing</a><div class="snip">Restrict about:config, developer tools, add-ons manager, safe mode, profile import and private browsing in Firefox with Group Policy.</div></li><li><a href="firefox-manage-extensions-with-group-policy.html">Manage Firefox extensions with Group Policy: install, lock and restrict</a><div class="snip">Install extensions silently, stop users from removing them, and use the ExtensionSettings JSON policy to allow or block add-ons in Firefox.</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

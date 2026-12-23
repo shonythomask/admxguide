@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brave AI Chat and Local AI policies: allow or block them with Group Policy | ADMX Guide</title>
+<meta name="description" content="Control Leo AI Chat and Brave&#x27;s on-device AI features with BraveAIChatEnabled and BraveLocalAIEnabled. Values, behaviour and registry key.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/brave-ai-chat-and-local-ai-policies.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Brave AI Chat and Local AI policies: allow or block them with Group Policy | ADMX Guide">
+<meta property="og:description" content="Control Leo AI Chat and Brave&#x27;s on-device AI features with BraveAIChatEnabled and BraveLocalAIEnabled. Values, behaviour and registry key.">
+<meta property="og:url" content="https://admxguide.com/kb/brave-ai-chat-and-local-ai-policies.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Brave AI Chat and Local AI policies: allow or block them with Group Policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Brave AI Chat and Local AI policies: allow or block them with Group Policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Brave AI Chat and Local AI policies: allow or block them with Group Policy", "description": "Control Leo AI Chat and Brave's on-device AI features with BraveAIChatEnabled and BraveLocalAIEnabled. Values, behaviour and registry key.", "url": "https://admxguide.com/kb/brave-ai-chat-and-local-ai-policies.html", "mainEntityOfPage": "https://admxguide.com/kb/brave-ai-chat-and-local-ai-policies.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Brave AI Chat and Local AI policies: allow or block them with Group Policy", "item": "https://admxguide.com/kb/brave-ai-chat-and-local-ai-policies.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Brave AI Chat and Local AI policies: allow or block them with Group Policy</h1>
+<p class="article-meta">Published 23 December 2026 · Brave · 2 min read</p>
+<div class="article-body">
+<p>Brave includes an AI assistant built into the browser and some on-device AI features. Organisations that restrict AI tools can control both with policy.</p>
+<h2 id="the-policies">The policies</h2>
+<table class="data-table"><thead><tr><th>Policy</th><th>Controls</th><th>Page</th></tr></thead><tbody><tr><td><code>BraveAIChatEnabled</code></td><td><strong>AI Chat</strong>, the built-in assistant that can answer questions and summarise pages</td><td><a href="../policies/brave/BraveAIChatEnabled.html">BraveAIChatEnabled</a></td></tr><tr><td><code>BraveLocalAIEnabled</code></td><td>A <strong>master switch</strong> for local (on-device) AI features</td><td><a href="../policies/brave/BraveLocalAIEnabled.html">BraveLocalAIEnabled</a></td></tr></tbody></table>
+<h2 id="how-they-behave">How they behave</h2>
+<p><strong>BraveAIChatEnabled</strong></p>
+<table class="data-table"><thead><tr><th>Setting</th><th>Result</th></tr></thead><tbody><tr><td>True / Enabled</td><td>AI Chat is always enabled</td></tr><tr><td><strong>False / Disabled</strong></td><td>AI Chat is always disabled</td></tr><tr><td>Not set</td><td>AI Chat is enabled by default</td></tr></tbody></table>
+<p>If you set the policy, the user cannot change or override it.</p>
+<p><strong>BraveLocalAIEnabled</strong> covers features such as history embeddings (semantic history search) and any future on-device AI features.</p>
+<table class="data-table"><thead><tr><th>Setting</th><th>Result</th></tr></thead><tbody><tr><td>True</td><td>The local AI features become available to the user</td></tr><tr><td><strong>False</strong></td><td>Every local AI surface is hidden, and the on-device AI components are not installed</td></tr></tbody></table>
+<h2 id="registry-result">Registry result</h2>
+<p>To block both:</p>
+<pre><code>HKLM\Software\Policies\BraveSoftware\Brave
+    BraveAIChatEnabled  = 0  (DWORD)
+    BraveLocalAIEnabled = 0  (DWORD)</code></pre>
+<h2 id="steps">Steps</h2>
+<ol><li>Install the template: <a href="../kb/install-brave-admx-templates.html">Install the Brave ADMX templates</a>.</li><li>Group Policy editor → <strong>Computer Configuration → Administrative Templates → Brave Software → Brave → Brave Software settings</strong>.</li><li>Set <strong>BraveAIChatEnabled</strong> to <em>Disabled</em>, and <strong>BraveLocalAIEnabled</strong> to <em>Disabled</em>.</li><li>Run <code>gpupdate /force</code> and restart Brave.</li></ol>
+<h2 id="verify">Verify</h2>
+<p><code>brave://policy</code> lists both policies with the value <em>false</em>. The AI Chat button and sidebar entry disappear, and the semantic history option is hidden in the privacy settings.</p>
+<h2 id="why-decide-this-deliberately">Why decide this deliberately</h2>
+<ul><li><strong>Data protection.</strong> A page summary sent to an AI service can contain confidential content. Decide whether your rules allow it.</li><li><strong>Consistency.</strong> If you disable AI features in other tools, disable them here too.</li><li><strong>Related Brave extras</strong> have their own policies: <a href="../kb/brave-disable-rewards-wallet-vpn-news-talk-and-playlist.html">Disable Brave Rewards, Wallet, VPN, News, Talk and Playlist</a>.</li></ul>
+<p>To check that a value reached the computer, see <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>. Firefox has its own set of generative AI policies, listed in its template under <em>GenerativeAI</em>: <a href="../kb/install-firefox-admx-templates.html">Install the Firefox ADMX templates</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="install-brave-admx-templates.html">Install the Brave ADMX templates and manage Brave with Group Policy</a><div class="snip">Add Brave&#x27;s policy templates to PolicyDefinitions or the Central Store, find the Brave Software category and see the registry key Brave rea…</div></li><li><a href="brave-disable-rewards-wallet-vpn-news-talk-and-playlist.html">Disable Brave Rewards, Wallet, VPN, News, Talk and Playlist with Group Policy</a><div class="snip">Turn off Brave&#x27;s built-in extras for managed users with BraveRewardsDisabled, BraveWalletDisabled, BraveVPNDisabled, BraveNewsDisabled and…</div></li><li><a href="brave-shields-policies-adblock-fingerprinting-https.html">Brave Shields policies: ad blocking, fingerprinting, HTTPS upgrades and per-site rules</a><div class="snip">Set Brave Shields behaviour centrally: ad blocking, fingerprinting protection, HTTPS upgrade mode, Global Privacy Control and per-site exce…</div></li><li><a href="brave-telemetry-and-privacy-analytics-policies.html">Brave telemetry policies: P3A, stats ping, Web Discovery and metrics reporting</a><div class="snip">Control the usage data Brave sends with BraveP3AEnabled, BraveStatsPingEnabled, BraveWebDiscoveryEnabled and MetricsReportingEnabled.</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

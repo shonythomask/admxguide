@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brave privacy features: De-AMP, debouncing and tracking-parameter filtering | ADMX Guide</title>
+<meta name="description" content="Control De-AMP, debouncing and stripping of tracking query parameters in Brave with BraveDeAmpEnabled, BraveDebouncingEnabled and related policies.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/brave-privacy-features-deamp-debouncing-query-filtering.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Brave privacy features: De-AMP, debouncing and tracking-parameter filtering | ADMX Guide">
+<meta property="og:description" content="Control De-AMP, debouncing and stripping of tracking query parameters in Brave with BraveDeAmpEnabled, BraveDebouncingEnabled and related policies.">
+<meta property="og:url" content="https://admxguide.com/kb/brave-privacy-features-deamp-debouncing-query-filtering.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Brave privacy features: De-AMP, debouncing and tracking-parameter filtering | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Brave privacy features: De-AMP, debouncing and tracking-parameter filtering | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Brave privacy features: De-AMP, debouncing and tracking-parameter filtering", "description": "Control De-AMP, debouncing and stripping of tracking query parameters in Brave with BraveDeAmpEnabled, BraveDebouncingEnabled and related policies.", "url": "https://admxguide.com/kb/brave-privacy-features-deamp-debouncing-query-filtering.html", "mainEntityOfPage": "https://admxguide.com/kb/brave-privacy-features-deamp-debouncing-query-filtering.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Brave privacy features: De-AMP, debouncing and tracking-parameter filtering", "item": "https://admxguide.com/kb/brave-privacy-features-deamp-debouncing-query-filtering.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Brave privacy features: De-AMP, debouncing and tracking-parameter filtering</h1>
+<p class="article-meta">Published 23 December 2026 · Brave · 2 min read</p>
+<div class="article-body">
+<p>Besides blocking ads and trackers, Brave has features that <strong>rewrite the addresses</strong> the user visits, to remove tracking. They normally work on their own, and users can change them. Three policies let you fix their state for all users.</p>
+<h2 id="the-policies">The policies</h2>
+<table class="data-table"><thead><tr><th>Feature</th><th>Policy</th><th>What it does</th></tr></thead><tbody><tr><td><strong>De-AMP</strong></td><td><a href="../policies/brave/BraveDeAmpEnabled.html">BraveDeAmpEnabled</a></td><td>Lets users bypass Google-hosted AMP pages and visit the publisher&#x27;s own page, which prevents tracking and profiling through AMP</td></tr><tr><td><strong>Debouncing</strong></td><td><a href="../policies/brave/BraveDebouncingEnabled.html">BraveDebouncingEnabled</a></td><td>Protects against <em>bounce tracking</em>: when the user is about to visit a known tracking domain, Brave skips it and goes straight to the intended destination</td></tr><tr><td><strong>Tracking query parameter filtering</strong></td><td><a href="../policies/brave/BraveTrackingQueryParametersFilteringEnabled.html">BraveTrackingQueryParametersFilteringEnabled</a></td><td>Strips known tracking parameters from URLs when Shields is enabled. It has no effect when Shields is disabled.</td></tr></tbody></table>
+<p>For each:</p>
+<table class="data-table"><thead><tr><th>Setting</th><th>Result</th></tr></thead><tbody><tr><td>True / Enabled</td><td>The feature is on</td></tr><tr><td>False / Disabled</td><td>The feature is off</td></tr><tr><td>Not set</td><td>Default behaviour, which the user can change</td></tr></tbody></table>
+<h2 id="why-would-an-organisation-change-them">Why would an organisation change them?</h2>
+<ul><li><strong>Your web applications break.</strong> Some internal apps rely on redirects or on specific query parameters, for example single sign-on links that carry parameters. If debouncing or parameter filtering changes the address, the app may fail. Turn the feature off, or disable Shields for that site only: <a href="../kb/brave-shields-policies-adblock-fingerprinting-https.html">Brave Shields policies</a>.</li><li><strong>You want a consistent privacy baseline</strong> across all computers, so users cannot turn protection off.</li></ul>
+<h2 id="registry-result">Registry result</h2>
+<pre><code>HKLM\Software\Policies\BraveSoftware\Brave
+    BraveDeAmpEnabled                              = 1  (DWORD)
+    BraveDebouncingEnabled                         = 1  (DWORD)
+    BraveTrackingQueryParametersFilteringEnabled   = 1  (DWORD)</code></pre>
+<p>Use <code>0</code> to turn a feature off. These policies are in the <strong>Brave Software settings</strong> folder of the template: <a href="../kb/install-brave-admx-templates.html">Install the Brave ADMX templates</a>.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Group Policy editor → <strong>Computer Configuration → Administrative Templates → Brave Software → Brave → Brave Software settings</strong>.</li><li>Open each policy and choose <em>Enabled</em> or <em>Disabled</em>.</li><li>Run <code>gpupdate /force</code> and restart Brave.</li></ol>
+<h2 id="verify">Verify</h2>
+<p>Open <code>brave://policy</code> and check each policy. Then visit an AMP page or a link with tracking parameters to see the effect. See <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</p>
+<h2 id="related">Related</h2>
+<ul><li><a href="../kb/brave-telemetry-and-privacy-analytics-policies.html">Brave telemetry policies</a></li><li><a href="../kb/brave-disable-tor-and-control-private-windows.html">Disable Tor and control private windows in Brave</a></li><li>For Firefox privacy settings: <a href="../kb/firefox-cookies-tracking-protection-and-clear-on-shutdown.html">Cookies, tracking protection and clearing data</a></li></ul>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="install-brave-admx-templates.html">Install the Brave ADMX templates and manage Brave with Group Policy</a><div class="snip">Add Brave&#x27;s policy templates to PolicyDefinitions or the Central Store, find the Brave Software category and see the registry key Brave rea…</div></li><li><a href="brave-disable-rewards-wallet-vpn-news-talk-and-playlist.html">Disable Brave Rewards, Wallet, VPN, News, Talk and Playlist with Group Policy</a><div class="snip">Turn off Brave&#x27;s built-in extras for managed users with BraveRewardsDisabled, BraveWalletDisabled, BraveVPNDisabled, BraveNewsDisabled and…</div></li><li><a href="brave-ai-chat-and-local-ai-policies.html">Brave AI Chat and Local AI policies: allow or block them with Group Policy</a><div class="snip">Control Leo AI Chat and Brave&#x27;s on-device AI features with BraveAIChatEnabled and BraveLocalAIEnabled. Values, behaviour and registry key.</div></li><li><a href="brave-shields-policies-adblock-fingerprinting-https.html">Brave Shields policies: ad blocking, fingerprinting, HTTPS upgrades and per-site rules</a><div class="snip">Set Brave Shields behaviour centrally: ad blocking, fingerprinting protection, HTTPS upgrade mode, Global Privacy Control and per-site exce…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

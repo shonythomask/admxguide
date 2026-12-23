@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brave Shields policies: ad blocking, fingerprinting, HTTPS upgrades and per-site rules | ADMX Guide</title>
+<meta name="description" content="Set Brave Shields behaviour centrally: ad blocking, fingerprinting protection, HTTPS upgrade mode, Global Privacy Control and per-site exceptions.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/brave-shields-policies-adblock-fingerprinting-https.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Brave Shields policies: ad blocking, fingerprinting, HTTPS upgrades and per-site rules | ADMX Guide">
+<meta property="og:description" content="Set Brave Shields behaviour centrally: ad blocking, fingerprinting protection, HTTPS upgrade mode, Global Privacy Control and per-site exceptions.">
+<meta property="og:url" content="https://admxguide.com/kb/brave-shields-policies-adblock-fingerprinting-https.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Brave Shields policies: ad blocking, fingerprinting, HTTPS upgrades and per-site rules | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Brave Shields policies: ad blocking, fingerprinting, HTTPS upgrades and per-site rules | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Brave Shields policies: ad blocking, fingerprinting, HTTPS upgrades and per-site rules", "description": "Set Brave Shields behaviour centrally: ad blocking, fingerprinting protection, HTTPS upgrade mode, Global Privacy Control and per-site exceptions.", "url": "https://admxguide.com/kb/brave-shields-policies-adblock-fingerprinting-https.html", "mainEntityOfPage": "https://admxguide.com/kb/brave-shields-policies-adblock-fingerprinting-https.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Brave Shields policies: ad blocking, fingerprinting, HTTPS upgrades and per-site rules", "item": "https://admxguide.com/kb/brave-shields-policies-adblock-fingerprinting-https.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Brave Shields policies: ad blocking, fingerprinting, HTTPS upgrades and per-site rules</h1>
+<p class="article-meta">Published 23 December 2026 · Brave · 2 min read</p>
+<div class="article-body">
+<p><strong>Brave Shields</strong> is the part of Brave that blocks ads, trackers and fingerprinting. By default users can change its settings, per site or globally. A group of policies lets an administrator fix the defaults, or turn Shields off for specific sites (for example an internal application that breaks with blocking).</p>
+<h2 id="ad-blocking">Ad blocking</h2>
+<p><a href="../policies/brave/DefaultBraveAdblockSetting.html">DefaultBraveAdblockSetting</a> takes a number:</p>
+<table class="data-table"><thead><tr><th>Value</th><th>Meaning</th></tr></thead><tbody><tr><td><code>1</code></td><td>Allow ads</td></tr><tr><td><code>2</code></td><td>Block ads</td></tr></tbody></table>
+<p>If the policy is not set, ads are blocked by default, and users can change that in Shields, or turn Shields off for a site.</p>
+<h2 id="fingerprinting-protection">Fingerprinting protection</h2>
+<p><a href="../policies/brave/DefaultBraveFingerprintingV2Setting.html">DefaultBraveFingerprintingV2Setting</a>:</p>
+<table class="data-table"><thead><tr><th>Value</th><th>Meaning</th></tr></thead><tbody><tr><td><code>1</code></td><td>Disable fingerprinting protection</td></tr><tr><td><code>3</code></td><td>Enable fingerprinting protection in <strong>standard</strong> mode</td></tr></tbody></table>
+<p>A related policy, <a href="../policies/brave/BraveReduceLanguageEnabled.html">BraveReduceLanguageEnabled</a>, reduces how much websites can learn about the user&#x27;s language preferences.</p>
+<h2 id="https-upgrades">HTTPS upgrades</h2>
+<p><a href="../policies/brave/DefaultBraveHttpsUpgradeSetting.html">DefaultBraveHttpsUpgradeSetting</a>:</p>
+<table class="data-table"><thead><tr><th>Value</th><th>Name</th><th>Behaviour</th></tr></thead><tbody><tr><td><code>1</code></td><td>Disabled</td><td>HTTP connections are allowed</td></tr><tr><td><code>2</code></td><td>Strict</td><td>HTTPS is required. The user gets a warning page if an upgrade is not possible.</td></tr><tr><td><code>3</code></td><td>Standard</td><td>HTTP is upgraded to HTTPS when available</td></tr></tbody></table>
+<p>If left unset, users configure it in Shields settings (standard by default).</p>
+<h2 id="global-privacy-control">Global Privacy Control</h2>
+<p><a href="../policies/brave/BraveGlobalPrivacyControlEnabled.html">BraveGlobalPrivacyControlEnabled</a>: when true, Brave sends the <code>Sec-GPC</code> header and exposes the <code>navigator.globalPrivacyControl</code> API. It is enabled by default if you leave it unset.</p>
+<h2 id="per-site-rules">Per-site rules</h2>
+<table class="data-table"><thead><tr><th>Policy</th><th>Effect</th></tr></thead><tbody><tr><td><a href="../policies/brave/BraveShieldsDisabledForUrls.html">BraveShieldsDisabledForUrls</a></td><td>Forces Shields <strong>off</strong> for the listed sites</td></tr><tr><td><a href="../policies/brave/BraveShieldsEnabledForUrls.html">BraveShieldsEnabledForUrls</a></td><td>Forces Shields <strong>on</strong> for the listed sites</td></tr></tbody></table>
+<p>Both are lists of URL patterns, stored as numbered values. Wildcard a domain with the <code>[*.]</code> syntax, for example <code>[*.]example.com</code> or <code>https://www.example.com</code>.</p>
+<h2 id="registry-result">Registry result</h2>
+<pre><code>HKLM\Software\Policies\BraveSoftware\Brave
+    DefaultBraveAdblockSetting         = 2  (DWORD)
+    DefaultBraveFingerprintingV2Setting = 3  (DWORD)
+    DefaultBraveHttpsUpgradeSetting     = 3  (DWORD)
+
+HKLM\Software\Policies\BraveSoftware\Brave\BraveShieldsDisabledForUrls
+    1 = [*.]intranet.example.com</code></pre>
+<h2 id="steps-and-checks">Steps and checks</h2>
+<ol><li>Install the template: <a href="../kb/install-brave-admx-templates.html">Install the Brave ADMX templates</a>.</li><li>Group Policy editor → <strong>Brave Software → Brave → Brave Software settings</strong>; set the policies.</li><li>Run <code>gpupdate /force</code>, restart Brave and open <code>brave://policy</code>.</li></ol>
+<p>A common case: your intranet application breaks because ads or trackers are blocked. Add the site to <em>BraveShieldsDisabledForUrls</em> instead of loosening Shields for everyone. For privacy features outside Shields, see <a href="../kb/brave-privacy-features-deamp-debouncing-query-filtering.html">Brave privacy features: De-AMP, debouncing and query filtering</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="install-brave-admx-templates.html">Install the Brave ADMX templates and manage Brave with Group Policy</a><div class="snip">Add Brave&#x27;s policy templates to PolicyDefinitions or the Central Store, find the Brave Software category and see the registry key Brave rea…</div></li><li><a href="brave-disable-rewards-wallet-vpn-news-talk-and-playlist.html">Disable Brave Rewards, Wallet, VPN, News, Talk and Playlist with Group Policy</a><div class="snip">Turn off Brave&#x27;s built-in extras for managed users with BraveRewardsDisabled, BraveWalletDisabled, BraveVPNDisabled, BraveNewsDisabled and…</div></li><li><a href="brave-ai-chat-and-local-ai-policies.html">Brave AI Chat and Local AI policies: allow or block them with Group Policy</a><div class="snip">Control Leo AI Chat and Brave&#x27;s on-device AI features with BraveAIChatEnabled and BraveLocalAIEnabled. Values, behaviour and registry key.</div></li><li><a href="brave-telemetry-and-privacy-analytics-policies.html">Brave telemetry policies: P3A, stats ping, Web Discovery and metrics reporting</a><div class="snip">Control the usage data Brave sends with BraveP3AEnabled, BraveStatsPingEnabled, BraveWebDiscoveryEnabled and MetricsReportingEnabled.</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

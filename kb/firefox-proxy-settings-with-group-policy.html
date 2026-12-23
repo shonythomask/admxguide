@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Configure Firefox proxy settings with Group Policy | ADMX Guide</title>
+<meta name="description" content="Set the Firefox connection type, manual proxy addresses or PAC URL and lock the proxy settings with the Proxy policies. Values and registry keys.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/firefox-proxy-settings-with-group-policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configure Firefox proxy settings with Group Policy | ADMX Guide">
+<meta property="og:description" content="Set the Firefox connection type, manual proxy addresses or PAC URL and lock the proxy settings with the Proxy policies. Values and registry keys.">
+<meta property="og:url" content="https://admxguide.com/kb/firefox-proxy-settings-with-group-policy.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configure Firefox proxy settings with Group Policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Configure Firefox proxy settings with Group Policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configure Firefox proxy settings with Group Policy", "description": "Set the Firefox connection type, manual proxy addresses or PAC URL and lock the proxy settings with the Proxy policies. Values and registry keys.", "url": "https://admxguide.com/kb/firefox-proxy-settings-with-group-policy.html", "mainEntityOfPage": "https://admxguide.com/kb/firefox-proxy-settings-with-group-policy.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Configure Firefox proxy settings with Group Policy", "item": "https://admxguide.com/kb/firefox-proxy-settings-with-group-policy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Configure Firefox proxy settings with Group Policy</h1>
+<p class="article-meta">Published 23 December 2026 · Mozilla Firefox · 2 min read</p>
+<div class="article-body">
+<p>Unlike Edge and Chrome, Firefox has traditionally had <strong>its own proxy settings</strong> instead of always following Windows. The default, when nothing is set by policy, is to use the system proxy. A group of Firefox policies lets you set the proxy centrally and prevent users from changing it.</p>
+<h2 id="the-connection-type">The connection type</h2>
+<p><a href="../policies/firefox/Proxy_ConnectionType.html">Connection type</a> takes one of five text values:</p>
+<table class="data-table"><thead><tr><th>Value</th><th>Meaning</th></tr></thead><tbody><tr><td><code>none</code></td><td>No proxy</td></tr><tr><td><code>system</code></td><td>Use the system proxy settings (the default)</td></tr><tr><td><code>manual</code></td><td>Manual proxy configuration: use the addresses below</td></tr><tr><td><code>autoDetect</code></td><td>Auto-detect proxy settings</td></tr><tr><td><code>autoConfig</code></td><td>Automatic configuration: use a PAC file</td></tr></tbody></table>
+<h2 id="the-other-proxy-policies">The other proxy policies</h2>
+<table class="data-table"><thead><tr><th>Policy</th><th>Purpose</th></tr></thead><tbody><tr><td><a href="../policies/firefox/Proxy_HTTPProxy.html">HTTP proxy</a></td><td>Host and port, used with <code>manual</code></td></tr><tr><td><a href="../policies/firefox/Proxy_SSLProxy.html">SSL proxy</a></td><td>Host and port for HTTPS</td></tr><tr><td><a href="../policies/firefox/Proxy_SOCKSProxy.html">SOCKS proxy</a></td><td>Host and port for SOCKS</td></tr><tr><td><a href="../policies/firefox/Proxy_UseHTTPProxyForAllProtocols.html">Use HTTP proxy for all protocols</a></td><td>One proxy for everything</td></tr><tr><td><a href="../policies/firefox/Proxy_AutoConfigURL.html">Automatic configuration URL</a></td><td>The PAC file address, used with <code>autoConfig</code></td></tr><tr><td><a href="../policies/firefox/Proxy_Passthrough.html">No proxy for</a></td><td>Hosts that bypass the proxy</td></tr><tr><td><a href="../policies/firefox/Proxy_UseProxyForDNS.html">Proxy DNS when using SOCKS</a></td><td>Resolve names through the proxy</td></tr><tr><td><a href="../policies/firefox/Proxy_AutoLogin.html">Do not prompt for authentication</a></td><td>Avoid proxy login prompts when credentials are remembered</td></tr><tr><td><a href="../policies/firefox/Proxy_Locked.html">Lock proxy settings</a></td><td><strong>Enabled:</strong> the user cannot change them</td></tr></tbody></table>
+<h2 id="example-a-fixed-proxy">Example: a fixed proxy</h2>
+<pre><code>HKLM\Software\Policies\Mozilla\Firefox\Proxy
+    Mode        = manual                     (REG_SZ)
+    HTTPProxy   = proxy.example.com:8080     (REG_SZ)
+    UseHTTPProxyForAllProtocols = 1          (DWORD)
+    Passthrough = &lt;local&gt;                    (REG_SZ)
+    Locked      = 1                          (DWORD)</code></pre>
+<p>The exact value names are on each policy page above. Use them rather than guessing.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Group Policy editor → <strong>Computer Configuration → Administrative Templates → Mozilla → Firefox → Proxy Settings</strong>.</li><li>Enable <em>Connection type</em> and choose the mode.</li><li>Enable the address policies that match it, and <em>Lock proxy settings</em>.</li><li>Run <code>gpupdate /force</code> and restart Firefox.</li></ol>
+<h2 id="verify">Verify</h2>
+<p>Open <strong>Settings → General → Network Settings</strong>: the options are greyed out. In <code>about:policies</code>, the <strong>Active</strong> tab shows the <em>Proxy</em> policy as one object. See <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</p>
+<h2 id="why-this-matters">Why this matters</h2>
+<p>If you manage proxies with Windows only, Firefox users may bypass them because Firefox had its own settings at one time. Setting <code>system</code> or an explicit mode by policy removes the doubt. Compare with the Edge and Chrome approach in <a href="../kb/set-browser-proxy-settings-with-group-policy.html">Set proxy settings for Edge and Chrome</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="firefox-set-homepage-and-start-page-with-group-policy.html">Set the Firefox home page and start page with Group Policy</a><div class="snip">Set and lock the Firefox home page, choose what opens at start-up, add extra home pages and skip the first-run page, with registry keys.</div></li><li><a href="firefox-disable-telemetry-studies-and-pocket.html">Disable Firefox telemetry, studies and Pocket with Group Policy</a><div class="snip">Turn off telemetry, SHIELD studies, Pocket and promotional messages in Firefox with DisableTelemetry, DisableFirefoxStudies and related pol…</div></li><li><a href="firefox-lock-down-about-config-developer-tools-and-private-browsing.html">Lock down Firefox: block about:config, developer tools and private browsing</a><div class="snip">Restrict about:config, developer tools, add-ons manager, safe mode, profile import and private browsing in Firefox with Group Policy.</div></li><li><a href="firefox-manage-extensions-with-group-policy.html">Manage Firefox extensions with Group Policy: install, lock and restrict</a><div class="snip">Install extensions silently, stop users from removing them, and use the ExtensionSettings JSON policy to allow or block add-ons in Firefox.</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disable Tor in Brave and control private windows with Group Policy | ADMX Guide</title>
+<meta name="description" content="Turn off Brave&#x27;s Tor private windows with TorDisabled, and block or force private windows with IncognitoModeAvailability. Values and registry keys.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/brave-disable-tor-and-control-private-windows.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Disable Tor in Brave and control private windows with Group Policy | ADMX Guide">
+<meta property="og:description" content="Turn off Brave&#x27;s Tor private windows with TorDisabled, and block or force private windows with IncognitoModeAvailability. Values and registry keys.">
+<meta property="og:url" content="https://admxguide.com/kb/brave-disable-tor-and-control-private-windows.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Disable Tor in Brave and control private windows with Group Policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Disable Tor in Brave and control private windows with Group Policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Disable Tor in Brave and control private windows with Group Policy", "description": "Turn off Brave's Tor private windows with TorDisabled, and block or force private windows with IncognitoModeAvailability. Values and registry keys.", "url": "https://admxguide.com/kb/brave-disable-tor-and-control-private-windows.html", "mainEntityOfPage": "https://admxguide.com/kb/brave-disable-tor-and-control-private-windows.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Disable Tor in Brave and control private windows with Group Policy", "item": "https://admxguide.com/kb/brave-disable-tor-and-control-private-windows.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Disable Tor in Brave and control private windows with Group Policy</h1>
+<p class="article-meta">Published 23 December 2026 · Brave · 2 min read</p>
+<div class="article-body">
+<p>Brave has a feature that other mainstream browsers do not: <strong>Private Window with Tor</strong>. It routes the private window through the Tor network, which hides the user&#x27;s IP address from sites and hides the sites from network observers. That is good for privacy, but on a company network it also hides traffic from your own monitoring, and some organisations must not allow it.</p>
+<h2 id="disable-tor">Disable Tor</h2>
+<p>The policy is <a href="../policies/brave/TorDisabled.html">TorDisabled</a>.</p>
+<table class="data-table"><thead><tr><th>Setting</th><th>Result</th></tr></thead><tbody><tr><td><strong>True / Enabled</strong> (value <code>1</code>)</td><td>Tor connectivity is always disabled</td></tr><tr><td>False / Disabled (value <code>0</code>)</td><td>Tor is available when the user opens a Private Window with Tor</td></tr><tr><td>Not set</td><td>Tor is available</td></tr></tbody></table>
+<p>If you set the policy, the user cannot change it.</p>
+<pre><code>HKLM\Software\Policies\BraveSoftware\Brave   TorDisabled = 1  (DWORD)</code></pre>
+<p>The policy name says <em>Disabled</em>, so you turn Tor <strong>off</strong> by setting it to <strong>Enabled</strong>.</p>
+<h2 id="control-private-windows-entirely">Control private windows entirely</h2>
+<p><a href="../policies/brave/IncognitoModeAvailability.html">IncognitoModeAvailability</a> is the standard Chromium policy:</p>
+<table class="data-table"><thead><tr><th>Value</th><th>Meaning</th></tr></thead><tbody><tr><td><code>0</code></td><td>Private windows are available (default)</td></tr><tr><td><code>1</code></td><td>Private windows are <strong>disabled</strong></td></tr><tr><td><code>2</code></td><td>Private windows are <strong>forced</strong> (only private windows can be opened)</td></tr></tbody></table>
+<pre><code>HKLM\Software\Policies\BraveSoftware\Brave   IncognitoModeAvailability = 1  (DWORD)</code></pre>
+<p>If you disable private windows, the Tor option disappears too, because it is a kind of private window. In that case <code>TorDisabled</code> is not needed, but setting both is harmless.</p>
+<p>Two related policies, <code>IncognitoModeUrlAllowlist</code> and <code>IncognitoModeUrlBlocklist</code>, limit which sites may open in private windows. See <a href="../policies/brave/IncognitoEnabled.html">IncognitoEnabled</a> for the older on/off version.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Install the template: <a href="../kb/install-brave-admx-templates.html">Install the Brave ADMX templates</a>.</li><li>Group Policy editor → <strong>Brave Software → Brave</strong>. Set <em>Disable Tor</em> to Enabled, and optionally <em>Incognito mode availability</em>.</li><li>Run <code>gpupdate /force</code> and restart Brave.</li></ol>
+<h2 id="verify">Verify</h2>
+<p>Open the menu: <em>New Private Window with Tor</em> is missing, and <code>brave://policy</code> lists <code>TorDisabled</code>. See <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</p>
+<h2 id="consider-the-wider-picture">Consider the wider picture</h2>
+<p>Blocking Tor and private windows is one control. To restrict where users can browse, use <a href="../kb/block-and-allow-websites-with-urlblocklist.html">URL block lists</a>. The same decisions for other browsers are in <a href="../kb/disable-inprivate-and-incognito-mode.html">Disable InPrivate and Incognito mode</a> and <a href="../kb/firefox-lock-down-about-config-developer-tools-and-private-browsing.html">Lock down Firefox</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="install-brave-admx-templates.html">Install the Brave ADMX templates and manage Brave with Group Policy</a><div class="snip">Add Brave&#x27;s policy templates to PolicyDefinitions or the Central Store, find the Brave Software category and see the registry key Brave rea…</div></li><li><a href="brave-disable-rewards-wallet-vpn-news-talk-and-playlist.html">Disable Brave Rewards, Wallet, VPN, News, Talk and Playlist with Group Policy</a><div class="snip">Turn off Brave&#x27;s built-in extras for managed users with BraveRewardsDisabled, BraveWalletDisabled, BraveVPNDisabled, BraveNewsDisabled and…</div></li><li><a href="brave-ai-chat-and-local-ai-policies.html">Brave AI Chat and Local AI policies: allow or block them with Group Policy</a><div class="snip">Control Leo AI Chat and Brave&#x27;s on-device AI features with BraveAIChatEnabled and BraveLocalAIEnabled. Values, behaviour and registry key.</div></li><li><a href="brave-shields-policies-adblock-fingerprinting-https.html">Brave Shields policies: ad blocking, fingerprinting, HTTPS upgrades and per-site rules</a><div class="snip">Set Brave Shields behaviour centrally: ad blocking, fingerprinting protection, HTTPS upgrade mode, Global Privacy Control and per-site exce…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

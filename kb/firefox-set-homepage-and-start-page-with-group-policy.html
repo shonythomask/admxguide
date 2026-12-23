@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Set the Firefox home page and start page with Group Policy | ADMX Guide</title>
+<meta name="description" content="Set and lock the Firefox home page, choose what opens at start-up, add extra home pages and skip the first-run page, with registry keys.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/firefox-set-homepage-and-start-page-with-group-policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Set the Firefox home page and start page with Group Policy | ADMX Guide">
+<meta property="og:description" content="Set and lock the Firefox home page, choose what opens at start-up, add extra home pages and skip the first-run page, with registry keys.">
+<meta property="og:url" content="https://admxguide.com/kb/firefox-set-homepage-and-start-page-with-group-policy.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Set the Firefox home page and start page with Group Policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Set the Firefox home page and start page with Group Policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Set the Firefox home page and start page with Group Policy", "description": "Set and lock the Firefox home page, choose what opens at start-up, add extra home pages and skip the first-run page, with registry keys.", "url": "https://admxguide.com/kb/firefox-set-homepage-and-start-page-with-group-policy.html", "mainEntityOfPage": "https://admxguide.com/kb/firefox-set-homepage-and-start-page-with-group-policy.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Set the Firefox home page and start page with Group Policy", "item": "https://admxguide.com/kb/firefox-set-homepage-and-start-page-with-group-policy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Set the Firefox home page and start page with Group Policy</h1>
+<p class="article-meta">Published 23 December 2026 · Mozilla Firefox · 2 min read</p>
+<div class="article-body">
+<p>Firefox has a family of policies for what a user sees when the browser opens. They come from Mozilla&#x27;s ADMX template and are found under <strong>Administrative Templates → Mozilla → Firefox</strong>. Install it first if you have not: <a href="../kb/install-firefox-admx-templates.html">Install the Firefox ADMX templates</a>.</p>
+<h2 id="the-policies">The policies</h2>
+<table class="data-table"><thead><tr><th>Policy</th><th>What it does</th></tr></thead><tbody><tr><td><a href="../policies/firefox/HomepageURL.html">Home page</a> (<code>HomepageURL</code>)</td><td>Sets the home page URL, with an option to <strong>lock</strong> it so the user cannot change it</td></tr><tr><td><a href="../policies/firefox/HomepageStartPage.html">Start page</a> (<code>StartPage</code>)</td><td>Chooses what is shown at start-up</td></tr><tr><td><a href="../policies/firefox/HomepageAdditional.html">Additional home pages</a></td><td>Extra home pages, opened in more tabs</td></tr><tr><td><a href="../policies/firefox/Homepage_ShowHomeButton.html">Show Home button</a></td><td>Whether the Home button is on the toolbar by default</td></tr><tr><td><a href="../policies/firefox/OverrideFirstRunPage.html">Override first run page</a></td><td>The page shown the first time Firefox runs. Leave blank to show none.</td></tr><tr><td><a href="../policies/firefox/NoDefaultBookmarks.html">No default bookmarks</a></td><td>Do not create the default bookmarks. Only effective before the first run of a profile.</td></tr></tbody></table>
+<h2 id="start-page-values">Start page values</h2>
+<p><code>StartPage</code> takes one of four text values:</p>
+<table class="data-table"><thead><tr><th>Value</th><th>Result</th></tr></thead><tbody><tr><td><code>none</code></td><td>A blank page</td></tr><tr><td><code>homepage</code></td><td>The home page</td></tr><tr><td><code>previous-session</code></td><td>The previous session (the default when not configured)</td></tr><tr><td><code>homepage-locked</code></td><td>The home page, and the user cannot change it</td></tr></tbody></table>
+<h2 id="registry-result">Registry result</h2>
+<p>The home page settings live in a sub-key:</p>
+<pre><code>HKLM\Software\Policies\Mozilla\Firefox\Homepage
+    URL        = https://intranet.example.com    (REG_SZ)
+    Locked     = 1                               (DWORD)
+    StartPage  = homepage                        (REG_SZ)
+
+HKLM\Software\Policies\Mozilla\Firefox\Homepage\Additional
+    1 = https://hr.example.com                   (REG_SZ)</code></pre>
+<p>User-level copies can be set under <code>HKCU\Software\Policies\Mozilla\Firefox</code>.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Group Policy editor → <strong>Computer Configuration → Administrative Templates → Mozilla → Firefox → Home page</strong>.</li><li>Enable <em>Home page</em>, enter the URL and tick the lock option if you want it fixed.</li><li>Enable <em>Start page</em> and choose the value.</li><li>Run <code>gpupdate /force</code> and restart Firefox.</li></ol>
+<h2 id="verify">Verify</h2>
+<p>Open <code>about:policies</code> in Firefox. The <strong>Active</strong> tab shows the Homepage policy with its URL, and the Errors tab shows problems. If it is missing, see <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</p>
+<p>For the same task in Edge and Chrome, read <a href="../kb/set-home-page-and-new-tab-page.html">Set the home page and new tab page</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="firefox-disable-telemetry-studies-and-pocket.html">Disable Firefox telemetry, studies and Pocket with Group Policy</a><div class="snip">Turn off telemetry, SHIELD studies, Pocket and promotional messages in Firefox with DisableTelemetry, DisableFirefoxStudies and related pol…</div></li><li><a href="firefox-lock-down-about-config-developer-tools-and-private-browsing.html">Lock down Firefox: block about:config, developer tools and private browsing</a><div class="snip">Restrict about:config, developer tools, add-ons manager, safe mode, profile import and private browsing in Firefox with Group Policy.</div></li><li><a href="firefox-manage-extensions-with-group-policy.html">Manage Firefox extensions with Group Policy: install, lock and restrict</a><div class="snip">Install extensions silently, stop users from removing them, and use the ExtensionSettings JSON policy to allow or block add-ons in Firefox.</div></li><li><a href="firefox-control-updates-with-group-policy.html">Control Firefox updates with Group Policy: disable, pin a version or require manual updates</a><div class="snip">Use DisableAppUpdate, AppAutoUpdate, ManualAppUpdateOnly, BackgroundAppUpdate and AppUpdatePin to decide how Firefox updates itself.</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

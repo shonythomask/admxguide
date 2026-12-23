@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brave telemetry policies: P3A, stats ping, Web Discovery and metrics reporting | ADMX Guide</title>
+<meta name="description" content="Control the usage data Brave sends with BraveP3AEnabled, BraveStatsPingEnabled, BraveWebDiscoveryEnabled and MetricsReportingEnabled.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/brave-telemetry-and-privacy-analytics-policies.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Brave telemetry policies: P3A, stats ping, Web Discovery and metrics reporting | ADMX Guide">
+<meta property="og:description" content="Control the usage data Brave sends with BraveP3AEnabled, BraveStatsPingEnabled, BraveWebDiscoveryEnabled and MetricsReportingEnabled.">
+<meta property="og:url" content="https://admxguide.com/kb/brave-telemetry-and-privacy-analytics-policies.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Brave telemetry policies: P3A, stats ping, Web Discovery and metrics reporting | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Brave telemetry policies: P3A, stats ping, Web Discovery and metrics reporting | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Brave telemetry policies: P3A, stats ping, Web Discovery and metrics reporting", "description": "Control the usage data Brave sends with BraveP3AEnabled, BraveStatsPingEnabled, BraveWebDiscoveryEnabled and MetricsReportingEnabled.", "url": "https://admxguide.com/kb/brave-telemetry-and-privacy-analytics-policies.html", "mainEntityOfPage": "https://admxguide.com/kb/brave-telemetry-and-privacy-analytics-policies.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Brave telemetry policies: P3A, stats ping, Web Discovery and metrics reporting", "item": "https://admxguide.com/kb/brave-telemetry-and-privacy-analytics-policies.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Brave telemetry policies: P3A, stats ping, Web Discovery and metrics reporting</h1>
+<p class="article-meta">Published 23 December 2026 · Brave · 2 min read</p>
+<div class="article-body">
+<p>Brave markets itself on privacy, but like every browser it can send some data to its maker. These are small, anonymised signals, and each has its own policy. Brave&#x27;s own names for them can be unfamiliar.</p>
+<h2 id="the-policies">The policies</h2>
+<table class="data-table"><thead><tr><th>Policy</th><th>What it is</th><th>If set to true</th><th>If set to false</th><th>If not set</th></tr></thead><tbody><tr><td><a href="../policies/brave/BraveP3AEnabled.html">BraveP3AEnabled</a></td><td><strong>Privacy Preserving Product Analytics</strong>: private, non-identifying responses used to estimate feature usage</td><td>P3A is enabled</td><td>P3A is disabled</td><td>Enabled by default, subject to user preference</td></tr><tr><td><a href="../policies/brave/BraveStatsPingEnabled.html">BraveStatsPingEnabled</a></td><td>An <strong>anonymous usage ping</strong> that helps Brave estimate active user totals</td><td>Enabled</td><td>Disabled</td><td>Enabled by default, subject to user preference</td></tr><tr><td><a href="../policies/brave/BraveWebDiscoveryEnabled.html">BraveWebDiscoveryEnabled</a></td><td><strong>Web Discovery</strong>: an opt-in feature that helps improve Brave&#x27;s search index</td><td>Always enabled</td><td>Disabled</td><td><strong>Disabled</strong> by default, subject to user preference</td></tr><tr><td><a href="../policies/brave/MetricsReportingEnabled.html">MetricsReportingEnabled</a></td><td>The standard Chromium usage and crash reporting</td><td>Reporting allowed</td><td>Reporting off</td><td>The user decides</td></tr></tbody></table>
+<p>If you set any of these policies, the user cannot change or override them.</p>
+<h2 id="to-turn-all-of-them-off">To turn all of them off</h2>
+<pre><code>HKLM\Software\Policies\BraveSoftware\Brave
+    BraveP3AEnabled          = 0  (DWORD)
+    BraveStatsPingEnabled    = 0  (DWORD)
+    BraveWebDiscoveryEnabled = 0  (DWORD)
+    MetricsReportingEnabled  = 0  (DWORD)</code></pre>
+<p>In the Group Policy editor, set each of the four to <strong>Disabled</strong>.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Install the template: <a href="../kb/install-brave-admx-templates.html">Install the Brave ADMX templates</a>.</li><li>Group Policy editor → <strong>Computer Configuration → Administrative Templates → Brave Software → Brave → Brave Software settings</strong> for the first three. <code>MetricsReportingEnabled</code> is in the general Brave policy folders.</li><li>Run <code>gpupdate /force</code> and restart Brave.</li></ol>
+<h2 id="verify">Verify</h2>
+<p><code>brave://policy</code> lists each policy with a value of <em>false</em>. In <strong>brave://settings/privacy</strong>, the matching toggles are off and marked as managed.</p>
+<h2 id="other-data-that-leaves-the-browser">Other data that leaves the browser</h2>
+<p>These policies do not cover:</p>
+<ul><li><strong>Sync</strong>, which stores data in a Brave sync chain: <a href="../kb/brave-sync-and-browser-sign-in-policies.html">Brave sync and sign-in policies</a>.</li><li><strong>Safe Browsing</strong> requests to Google (Chromium-based).</li><li><strong>Search suggestions</strong> sent to the search provider.</li><li><strong>Extensions</strong>, which can have their own telemetry: <a href="../kb/brave-extensions-with-group-policy.html">Brave extensions</a>.</li></ul>
+<p>For Edge and Chrome see <a href="../kb/control-browser-telemetry-and-diagnostic-data.html">Control browser telemetry</a>, and for Firefox <a href="../kb/firefox-disable-telemetry-studies-and-pocket.html">Disable Firefox telemetry, studies and Pocket</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="install-brave-admx-templates.html">Install the Brave ADMX templates and manage Brave with Group Policy</a><div class="snip">Add Brave&#x27;s policy templates to PolicyDefinitions or the Central Store, find the Brave Software category and see the registry key Brave rea…</div></li><li><a href="brave-disable-rewards-wallet-vpn-news-talk-and-playlist.html">Disable Brave Rewards, Wallet, VPN, News, Talk and Playlist with Group Policy</a><div class="snip">Turn off Brave&#x27;s built-in extras for managed users with BraveRewardsDisabled, BraveWalletDisabled, BraveVPNDisabled, BraveNewsDisabled and…</div></li><li><a href="brave-ai-chat-and-local-ai-policies.html">Brave AI Chat and Local AI policies: allow or block them with Group Policy</a><div class="snip">Control Leo AI Chat and Brave&#x27;s on-device AI features with BraveAIChatEnabled and BraveLocalAIEnabled. Values, behaviour and registry key.</div></li><li><a href="brave-shields-policies-adblock-fingerprinting-https.html">Brave Shields policies: ad blocking, fingerprinting, HTTPS upgrades and per-site rules</a><div class="snip">Set Brave Shields behaviour centrally: ad blocking, fingerprinting protection, HTTPS upgrade mode, Global Privacy Control and per-site exce…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

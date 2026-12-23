@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Install the Brave ADMX templates and manage Brave with Group Policy | ADMX Guide</title>
+<meta name="description" content="Add Brave&#x27;s policy templates to PolicyDefinitions or the Central Store, find the Brave Software category and see the registry key Brave reads.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/install-brave-admx-templates.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Install the Brave ADMX templates and manage Brave with Group Policy | ADMX Guide">
+<meta property="og:description" content="Add Brave&#x27;s policy templates to PolicyDefinitions or the Central Store, find the Brave Software category and see the registry key Brave reads.">
+<meta property="og:url" content="https://admxguide.com/kb/install-brave-admx-templates.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Install the Brave ADMX templates and manage Brave with Group Policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Install the Brave ADMX templates and manage Brave with Group Policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Install the Brave ADMX templates and manage Brave with Group Policy", "description": "Add Brave's policy templates to PolicyDefinitions or the Central Store, find the Brave Software category and see the registry key Brave reads.", "url": "https://admxguide.com/kb/install-brave-admx-templates.html", "mainEntityOfPage": "https://admxguide.com/kb/install-brave-admx-templates.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Install the Brave ADMX templates and manage Brave with Group Policy", "item": "https://admxguide.com/kb/install-brave-admx-templates.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Install the Brave ADMX templates and manage Brave with Group Policy</h1>
+<p class="article-meta">Published 23 December 2026 · Brave · 2 min read</p>
+<div class="article-body">
+<p><strong>Brave</strong> is built on Chromium, and it reads policies from its own registry key. Its policies include the standard Chromium ones (the same ones that Edge and Chrome use) and a set of Brave-only ones for Shields, Rewards, Wallet, VPN and AI features. To manage them with Group Policy you need Brave&#x27;s ADMX template.</p>
+<h2 id="get-the-template">Get the template</h2>
+<p>Brave publishes its policy templates as part of its enterprise documentation and release assets. Check Brave&#x27;s official documentation for the current download location, and take the version that matches the Brave release you deploy. The file pair is:</p>
+<table class="data-table"><thead><tr><th>File</th><th>Purpose</th></tr></thead><tbody><tr><td><code>brave.admx</code></td><td>The policy definitions</td></tr><tr><td><code>en-US\brave.adml</code></td><td>The English text</td></tr></tbody></table>
+<p>The template this site&#x27;s Brave pages were built from is <code>brave.admx</code>. Each policy page shows the template version in its <em>Source</em> line.</p>
+<h2 id="install">Install</h2>
+<ul><li><strong>One computer:</strong> copy <code>brave.admx</code> to <code>C:\Windows\PolicyDefinitions</code> and <code>brave.adml</code> to <code>C:\Windows\PolicyDefinitions\en-US</code>.</li><li><strong>Domain:</strong> copy both to the Central Store in the same relative folders. See <a href="../kb/set-up-the-central-store.html">Set up the Central Store</a> and <a href="../kb/update-admx-templates-safely.html">Update ADMX templates safely</a>.</li></ul>
+<p>Keep ADMX and ADML from the same download: <a href="../kb/admx-vs-adml-whats-the-difference.html">ADMX vs ADML</a>.</p>
+<h2 id="where-the-policies-appear">Where the policies appear</h2>
+<p><strong>Computer Configuration → Administrative Templates → Brave Software → Brave</strong>, with the Brave-specific settings in a folder called <strong>Brave Software settings</strong> and older ones in <strong>Deprecated policies</strong>. The same structure exists under User Configuration.</p>
+<h2 id="the-registry-key">The registry key</h2>
+<p>Brave reads both hives:</p>
+<pre><code>HKLM\Software\Policies\BraveSoftware\Brave
+HKCU\Software\Policies\BraveSoftware\Brave</code></pre>
+<p>Notice that it differs from Chrome&#x27;s <code>Software\Policies\Google\Chrome</code> and Edge&#x27;s <code>Software\Policies\Microsoft\Edge</code>. When you copy a registry example from a Chrome article, change the key.</p>
+<h2 id="verify">Verify</h2>
+<p>Open <code>brave://policy</code> in Brave. It lists every policy Brave has read, with its source and status, and has a <strong>Reload policies</strong> button. A policy that is set in the GPO but missing there did not reach the browser: <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</p>
+<h2 id="what-to-read-next">What to read next</h2>
+<ul><li><a href="../kb/brave-disable-rewards-wallet-vpn-news-talk-and-playlist.html">Disable Brave Rewards, Wallet, VPN, News, Talk and Playlist</a></li><li><a href="../kb/chrome-policies-that-also-work-in-brave.html">Chrome policies that also work in Brave</a></li><li><a href="../kb/brave-shields-policies-adblock-fingerprinting-https.html">Brave Shields policies</a></li></ul>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="brave-disable-rewards-wallet-vpn-news-talk-and-playlist.html">Disable Brave Rewards, Wallet, VPN, News, Talk and Playlist with Group Policy</a><div class="snip">Turn off Brave&#x27;s built-in extras for managed users with BraveRewardsDisabled, BraveWalletDisabled, BraveVPNDisabled, BraveNewsDisabled and…</div></li><li><a href="brave-ai-chat-and-local-ai-policies.html">Brave AI Chat and Local AI policies: allow or block them with Group Policy</a><div class="snip">Control Leo AI Chat and Brave&#x27;s on-device AI features with BraveAIChatEnabled and BraveLocalAIEnabled. Values, behaviour and registry key.</div></li><li><a href="brave-shields-policies-adblock-fingerprinting-https.html">Brave Shields policies: ad blocking, fingerprinting, HTTPS upgrades and per-site rules</a><div class="snip">Set Brave Shields behaviour centrally: ad blocking, fingerprinting protection, HTTPS upgrade mode, Global Privacy Control and per-site exce…</div></li><li><a href="brave-telemetry-and-privacy-analytics-policies.html">Brave telemetry policies: P3A, stats ping, Web Discovery and metrics reporting</a><div class="snip">Control the usage data Brave sends with BraveP3AEnabled, BraveStatsPingEnabled, BraveWebDiscoveryEnabled and MetricsReportingEnabled.</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

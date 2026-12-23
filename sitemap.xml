@@ -3217,8 +3217,44 @@
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/brave-ai-chat-and-local-ai-policies.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/brave-disable-rewards-wallet-vpn-news-talk-and-playlist.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/brave-disable-tor-and-control-private-windows.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/brave-extensions-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/brave-privacy-features-deamp-debouncing-query-filtering.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/brave-shields-policies-adblock-fingerprinting-https.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/brave-sync-and-browser-sign-in-policies.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/brave-telemetry-and-privacy-analytics-policies.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/check-a-policy-reached-a-computer.html</loc>
     <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/chrome-policies-that-also-work-in-brave.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://admxguide.com/kb/common-admx-errors-in-the-group-policy-editor.html</loc>
@@ -3321,6 +3357,46 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/firefox-block-websites-with-websitefilter.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/firefox-control-updates-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/firefox-cookies-tracking-protection-and-clear-on-shutdown.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/firefox-disable-telemetry-studies-and-pocket.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/firefox-lock-down-about-config-developer-tools-and-private-browsing.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/firefox-manage-extensions-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/firefox-password-manager-and-primary-password-policies.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/firefox-proxy-settings-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/firefox-set-homepage-and-start-page-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/firefox-windows-integrated-authentication-spnego-ntlm-sso.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/force-install-browser-extensions-with-group-policy.html</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
@@ -3374,6 +3450,10 @@
   </url>
   <url>
     <loc>https://admxguide.com/kb/index.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/install-brave-admx-templates.html</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>

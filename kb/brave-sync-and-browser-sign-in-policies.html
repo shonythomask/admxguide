@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brave Sync and sign-in policies: disable sync, use your own sync server | ADMX Guide</title>
+<meta name="description" content="Turn off Brave Sync with SyncDisabled, set a custom sync server with BraveSyncUrl and control browser sign-in and guest mode.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/brave-sync-and-browser-sign-in-policies.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Brave Sync and sign-in policies: disable sync, use your own sync server | ADMX Guide">
+<meta property="og:description" content="Turn off Brave Sync with SyncDisabled, set a custom sync server with BraveSyncUrl and control browser sign-in and guest mode.">
+<meta property="og:url" content="https://admxguide.com/kb/brave-sync-and-browser-sign-in-policies.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Brave Sync and sign-in policies: disable sync, use your own sync server | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Brave Sync and sign-in policies: disable sync, use your own sync server | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Brave Sync and sign-in policies: disable sync, use your own sync server", "description": "Turn off Brave Sync with SyncDisabled, set a custom sync server with BraveSyncUrl and control browser sign-in and guest mode.", "url": "https://admxguide.com/kb/brave-sync-and-browser-sign-in-policies.html", "mainEntityOfPage": "https://admxguide.com/kb/brave-sync-and-browser-sign-in-policies.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Brave Sync and sign-in policies: disable sync, use your own sync server", "item": "https://admxguide.com/kb/brave-sync-and-browser-sign-in-policies.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Brave Sync and sign-in policies: disable sync, use your own sync server</h1>
+<p class="article-meta">Published 23 December 2026 · Brave · 2 min read</p>
+<div class="article-body">
+<p>Brave Sync lets a user share bookmarks, history and other data between devices. It uses a <strong>sync chain</strong> that is created with a code, not with an account. On managed computers you may want it off, or you may want it to use a server you control.</p>
+<h2 id="turn-sync-off">Turn sync off</h2>
+<p>The Chromium policy <a href="../policies/brave/SyncDisabled.html">SyncDisabled</a> is available in Brave.</p>
+<table class="data-table"><thead><tr><th>Setting</th><th>Result</th></tr></thead><tbody><tr><td>Enabled (<code>1</code>)</td><td>Data synchronisation is turned off</td></tr><tr><td>Disabled or not set</td><td>Users may choose to use sync</td></tr></tbody></table>
+<p>A caution from the policy page: the description is inherited from Chromium and mentions Google-hosted sync. In Brave, the policy turns off the browser&#x27;s sync feature. Test it on a pilot computer and confirm that the sync option disappears in <code>brave://settings/braveSync</code>.</p>
+<pre><code>HKLM\Software\Policies\BraveSoftware\Brave   SyncDisabled = 1  (DWORD)</code></pre>
+<p>Another policy, <a href="../policies/brave/SyncTypesListDisabled.html">SyncTypesListDisabled</a>, disables only chosen data types, such as passwords.</p>
+<h2 id="use-a-different-sync-server">Use a different sync server</h2>
+<p><a href="../policies/brave/BraveSyncUrl.html">BraveSyncUrl</a> specifies the URL Brave uses for its sync service.</p>
+<table class="data-table"><thead><tr><th>Setting</th><th>Result</th></tr></thead><tbody><tr><td>A non-empty string</td><td>That address is used. It <strong>must use <code>https</code></strong>.</td></tr><tr><td>Not set</td><td>Brave&#x27;s own sync server is used</td></tr></tbody></table>
+<p>The example value on the policy page is <code>https://sync-v2.brave.com/v2</code>. This policy is for organisations that run their own compatible sync service. For most, turning sync off is the simpler choice.</p>
+<h2 id="sign-in-guest-mode-and-profiles">Sign-in, guest mode and profiles</h2>
+<p>Brave also supports the Chromium policies that control who can use the browser:</p>
+<table class="data-table"><thead><tr><th>Policy</th><th>Page</th></tr></thead><tbody><tr><td>Browser sign-in (<code>0</code> disable, <code>1</code> enable, <code>2</code> force)</td><td><a href="../policies/brave/BrowserSignin.html">BrowserSignin</a></td></tr><tr><td>Guest mode</td><td><a href="../policies/brave/BrowserGuestModeEnabled.html">BrowserGuestModeEnabled</a></td></tr><tr><td>Adding profiles</td><td><a href="../policies/brave/BrowserAddPersonEnabled.html">BrowserAddPersonEnabled</a></td></tr></tbody></table>
+<p>They work as described for Chrome in <a href="../kb/control-browser-sign-in-with-group-policy.html">Control browser sign-in</a> and <a href="../kb/disable-guest-mode-and-profile-creation-in-browsers.html">Disable guest mode and adding profiles</a>. Only the registry key differs.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Install the template: <a href="../kb/install-brave-admx-templates.html">Install the Brave ADMX templates</a>.</li><li>Group Policy editor → <strong>Brave Software → Brave</strong>. Set <em>Disable sync</em>.</li><li>Run <code>gpupdate /force</code> and restart Brave.</li></ol>
+<h2 id="verify">Verify</h2>
+<p><code>brave://policy</code> shows <code>SyncDisabled</code> with the value <em>true</em>. The Sync page in settings says sync is managed by your organisation. See <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>. For the same decision in other browsers, read <a href="../kb/disable-browser-sync-with-group-policy.html">Disable browser sync</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="install-brave-admx-templates.html">Install the Brave ADMX templates and manage Brave with Group Policy</a><div class="snip">Add Brave&#x27;s policy templates to PolicyDefinitions or the Central Store, find the Brave Software category and see the registry key Brave rea…</div></li><li><a href="brave-disable-rewards-wallet-vpn-news-talk-and-playlist.html">Disable Brave Rewards, Wallet, VPN, News, Talk and Playlist with Group Policy</a><div class="snip">Turn off Brave&#x27;s built-in extras for managed users with BraveRewardsDisabled, BraveWalletDisabled, BraveVPNDisabled, BraveNewsDisabled and…</div></li><li><a href="brave-ai-chat-and-local-ai-policies.html">Brave AI Chat and Local AI policies: allow or block them with Group Policy</a><div class="snip">Control Leo AI Chat and Brave&#x27;s on-device AI features with BraveAIChatEnabled and BraveLocalAIEnabled. Values, behaviour and registry key.</div></li><li><a href="brave-shields-policies-adblock-fingerprinting-https.html">Brave Shields policies: ad blocking, fingerprinting, HTTPS upgrades and per-site rules</a><div class="snip">Set Brave Shields behaviour centrally: ad blocking, fingerprinting protection, HTTPS upgrade mode, Global Privacy Control and per-site exce…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

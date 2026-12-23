@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manage Brave extensions with Group Policy: force-install, allow and block | ADMX Guide</title>
+<meta name="description" content="Install, allow or block extensions in Brave with ExtensionInstallForcelist, Allowlist and Blocklist. The BraveSoftware registry key and the update URL.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/brave-extensions-with-group-policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Manage Brave extensions with Group Policy: force-install, allow and block | ADMX Guide">
+<meta property="og:description" content="Install, allow or block extensions in Brave with ExtensionInstallForcelist, Allowlist and Blocklist. The BraveSoftware registry key and the update URL.">
+<meta property="og:url" content="https://admxguide.com/kb/brave-extensions-with-group-policy.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Manage Brave extensions with Group Policy: force-install, allow and block | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Manage Brave extensions with Group Policy: force-install, allow and block | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Manage Brave extensions with Group Policy: force-install, allow and block", "description": "Install, allow or block extensions in Brave with ExtensionInstallForcelist, Allowlist and Blocklist. The BraveSoftware registry key and the update URL.", "url": "https://admxguide.com/kb/brave-extensions-with-group-policy.html", "mainEntityOfPage": "https://admxguide.com/kb/brave-extensions-with-group-policy.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Manage Brave extensions with Group Policy: force-install, allow and block", "item": "https://admxguide.com/kb/brave-extensions-with-group-policy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Manage Brave extensions with Group Policy: force-install, allow and block</h1>
+<p class="article-meta">Published 23 December 2026 · Brave · 1 min read</p>
+<div class="article-body">
+<p>Brave uses the Chromium extension system and the Chrome Web Store, so the policies that control extensions in Chrome work in Brave too. The only practical difference is the <strong>registry key</strong>, which is under <code>BraveSoftware\Brave</code>.</p>
+<h2 id="the-policies">The policies</h2>
+<table class="data-table"><thead><tr><th>Policy</th><th>Purpose</th><th>Page</th></tr></thead><tbody><tr><td>ExtensionInstallForcelist</td><td>Install extensions silently and keep them</td><td><a href="../policies/brave/ExtensionInstallForcelist.html">ExtensionInstallForcelist</a></td></tr><tr><td>ExtensionInstallBlocklist</td><td>Extensions that cannot be installed. <code>*</code> blocks all.</td><td><a href="../policies/brave/ExtensionInstallBlocklist.html">ExtensionInstallBlocklist</a></td></tr><tr><td>ExtensionInstallAllowlist</td><td>Exceptions to the blocklist</td><td><a href="../policies/brave/ExtensionInstallAllowlist.html">ExtensionInstallAllowlist</a></td></tr><tr><td>ExtensionSettings</td><td>One JSON policy that can do all of the above</td><td><a href="../policies/brave/ExtensionSettings.html">ExtensionSettings</a></td></tr><tr><td>BlockExternalExtensions</td><td>Blocks extensions installed by other programs</td><td><a href="../policies/brave/BlockExternalExtensions.html">BlockExternalExtensions</a></td></tr></tbody></table>
+<h2 id="force-install-format">Force-install format</h2>
+<p>Each entry is <code>extension ID;update URL</code>. For extensions from the Chrome Web Store the update URL is:</p>
+<pre><code>https://clients2.google.com/service/update2/crx</code></pre>
+<pre><code>HKLM\Software\Policies\BraveSoftware\Brave\ExtensionInstallForcelist
+    1 = &lt;32-character extension ID&gt;;https://clients2.google.com/service/update2/crx</code></pre>
+<p>Find an extension&#x27;s ID in its Chrome Web Store address, or on <code>brave://extensions</code> with <em>Developer mode</em> turned on.</p>
+<h2 id="approved-extensions-only">Approved extensions only</h2>
+<pre><code>HKLM\Software\Policies\BraveSoftware\Brave\ExtensionInstallBlocklist
+    1 = *
+HKLM\Software\Policies\BraveSoftware\Brave\ExtensionInstallAllowlist
+    1 = &lt;ID of an approved extension&gt;</code></pre>
+<p>An extension on the forcelist is installed even if the blocklist contains <code>*</code>.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Install the template: <a href="../kb/install-brave-admx-templates.html">Install the Brave ADMX templates</a>.</li><li>Group Policy editor → <strong>Brave Software → Brave → Extensions</strong>.</li><li>Configure the lists, then run <code>gpupdate /force</code> and restart Brave.</li></ol>
+<h2 id="verify">Verify</h2>
+<p><code>brave://policy</code> shows the lists. <code>brave://extensions</code> marks forced extensions as installed by your organisation and blocked ones as blocked. See <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</p>
+<h2 id="related">Related</h2>
+<ul><li>The full explanation of how the three lists interact: <a href="../kb/block-and-allow-browser-extensions-with-group-policy.html">Block or allow browser extensions in Edge and Chrome</a> and <a href="../kb/force-install-browser-extensions-with-group-policy.html">Force-install browser extensions</a>.</li><li>Manifest versions and other extension limits have their own policies, for example <a href="../policies/brave/ExtensionManifestV2Availability.html">ExtensionManifestV2Availability</a>.</li><li>Firefox has a different approach: <a href="../kb/firefox-manage-extensions-with-group-policy.html">Manage Firefox extensions</a>.</li></ul>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="install-brave-admx-templates.html">Install the Brave ADMX templates and manage Brave with Group Policy</a><div class="snip">Add Brave&#x27;s policy templates to PolicyDefinitions or the Central Store, find the Brave Software category and see the registry key Brave rea…</div></li><li><a href="brave-disable-rewards-wallet-vpn-news-talk-and-playlist.html">Disable Brave Rewards, Wallet, VPN, News, Talk and Playlist with Group Policy</a><div class="snip">Turn off Brave&#x27;s built-in extras for managed users with BraveRewardsDisabled, BraveWalletDisabled, BraveVPNDisabled, BraveNewsDisabled and…</div></li><li><a href="brave-ai-chat-and-local-ai-policies.html">Brave AI Chat and Local AI policies: allow or block them with Group Policy</a><div class="snip">Control Leo AI Chat and Brave&#x27;s on-device AI features with BraveAIChatEnabled and BraveLocalAIEnabled. Values, behaviour and registry key.</div></li><li><a href="brave-shields-policies-adblock-fingerprinting-https.html">Brave Shields policies: ad blocking, fingerprinting, HTTPS upgrades and per-site rules</a><div class="snip">Set Brave Shields behaviour centrally: ad blocking, fingerprinting protection, HTTPS upgrade mode, Global Privacy Control and per-site exce…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

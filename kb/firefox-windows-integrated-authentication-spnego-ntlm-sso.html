@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Firefox single sign-on with Windows: SPNEGO, NTLM, delegation and Windows SSO policies | ADMX Guide</title>
+<meta name="description" content="Let Firefox sign users in to intranet sites with Kerberos or NTLM, delegate credentials, and use Windows credentials for Microsoft accounts.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/firefox-windows-integrated-authentication-spnego-ntlm-sso.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Firefox single sign-on with Windows: SPNEGO, NTLM, delegation and Windows SSO policies | ADMX Guide">
+<meta property="og:description" content="Let Firefox sign users in to intranet sites with Kerberos or NTLM, delegate credentials, and use Windows credentials for Microsoft accounts.">
+<meta property="og:url" content="https://admxguide.com/kb/firefox-windows-integrated-authentication-spnego-ntlm-sso.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Firefox single sign-on with Windows: SPNEGO, NTLM, delegation and Windows SSO policies | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Firefox single sign-on with Windows: SPNEGO, NTLM, delegation and Windows SSO policies | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Firefox single sign-on with Windows: SPNEGO, NTLM, delegation and Windows SSO policies", "description": "Let Firefox sign users in to intranet sites with Kerberos or NTLM, delegate credentials, and use Windows credentials for Microsoft accounts.", "url": "https://admxguide.com/kb/firefox-windows-integrated-authentication-spnego-ntlm-sso.html", "mainEntityOfPage": "https://admxguide.com/kb/firefox-windows-integrated-authentication-spnego-ntlm-sso.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Firefox single sign-on with Windows: SPNEGO, NTLM, delegation and Windows SSO policies", "item": "https://admxguide.com/kb/firefox-windows-integrated-authentication-spnego-ntlm-sso.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Firefox single sign-on with Windows: SPNEGO, NTLM, delegation and Windows SSO policies</h1>
+<p class="article-meta">Published 23 December 2026 · Mozilla Firefox · 2 min read</p>
+<div class="article-body">
+<p>Edge and Chrome follow the Windows security zones for <strong>integrated authentication</strong>, so intranet sites sign users in automatically. Firefox does not trust any website for that by default. Without a policy, users see a password prompt on every internal site that uses Windows authentication. The Mozilla template has policies to fix that.</p>
+<h2 id="the-policies">The policies</h2>
+<table class="data-table"><thead><tr><th>Policy</th><th>What it allows</th></tr></thead><tbody><tr><td><a href="../policies/firefox/Authentication_SPNEGO.html">SPNEGO</a></td><td>The listed sites may use <strong>SPNEGO</strong> (Kerberos or NTLM negotiate)</td></tr><tr><td><a href="../policies/firefox/Authentication_NTLM.html">NTLM</a></td><td>The listed sites are trusted to use <strong>NTLM</strong> authentication</td></tr><tr><td><a href="../policies/firefox/Authentication_Delegated.html">Delegated authentication</a></td><td>Firefox may <strong>delegate</strong> the user&#x27;s authorisation to the server for the listed sites</td></tr><tr><td><a href="../policies/firefox/Authentication_AllowNonFQDN.html">Allow non-FQDN</a></td><td>Authentication for short names such as <code>intranet</code></td></tr><tr><td><a href="../policies/firefox/Authentication_AllowProxies.html">Allow proxies</a></td><td>Authentication with proxies</td></tr><tr><td><a href="../policies/firefox/Authentication_PrivateBrowsing.html">Private browsing</a></td><td>Integrated authentication in private windows</td></tr><tr><td><a href="../policies/firefox/WindowsSSO.html">Windows SSO</a></td><td><strong>Enabled:</strong> Firefox uses credentials stored in Windows to sign in to Microsoft, work and school accounts</td></tr></tbody></table>
+<p>Entries in the site lists are written as <code>mydomain.com</code> or <code>https://myotherdomain.com</code>. If a list is disabled or not configured, no site is trusted for that method.</p>
+<h2 id="example">Example</h2>
+<pre><code>HKLM\Software\Policies\Mozilla\Firefox\Authentication\SPNEGO
+    1 = intranet.example.com
+    2 = https://portal.example.com
+
+HKLM\Software\Policies\Mozilla\Firefox\Authentication
+    AllowNonFQDN = 1   (see the policy page for the exact sub-key)</code></pre>
+<h2 id="choosing-between-them">Choosing between them</h2>
+<ul><li><strong>SPNEGO</strong> is the normal choice for Active Directory, and uses Kerberos when it can.</li><li><strong>NTLM</strong> is the older method. Use it only for servers that cannot do Kerberos. It is less secure.</li><li><strong>Delegation</strong> forwards the user&#x27;s credentials to the web server. Only list servers you fully trust. A compromised server could then act as the user.</li></ul>
+<h2 id="steps">Steps</h2>
+<ol><li>Group Policy editor → <strong>Computer Configuration → Administrative Templates → Mozilla → Firefox → Authentication</strong>.</li><li>Enable <em>SPNEGO</em>, click <strong>Show…</strong> and add your intranet sites. Add the others only if needed.</li><li>Optionally enable <em>Windows SSO</em>.</li><li>Run <code>gpupdate /force</code> and restart Firefox.</li></ol>
+<h2 id="verify">Verify</h2>
+<p>Browse to an intranet site: it should open without a login prompt. If it still prompts, check the Service Principal Names and the time on the computer (Kerberos needs both). See <code>about:policies</code> for the policy status, and <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</p>
+<p>Related: <a href="../kb/deploy-root-certificates-with-group-policy.html">Make Firefox trust enterprise certificates</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="firefox-set-homepage-and-start-page-with-group-policy.html">Set the Firefox home page and start page with Group Policy</a><div class="snip">Set and lock the Firefox home page, choose what opens at start-up, add extra home pages and skip the first-run page, with registry keys.</div></li><li><a href="firefox-disable-telemetry-studies-and-pocket.html">Disable Firefox telemetry, studies and Pocket with Group Policy</a><div class="snip">Turn off telemetry, SHIELD studies, Pocket and promotional messages in Firefox with DisableTelemetry, DisableFirefoxStudies and related pol…</div></li><li><a href="firefox-lock-down-about-config-developer-tools-and-private-browsing.html">Lock down Firefox: block about:config, developer tools and private browsing</a><div class="snip">Restrict about:config, developer tools, add-ons manager, safe mode, profile import and private browsing in Firefox with Group Policy.</div></li><li><a href="firefox-manage-extensions-with-group-policy.html">Manage Firefox extensions with Group Policy: install, lock and restrict</a><div class="snip">Install extensions silently, stop users from removing them, and use the ExtensionSettings JSON policy to allow or block add-ons in Firefox.</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>
