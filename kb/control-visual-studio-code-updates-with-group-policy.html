@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Control Visual Studio Code updates with the UpdateMode policy | ADMX Guide</title>
+<meta name="description" content="Disable or limit automatic updates of Visual Studio Code with the UpdateMode policy: values none, manual, start and default, and the registry key.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/control-visual-studio-code-updates-with-group-policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Control Visual Studio Code updates with the UpdateMode policy | ADMX Guide">
+<meta property="og:description" content="Disable or limit automatic updates of Visual Studio Code with the UpdateMode policy: values none, manual, start and default, and the registry key.">
+<meta property="og:url" content="https://admxguide.com/kb/control-visual-studio-code-updates-with-group-policy.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Control Visual Studio Code updates with the UpdateMode policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Control Visual Studio Code updates with the UpdateMode policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Control Visual Studio Code updates with the UpdateMode policy", "description": "Disable or limit automatic updates of Visual Studio Code with the UpdateMode policy: values none, manual, start and default, and the registry key.", "url": "https://admxguide.com/kb/control-visual-studio-code-updates-with-group-policy.html", "mainEntityOfPage": "https://admxguide.com/kb/control-visual-studio-code-updates-with-group-policy.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Control Visual Studio Code updates with the UpdateMode policy", "item": "https://admxguide.com/kb/control-visual-studio-code-updates-with-group-policy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Control Visual Studio Code updates with the UpdateMode policy</h1>
+<p class="article-meta">Published 23 December 2026 · How-to guides · 1 min read</p>
+<div class="article-body">
+<p>Visual Studio Code updates itself in the background. On managed computers you may want updates to come only from your software distribution tool, so versions stay the same everywhere. The policy <strong>UpdateMode</strong> controls this. See its page: <a href="../policies/visual-studio-code/UpdateMode.html">UpdateMode</a>. It needs VS Code 1.67 or later.</p>
+<h2 id="the-values">The values</h2>
+<table class="data-table"><thead><tr><th>Value</th><th>Meaning</th></tr></thead><tbody><tr><td><code>none</code></td><td><strong>Disable updates</strong> completely</td></tr><tr><td><code>manual</code></td><td>No automatic background checks. The user can still check for updates manually.</td></tr><tr><td><code>start</code></td><td>Check for updates only when VS Code starts, with no background checks</td></tr><tr><td><code>default</code></td><td>Normal behaviour: automatic background checks and updates</td></tr></tbody></table>
+<p>For a managed fleet, <code>none</code> is the usual choice. VS Code is then updated only when you deploy a new installer.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Install the VS Code template: <a href="../kb/configure-visual-studio-code-with-group-policy.html">Configure Visual Studio Code with Group Policy</a>.</li><li>Group Policy editor → <strong>Computer Configuration → Administrative Templates → Visual Studio Code → Update → Update mode</strong>.</li><li>Choose <strong>Enabled</strong> and select the value from the drop-down list.</li><li>Run <code>gpupdate /force</code> and restart VS Code.</li></ol>
+<h2 id="the-registry-result">The registry result</h2>
+<pre><code>HKLM\Software\Policies\Microsoft\VSCode   UpdateMode = none   (REG_SZ)</code></pre>
+<p>A user-level copy exists under <code>HKCU\Software\Policies\Microsoft\VSCode</code>. The policy page also shows a ready-made PowerShell snippet for setting it.</p>
+<h2 id="related-policy">Related policy</h2>
+<p>A separate policy, <strong>UpdateRestartWhenIdle</strong>, controls whether VS Code restarts itself to finish an update. It is described on its own page: <a href="../policies/visual-studio-code/UpdateRestartWhenIdle.html">UpdateRestartWhenIdle</a>.</p>
+<h2 id="why-it-matters">Why it matters</h2>
+<ul><li><strong>Consistency.</strong> Everybody runs the same version, so policies and extensions behave the same way.</li><li><strong>Control.</strong> You can test a release before you deploy it.</li><li><strong>Security.</strong> Do not leave updates off for long. Plan a regular deployment, as VS Code releases frequently and includes security fixes.</li><li><strong>Extensions</strong> update separately. See <a href="../kb/control-visual-studio-code-extensions-with-group-policy.html">Control Visual Studio Code extensions</a>.</li></ul>
+<h2 id="verify">Verify</h2>
+<p>In VS Code, the <em>Check for Updates</em> menu item is missing or disabled when the value is <code>none</code>. For the registry, see <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

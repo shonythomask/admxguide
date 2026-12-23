@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disable the Command Prompt with Group Policy (DisableCMD) | ADMX Guide</title>
+<meta name="description" content="Block cmd.exe with the Prevent access to the command prompt policy, choose whether batch files still run, and see the DisableCMD value.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/disable-command-prompt-with-group-policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Disable the Command Prompt with Group Policy (DisableCMD) | ADMX Guide">
+<meta property="og:description" content="Block cmd.exe with the Prevent access to the command prompt policy, choose whether batch files still run, and see the DisableCMD value.">
+<meta property="og:url" content="https://admxguide.com/kb/disable-command-prompt-with-group-policy.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Disable the Command Prompt with Group Policy (DisableCMD) | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Disable the Command Prompt with Group Policy (DisableCMD) | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Disable the Command Prompt with Group Policy (DisableCMD)", "description": "Block cmd.exe with the Prevent access to the command prompt policy, choose whether batch files still run, and see the DisableCMD value.", "url": "https://admxguide.com/kb/disable-command-prompt-with-group-policy.html", "mainEntityOfPage": "https://admxguide.com/kb/disable-command-prompt-with-group-policy.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Disable the Command Prompt with Group Policy (DisableCMD)", "item": "https://admxguide.com/kb/disable-command-prompt-with-group-policy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Disable the Command Prompt with Group Policy (DisableCMD)</h1>
+<p class="article-meta">Published 23 December 2026 · How-to guides · 1 min read</p>
+<div class="article-body">
+<p>The Command Prompt (<code>cmd.exe</code>) is a standard tool for users and for attackers. On kiosk, lab and front-line computers you can disable it with a user policy.</p>
+<h2 id="the-policy">The policy</h2>
+<p><strong>User Configuration → Administrative Templates → System → Prevent access to the command prompt</strong></p>
+<p>When you enable it, you answer: <strong>Disable the command prompt script processing also?</strong></p>
+<table class="data-table"><thead><tr><th>Choice</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Yes</strong></td><td><code>cmd.exe</code> is blocked and <strong>batch files</strong> (<code>.bat</code> and <code>.cmd</code>) do not run either</td></tr><tr><td><strong>No</strong></td><td><code>cmd.exe</code> is blocked for interactive use, but batch files and logon scripts still run</td></tr></tbody></table>
+<p>Choose <strong>No</strong> if you use <code>.cmd</code> logon scripts. With <em>Yes</em>, those scripts stop working.</p>
+<h2 id="the-registry-result">The registry result</h2>
+<pre><code>HKCU\Software\Policies\Microsoft\Windows\System
+    DisableCMD = 1  (DWORD)    (command prompt and batch files blocked)
+    DisableCMD = 2  (DWORD)    (command prompt blocked; batch files allowed)</code></pre>
+<p>It is a policy key, so the setting disappears when the GPO stops applying: <a href="../kb/policy-keys-and-tattooing.html">Policy keys and tattooing</a>.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Create a GPO and link it to the OU with the users.</li><li>Enable the policy and choose the script option.</li><li>Sign in as a test user, run <code>gpupdate /force</code> and try to open <code>cmd</code>. A message says that the command prompt has been disabled by your administrator.</li></ol>
+<h2 id="limits">Limits</h2>
+<ul><li><strong>PowerShell is separate.</strong> Blocking <code>cmd.exe</code> does not block PowerShell, Windows Terminal or scripting hosts. Use PowerShell&#x27;s own controls, such as constrained language mode, or application control.</li><li><strong>It is not a complete lockdown.</strong> Programs can start other programs, and a determined user may find ways round it. Use it together with standard user accounts and AppLocker or a similar tool.</li><li><strong>Exempt administrators.</strong> Use security filtering or a separate OU: <a href="../kb/gpo-scope-security-filtering-wmi.html">Scoping a GPO</a>.</li></ul>
+<h2 id="related">Related</h2>
+<ul><li><a href="../kb/block-registry-editing-tools-with-group-policy.html">Block the Registry Editor</a></li><li><a href="../kb/hide-control-panel-and-settings-with-group-policy.html">Restrict access to Control Panel and Settings</a></li><li>If it does not apply: <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a></li></ul>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

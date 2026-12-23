@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disable guest mode and adding profiles in Edge and Chrome | ADMX Guide</title>
+<meta name="description" content="Stop users from opening guest windows or creating extra browser profiles with BrowserGuestModeEnabled and the add-profile policies.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/disable-guest-mode-and-profile-creation-in-browsers.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Disable guest mode and adding profiles in Edge and Chrome | ADMX Guide">
+<meta property="og:description" content="Stop users from opening guest windows or creating extra browser profiles with BrowserGuestModeEnabled and the add-profile policies.">
+<meta property="og:url" content="https://admxguide.com/kb/disable-guest-mode-and-profile-creation-in-browsers.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Disable guest mode and adding profiles in Edge and Chrome | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Disable guest mode and adding profiles in Edge and Chrome | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Disable guest mode and adding profiles in Edge and Chrome", "description": "Stop users from opening guest windows or creating extra browser profiles with BrowserGuestModeEnabled and the add-profile policies.", "url": "https://admxguide.com/kb/disable-guest-mode-and-profile-creation-in-browsers.html", "mainEntityOfPage": "https://admxguide.com/kb/disable-guest-mode-and-profile-creation-in-browsers.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Disable guest mode and adding profiles in Edge and Chrome", "item": "https://admxguide.com/kb/disable-guest-mode-and-profile-creation-in-browsers.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Disable guest mode and adding profiles in Edge and Chrome</h1>
+<p class="article-meta">Published 23 December 2026 · How-to guides · 2 min read</p>
+<div class="article-body">
+<p>Two features let a user step outside the managed browser profile: <strong>guest mode</strong>, a temporary profile without history, and <strong>adding a profile</strong>, for example for a personal account. Because policies, bookmarks and sign-in belong to the managed profile, many organisations switch both off.</p>
+<table class="data-table"><thead><tr><th>Feature</th><th>Policy</th><th>Pages</th></tr></thead><tbody><tr><td>Guest mode</td><td><code>BrowserGuestModeEnabled</code></td><td><a href="../policies/edge/BrowserGuestModeEnabled.html">Edge</a>, <a href="../policies/google-chrome/BrowserGuestModeEnabled.html">Chrome</a></td></tr><tr><td>Adding a person (profile)</td><td><code>BrowserAddPersonEnabled</code> (Chrome)</td><td><a href="../policies/google-chrome/BrowserAddPersonEnabled.html">Chrome</a></td></tr></tbody></table>
+<p>Edge has a corresponding policy for adding profiles under a different name. Look for <em>Enable add profile option in user profile menu</em> (<code>BrowserAddProfileEnabled</code>) in the Edge template.</p>
+<h2 id="what-the-settings-do">What the settings do</h2>
+<table class="data-table"><thead><tr><th>Setting</th><th>Result</th></tr></thead><tbody><tr><td>Enabled or Not configured</td><td>The feature is available</td></tr><tr><td><strong>Disabled</strong></td><td>The menu entry is removed and the feature cannot be used</td></tr></tbody></table>
+<p>Both policies are switched off to block the feature, so set them to <strong>Disabled</strong>.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Group Policy editor → <strong>Computer Configuration → Administrative Templates → Microsoft Edge</strong> (or <strong>Google → Google Chrome</strong>).</li><li>Open <em>Enable guest mode</em> and set <strong>Disabled</strong>.</li><li>Open the add-profile policy and set <strong>Disabled</strong>.</li><li>Run <code>gpupdate /force</code> and restart the browser.</li></ol>
+<h2 id="the-registry-result">The registry result</h2>
+<pre><code>HKLM\SOFTWARE\Policies\Microsoft\Edge   BrowserGuestModeEnabled = 0  (DWORD)
+HKLM\SOFTWARE\Policies\Google\Chrome    BrowserGuestModeEnabled = 0  (DWORD)
+HKLM\SOFTWARE\Policies\Google\Chrome    BrowserAddPersonEnabled = 0  (DWORD)</code></pre>
+<h2 id="why-this-is-worth-doing">Why this is worth doing</h2>
+<ul><li>Policies set in the registry apply to the whole browser, so a guest window is still managed by them. But a guest window does <strong>not keep history</strong>, which can matter if you need that for compliance.</li><li>A <strong>new profile</strong> is a place where a user can sign in with a personal account and turn on sync. Together with <a href="../kb/control-browser-sign-in-with-group-policy.html">Control browser sign-in</a> and <a href="../kb/disable-browser-sync-with-group-policy.html">Disable browser sync</a>, this keeps work and personal data apart.</li><li>Combine it with <a href="../kb/disable-inprivate-and-incognito-mode.html">Disable InPrivate and Incognito</a> for a consistent set of restrictions.</li></ul>
+<h2 id="verify">Verify</h2>
+<p>Open the profile menu: the <em>Guest</em> and <em>Add profile</em> entries are gone. <code>edge://policy</code> or <code>chrome://policy</code> lists the policies as set. See <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a> if not.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

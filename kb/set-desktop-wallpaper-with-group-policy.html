@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Set a desktop wallpaper with Group Policy | ADMX Guide</title>
+<meta name="description" content="Apply a company wallpaper with the Desktop Wallpaper policy, choose the style, and stop users from changing it. Registry values included.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/set-desktop-wallpaper-with-group-policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Set a desktop wallpaper with Group Policy | ADMX Guide">
+<meta property="og:description" content="Apply a company wallpaper with the Desktop Wallpaper policy, choose the style, and stop users from changing it. Registry values included.">
+<meta property="og:url" content="https://admxguide.com/kb/set-desktop-wallpaper-with-group-policy.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Set a desktop wallpaper with Group Policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Set a desktop wallpaper with Group Policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Set a desktop wallpaper with Group Policy", "description": "Apply a company wallpaper with the Desktop Wallpaper policy, choose the style, and stop users from changing it. Registry values included.", "url": "https://admxguide.com/kb/set-desktop-wallpaper-with-group-policy.html", "mainEntityOfPage": "https://admxguide.com/kb/set-desktop-wallpaper-with-group-policy.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Set a desktop wallpaper with Group Policy", "item": "https://admxguide.com/kb/set-desktop-wallpaper-with-group-policy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Set a desktop wallpaper with Group Policy</h1>
+<p class="article-meta">Published 23 December 2026 · How-to guides · 2 min read</p>
+<div class="article-body">
+<p>A common request: every computer should show the same company background. Group Policy has two policies for it. One <strong>sets</strong> the picture. The other <strong>prevents</strong> the user from changing it.</p>
+<h2 id="where-to-find-the-policies">Where to find the policies</h2>
+<p>Both are user policies:</p>
+<table class="data-table"><thead><tr><th>Policy</th><th>Location</th></tr></thead><tbody><tr><td><strong>Desktop Wallpaper</strong></td><td>User Configuration → Administrative Templates → Desktop → Desktop</td></tr><tr><td><strong>Prevent changing desktop background</strong></td><td>User Configuration → Administrative Templates → Control Panel → Personalization</td></tr></tbody></table>
+<h2 id="setting-the-picture">Setting the picture</h2>
+<ol><li>Put the image where every user can <strong>read</strong> it. Options: a network share such as <code>\\fileserver\branding\wallpaper.jpg</code> (give <em>Domain Users</em> or <em>Authenticated Users</em> read access), or a local path that is the same on every computer.</li><li>Open <strong>Desktop Wallpaper</strong> and choose <strong>Enabled</strong>.</li><li>Enter the full path in <strong>Wallpaper Name</strong>.</li><li>Choose a <strong>Wallpaper Style</strong>: center, tile, stretch, fit, fill or span.</li><li>Run <code>gpupdate /force</code> and sign out and in again.</li></ol>
+<p>The policy writes values under the user&#x27;s policy key:</p>
+<pre><code>HKCU\Software\Microsoft\Windows\CurrentVersion\Policies\System
+    Wallpaper       = \\fileserver\branding\wallpaper.jpg  (REG_SZ)
+    WallpaperStyle  = (a number for the chosen style)      (REG_SZ)</code></pre>
+<p>Because the key is a policy key, the wallpaper returns to the user&#x27;s choice when the GPO is removed: <a href="../kb/policy-keys-and-tattooing.html">Policy keys and tattooing</a>.</p>
+<h2 id="stopping-the-user-from-changing-it">Stopping the user from changing it</h2>
+<p>Enable <strong>Prevent changing desktop background</strong>. It writes:</p>
+<pre><code>HKCU\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop
+    NoChangingWallPaper = 1  (DWORD)</code></pre>
+<p>The <em>Settings → Personalization → Background</em> page is then disabled.</p>
+<h2 id="common-problems">Common problems</h2>
+<ul><li><strong>The wallpaper does not appear.</strong> The path is not readable for the user, or the share is not reachable at sign-in. Test with <code>Test-Path</code> as the user.</li><li><strong>It looks stretched.</strong> Choose the style that suits your image resolution. A single image used on screens of different sizes is a compromise.</li><li><strong>Only some users get it.</strong> The GPO may be linked to the wrong place, or security filtering excludes them. See <a href="../kb/gpo-scope-security-filtering-wmi.html">Scoping a GPO</a>.</li><li><strong>A user policy follows the user.</strong> On a shared computer, each user gets it when they sign in. See <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</li></ul>
+<h2 id="related">Related</h2>
+<p>For automatic locking after inactivity, see <a href="../kb/set-screen-saver-and-inactivity-lock-with-group-policy.html">Screen saver and inactivity lock with Group Policy</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

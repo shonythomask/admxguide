@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Control browser sign-in in Edge and Chrome with the BrowserSignin policy | ADMX Guide</title>
+<meta name="description" content="Disable, allow or force sign-in to the browser with BrowserSignin. Values, effects on sync and registry location.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/control-browser-sign-in-with-group-policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Control browser sign-in in Edge and Chrome with the BrowserSignin policy | ADMX Guide">
+<meta property="og:description" content="Disable, allow or force sign-in to the browser with BrowserSignin. Values, effects on sync and registry location.">
+<meta property="og:url" content="https://admxguide.com/kb/control-browser-sign-in-with-group-policy.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Control browser sign-in in Edge and Chrome with the BrowserSignin policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Control browser sign-in in Edge and Chrome with the BrowserSignin policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Control browser sign-in in Edge and Chrome with the BrowserSignin policy", "description": "Disable, allow or force sign-in to the browser with BrowserSignin. Values, effects on sync and registry location.", "url": "https://admxguide.com/kb/control-browser-sign-in-with-group-policy.html", "mainEntityOfPage": "https://admxguide.com/kb/control-browser-sign-in-with-group-policy.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Control browser sign-in in Edge and Chrome with the BrowserSignin policy", "item": "https://admxguide.com/kb/control-browser-sign-in-with-group-policy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Control browser sign-in in Edge and Chrome with the BrowserSignin policy</h1>
+<p class="article-meta">Published 23 December 2026 · How-to guides · 2 min read</p>
+<div class="article-body">
+<p>Edge and Chrome let a user sign in to the browser with an account, which turns on sync and other features. Administrators often want to decide whether that is allowed, and which kind of account may be used. The policy <strong>BrowserSignin</strong> controls it: <a href="../policies/edge/BrowserSignin.html">Edge</a>, <a href="../policies/google-chrome/BrowserSignin.html">Chrome</a>.</p>
+<h2 id="the-values">The values</h2>
+<table class="data-table"><thead><tr><th>Value</th><th>Meaning</th></tr></thead><tbody><tr><td><code>0</code></td><td><strong>Disable</strong> browser sign-in. The user cannot sign in.</td></tr><tr><td><code>1</code></td><td><strong>Enable</strong> sign-in (the default). The user chooses.</td></tr><tr><td><code>2</code></td><td><strong>Force</strong> sign-in. The browser requires an account before it can be used.</td></tr></tbody></table>
+<p>In Edge, forcing sign-in applies to the work or school account the user has on the device. In Chrome, forced sign-in requires a Google account and also has to be combined with a policy that restricts the account domains, or users could sign in with any account. Read the policy pages for the exact behaviour of your versions.</p>
+<h2 id="why-it-matters">Why it matters</h2>
+<ul><li>With sign-in <strong>disabled</strong>, sync cannot be turned on, because there is no account. That makes <a href="../kb/disable-browser-sync-with-group-policy.html">SyncDisabled</a> less important, but it is good practice to set both.</li><li>With sign-in <strong>forced</strong>, a managed profile can carry the user&#x27;s settings and policies from device to device. This suits environments where users move between computers.</li><li><strong>Personal accounts.</strong> If you need to keep personal accounts out of work profiles, disabling or restricting sign-in is the control to use.</li></ul>
+<h2 id="steps">Steps</h2>
+<ol><li>Group Policy editor → <strong>Computer Configuration → Administrative Templates → Microsoft Edge → Browser sign-in settings</strong> (or <strong>Google → Google Chrome → Browser sign-in settings</strong>).</li><li>Choose <strong>Enabled</strong> and pick the option.</li><li>Run <code>gpupdate /force</code> and restart the browser.</li></ol>
+<h2 id="the-registry-result">The registry result</h2>
+<pre><code>HKLM\SOFTWARE\Policies\Microsoft\Edge   BrowserSignin = 0  (DWORD)
+HKLM\SOFTWARE\Policies\Google\Chrome    BrowserSignin = 0  (DWORD)</code></pre>
+<h2 id="verify">Verify</h2>
+<p>Open <code>edge://policy</code> or <code>chrome://policy</code>. In the profile menu, the sign-in option is missing or says that it is managed by your organisation. Users who were already signed in are not signed out automatically in every version, so test on an existing profile as well as a new one.</p>
+<p>Related: <a href="../kb/skip-edge-first-run-experience-with-group-policy.html">Skip the Edge first-run experience</a> and <a href="../kb/disable-the-browser-password-manager.html">Disable the browser password manager</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Turn on Windows Firewall and allow Remote Desktop with Group Policy | ADMX Guide</title>
+<meta name="description" content="Enforce the Windows Defender Firewall on every profile and enable Remote Desktop with Group Policy. Policy locations and registry values.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/turn-on-windows-firewall-and-remote-desktop-with-group-policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Turn on Windows Firewall and allow Remote Desktop with Group Policy | ADMX Guide">
+<meta property="og:description" content="Enforce the Windows Defender Firewall on every profile and enable Remote Desktop with Group Policy. Policy locations and registry values.">
+<meta property="og:url" content="https://admxguide.com/kb/turn-on-windows-firewall-and-remote-desktop-with-group-policy.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Turn on Windows Firewall and allow Remote Desktop with Group Policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Turn on Windows Firewall and allow Remote Desktop with Group Policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Turn on Windows Firewall and allow Remote Desktop with Group Policy", "description": "Enforce the Windows Defender Firewall on every profile and enable Remote Desktop with Group Policy. Policy locations and registry values.", "url": "https://admxguide.com/kb/turn-on-windows-firewall-and-remote-desktop-with-group-policy.html", "mainEntityOfPage": "https://admxguide.com/kb/turn-on-windows-firewall-and-remote-desktop-with-group-policy.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Turn on Windows Firewall and allow Remote Desktop with Group Policy", "item": "https://admxguide.com/kb/turn-on-windows-firewall-and-remote-desktop-with-group-policy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Turn on Windows Firewall and allow Remote Desktop with Group Policy</h1>
+<p class="article-meta">Published 23 December 2026 · How-to guides · 2 min read</p>
+<div class="article-body">
+<p>Two settings that are often configured together: the <strong>firewall</strong> must be on, and <strong>Remote Desktop</strong> must be allowed for administration. Both can be set with Group Policy.</p>
+<h2 id="part-1-windows-defender-firewall">Part 1: Windows Defender Firewall</h2>
+<h3 id="turn-it-on-for-each-profile">Turn it on for each profile</h3>
+<p><strong>Computer Configuration → Administrative Templates → Network → Network Connections → Windows Defender Firewall</strong>, in the sub-folders <strong>Domain Profile</strong> and <strong>Standard Profile</strong> (the private profile). The policy <strong>Windows Defender Firewall: Protect all network connections</strong> writes:</p>
+<pre><code>HKLM\Software\Policies\Microsoft\WindowsFirewall\DomainProfile
+    EnableFirewall = 1  (DWORD)
+HKLM\Software\Policies\Microsoft\WindowsFirewall\StandardProfile
+    EnableFirewall = 1  (DWORD)</code></pre>
+<p>Set it in both folders. The public profile has its own settings in the Windows Defender Firewall with Advanced Security snap-in (<strong>Computer Configuration → Policies → Windows Settings → Security Settings → Windows Defender Firewall with Advanced Security</strong>), where you can also set inbound and outbound rules.</p>
+<h3 id="rules">Rules</h3>
+<p>Create inbound or outbound rules in the Advanced Security snap-in. Rules created there are stored with the GPO and applied to every computer in scope. Prefer <strong>specific rules</strong> (program, port, remote address) over opening ports for everyone.</p>
+<h2 id="part-2-remote-desktop">Part 2: Remote Desktop</h2>
+<h3 id="allow-connections">Allow connections</h3>
+<p><strong>Computer Configuration → Administrative Templates → Windows Components → Remote Desktop Services → Remote Desktop Session Host → Connections → Allow users to connect remotely by using Remote Desktop Services</strong></p>
+<table class="data-table"><thead><tr><th>Setting</th><th>Registry value</th></tr></thead><tbody><tr><td><strong>Enabled</strong></td><td><code>fDenyTSConnections</code> = <code>0</code></td></tr><tr><td>Disabled</td><td><code>fDenyTSConnections</code> = <code>1</code></td></tr></tbody></table>
+<pre><code>HKLM\Software\Policies\Microsoft\Windows NT\Terminal Services
+    fDenyTSConnections = 0  (DWORD)</code></pre>
+<h3 id="also-required">Also required</h3>
+<ol><li><strong>Firewall.</strong> Enable the inbound rule <strong>Remote Desktop</strong> (TCP 3389), or create one for your management network only. With the firewall on, RDP is blocked until you do.</li><li><strong>Permissions.</strong> Users must be members of <strong>Remote Desktop Users</strong> (or be administrators). Add groups with <em>Restricted Groups</em> or <em>Local Users and Groups</em> in Group Policy Preferences.</li><li><strong>Network Level Authentication.</strong> The policy <strong>Require user authentication for remote connections by using Network Level Authentication</strong> (same folder, <em>Security</em>) should be Enabled. It writes <code>UserAuthentication</code> = <code>1</code>.</li></ol>
+<h2 id="security-advice">Security advice</h2>
+<ul><li>Do not expose RDP to the internet. Use a VPN or a gateway.</li><li>Limit it to a management subnet with the firewall rule&#x27;s scope setting.</li><li>Use strong authentication and account lockout.</li></ul>
+<h2 id="verify">Verify</h2>
+<p>On a target computer run <code>gpupdate /force</code>, then in <strong>Settings → System → Remote Desktop</strong> the switch is on and marked as managed. From another computer test the connection. Check values with <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>. For blocked connections, review <a href="../kb/group-policy-event-ids-and-what-they-mean.html">Group Policy event IDs</a> and the firewall log.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

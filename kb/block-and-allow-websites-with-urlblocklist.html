@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Block and allow websites in Edge and Chrome with URLBlocklist and URLAllowlist | ADMX Guide</title>
+<meta name="description" content="Use URLBlocklist and URLAllowlist to block sites, or to block everything except an approved list. URL pattern format, examples and registry values.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/block-and-allow-websites-with-urlblocklist.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Block and allow websites in Edge and Chrome with URLBlocklist and URLAllowlist | ADMX Guide">
+<meta property="og:description" content="Use URLBlocklist and URLAllowlist to block sites, or to block everything except an approved list. URL pattern format, examples and registry values.">
+<meta property="og:url" content="https://admxguide.com/kb/block-and-allow-websites-with-urlblocklist.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Block and allow websites in Edge and Chrome with URLBlocklist and URLAllowlist | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Block and allow websites in Edge and Chrome with URLBlocklist and URLAllowlist | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Block and allow websites in Edge and Chrome with URLBlocklist and URLAllowlist", "description": "Use URLBlocklist and URLAllowlist to block sites, or to block everything except an approved list. URL pattern format, examples and registry values.", "url": "https://admxguide.com/kb/block-and-allow-websites-with-urlblocklist.html", "mainEntityOfPage": "https://admxguide.com/kb/block-and-allow-websites-with-urlblocklist.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Block and allow websites in Edge and Chrome with URLBlocklist and URLAllowlist", "item": "https://admxguide.com/kb/block-and-allow-websites-with-urlblocklist.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Block and allow websites in Edge and Chrome with URLBlocklist and URLAllowlist</h1>
+<p class="article-meta">Published 23 December 2026 · How-to guides · 2 min read</p>
+<div class="article-body">
+<p>Two policies control which addresses Edge and Chrome will open: <strong>URLBlocklist</strong> (addresses that are blocked) and <strong>URLAllowlist</strong> (exceptions to the block list). Both exist in the two browsers: <a href="../policies/edge/URLBlocklist.html">Edge URLBlocklist</a>, <a href="../policies/edge/URLAllowlist.html">Edge URLAllowlist</a>, <a href="../policies/google-chrome/URLBlocklist.html">Chrome URLBlocklist</a> and <a href="../policies/google-chrome/URLAllowlist.html">Chrome URLAllowlist</a>.</p>
+<h2 id="how-they-work-together">How they work together</h2>
+<ul><li>A page whose address matches the <strong>block list</strong> is not loaded. The user sees a page saying the site was blocked by the administrator.</li><li>A <strong>more specific</strong> allow-list entry beats a block-list entry. This lets you block a whole domain but allow one path.</li><li>The entry <code>*</code> blocks <strong>everything</strong>. Combined with an allow list, it gives you an <em>approved sites only</em> browser.</li></ul>
+<h2 id="the-pattern-format">The pattern format</h2>
+<p>An entry looks like <code>[scheme://]host[:port][/path]</code>:</p>
+<table class="data-table"><thead><tr><th>Entry</th><th>Matches</th></tr></thead><tbody><tr><td><code>example.com</code></td><td><code>example.com</code> and all its sub-domains, over any scheme</td></tr><tr><td><code>https://example.com</code></td><td>only <code>https</code> addresses of that site</td></tr><tr><td><code>example.com/private</code></td><td>that path and everything below it</td></tr><tr><td><code>.example.com</code></td><td>exactly the host <code>example.com</code>, but not sub-domains</td></tr><tr><td><code>*</code></td><td>every address</td></tr><tr><td><code>file://*</code></td><td>local files</td></tr><tr><td><code>javascript://*</code></td><td><code>javascript:</code> URLs</td></tr></tbody></table>
+<p>Test patterns on a pilot computer, since small differences in the pattern change what is matched.</p>
+<h2 id="example-only-an-approved-list">Example: only an approved list</h2>
+<p>Block list:</p>
+<pre><code>*</code></pre>
+<p>Allow list:</p>
+<pre><code>intranet.example.com
+docs.example.com
+login.microsoftonline.com</code></pre>
+<p>Remember to allow the sites that your sign-in or single sign-on needs, or users are locked out of the allowed ones too. Internal browser pages such as <code>edge://policy</code> are not affected by <code>*</code>; they can be controlled separately.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Group Policy editor → <strong>Computer Configuration → Administrative Templates → Microsoft Edge → Block access to a list of URLs</strong> (and <strong>Define a list of allowed URLs</strong>). For Chrome: <strong>Google → Google Chrome</strong>.</li><li>Choose Enabled, click <strong>Show…</strong> and enter one pattern per line.</li><li>Run <code>gpupdate /force</code> and restart the browser.</li></ol>
+<h2 id="the-registry-result">The registry result</h2>
+<p>Each pattern is a numbered value in a sub-key:</p>
+<pre><code>HKLM\SOFTWARE\Policies\Microsoft\Edge\URLBlocklist    1 = *
+HKLM\SOFTWARE\Policies\Microsoft\Edge\URLAllowlist    1 = intranet.example.com
+HKLM\SOFTWARE\Policies\Google\Chrome\URLBlocklist     1 = *
+HKLM\SOFTWARE\Policies\Google\Chrome\URLAllowlist     1 = intranet.example.com</code></pre>
+<h2 id="verify-and-limits">Verify and limits</h2>
+<ul><li><code>edge://policy</code> or <code>chrome://policy</code> lists both policies. The address <code>edge://net-export</code> and the developer tools are separate features. See <a href="../kb/block-browser-developer-tools-with-group-policy.html">Disable developer tools</a>.</li><li>These policies control the <em>browser</em>. They do not block other browsers, other applications or a command line. Use a firewall, proxy or web filter for network-wide control.</li><li>Combine with <a href="../kb/block-and-allow-browser-extensions-with-group-policy.html">extension restrictions</a>, because an extension can sometimes reach pages.</li></ul>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

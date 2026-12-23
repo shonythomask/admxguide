@@ -101,6 +101,11 @@ table.compare tr.diff th { border-left: 3px solid #f59e0b; }
 .faq-item h3 { margin: 18px 0 6px; font-size: 19px; }
 .faq-item p { line-height: 1.6; }
 .latest { max-width: 900px; }
+.guides { max-width: 1100px; }
+.guides h2 { margin-top: 0; }
+.guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px 32px; margin: 12px 0 16px; }
+.guide-group h3 { margin: 14px 0 4px; font-size: 17px; color: #0f4c81; }
+.guide-group .plist { margin: 4px 0 8px; }
 
 /* ---- category / browse pages ---- */
 .plist, .catlist { list-style: none; padding: 0; margin: 8px 0 20px; }

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deploy trusted root certificates with Group Policy | ADMX Guide</title>
+<meta name="description" content="Distribute an internal root or intermediate CA certificate to all computers with Group Policy, and what Edge, Chrome and Firefox do with it.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/deploy-root-certificates-with-group-policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Deploy trusted root certificates with Group Policy | ADMX Guide">
+<meta property="og:description" content="Distribute an internal root or intermediate CA certificate to all computers with Group Policy, and what Edge, Chrome and Firefox do with it.">
+<meta property="og:url" content="https://admxguide.com/kb/deploy-root-certificates-with-group-policy.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Deploy trusted root certificates with Group Policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Deploy trusted root certificates with Group Policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Deploy trusted root certificates with Group Policy", "description": "Distribute an internal root or intermediate CA certificate to all computers with Group Policy, and what Edge, Chrome and Firefox do with it.", "url": "https://admxguide.com/kb/deploy-root-certificates-with-group-policy.html", "mainEntityOfPage": "https://admxguide.com/kb/deploy-root-certificates-with-group-policy.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Deploy trusted root certificates with Group Policy", "item": "https://admxguide.com/kb/deploy-root-certificates-with-group-policy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Deploy trusted root certificates with Group Policy</h1>
+<p class="article-meta">Published 23 December 2026 · How-to guides · 2 min read</p>
+<div class="article-body">
+<p>When your organisation uses its own certificate authority (CA), every computer must trust its root certificate, or users see certificate warnings for internal sites. Group Policy can add the certificate to the <strong>Trusted Root Certification Authorities</strong> store on every computer in a GPO&#x27;s scope.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Export the root CA certificate as a <code>.cer</code> file (public part only, never the private key).</li><li>Open the Group Policy editor for a GPO linked where the computers are.</li><li>Go to <strong>Computer Configuration → Policies → Windows Settings → Security Settings → Public Key Policies</strong>.</li><li>Right-click <strong>Trusted Root Certification Authorities → Import…</strong> and follow the wizard.</li><li>For an issuing (intermediate) CA, import it into <strong>Intermediate Certification Authorities</strong> in the same way.</li><li>Run <code>gpupdate /force</code> on a test computer.</li></ol>
+<h2 id="check-it-arrived">Check it arrived</h2>
+<p>On the computer, open <code>certlm.msc</code> and look under <em>Trusted Root Certification Authorities → Certificates</em>, or run:</p>
+<pre><code>certutil -store root</code></pre>
+<p>The certificate should be listed with the right thumbprint. If it is missing, see <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</p>
+<h2 id="what-the-browsers-do">What the browsers do</h2>
+<table class="data-table"><thead><tr><th>Browser</th><th>Uses</th></tr></thead><tbody><tr><td><strong>Microsoft Edge</strong></td><td>The Windows certificate store, so the GPO is enough</td></tr><tr><td><strong>Google Chrome</strong></td><td>The Windows store as well, so the GPO is enough</td></tr><tr><td><strong>Mozilla Firefox</strong></td><td>Its own store by default. Enable the Firefox policy that imports <strong>enterprise roots</strong> (in the <code>Certificates</code> group) so it trusts the Windows store as well. See <a href="../kb/install-firefox-admx-templates.html">Install the Firefox ADMX templates</a>.</td></tr></tbody></table>
+<h2 id="things-to-know">Things to know</h2>
+<ul><li><strong>Only deploy certificates you control.</strong> A trusted root can sign certificates for any website. Keep the CA&#x27;s private key protected.</li><li><strong>Applications with their own store</strong>, such as Java, Python environments and some developer tools, do not use the Windows store and need separate configuration.</li><li><strong>Scope matters.</strong> Computers outside the GPO&#x27;s scope will not get the certificate. See <a href="../kb/gpo-scope-security-filtering-wmi.html">Scoping a GPO</a>.</li><li><strong>Enterprise CAs</strong> published in Active Directory are trusted automatically by domain computers through auto-enrolment. An explicit GPO is needed mainly for <strong>non-Microsoft</strong> or standalone CAs.</li><li><strong>Removing</strong> the certificate from the GPO does not always remove it from computers. Delete it explicitly when you retire a CA.</li></ul>
+<p>For the general GPO workflow, see <a href="../kb/create-and-link-a-gpo-in-gpmc.html">Create and link a GPO in GPMC</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

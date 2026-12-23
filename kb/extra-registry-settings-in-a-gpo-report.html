@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Extra Registry Settings in a GPO report: what it means and how to fix it | ADMX Guide</title>
+<meta name="description" content="Why Group Policy Management shows Extra Registry Settings instead of named policies, and how to install the missing ADMX files.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/extra-registry-settings-in-a-gpo-report.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Extra Registry Settings in a GPO report: what it means and how to fix it | ADMX Guide">
+<meta property="og:description" content="Why Group Policy Management shows Extra Registry Settings instead of named policies, and how to install the missing ADMX files.">
+<meta property="og:url" content="https://admxguide.com/kb/extra-registry-settings-in-a-gpo-report.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Extra Registry Settings in a GPO report: what it means and how to fix it | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Extra Registry Settings in a GPO report: what it means and how to fix it | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Extra Registry Settings in a GPO report: what it means and how to fix it", "description": "Why Group Policy Management shows Extra Registry Settings instead of named policies, and how to install the missing ADMX files.", "url": "https://admxguide.com/kb/extra-registry-settings-in-a-gpo-report.html", "mainEntityOfPage": "https://admxguide.com/kb/extra-registry-settings-in-a-gpo-report.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Extra Registry Settings in a GPO report: what it means and how to fix it", "item": "https://admxguide.com/kb/extra-registry-settings-in-a-gpo-report.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Extra Registry Settings in a GPO report: what it means and how to fix it</h1>
+<p class="article-meta">Published 23 December 2026 · Troubleshooting · 2 min read</p>
+<div class="article-body">
+<p>In the <strong>Settings</strong> tab of a Group Policy report, you may see a section called <strong>Extra Registry Settings</strong>. It lists registry values with their raw key, value name and data instead of readable names. It is not an error, and the settings still apply. It means that Group Policy Management <strong>has no template to explain them</strong>.</p>
+<h2 id="why-it-happens">Why it happens</h2>
+<p>A GPO stores its Administrative Template settings in <code>Registry.pol</code> as plain registry entries: <a href="../kb/where-group-policy-stores-settings.html">Where Group Policy stores its settings</a>. To show a friendly name such as <em>Show Home button on toolbar</em>, the report must find an <strong>ADMX file</strong> that describes that key and value. If no loaded ADMX file matches, the entry is shown as an <em>extra</em> registry setting.</p>
+<p>Common reasons:</p>
+<ul><li>The GPO was created on a computer that had a vendor&#x27;s templates, but the machine you are reading it on does not. Typical for browsers and Office.</li><li>A Microsoft <strong>security baseline</strong> GPO is imported without the <code>SecGuide.admx</code> template. See <a href="../kb/microsoft-security-guide-admx-secguide.html">Microsoft Security Guide ADMX</a>.</li><li>The setting was <strong>obsolete or removed</strong>, so the newest template no longer lists it.</li><li>The templates are in the local folder but the domain has a <strong>Central Store</strong> that lacks them: <a href="../kb/where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files</a>.</li></ul>
+<h2 id="how-to-fix-it">How to fix it</h2>
+<ol><li>Work out which product the keys belong to. <code>Software\Policies\Microsoft\Edge</code> is Edge, <code>Software\Policies\Google\Chrome</code> is Chrome, <code>Software\Policies\Microsoft\Office\16.0</code> is Office.</li><li>Install the templates for it into the Central Store: <a href="../kb/install-microsoft-edge-admx-templates.html">Edge</a>, <a href="../kb/install-google-chrome-admx-templates.html">Chrome</a>, <a href="../kb/install-microsoft-365-apps-admx-templates.html">Office</a>.</li><li>Close and reopen the console, then regenerate the report. The extra entries should now have names and descriptions.</li><li>If they remain, search for the value name on this site or in the vendor documentation. It may be obsolete, or belong to a template you have not installed.</li></ol>
+<h2 id="what-not-to-do">What not to do</h2>
+<ul><li><strong>Do not delete the entries</strong> just because they look odd. They are active settings.</li><li><strong>Do not assume they are applied on every computer.</strong> The report only shows what is configured, not what reached each client: <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</li><li><strong>Do not edit <code>Registry.pol</code> by hand.</strong> You can read it safely with LGPO: <a href="../kb/lgpo-exe-read-and-apply-local-policy.html">LGPO.exe</a>.</li></ul>
+<h2 id="finding-what-a-raw-entry-does">Finding what a raw entry does</h2>
+<p>The key, value name and type identify the policy. Search this site for the value name. The policy page shows its description and allowed values. See <a href="../kb/find-the-registry-key-behind-a-policy.html">Find the registry key behind a policy</a> for the reverse direction.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="common-admx-errors-in-the-group-policy-editor.html">Common ADMX errors in the Group Policy editor and how to fix them</a><div class="snip">The most frequent messages when opening Administrative Templates (resource not found, namespace already defined, file not found) and what e…</div></li><li><a href="group-policy-not-applying-infrastructure-checks.html">Group Policy not applying: infrastructure checks (DNS, time, SYSVOL and logs)</a><div class="snip">When settings never arrive at all, the cause is often not the GPO but the plumbing: DNS, domain controller access, clock skew, SYSVOL repli…</div></li><li><a href="validate-an-admx-file.html">Validate an ADMX file before you deploy it</a><div class="snip">Check that an ADMX and ADML file are well-formed XML, that every string reference resolves, and that the file matches the schema.</div></li><li><a href="group-policy-event-ids-and-what-they-mean.html">Group Policy event IDs and what they mean: 1058, 1030, 1085 and 1129</a><div class="snip">The most common Group Policy errors in the event log, where to find them and what to check for each: SYSVOL access, GPO list, extensions an…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

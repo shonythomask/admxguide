@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Block or allow pop-ups in Edge and Chrome with Group Policy | ADMX Guide</title>
+<meta name="description" content="Set the default pop-up behaviour with DefaultPopupsSetting, and list sites that may or may not open pop-ups, with registry values.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/block-pop-ups-with-group-policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Block or allow pop-ups in Edge and Chrome with Group Policy | ADMX Guide">
+<meta property="og:description" content="Set the default pop-up behaviour with DefaultPopupsSetting, and list sites that may or may not open pop-ups, with registry values.">
+<meta property="og:url" content="https://admxguide.com/kb/block-pop-ups-with-group-policy.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Block or allow pop-ups in Edge and Chrome with Group Policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Block or allow pop-ups in Edge and Chrome with Group Policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Block or allow pop-ups in Edge and Chrome with Group Policy", "description": "Set the default pop-up behaviour with DefaultPopupsSetting, and list sites that may or may not open pop-ups, with registry values.", "url": "https://admxguide.com/kb/block-pop-ups-with-group-policy.html", "mainEntityOfPage": "https://admxguide.com/kb/block-pop-ups-with-group-policy.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Block or allow pop-ups in Edge and Chrome with Group Policy", "item": "https://admxguide.com/kb/block-pop-ups-with-group-policy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Block or allow pop-ups in Edge and Chrome with Group Policy</h1>
+<p class="article-meta">Published 23 December 2026 · How-to guides · 2 min read</p>
+<div class="article-body">
+<p>Pop-up windows are blocked by default in both Microsoft Edge and Google Chrome, but users can allow them per site. Some business applications need pop-ups to work, for example a ticketing tool that opens a form in a new window. Policies let you set a default and make exceptions. The central policy is <a href="../policies/edge/DefaultPopupsSetting.html">DefaultPopupsSetting</a> (<a href="../policies/google-chrome/DefaultPopupsSetting.html">Chrome</a>).</p>
+<h2 id="the-policies">The policies</h2>
+<table class="data-table"><thead><tr><th>Policy</th><th>Purpose</th></tr></thead><tbody><tr><td><code>DefaultPopupsSetting</code></td><td>The default for all sites: <code>1</code> allow pop-ups, <code>2</code> block them</td></tr><tr><td><code>PopupsAllowedForUrls</code></td><td>A list of sites that <strong>may</strong> open pop-ups</td></tr><tr><td><code>PopupsBlockedForUrls</code></td><td>A list of sites that <strong>may not</strong> open pop-ups</td></tr></tbody></table>
+<p>If <code>DefaultPopupsSetting</code> is not set, the browser blocks pop-ups and the user can change that for a site. Setting it with a policy removes the user&#x27;s choice.</p>
+<h2 id="the-recommended-pattern">The recommended pattern</h2>
+<p>Block by default and allow the business application:</p>
+<pre><code>DefaultPopupsSetting   = 2   (block)
+PopupsAllowedForUrls   = https://tickets.example.com
+                         https://[*.]example.org</code></pre>
+<p>The <code>[*.]</code> in front of a domain matches the domain and all its sub-domains. A full URL pattern follows the same format as the <a href="../kb/block-and-allow-websites-with-urlblocklist.html">URL block list</a>.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Group Policy editor → <strong>Computer Configuration → Administrative Templates → Microsoft Edge → Content settings</strong> (or <strong>Google → Google Chrome → Content settings</strong>).</li><li>Open <em>Default pop-up window setting</em>, choose Enabled and <em>Do not allow any site to show pop-ups</em>.</li><li>Open <em>Allow pop-ups on specific sites</em>, choose Enabled, click <strong>Show…</strong> and add one site per line.</li><li>Run <code>gpupdate /force</code> and restart the browser.</li></ol>
+<h2 id="the-registry-result">The registry result</h2>
+<pre><code>HKLM\SOFTWARE\Policies\Microsoft\Edge   DefaultPopupsSetting = 2  (DWORD)
+HKLM\SOFTWARE\Policies\Microsoft\Edge\PopupsAllowedForUrls   1 = https://tickets.example.com
+HKLM\SOFTWARE\Policies\Google\Chrome    DefaultPopupsSetting = 2  (DWORD)
+HKLM\SOFTWARE\Policies\Google\Chrome\PopupsAllowedForUrls    1 = https://tickets.example.com</code></pre>
+<h2 id="verify">Verify</h2>
+<p>Open the site and trigger the pop-up. In a site where it is allowed, the window opens. Elsewhere the address bar shows a blocked-pop-up icon. <code>edge://policy</code> or <code>chrome://policy</code> lists all three policies. The browser&#x27;s <em>Site settings → Pop-ups and redirects</em> page shows the setting as managed.</p>
+<p>Related cookie controls work the same way: see <a href="../kb/manage-cookies-with-group-policy.html">Manage cookies with Group Policy</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

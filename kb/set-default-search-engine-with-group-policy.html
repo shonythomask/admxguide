@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Set the default search engine in Edge and Chrome with Group Policy | ADMX Guide</title>
+<meta name="description" content="Configure the default search provider with the DefaultSearchProvider policies: enable the policy, then set the name and the search URL with {searchTerms}.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/set-default-search-engine-with-group-policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Set the default search engine in Edge and Chrome with Group Policy | ADMX Guide">
+<meta property="og:description" content="Configure the default search provider with the DefaultSearchProvider policies: enable the policy, then set the name and the search URL with {searchTerms}.">
+<meta property="og:url" content="https://admxguide.com/kb/set-default-search-engine-with-group-policy.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Set the default search engine in Edge and Chrome with Group Policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Set the default search engine in Edge and Chrome with Group Policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Set the default search engine in Edge and Chrome with Group Policy", "description": "Configure the default search provider with the DefaultSearchProvider policies: enable the policy, then set the name and the search URL with {searchTerms}.", "url": "https://admxguide.com/kb/set-default-search-engine-with-group-policy.html", "mainEntityOfPage": "https://admxguide.com/kb/set-default-search-engine-with-group-policy.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Set the default search engine in Edge and Chrome with Group Policy", "item": "https://admxguide.com/kb/set-default-search-engine-with-group-policy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Set the default search engine in Edge and Chrome with Group Policy</h1>
+<p class="article-meta">Published 23 December 2026 · How-to guides · 2 min read</p>
+<div class="article-body">
+<p>Organisations set the default search engine for consistency, or to point users to an internal search page. In Microsoft Edge and Google Chrome this is done with a small group of <strong>DefaultSearchProvider</strong> policies. The master switch is <a href="../policies/edge/DefaultSearchProviderEnabled.html">DefaultSearchProviderEnabled</a> (<a href="../policies/google-chrome/DefaultSearchProviderEnabled.html">Chrome</a>), and the address is set in <a href="../policies/edge/DefaultSearchProviderSearchURL.html">DefaultSearchProviderSearchURL</a> (<a href="../policies/google-chrome/DefaultSearchProviderSearchURL.html">Chrome</a>).</p>
+<h2 id="the-policies-you-need">The policies you need</h2>
+<table class="data-table"><thead><tr><th>Policy</th><th>Purpose</th></tr></thead><tbody><tr><td><code>DefaultSearchProviderEnabled</code></td><td>Must be <strong>Enabled</strong>, or the others are ignored. Set to Disabled to turn off default search entirely.</td></tr><tr><td><code>DefaultSearchProviderName</code></td><td>The name shown to the user, such as <em>Contoso Search</em></td></tr><tr><td><code>DefaultSearchProviderKeyword</code></td><td>The shortcut typed in the address bar to use this engine</td></tr><tr><td><code>DefaultSearchProviderSearchURL</code></td><td>The address of the search, with the placeholder <code>{searchTerms}</code></td></tr><tr><td><code>DefaultSearchProviderSuggestURL</code></td><td>Optional: where search suggestions come from</td></tr></tbody></table>
+<h2 id="example">Example</h2>
+<pre><code>DefaultSearchProviderEnabled      = Enabled
+DefaultSearchProviderName         = Contoso Search
+DefaultSearchProviderKeyword      = contoso
+DefaultSearchProviderSearchURL    = https://search.example.com/results?q={searchTerms}</code></pre>
+<p>The browser replaces <code>{searchTerms}</code> with what the user types. If the placeholder is missing, the policy is rejected.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Group Policy editor → <strong>Computer Configuration → Administrative Templates → Microsoft Edge → Default search provider</strong> (or <strong>Google → Google Chrome → Default search provider</strong>).</li><li>Enable <em>Enable the default search provider</em>, then fill in the name, keyword and search URL.</li><li>Run <code>gpupdate /force</code> and restart the browser.</li></ol>
+<h2 id="the-registry-result">The registry result</h2>
+<pre><code>HKLM\SOFTWARE\Policies\Microsoft\Edge
+    DefaultSearchProviderEnabled    = 1   (DWORD)
+    DefaultSearchProviderName       = Contoso Search   (REG_SZ)
+    DefaultSearchProviderSearchURL  = https://search.example.com/results?q={searchTerms}</code></pre>
+<p>Chrome uses <code>HKLM\SOFTWARE\Policies\Google\Chrome</code> with the same value names.</p>
+<h2 id="verify-and-notes">Verify and notes</h2>
+<ul><li>Open <code>edge://policy</code> or <code>chrome://policy</code>. Then open the settings page for search: the choice is marked as managed.</li><li>Users cannot change the default engine while the policy is active. They can still use other engines with their keyword if the browser allows.</li><li>Make sure the browser&#x27;s <strong>home page</strong> and <strong>new tab page</strong> are consistent. See <a href="../kb/set-home-page-and-new-tab-page.html">Set the home page and new tab page</a>.</li><li>To confirm that the value reached the computer, see <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</li></ul>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Set the Visual Studio Code telemetry level with Group Policy | ADMX Guide</title>
+<meta name="description" content="Use the TelemetryLevel policy to send all data, errors only, crash reports or nothing from Visual Studio Code. Values and registry key.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/set-visual-studio-code-telemetry-level-with-group-policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Set the Visual Studio Code telemetry level with Group Policy | ADMX Guide">
+<meta property="og:description" content="Use the TelemetryLevel policy to send all data, errors only, crash reports or nothing from Visual Studio Code. Values and registry key.">
+<meta property="og:url" content="https://admxguide.com/kb/set-visual-studio-code-telemetry-level-with-group-policy.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Set the Visual Studio Code telemetry level with Group Policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Set the Visual Studio Code telemetry level with Group Policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Set the Visual Studio Code telemetry level with Group Policy", "description": "Use the TelemetryLevel policy to send all data, errors only, crash reports or nothing from Visual Studio Code. Values and registry key.", "url": "https://admxguide.com/kb/set-visual-studio-code-telemetry-level-with-group-policy.html", "mainEntityOfPage": "https://admxguide.com/kb/set-visual-studio-code-telemetry-level-with-group-policy.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Set the Visual Studio Code telemetry level with Group Policy", "item": "https://admxguide.com/kb/set-visual-studio-code-telemetry-level-with-group-policy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Set the Visual Studio Code telemetry level with Group Policy</h1>
+<p class="article-meta">Published 23 December 2026 · How-to guides · 1 min read</p>
+<div class="article-body">
+<p>Visual Studio Code collects usage data and crash reports. Users can change what is sent in their settings. If your organisation must control it, the policy <strong>TelemetryLevel</strong> fixes the choice. See its page: <a href="../policies/visual-studio-code/TelemetryLevel.html">TelemetryLevel</a>. It needs VS Code 1.99 or later.</p>
+<h2 id="the-values">The values</h2>
+<table class="data-table"><thead><tr><th>Value</th><th>What is sent</th></tr></thead><tbody><tr><td><code>all</code></td><td>Usage data, errors and crash reports</td></tr><tr><td><code>error</code></td><td>General error telemetry and crash reports</td></tr><tr><td><code>crash</code></td><td>Operating-system level crash reports only</td></tr><tr><td><code>off</code></td><td><strong>Nothing</strong>: all product telemetry is disabled</td></tr></tbody></table>
+<p>Choose <code>off</code> if your privacy rules require that no usage data leaves the computer. Note that <strong>extensions</strong> can have their own telemetry, which this policy may not cover.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Install the template: <a href="../kb/configure-visual-studio-code-with-group-policy.html">Configure Visual Studio Code with Group Policy</a>.</li><li>Group Policy editor → <strong>Administrative Templates → Visual Studio Code → Telemetry → Telemetry level</strong>.</li><li>Choose <strong>Enabled</strong> and select a value.</li><li>Run <code>gpupdate /force</code> and restart VS Code.</li></ol>
+<h2 id="the-registry-result">The registry result</h2>
+<pre><code>HKLM\Software\Policies\Microsoft\VSCode   TelemetryLevel = off   (REG_SZ)</code></pre>
+<p>You can also use <code>HKCU\Software\Policies\Microsoft\VSCode</code> to set the policy per user.</p>
+<h2 id="other-data-controls">Other data controls</h2>
+<ul><li>The policy <strong>EnableFeedback</strong> (see its page, <a href="../policies/visual-studio-code/EnableFeedback.html">EnableFeedback</a>) controls whether the feedback features are available.</li><li>Extensions may send their own data. Restrict which ones can be installed: <a href="../kb/control-visual-studio-code-extensions-with-group-policy.html">Control Visual Studio Code extensions</a>.</li><li>For the browsers, see <a href="../kb/control-browser-telemetry-and-diagnostic-data.html">Control browser telemetry</a>.</li></ul>
+<h2 id="verify">Verify</h2>
+<p>In the VS Code settings, the <em>Telemetry: Telemetry Level</em> setting is greyed out and marked as managed by your organisation. In the registry, check the value shown above. If it is missing, see <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

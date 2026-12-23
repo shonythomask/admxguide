@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restrict access to Control Panel and Settings with Group Policy | ADMX Guide</title>
+<meta name="description" content="Use the Prohibit access to Control Panel and PC settings policy to block the Settings app and Control Panel, with the NoControlPanel registry value.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/hide-control-panel-and-settings-with-group-policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Restrict access to Control Panel and Settings with Group Policy | ADMX Guide">
+<meta property="og:description" content="Use the Prohibit access to Control Panel and PC settings policy to block the Settings app and Control Panel, with the NoControlPanel registry value.">
+<meta property="og:url" content="https://admxguide.com/kb/hide-control-panel-and-settings-with-group-policy.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Restrict access to Control Panel and Settings with Group Policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Restrict access to Control Panel and Settings with Group Policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Restrict access to Control Panel and Settings with Group Policy", "description": "Use the Prohibit access to Control Panel and PC settings policy to block the Settings app and Control Panel, with the NoControlPanel registry value.", "url": "https://admxguide.com/kb/hide-control-panel-and-settings-with-group-policy.html", "mainEntityOfPage": "https://admxguide.com/kb/hide-control-panel-and-settings-with-group-policy.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Restrict access to Control Panel and Settings with Group Policy", "item": "https://admxguide.com/kb/hide-control-panel-and-settings-with-group-policy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Restrict access to Control Panel and Settings with Group Policy</h1>
+<p class="article-meta">Published 23 December 2026 · How-to guides · 1 min read</p>
+<div class="article-body">
+<p>On shared or locked-down computers you may not want users to open <strong>Control Panel</strong> or the <strong>Settings</strong> app. One user policy blocks both.</p>
+<h2 id="the-policy">The policy</h2>
+<p><strong>User Configuration → Administrative Templates → Control Panel → Prohibit access to Control Panel and PC settings</strong></p>
+<table class="data-table"><thead><tr><th>Setting</th><th>Result</th></tr></thead><tbody><tr><td><strong>Enabled</strong></td><td>Control Panel and the Settings app do not open. Their entries are hidden or give a restriction message.</td></tr><tr><td>Disabled or Not configured</td><td>Normal access</td></tr></tbody></table>
+<h2 id="the-registry-result">The registry result</h2>
+<pre><code>HKCU\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+    NoControlPanel = 1  (DWORD)</code></pre>
+<p>This is a policy key that Windows removes when the policy no longer applies: <a href="../kb/policy-keys-and-tattooing.html">Policy keys and tattooing</a>.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Create a GPO and link it to the OU that contains the <strong>users</strong> (not computers).</li><li>Enable the policy.</li><li>Sign out and sign in as a test user, or run <code>gpupdate /force</code> and sign in again.</li></ol>
+<h2 id="related-finer-controls">Related, finer controls</h2>
+<p>If a complete block is too strong, use smaller policies in the same folder:</p>
+<ul><li><strong>Hide specified Control Panel items</strong> hides only the ones you list.</li><li><strong>Show only specified Control Panel items</strong> hides everything except what you list. This is useful for kiosks.</li><li>Policies under <strong>Windows Components → File Explorer</strong> can hide drives or remove menu entries.</li></ul>
+<p>For preventing access to tools, see <a href="../kb/block-registry-editing-tools-with-group-policy.html">Block the Registry editor</a> and <a href="../kb/disable-command-prompt-with-group-policy.html">Disable the Command Prompt</a>.</p>
+<h2 id="remember">Remember</h2>
+<ul><li><strong>This is not a security barrier.</strong> It removes the <em>normal</em> ways in. Users with administrative rights, or who find other ways such as <code>ms-settings:</code> links, may still reach settings. Use standard user accounts and application control for real protection.</li><li><strong>Loopback processing</strong> is needed for user policies that should depend on the computer, such as a kiosk. See <a href="../kb/loopback-processing.html">Loopback processing</a>.</li><li><strong>Test before deploying.</strong> An administrator locked out of Control Panel on a shared computer cannot easily change things. Exempt administrators with security filtering: <a href="../kb/gpo-scope-security-filtering-wmi.html">Scoping a GPO</a>.</li></ul>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

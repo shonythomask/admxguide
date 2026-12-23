@@ -3189,7 +3189,31 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/block-and-allow-browser-extensions-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/block-and-allow-websites-with-urlblocklist.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/block-browser-developer-tools-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/block-office-macros-from-the-internet.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/block-pop-ups-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/block-registry-editing-tools-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/block-usb-storage-with-group-policy.html</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
@@ -3205,6 +3229,42 @@
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/configure-onedrive-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/configure-visual-studio-code-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/configure-windows-update-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/control-browser-sign-in-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/control-browser-telemetry-and-diagnostic-data.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/control-the-default-browser-prompt.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/control-visual-studio-code-extensions-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/control-visual-studio-code-updates-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/control-winget-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/convert-adm-to-admx.html</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
@@ -3217,7 +3277,31 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/deploy-root-certificates-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/disable-browser-autofill-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/disable-browser-sync-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/disable-command-prompt-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/disable-guest-mode-and-profile-creation-in-browsers.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/disable-inprivate-and-incognito-mode.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/disable-printing-in-the-browser-with-group-policy.html</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
@@ -3227,6 +3311,10 @@
   <url>
     <loc>https://admxguide.com/kb/enabled-and-disabled-values-in-admx.html</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/extra-registry-settings-in-a-gpo-report.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://admxguide.com/kb/find-the-registry-key-behind-a-policy.html</loc>
@@ -3239,6 +3327,10 @@
   <url>
     <loc>https://admxguide.com/kb/gpo-scope-security-filtering-wmi.html</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/group-policy-event-ids-and-what-they-mean.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://admxguide.com/kb/group-policy-explained.html</loc>
@@ -3269,6 +3361,10 @@
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/hide-control-panel-and-settings-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/how-to-open-and-read-an-admx-file.html</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
@@ -3278,6 +3374,10 @@
   </url>
   <url>
     <loc>https://admxguide.com/kb/index.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/install-firefox-admx-templates.html</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
@@ -3293,6 +3393,10 @@
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/lgpo-exe-read-and-apply-local-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/local-group-policy.html</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
@@ -3301,7 +3405,23 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/manage-cookies-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/managed-bookmarks-and-favorites-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/map-network-drives-with-group-policy-preferences.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/microsoft-security-guide-admx-secguide.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/office-vba-macro-notification-settings-vbawarnings.html</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
@@ -3313,12 +3433,52 @@
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/restrict-browser-downloads-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/set-browser-proxy-settings-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/set-default-search-engine-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/set-desktop-wallpaper-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/set-home-page-and-new-tab-page.html</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/set-registry-values-with-group-policy-preferences.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/set-screen-saver-and-inactivity-lock-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/set-up-the-central-store.html</loc>
     <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/set-visual-studio-code-telemetry-level-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/skip-edge-first-run-experience-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/turn-off-edge-sidebar-shopping-and-collections.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/turn-on-windows-firewall-and-remote-desktop-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://admxguide.com/kb/update-admx-templates-safely.html</loc>

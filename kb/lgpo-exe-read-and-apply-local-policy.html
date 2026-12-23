@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LGPO.exe: read, back up and apply local policy and Registry.pol files | ADMX Guide</title>
+<meta name="description" content="Use Microsoft&#x27;s LGPO.exe from the Security Compliance Toolkit to back up local policy, import a GPO backup and convert Registry.pol to text.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/lgpo-exe-read-and-apply-local-policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="LGPO.exe: read, back up and apply local policy and Registry.pol files | ADMX Guide">
+<meta property="og:description" content="Use Microsoft&#x27;s LGPO.exe from the Security Compliance Toolkit to back up local policy, import a GPO backup and convert Registry.pol to text.">
+<meta property="og:url" content="https://admxguide.com/kb/lgpo-exe-read-and-apply-local-policy.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LGPO.exe: read, back up and apply local policy and Registry.pol files | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="LGPO.exe: read, back up and apply local policy and Registry.pol files | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "LGPO.exe: read, back up and apply local policy and Registry.pol files", "description": "Use Microsoft's LGPO.exe from the Security Compliance Toolkit to back up local policy, import a GPO backup and convert Registry.pol to text.", "url": "https://admxguide.com/kb/lgpo-exe-read-and-apply-local-policy.html", "mainEntityOfPage": "https://admxguide.com/kb/lgpo-exe-read-and-apply-local-policy.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "LGPO.exe: read, back up and apply local policy and Registry.pol files", "item": "https://admxguide.com/kb/lgpo-exe-read-and-apply-local-policy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>LGPO.exe: read, back up and apply local policy and Registry.pol files</h1>
+<p class="article-meta">Published 23 December 2026 · Deploying and managing templates · 2 min read</p>
+<div class="article-body">
+<p><strong>LGPO.exe</strong> (Local Group Policy Object Utility) is a small command-line tool from Microsoft. It works on the <strong>local policy</strong> of a computer, so you can apply Group Policy settings to a machine that is not in a domain, or to a lab image. It comes with the <strong>Security Compliance Toolkit</strong>, the same download that contains the baselines and <a href="../kb/microsoft-security-guide-admx-secguide.html">SecGuide.admx</a>.</p>
+<p>Syntax and options can change between releases. Run <code>LGPO.exe /?</code> to see the list for your version.</p>
+<h2 id="what-it-can-do">What it can do</h2>
+<table class="data-table"><thead><tr><th>Task</th><th>Typical command</th></tr></thead><tbody><tr><td>Back up the current local policy to a folder</td><td><code>LGPO.exe /b C:\Backup</code></td></tr><tr><td>Apply a GPO backup (from the baselines) to local policy</td><td><code>LGPO.exe /g C:\Baseline\{GUID}</code></td></tr><tr><td>Apply a machine <code>Registry.pol</code> file</td><td><code>LGPO.exe /m C:\Files\Registry.pol</code></td></tr><tr><td>Apply a user <code>Registry.pol</code> file</td><td><code>LGPO.exe /u C:\Files\Registry.pol</code></td></tr><tr><td>Convert a <code>Registry.pol</code> file to readable text</td><td><code>LGPO.exe /parse /m C:\Files\Registry.pol</code></td></tr><tr><td>Apply settings written as text</td><td><code>LGPO.exe /t C:\Files\settings.txt</code></td></tr></tbody></table>
+<p>Run it from an elevated prompt. Changes take effect after a policy refresh, or after you run <code>gpupdate /force</code>.</p>
+<h2 id="reading-a-registry-pol-file">Reading a Registry.pol file</h2>
+<p><code>Registry.pol</code> is the binary file where a GPO keeps its Administrative Template settings: see <a href="../kb/where-group-policy-stores-settings.html">Where Group Policy stores its settings</a>. You cannot open it in a text editor. With <code>/parse</code> it becomes a list like this:</p>
+<pre><code>Computer
+Software\Policies\Microsoft\Edge
+HideFirstRunExperience
+DWORD:1</code></pre>
+<p>Each block gives the hive (Computer or User), the key, the value name and the type and data. That is the same information you read on a policy page: <a href="../kb/find-the-registry-key-behind-a-policy.html">Find the registry key behind a policy</a>.</p>
+<h2 id="writing-settings-as-text">Writing settings as text</h2>
+<p>LGPO also reads the same four-line format for input, so you can create a policy without the editor:</p>
+<pre><code>Computer
+Software\Policies\Microsoft\Edge
+HideFirstRunExperience
+DWORD:1</code></pre>
+<p>Save it as <code>settings.txt</code> and apply it with <code>LGPO.exe /t settings.txt</code>. The value must correspond to the right policy key to appear as a <em>policy</em> in the editor. See <a href="../kb/policy-keys-and-tattooing.html">Policy keys and tattooing</a>.</p>
+<h2 id="use-it-for">Use it for</h2>
+<ul><li><strong>A standalone or workgroup computer</strong> that you harden with a baseline.</li><li><strong>Image building</strong>: apply a baseline to a reference image.</li><li><strong>Inspecting a GPO backup</strong> to see what it sets.</li></ul>
+<h2 id="cautions">Cautions</h2>
+<ul><li>Take a backup before you apply anything: <code>LGPO.exe /b</code>.</li><li>Local policy is processed first and can be overridden by domain policy: <a href="../kb/group-policy-processing-order.html">Group Policy processing order</a>, <a href="../kb/local-group-policy.html">Local Group Policy</a>.</li><li>Install the matching ADMX files, or the editor shows the settings as <em>extra registry settings</em>: <a href="../kb/extra-registry-settings-in-a-gpo-report.html">Extra Registry Settings explained</a>.</li></ul>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files: the local folder and the central store</a><div class="snip">The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates y…</div></li><li><a href="update-admx-templates-safely.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="create-and-link-a-gpo-in-gpmc.html">How to create and link a GPO in the Group Policy Management Console</a><div class="snip">Step by step: install the console, create a GPO, set a policy, link it to an OU, limit its scope and test it, with tips on naming and what…</div></li><li><a href="group-policy-powershell-cmdlets.html">Group Policy PowerShell cmdlets: a practical cheat sheet</a><div class="snip">The GroupPolicy PowerShell module in practice: list, create, link, back up and report on GPOs, set a registry-based policy, and refresh rem…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

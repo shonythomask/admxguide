@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Configure Windows Update with Group Policy: WSUS server and automatic updates | ADMX Guide</title>
+<meta name="description" content="Point computers to a WSUS server and set the automatic update behaviour with Group Policy. Policy names, registry values and checks.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/configure-windows-update-with-group-policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Configure Windows Update with Group Policy: WSUS server and automatic updates | ADMX Guide">
+<meta property="og:description" content="Point computers to a WSUS server and set the automatic update behaviour with Group Policy. Policy names, registry values and checks.">
+<meta property="og:url" content="https://admxguide.com/kb/configure-windows-update-with-group-policy.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Configure Windows Update with Group Policy: WSUS server and automatic updates | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Configure Windows Update with Group Policy: WSUS server and automatic updates | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Configure Windows Update with Group Policy: WSUS server and automatic updates", "description": "Point computers to a WSUS server and set the automatic update behaviour with Group Policy. Policy names, registry values and checks.", "url": "https://admxguide.com/kb/configure-windows-update-with-group-policy.html", "mainEntityOfPage": "https://admxguide.com/kb/configure-windows-update-with-group-policy.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Configure Windows Update with Group Policy: WSUS server and automatic updates", "item": "https://admxguide.com/kb/configure-windows-update-with-group-policy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Configure Windows Update with Group Policy: WSUS server and automatic updates</h1>
+<p class="article-meta">Published 23 December 2026 · How-to guides · 2 min read</p>
+<div class="article-body">
+<p>Windows Update can be steered with Group Policy: to which server computers go, and how they download and install updates. These are Administrative Template settings that write to the registry. Microsoft has also added newer controls (Windows Update for Business, update rings in Intune). This article covers the classic WSUS-oriented policies.</p>
+<h2 id="where-to-find-them">Where to find them</h2>
+<p><strong>Computer Configuration → Administrative Templates → Windows Components → Windows Update</strong>. Newer Windows versions group related policies in sub-folders such as <em>Manage updates offered from Windows Server Update Service</em>.</p>
+<h2 id="point-computers-to-a-wsus-server">Point computers to a WSUS server</h2>
+<p>The policy <strong>Specify intranet Microsoft update service location</strong> takes two addresses (they can be the same) and writes:</p>
+<pre><code>HKLM\Software\Policies\Microsoft\Windows\WindowsUpdate
+    WUServer        = http://wsus.example.com:8530   (REG_SZ)
+    WUStatusServer  = http://wsus.example.com:8530   (REG_SZ)
+
+HKLM\Software\Policies\Microsoft\Windows\WindowsUpdate\AU
+    UseWUServer     = 1                              (DWORD)</code></pre>
+<p>Use the port your WSUS server listens on (8530 for HTTP and 8531 for HTTPS by default).</p>
+<h2 id="automatic-update-behaviour">Automatic update behaviour</h2>
+<p>The policy <strong>Configure Automatic Updates</strong> writes:</p>
+<pre><code>HKLM\Software\Policies\Microsoft\Windows\WindowsUpdate\AU
+    NoAutoUpdate = 0  (DWORD)
+    AUOptions    = 4  (DWORD)</code></pre>
+<table class="data-table"><thead><tr><th><code>AUOptions</code></th><th>Behaviour</th></tr></thead><tbody><tr><td><code>2</code></td><td>Notify before downloading and installing</td></tr><tr><td><code>3</code></td><td>Download automatically and notify before installing</td></tr><tr><td><code>4</code></td><td>Download automatically and install on a schedule you set</td></tr><tr><td><code>5</code></td><td>Let the local administrator choose</td></tr></tbody></table>
+<p>With <code>4</code>, you also set the schedule: <em>ScheduledInstallDay</em> (0 for every day, 1 to 7 for Sunday to Saturday) and <em>ScheduledInstallTime</em> (hour, 0 to 23).</p>
+<h2 id="related-policies-worth-knowing">Related policies worth knowing</h2>
+<ul><li><strong>No auto-restart with logged on users</strong> prevents surprise restarts.</li><li><strong>Specify deadlines for automatic updates and restarts</strong> sets how long users can postpone.</li><li><strong>Do not connect to any Windows Update Internet locations</strong> keeps computers from going to Microsoft directly.</li></ul>
+<h2 id="steps">Steps</h2>
+<ol><li>Create a GPO linked to the computers, ideally in a test OU first.</li><li>Set the policies above.</li><li>Run <code>gpupdate /force</code> on a test computer, then open <strong>Settings → Windows Update</strong>. A banner says <em>Some settings are managed by your organization</em>.</li><li>Check the registry values to confirm: <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</li></ol>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<ul><li>A computer does not appear in WSUS: check the registry value <code>WUServer</code>, DNS and the client&#x27;s group-policy status: <a href="../kb/group-policy-event-ids-and-what-they-mean.html">Group Policy event IDs</a>.</li><li>Conflicts with other management: if a device also receives update policies from Intune, decide which one is in charge: <a href="../kb/group-policy-vs-intune-for-admx-policies.html">Group Policy vs Intune</a>.</li></ul>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

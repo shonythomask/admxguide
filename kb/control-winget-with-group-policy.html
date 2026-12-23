@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Control winget (Windows Package Manager) with Group Policy | ADMX Guide</title>
+<meta name="description" content="The Desktop App Installer policies for winget: disable it, restrict sources, allow local manifests and settings. Registry key and value names.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/control-winget-with-group-policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Control winget (Windows Package Manager) with Group Policy | ADMX Guide">
+<meta property="og:description" content="The Desktop App Installer policies for winget: disable it, restrict sources, allow local manifests and settings. Registry key and value names.">
+<meta property="og:url" content="https://admxguide.com/kb/control-winget-with-group-policy.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Control winget (Windows Package Manager) with Group Policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Control winget (Windows Package Manager) with Group Policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Control winget (Windows Package Manager) with Group Policy", "description": "The Desktop App Installer policies for winget: disable it, restrict sources, allow local manifests and settings. Registry key and value names.", "url": "https://admxguide.com/kb/control-winget-with-group-policy.html", "mainEntityOfPage": "https://admxguide.com/kb/control-winget-with-group-policy.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Control winget (Windows Package Manager) with Group Policy", "item": "https://admxguide.com/kb/control-winget-with-group-policy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Control winget (Windows Package Manager) with Group Policy</h1>
+<p class="article-meta">Published 23 December 2026 · Deploying and managing templates · 2 min read</p>
+<div class="article-body">
+<p><strong>winget</strong>, the Windows Package Manager, installs software from the command line. It is useful for administrators and, if left open, for users who install anything they like. Its policies come from the template <code>DesktopAppInstaller.admx</code> and are shown under <strong>Computer Configuration → Administrative Templates → Windows Components → Desktop App Installer</strong>.</p>
+<p>All of them are computer policies and write to one key:</p>
+<pre><code>HKLM\Software\Policies\Microsoft\Windows\AppInstaller</code></pre>
+<h2 id="the-policies">The policies</h2>
+<table class="data-table"><thead><tr><th>Policy</th><th>Value name</th><th>What it controls</th></tr></thead><tbody><tr><td><a href="../policies/windows-package-manager/EnableAppInstaller.html">Enable App Installer</a></td><td><code>EnableAppInstaller</code></td><td>The master switch. Disabled stops winget from working.</td></tr><tr><td><a href="../policies/windows-package-manager/EnableSettings.html">Enable App Installer Settings</a></td><td><code>EnableSettings</code></td><td>Whether users may change winget settings</td></tr><tr><td><a href="../policies/windows-package-manager/EnableExperimentalFeatures.html">Enable Experimental Features</a></td><td><code>EnableExperimentalFeatures</code></td><td>Experimental features</td></tr><tr><td><a href="../policies/windows-package-manager/EnableHashOverride.html">Enable Hash Override</a></td><td><code>EnableHashOverride</code></td><td>Whether a user can install a package whose hash does not match</td></tr><tr><td><a href="../policies/windows-package-manager/EnableLocalManifestFiles.html">Enable Local Manifest Files</a></td><td><code>EnableLocalManifestFiles</code></td><td>Installing from a local manifest file</td></tr><tr><td><a href="../policies/windows-package-manager/EnableDefaultSource.html">Enable Default Source</a></td><td><code>EnableDefaultSource</code></td><td>The default community repository</td></tr><tr><td><a href="../policies/windows-package-manager/EnableMicrosoftStoreSource.html">Enable Microsoft Store Source</a></td><td><code>EnableMicrosoftStoreSource</code></td><td>The Microsoft Store source</td></tr><tr><td><a href="../policies/windows-package-manager/EnableAdditionalSources.html">Enable Additional Sources</a></td><td><code>EnableAdditionalSources</code></td><td>Extra sources that you define</td></tr><tr><td><a href="../policies/windows-package-manager/EnableAllowedSources.html">Enable Allowed Sources</a></td><td><code>EnableAllowedSources</code></td><td>A list of the only sources users may add</td></tr><tr><td><a href="../policies/windows-package-manager/SourceAutoUpdateIntervalInMinutes.html">Source auto update interval</a></td><td><code>SourceAutoUpdateIntervalInMinutes</code></td><td>How often sources refresh</td></tr></tbody></table>
+<p>Most are on/off policies with the values <code>1</code> (enabled) and <code>0</code> (disabled).</p>
+<h2 id="typical-hardening">Typical hardening</h2>
+<ol><li><strong>Disable the community source</strong> (<code>EnableDefaultSource</code> = 0) so users cannot install anything from the public repository.</li><li><strong>Disable hash override</strong> (<code>EnableHashOverride</code> = 0), so a package that fails the integrity check cannot be forced.</li><li><strong>Disable local manifest files</strong> (<code>EnableLocalManifestFiles</code> = 0), unless packagers need them.</li><li><strong>Define your own source</strong> with <em>Enable Additional Sources</em> and limit what can be added with <em>Enable Allowed Sources</em>. This gives you an internal, approved catalogue.</li><li>If winget is not needed at all, set <code>EnableAppInstaller</code> to 0.</li></ol>
+<h2 id="steps">Steps</h2>
+<ol><li>Install the template, which is included with the winget project (look in its releases). See <a href="../kb/set-up-the-central-store.html">Set up the Central Store</a>.</li><li>Open the policies above in the Group Policy editor and set them.</li><li>Run <code>gpupdate /force</code>.</li></ol>
+<h2 id="verify">Verify</h2>
+<p>Run <code>winget --info</code> or <code>winget source list</code> on a test computer: sources you disabled are gone, and blocked actions give an error that they are disabled by Group Policy. For registry checks see <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files: the local folder and the central store</a><div class="snip">The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates y…</div></li><li><a href="update-admx-templates-safely.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="create-and-link-a-gpo-in-gpmc.html">How to create and link a GPO in the Group Policy Management Console</a><div class="snip">Step by step: install the console, create a GPO, set a policy, link it to an OU, limit its scope and test it, with tips on naming and what…</div></li><li><a href="group-policy-powershell-cmdlets.html">Group Policy PowerShell cmdlets: a practical cheat sheet</a><div class="snip">The GroupPolicy PowerShell module in practice: list, create, link, back up and report on GPOs, set a registry-based policy, and refresh rem…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

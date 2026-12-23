@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Block the Registry Editor with Group Policy (DisableRegistryTools) | ADMX Guide</title>
+<meta name="description" content="Prevent users from running regedit with the Prevent access to registry editing tools policy. The DisableRegistryTools value and its limits.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/block-registry-editing-tools-with-group-policy.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Block the Registry Editor with Group Policy (DisableRegistryTools) | ADMX Guide">
+<meta property="og:description" content="Prevent users from running regedit with the Prevent access to registry editing tools policy. The DisableRegistryTools value and its limits.">
+<meta property="og:url" content="https://admxguide.com/kb/block-registry-editing-tools-with-group-policy.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Block the Registry Editor with Group Policy (DisableRegistryTools) | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Block the Registry Editor with Group Policy (DisableRegistryTools) | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Block the Registry Editor with Group Policy (DisableRegistryTools)", "description": "Prevent users from running regedit with the Prevent access to registry editing tools policy. The DisableRegistryTools value and its limits.", "url": "https://admxguide.com/kb/block-registry-editing-tools-with-group-policy.html", "mainEntityOfPage": "https://admxguide.com/kb/block-registry-editing-tools-with-group-policy.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Block the Registry Editor with Group Policy (DisableRegistryTools)", "item": "https://admxguide.com/kb/block-registry-editing-tools-with-group-policy.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Block the Registry Editor with Group Policy (DisableRegistryTools)</h1>
+<p class="article-meta">Published 23 December 2026 · How-to guides · 2 min read</p>
+<div class="article-body">
+<p>Users with standard accounts cannot change most of the registry anyway, but you may prefer that they cannot open the <strong>Registry Editor</strong> (<code>regedit.exe</code>) at all. A user policy turns it off.</p>
+<h2 id="the-policy">The policy</h2>
+<p><strong>User Configuration → Administrative Templates → System → Prevent access to registry editing tools</strong></p>
+<table class="data-table"><thead><tr><th>Setting</th><th>Result</th></tr></thead><tbody><tr><td><strong>Enabled</strong></td><td><code>regedit.exe</code> does not start: the user sees a message that registry editing has been disabled by the administrator</td></tr><tr><td>Disabled or Not configured</td><td>Normal access</td></tr></tbody></table>
+<p>When you enable it, you also choose <strong>Disable regedit from running silently?</strong></p>
+<table class="data-table"><thead><tr><th>Choice</th><th>Meaning</th></tr></thead><tbody><tr><td><strong>No</strong></td><td>Users cannot open the editor, but they <strong>can</strong> import <code>.reg</code> files silently (double-click a <code>.reg</code> file)</td></tr><tr><td><strong>Yes</strong></td><td>Also blocks silent import of <code>.reg</code> files</td></tr></tbody></table>
+<h2 id="the-registry-result">The registry result</h2>
+<pre><code>HKCU\Software\Microsoft\Windows\CurrentVersion\Policies\System
+    DisableRegistryTools = 1  (DWORD)    (editor blocked; silent .reg import allowed)
+    DisableRegistryTools = 2  (DWORD)    (also blocks silent .reg import)</code></pre>
+<p>Because it is a user policy, set it on a GPO that targets <strong>users</strong>, and it applies after the next sign-in.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Create the GPO, link it to the OU with the users, and enable the policy.</li><li>Choose whether to block silent import.</li><li>Sign in as a test user, run <code>gpupdate /force</code>, and try <code>regedit</code>.</li></ol>
+<h2 id="limits">Limits</h2>
+<ul><li><strong>It is not a security barrier.</strong> Users can still change the registry in other ways: PowerShell, <code>reg.exe</code>, scripts or installers. Block those separately where needed, and give users standard accounts.</li><li><strong>Administrators</strong> who control the policy can switch it off. Exclude IT staff with security filtering or an OU: <a href="../kb/gpo-scope-security-filtering-wmi.html">Scoping a GPO</a>.</li><li><strong>It prevents you, too, if the policy hits your own account.</strong> Keep an administrator account that is exempt, and test before you link to many users.</li><li><strong>It blocks only the Microsoft tool</strong>, not third-party registry editors. Application control is the right tool for that.</li></ul>
+<h2 id="related">Related</h2>
+<ul><li><a href="../kb/disable-command-prompt-with-group-policy.html">Disable the Command Prompt</a></li><li><a href="../kb/hide-control-panel-and-settings-with-group-policy.html">Restrict access to Control Panel and Settings</a></li><li>To see which registry value a policy writes, use <a href="../kb/find-the-registry-key-behind-a-policy.html">Find the registry key behind a policy</a>.</li></ul>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

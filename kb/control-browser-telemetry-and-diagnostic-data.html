@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Control browser telemetry and diagnostic data in Edge and Chrome | ADMX Guide</title>
+<meta name="description" content="Limit usage statistics and diagnostic data sent by Edge and Chrome with MetricsReportingEnabled and DiagnosticData, with registry values.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/control-browser-telemetry-and-diagnostic-data.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Control browser telemetry and diagnostic data in Edge and Chrome | ADMX Guide">
+<meta property="og:description" content="Limit usage statistics and diagnostic data sent by Edge and Chrome with MetricsReportingEnabled and DiagnosticData, with registry values.">
+<meta property="og:url" content="https://admxguide.com/kb/control-browser-telemetry-and-diagnostic-data.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Control browser telemetry and diagnostic data in Edge and Chrome | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Control browser telemetry and diagnostic data in Edge and Chrome | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Control browser telemetry and diagnostic data in Edge and Chrome", "description": "Limit usage statistics and diagnostic data sent by Edge and Chrome with MetricsReportingEnabled and DiagnosticData, with registry values.", "url": "https://admxguide.com/kb/control-browser-telemetry-and-diagnostic-data.html", "mainEntityOfPage": "https://admxguide.com/kb/control-browser-telemetry-and-diagnostic-data.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Control browser telemetry and diagnostic data in Edge and Chrome", "item": "https://admxguide.com/kb/control-browser-telemetry-and-diagnostic-data.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Control browser telemetry and diagnostic data in Edge and Chrome</h1>
+<p class="article-meta">Published 23 December 2026 · How-to guides · 2 min read</p>
+<div class="article-body">
+<p>Browsers send usage statistics and crash reports to their makers by default. Privacy rules or company policy may require limiting this. The relevant policies are <a href="../policies/edge/MetricsReportingEnabled.html">MetricsReportingEnabled</a> (in <a href="../policies/edge/MetricsReportingEnabled.html">Edge</a> and <a href="../policies/google-chrome/MetricsReportingEnabled.html">Chrome</a>) and, for Edge only, <a href="../policies/edge/DiagnosticData.html">DiagnosticData</a>.</p>
+<h2 id="metricsreportingenabled">MetricsReportingEnabled</h2>
+<table class="data-table"><thead><tr><th>Setting</th><th>Result</th></tr></thead><tbody><tr><td>Enabled</td><td>The browser may send usage and crash data</td></tr><tr><td><strong>Disabled</strong></td><td>Usage and crash reporting is turned off, and the user cannot enable it</td></tr><tr><td>Not configured</td><td>The user decides, often during first run</td></tr></tbody></table>
+<p>Registry value:</p>
+<pre><code>HKLM\SOFTWARE\Policies\Microsoft\Edge   MetricsReportingEnabled = 0  (DWORD)
+HKLM\SOFTWARE\Policies\Google\Chrome    MetricsReportingEnabled = 0  (DWORD)</code></pre>
+<h2 id="diagnosticdata-edge">DiagnosticData (Edge)</h2>
+<p>Edge has a separate policy that sets the <strong>level</strong> of required and optional diagnostic data. It supersedes older Edge policies for this purpose and uses a numeric value. The exact value-to-level mapping is on the policy page. Read it before you set it, because the values do not all mean what their order suggests.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Group Policy editor → <strong>Computer Configuration → Administrative Templates → Microsoft Edge</strong> (or <strong>Google → Google Chrome</strong>).</li><li>Open <em>Enable reporting of usage and crash-related data</em> and set it to <strong>Disabled</strong>.</li><li>In Edge, also set the diagnostic data level policy.</li><li>Run <code>gpupdate /force</code> and restart the browser.</li></ol>
+<h2 id="what-these-policies-do-not-cover">What these policies do not cover</h2>
+<ul><li><strong>Safe browsing and SmartScreen</strong> requests are separate. They send URLs or file hashes to check them. Disabling them lowers protection.</li><li><strong>Sync</strong> sends data to the account provider: <a href="../kb/disable-browser-sync-with-group-policy.html">Disable browser sync</a>.</li><li><strong>Search suggestions</strong> send keystrokes to the search provider. Both browsers have policies for that.</li><li><strong>The operating system&#x27;s own telemetry</strong> is configured separately in Windows.</li></ul>
+<h2 id="verify">Verify</h2>
+<p><code>edge://policy</code> or <code>chrome://policy</code> shows the policies. In Chrome, <code>chrome://settings</code> shows <em>Help improve Chrome&#x27;s features and performance</em> switched off and managed. For checks that the value reached the computer, see <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</p>
+<p>Other privacy-oriented controls: <a href="../kb/control-browser-sign-in-with-group-policy.html">Control browser sign-in</a> and <a href="../kb/manage-cookies-with-group-policy.html">Manage cookies</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>
