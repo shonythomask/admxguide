@@ -3153,8 +3153,20 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/admx-categories-and-parentcategory.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/admx-class-machine-user-both.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/admx-element-types-and-registry-types.html</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/admx-supportedon-explained.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://admxguide.com/kb/admx-vs-adml-whats-the-difference.html</loc>
@@ -3177,6 +3189,10 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/block-office-macros-from-the-internet.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/check-a-policy-reached-a-computer.html</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
@@ -3185,8 +3201,28 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/compare-two-versions-of-admx-templates.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/convert-adm-to-admx.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/create-a-custom-admx-file.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/create-and-link-a-gpo-in-gpmc.html</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/disable-inprivate-and-incognito-mode.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/disable-the-browser-password-manager.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://admxguide.com/kb/enabled-and-disabled-values-in-admx.html</loc>
@@ -3195,6 +3231,10 @@
   <url>
     <loc>https://admxguide.com/kb/find-the-registry-key-behind-a-policy.html</loc>
     <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/force-install-browser-extensions-with-group-policy.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://admxguide.com/kb/gpo-scope-security-filtering-wmi.html</loc>
@@ -3225,7 +3265,31 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/group-policy-vs-intune-for-admx-policies.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/how-to-open-and-read-an-admx-file.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/import-custom-admx-into-intune.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/index.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/install-google-chrome-admx-templates.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/install-microsoft-365-apps-admx-templates.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/install-microsoft-edge-admx-templates.html</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
@@ -3245,6 +3309,10 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/policy-keys-and-tattooing.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/set-home-page-and-new-tab-page.html</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
@@ -3257,12 +3325,20 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://admxguide.com/kb/validate-an-admx-file.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://admxguide.com/kb/where-group-policy-stores-settings.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://admxguide.com/kb/where-windows-looks-for-admx-files.html</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://admxguide.com/kb/which-admx-templates-version-do-i-need.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://admxguide.com/policies/brave/AIModeSettings.html</loc>

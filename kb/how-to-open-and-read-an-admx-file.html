@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to open and read an ADMX file | ADMX Guide</title>
+<meta name="description" content="An ADMX file is plain XML. Open it in a text editor, find the policy you need and read its registry key, value name and allowed values.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/how-to-open-and-read-an-admx-file.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="How to open and read an ADMX file | ADMX Guide">
+<meta property="og:description" content="An ADMX file is plain XML. Open it in a text editor, find the policy you need and read its registry key, value name and allowed values.">
+<meta property="og:url" content="https://admxguide.com/kb/how-to-open-and-read-an-admx-file.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to open and read an ADMX file | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="How to open and read an ADMX file | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How to open and read an ADMX file", "description": "An ADMX file is plain XML. Open it in a text editor, find the policy you need and read its registry key, value name and allowed values.", "url": "https://admxguide.com/kb/how-to-open-and-read-an-admx-file.html", "mainEntityOfPage": "https://admxguide.com/kb/how-to-open-and-read-an-admx-file.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "How to open and read an ADMX file", "item": "https://admxguide.com/kb/how-to-open-and-read-an-admx-file.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>How to open and read an ADMX file</h1>
+<p class="article-meta">Published 23 December 2026 · Understanding ADMX and ADML files · 2 min read</p>
+<div class="article-body">
+<p>An <strong>ADMX file</strong> is an ordinary XML text file, so you do not need a special program to open it. Any text editor works. A code editor such as Visual Studio Code or Notepad++ is easier to read because it colours the XML and lets you fold sections. Double-clicking a <code>.admx</code> file in Windows usually does nothing useful, because no application is registered for it. Use <strong>Open with</strong> and pick an editor.</p>
+<h2 id="three-ways-to-look-at-a-template">Three ways to look at a template</h2>
+<ol><li><strong>In a text editor.</strong> You see everything: every policy, its registry key and value, and its allowed values. This is the best way to answer &quot;what does this policy actually write?&quot;</li><li><strong>In the Group Policy editor.</strong> After the file is copied to the right place (see <a href="../kb/where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files</a>), the policy appears as a normal setting with readable text. You see the <em>words</em> but not the registry details unless you read the description.</li><li><strong>On a reference site such as this one.</strong> The page for each policy shows the registry key, value name and type in a table, so you never have to read the XML yourself.</li></ol>
+<h2 id="what-to-look-for-in-the-xml">What to look for in the XML</h2>
+<p>Policies are in the <code>&lt;policies&gt;</code> section. A real policy looks like this:</p>
+<pre><code>&lt;policy name=&quot;ShowHomeButton&quot; class=&quot;Both&quot;
+        displayName=&quot;$(string.ShowHomeButton)&quot;
+        explainText=&quot;$(string.ShowHomeButton_Explain)&quot;
+        key=&quot;Software\Policies\Microsoft\Edge&quot; valueName=&quot;ShowHomeButton&quot;&gt;
+  &lt;parentCategory ref=&quot;Microsoft_Edge&quot; /&gt;
+  &lt;supportedOn ref=&quot;SUPPORTED_WIN7_V90&quot; /&gt;
+  &lt;enabledValue&gt;&lt;decimal value=&quot;1&quot; /&gt;&lt;/enabledValue&gt;
+  &lt;disabledValue&gt;&lt;decimal value=&quot;0&quot; /&gt;&lt;/disabledValue&gt;
+&lt;/policy&gt;</code></pre>
+<ul><li><code>name</code> is the internal name of the policy.</li><li><code>key</code> and <code>valueName</code> are the <strong>registry location</strong> the policy writes.</li><li><code>enabledValue</code> and <code>disabledValue</code> are what is written for <em>Enabled</em> and <em>Disabled</em>.</li><li><code>class</code> says whether it is a computer policy, a user policy or both.</li><li><code>displayName=&quot;$(string.ShowHomeButton)&quot;</code> is a pointer to text in the ADML file. The actual wording is not in the ADMX file.</li></ul>
+<p>The full structure is explained in <a href="../kb/anatomy-of-an-admx-file.html">Anatomy of an ADMX file</a>.</p>
+<h2 id="reading-the-text">Reading the text</h2>
+<p>To read the name and description in your language, open the matching ADML file, which sits in a language folder next to the ADMX file, and search for the string <code>id</code> from the pointer. See <a href="../kb/admx-vs-adml-whats-the-difference.html">ADMX vs ADML</a>.</p>
+<h2 id="tips">Tips</h2>
+<ul><li><strong>Search, do not scroll.</strong> Large templates such as Microsoft Edge&#x27;s contain hundreds of policies. Search for the policy name or the registry value name.</li><li><strong>Do not edit it to change a setting.</strong> The ADMX file only describes what <em>can</em> be configured. Settings are chosen in a GPO. Editing a vendor&#x27;s file means your changes are lost with the next update and can break the editor.</li><li><strong>Keep a copy before experimenting</strong>, and never experiment in the Central Store of a production domain.</li><li><strong>Encoding.</strong> Vendor files are often saved as UTF-8 with a byte order mark, and some older ones as UTF-16. A decent editor handles both. A file that looks like garbage is usually a wrong encoding.</li></ul>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="anatomy-of-an-admx-file.html">Anatomy of an ADMX file: namespaces, categories, policies and elements</a><div class="snip">A guided tour of a real ADMX policy definition, line by line: what each attribute and element means and where its registry value comes from.</div></li><li><a href="admx-vs-adml-whats-the-difference.html">ADMX vs ADML: what is the difference?</a><div class="snip">ADMX files hold a policy&#x27;s logic, ADML files hold its text. What each one does, why they come in pairs and where to put them.</div></li><li><a href="anatomy-of-an-adml-file.html">Anatomy of an ADML file: strings, presentations and language folders</a><div class="snip">How the language file that goes with an ADMX file is built: the string table, the presentation table and how the two files refer to each ot…</div></li><li><a href="admx-element-types-and-registry-types.html">ADMX element types and the registry types they write</a><div class="snip">A reference to the input types an ADMX policy can offer (text, number, drop-down, list, multi-line text, checkbox) and which registry type…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

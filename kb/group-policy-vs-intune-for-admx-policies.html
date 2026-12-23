@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Group Policy vs Intune for ADMX policies | ADMX Guide</title>
+<meta name="description" content="How ADMX-based settings are delivered by Group Policy and by Microsoft Intune, and what changes when you move from one to the other.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/group-policy-vs-intune-for-admx-policies.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Group Policy vs Intune for ADMX policies | ADMX Guide">
+<meta property="og:description" content="How ADMX-based settings are delivered by Group Policy and by Microsoft Intune, and what changes when you move from one to the other.">
+<meta property="og:url" content="https://admxguide.com/kb/group-policy-vs-intune-for-admx-policies.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Group Policy vs Intune for ADMX policies | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Group Policy vs Intune for ADMX policies | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Group Policy vs Intune for ADMX policies", "description": "How ADMX-based settings are delivered by Group Policy and by Microsoft Intune, and what changes when you move from one to the other.", "url": "https://admxguide.com/kb/group-policy-vs-intune-for-admx-policies.html", "mainEntityOfPage": "https://admxguide.com/kb/group-policy-vs-intune-for-admx-policies.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Group Policy vs Intune for ADMX policies", "item": "https://admxguide.com/kb/group-policy-vs-intune-for-admx-policies.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Group Policy vs Intune for ADMX policies</h1>
+<p class="article-meta">Published 23 December 2026 · Deploying and managing templates · 2 min read</p>
+<div class="article-body">
+<p>The same ADMX settings can be delivered in two different ways. <strong>Group Policy</strong> reads them from templates on a domain controller or administrator PC and sends them to domain-joined computers. <strong>Microsoft Intune</strong> sends them over the cloud to enrolled devices. The registry value that ends up on the device is the same, but nearly everything around it differs.</p>
+<h2 id="side-by-side">Side by side</h2>
+<table class="data-table"><thead><tr><th></th><th>Group Policy</th><th>Intune</th></tr></thead><tbody><tr><td>Needs</td><td>Active Directory domain</td><td>Enrolment in Intune (Entra joined, hybrid or registered)</td></tr><tr><td>Where templates live</td><td><code>PolicyDefinitions</code> folder or the Central Store</td><td>Built into the service, or imported with ADMX ingestion</td></tr><tr><td>How you choose settings</td><td>Group Policy editor</td><td>Settings catalog, Administrative Templates profile, or custom OMA-URI</td></tr><tr><td>Targeting</td><td>OUs, security filtering, WMI filters</td><td>Groups, filters, assignment rules</td></tr><tr><td>Refresh</td><td>About every 90 to 120 minutes on a computer, and at start-up and sign-in</td><td>When the device syncs with the service</td></tr><tr><td>Precedence</td><td>Local, site, domain, OU order, with <em>enforced</em> and <em>block inheritance</em></td><td>No single hierarchy, so conflicts must be avoided or are reported</td></tr></tbody></table>
+<p>See <a href="../kb/group-policy-processing-order.html">Group Policy processing order</a> and <a href="../kb/group-policy-refresh-interval.html">Group Policy refresh interval</a> for the details on the Group Policy side.</p>
+<h2 id="what-does-not-change">What does not change</h2>
+<ul><li>The <strong>registry key and value</strong> behind a policy. A browser policy such as <code>ShowHomeButton</code> is written under <code>Software\Policies\Microsoft\Edge</code> either way, which is why a policy page on this site is useful for both.</li><li>Whether a setting is for the <strong>computer</strong> or the <strong>user</strong>.</li><li>The meaning of <em>Enabled</em>, <em>Disabled</em> and <em>Not configured</em>. See <a href="../faq.html#what-do-enabled-disabled-and-not-configured-mean">What do Enabled, Disabled and Not configured mean?</a></li></ul>
+<h2 id="what-changes-when-you-move-to-intune">What changes when you move to Intune</h2>
+<ul><li><strong>Different tooling.</strong> Group Policy Results and <code>gpresult</code> do not describe Intune policies. You check the device through the Intune portal and the registry. See <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</li><li><strong>Not every Group Policy setting exists in Intune.</strong> Microsoft provides an analysis tool in the Intune admin center (Group Policy analytics) that reads exported GPOs and reports which settings have an equivalent.</li><li><strong>Third-party templates need ingestion.</strong> See <a href="../kb/import-custom-admx-into-intune.html">Import a custom ADMX file into Intune</a>.</li><li><strong>Avoid configuring the same setting in both places.</strong> A hybrid-joined device can receive the same policy from a GPO and from Intune, and the result depends on settings that control which one wins. Pick one source per setting.</li></ul>
+<h2 id="a-practical-way-to-migrate">A practical way to migrate</h2>
+<ol><li>List the settings your GPOs configure, and identify those that matter.</li><li>Find each in the Intune Settings catalog. For those that are missing, ingest the ADMX file.</li><li>Pilot with a small group and compare the registry values with those a GPO produced.</li><li>Remove the setting from the GPO only after the device reports the new source.</li></ol>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files: the local folder and the central store</a><div class="snip">The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates y…</div></li><li><a href="update-admx-templates-safely.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="create-and-link-a-gpo-in-gpmc.html">How to create and link a GPO in the Group Policy Management Console</a><div class="snip">Step by step: install the console, create a GPO, set a policy, link it to an OU, limit its scope and test it, with tips on naming and what…</div></li><li><a href="group-policy-powershell-cmdlets.html">Group Policy PowerShell cmdlets: a practical cheat sheet</a><div class="snip">The GroupPolicy PowerShell module in practice: list, create, link, back up and report on GPOs, set a registry-based policy, and refresh rem…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

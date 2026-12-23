@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The ADMX class attribute: Machine, User and Both | ADMX Guide</title>
+<meta name="description" content="Every ADMX policy has a class that decides whether it appears under Computer Configuration, User Configuration or both, and which registry hive it uses.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/admx-class-machine-user-both.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="The ADMX class attribute: Machine, User and Both | ADMX Guide">
+<meta property="og:description" content="Every ADMX policy has a class that decides whether it appears under Computer Configuration, User Configuration or both, and which registry hive it uses.">
+<meta property="og:url" content="https://admxguide.com/kb/admx-class-machine-user-both.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The ADMX class attribute: Machine, User and Both | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="The ADMX class attribute: Machine, User and Both | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "The ADMX class attribute: Machine, User and Both", "description": "Every ADMX policy has a class that decides whether it appears under Computer Configuration, User Configuration or both, and which registry hive it uses.", "url": "https://admxguide.com/kb/admx-class-machine-user-both.html", "mainEntityOfPage": "https://admxguide.com/kb/admx-class-machine-user-both.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "The ADMX class attribute: Machine, User and Both", "item": "https://admxguide.com/kb/admx-class-machine-user-both.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>The ADMX class attribute: Machine, User and Both</h1>
+<p class="article-meta">Published 23 December 2026 · Understanding ADMX and ADML files · 2 min read</p>
+<div class="article-body">
+<p>Each policy in an ADMX file carries a <code>class</code> attribute. It decides <strong>where the policy appears in the editor</strong> and <strong>which part of the registry it writes</strong>.</p>
+<table class="data-table"><thead><tr><th><code>class</code></th><th>Appears under</th><th>Registry hive</th></tr></thead><tbody><tr><td><code>Machine</code></td><td>Computer Configuration</td><td><code>HKEY_LOCAL_MACHINE</code> (HKLM)</td></tr><tr><td><code>User</code></td><td>User Configuration</td><td><code>HKEY_CURRENT_USER</code> (HKCU)</td></tr><tr><td><code>Both</code></td><td>Both</td><td>HKLM when set under Computer Configuration, HKCU when set under User Configuration</td></tr></tbody></table>
+<h2 id="machine-and-user">Machine and User</h2>
+<p>A machine policy applies to the computer, whoever signs in, and is processed at start-up and during the periodic refresh. A user policy follows the user and is processed at sign-in and during the refresh. See <a href="../faq.html#what-is-the-difference-between-computer-and-user-policies">What is the difference between Computer and User policies?</a> and <a href="../kb/group-policy-processing-order.html">Group Policy processing order</a>.</p>
+<h2 id="both">Both</h2>
+<p>With <code>class=&quot;Both&quot;</code> the vendor writes the policy once and the editor shows it in both places. Many browser policies work this way. The registry key and value name are the same, only the hive differs:</p>
+<pre><code>HKLM\Software\Policies\Microsoft\Edge\ShowHomeButton   (Computer Configuration)
+HKCU\Software\Policies\Microsoft\Edge\ShowHomeButton   (User Configuration)</code></pre>
+<p>The program usually reads both, and if both are set the <strong>machine value takes priority</strong>. How a vendor combines them is defined by the application, not the template. Check the vendor&#x27;s documentation.</p>
+<h2 id="why-this-matters-in-practice">Why this matters in practice</h2>
+<ul><li><strong>A setting in the wrong node does nothing.</strong> If a policy is <code>User</code> class and you set it under Computer Configuration, it is not even shown there. Use the other node.</li><li><strong>Loopback processing.</strong> It lets user policies apply based on the computer, which matters when a user policy must apply on a kiosk or terminal server. See <a href="../kb/loopback-processing.html">Loopback processing</a>.</li><li><strong>Troubleshooting.</strong> The hive tells you where to look in the registry. See <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</li><li><strong>Policy pages here</strong> show the class, so you know where to configure it. See <a href="../kb/find-the-registry-key-behind-a-policy.html">Find the registry key behind a policy</a>.</li></ul>
+<h2 id="in-the-xml">In the XML</h2>
+<pre><code>&lt;policy name=&quot;ShowHomeButton&quot; class=&quot;Both&quot; ... /&gt;</code></pre>
+<p>If you write your own template, choose the class to match how the application reads the value. See <a href="../kb/create-a-custom-admx-file.html">Create a custom ADMX file</a>.</p>
+<h2 id="related">Related</h2>
+<ul><li><a href="../kb/admx-categories-and-parentcategory.html">ADMX categories and parentCategory</a>: how the policy tree you browse is built.</li><li><a href="../kb/admx-supportedon-explained.html">ADMX supportedOn explained</a>: the <em>Supported on</em> line of a policy.</li><li><a href="../kb/anatomy-of-an-admx-file.html">Anatomy of an ADMX file</a>: the whole file structure in one place.</li></ul>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="anatomy-of-an-admx-file.html">Anatomy of an ADMX file: namespaces, categories, policies and elements</a><div class="snip">A guided tour of a real ADMX policy definition, line by line: what each attribute and element means and where its registry value comes from.</div></li><li><a href="admx-vs-adml-whats-the-difference.html">ADMX vs ADML: what is the difference?</a><div class="snip">ADMX files hold a policy&#x27;s logic, ADML files hold its text. What each one does, why they come in pairs and where to put them.</div></li><li><a href="anatomy-of-an-adml-file.html">Anatomy of an ADML file: strings, presentations and language folders</a><div class="snip">How the language file that goes with an ADMX file is built: the string table, the presentation table and how the two files refer to each ot…</div></li><li><a href="admx-element-types-and-registry-types.html">ADMX element types and the registry types they write</a><div class="snip">A reference to the input types an ADMX policy can offer (text, number, drop-down, list, multi-line text, checkbox) and which registry type…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

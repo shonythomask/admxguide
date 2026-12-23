@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compare two versions of ADMX templates: find new and removed policies | ADMX Guide</title>
+<meta name="description" content="List the policies added or removed between two template releases with a short PowerShell script, before you update the Central Store.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/compare-two-versions-of-admx-templates.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Compare two versions of ADMX templates: find new and removed policies | ADMX Guide">
+<meta property="og:description" content="List the policies added or removed between two template releases with a short PowerShell script, before you update the Central Store.">
+<meta property="og:url" content="https://admxguide.com/kb/compare-two-versions-of-admx-templates.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Compare two versions of ADMX templates: find new and removed policies | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Compare two versions of ADMX templates: find new and removed policies | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Compare two versions of ADMX templates: find new and removed policies", "description": "List the policies added or removed between two template releases with a short PowerShell script, before you update the Central Store.", "url": "https://admxguide.com/kb/compare-two-versions-of-admx-templates.html", "mainEntityOfPage": "https://admxguide.com/kb/compare-two-versions-of-admx-templates.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Compare two versions of ADMX templates: find new and removed policies", "item": "https://admxguide.com/kb/compare-two-versions-of-admx-templates.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Compare two versions of ADMX templates: find new and removed policies</h1>
+<p class="article-meta">Published 23 December 2026 · Deploying and managing templates · 2 min read</p>
+<div class="article-body">
+<p>Before you replace the templates in your Central Store, it helps to know what is different. Vendors seldom publish a full change list, and new releases can add dozens of policies and retire others. A comparison of the two ADMX files tells you exactly what changed.</p>
+<h2 id="the-idea">The idea</h2>
+<p>Every policy has a unique <code>name</code> in its ADMX file. Collect the names from the old and new file, and compare the two lists.</p>
+<h2 id="powershell">PowerShell</h2>
+<pre><code>$old = Select-String -Path .\old\msedge.admx -Pattern &#x27;&lt;policy name=&quot;([^&quot;]+)&quot;&#x27; |
+       ForEach-Object { $_.Matches[0].Groups[1].Value } | Sort-Object -Unique
+$new = Select-String -Path .\new\msedge.admx -Pattern &#x27;&lt;policy name=&quot;([^&quot;]+)&quot;&#x27; |
+       ForEach-Object { $_.Matches[0].Groups[1].Value } | Sort-Object -Unique
+
+&quot;Added:&quot;;   $new | Where-Object { $_ -notin $old }
+&quot;Removed:&quot;; $old | Where-Object { $_ -notin $new }</code></pre>
+<p>Put each release in its own folder (<code>old</code>, <code>new</code>) and compare file by file. Change <code>msedge.admx</code> to the file you care about. This works because the attribute is written the same way in every template, but a vendor could format it differently. If you see no results at all, open the file and check.</p>
+<h2 id="what-the-result-means">What the result means</h2>
+<ul><li><strong>Added</strong> policies are new in the newer release. Look them up and see whether they are useful. Policy pages on this site show their details.</li><li><strong>Removed</strong> policies are gone from the template. The application may still read the registry value, or it may have been removed. Check your GPOs for settings that used them and look for a replacement. See <a href="../kb/audit-obsolete-and-deprecated-browser-policies.html">Audit obsolete and deprecated browser policies</a>.</li><li><strong>Renamed</strong> policies look like one removal and one addition. A vendor renaming a policy or its ADMX file produces exactly that pattern.</li></ul>
+<h2 id="changed-policies">Changed policies</h2>
+<p>To see changes in an existing policy (a new allowed value, a different key), compare the whole <code>&lt;policy&gt;</code> block, not only the name. A text diff tool such as the one in Visual Studio Code or WinMerge handles that well. Expect many differences that are only description text, which is in the ADML file.</p>
+<h2 id="before-you-update">Before you update</h2>
+<ol><li>Run the comparison for each product you manage.</li><li>Check your existing GPOs against the <em>Removed</em> list.</li><li>Back up the Central Store and update ADMX and ADML together. See <a href="../kb/update-admx-templates-safely.html">Update ADMX templates safely</a>.</li><li>Read <a href="../kb/which-admx-templates-version-do-i-need.html">Which ADMX templates version do I need?</a> for the general approach to versions.</li></ol>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files: the local folder and the central store</a><div class="snip">The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates y…</div></li><li><a href="update-admx-templates-safely.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="create-and-link-a-gpo-in-gpmc.html">How to create and link a GPO in the Group Policy Management Console</a><div class="snip">Step by step: install the console, create a GPO, set a policy, link it to an OU, limit its scope and test it, with tips on naming and what…</div></li><li><a href="group-policy-powershell-cmdlets.html">Group Policy PowerShell cmdlets: a practical cheat sheet</a><div class="snip">The GroupPolicy PowerShell module in practice: list, create, link, back up and report on GPOs, set a registry-based policy, and refresh rem…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

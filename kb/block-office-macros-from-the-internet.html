@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Block Office macros in files from the internet with Group Policy | ADMX Guide</title>
+<meta name="description" content="Use the Office ADMX template to stop macros from running in Word, Excel, PowerPoint and other files downloaded from the internet. Registry value included.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/block-office-macros-from-the-internet.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Block Office macros in files from the internet with Group Policy | ADMX Guide">
+<meta property="og:description" content="Use the Office ADMX template to stop macros from running in Word, Excel, PowerPoint and other files downloaded from the internet. Registry value included.">
+<meta property="og:url" content="https://admxguide.com/kb/block-office-macros-from-the-internet.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Block Office macros in files from the internet with Group Policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Block Office macros in files from the internet with Group Policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Block Office macros in files from the internet with Group Policy", "description": "Use the Office ADMX template to stop macros from running in Word, Excel, PowerPoint and other files downloaded from the internet. Registry value included.", "url": "https://admxguide.com/kb/block-office-macros-from-the-internet.html", "mainEntityOfPage": "https://admxguide.com/kb/block-office-macros-from-the-internet.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Block Office macros in files from the internet with Group Policy", "item": "https://admxguide.com/kb/block-office-macros-from-the-internet.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Block Office macros in files from the internet with Group Policy</h1>
+<p class="article-meta">Published 23 December 2026 · How-to guides · 2 min read</p>
+<div class="article-body">
+<p>Macros in documents that arrive by email or download are a classic way to deliver malware. Microsoft Office marks files that came from the internet with <strong>Mark of the Web</strong> (MOTW). A policy can tell each Office application to <strong>block macros</strong> in such files, and the user then cannot simply click <em>Enable content</em>.</p>
+<h2 id="the-policy">The policy</h2>
+<p>In each application, the setting is called <strong>Block macros from running in Office files from the Internet</strong>. It is a <em>user</em> policy, and the template sits in the Office ADMX files. To install them, see <a href="../kb/install-microsoft-365-apps-admx-templates.html">Install the Microsoft 365 Apps ADMX templates</a>.</p>
+<p>Find it under, for example:</p>
+<p><strong>User Configuration → Administrative Templates → Microsoft Excel 2016 → Excel Options → Security → Trust Center</strong></p>
+<p>The same policy exists for Word, PowerPoint, Access, Visio and Project, each in its own application&#x27;s Trust Center folder. Enable it for every application you use.</p>
+<h2 id="registry-value">Registry value</h2>
+<p>The policy writes a value under the application&#x27;s Security key. For Excel, for example:</p>
+<pre><code>HKCU\Software\Policies\Microsoft\Office\16.0\Excel\Security
+    blockcontentexecutionfrominternet = 1  (DWORD)</code></pre>
+<p>For Word, replace <code>Excel</code> with <code>Word</code>. The name <code>16.0</code> is Office&#x27;s registry version and covers current Microsoft 365 Apps and recent perpetual versions. See <a href="../kb/find-the-registry-key-behind-a-policy.html">Find the registry key behind a policy</a>.</p>
+<h2 id="steps">Steps</h2>
+<ol><li>Install the Office templates and open the GPO for the target users.</li><li>Open the setting in each application, choose <strong>Enabled</strong>, and click OK.</li><li>Run <code>gpupdate /force</code> on a test computer. Sign out and in again, or restart the Office application.</li></ol>
+<h2 id="test-it">Test it</h2>
+<p>Download a macro-enabled test file from the internet (or add the <em>Zone.Identifier</em> stream to a local copy). Opening it should show a message that macros were blocked because the source is untrusted, with no <em>Enable</em> button. Check the file&#x27;s properties for the <strong>Unblock</strong> option. A user who unblocks the file removes the marker, so combine the policy with user guidance.</p>
+<h2 id="good-to-know">Good to know</h2>
+<ul><li>Microsoft has also changed Office&#x27;s default behaviour so that macros in internet files are blocked even without a policy in current versions. The policy makes the behaviour explicit and consistent, and covers older builds.</li><li>The policy depends on the mark of the web, which is only set by applications that add it. Files from some sources, such as certain file shares and archives, can be missing the marker.</li><li>Related controls such as trusted locations, digital signatures and <em>VBA macro notification settings</em> decide what happens to files that are <em>not</em> from the internet.</li><li>A user policy follows the user to every computer. If it does not apply, see <a href="../blog/why-a-group-policy-setting-does-not-apply.html">Why a Group Policy setting does not apply</a> and <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</li></ul>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

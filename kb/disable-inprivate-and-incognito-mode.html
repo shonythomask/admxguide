@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disable InPrivate and Incognito mode with Group Policy | ADMX Guide</title>
+<meta name="description" content="Block private browsing in Microsoft Edge (InPrivate) and Google Chrome (Incognito) with one policy each. Values, registry keys and how to check.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/disable-inprivate-and-incognito-mode.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Disable InPrivate and Incognito mode with Group Policy | ADMX Guide">
+<meta property="og:description" content="Block private browsing in Microsoft Edge (InPrivate) and Google Chrome (Incognito) with one policy each. Values, registry keys and how to check.">
+<meta property="og:url" content="https://admxguide.com/kb/disable-inprivate-and-incognito-mode.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Disable InPrivate and Incognito mode with Group Policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Disable InPrivate and Incognito mode with Group Policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Disable InPrivate and Incognito mode with Group Policy", "description": "Block private browsing in Microsoft Edge (InPrivate) and Google Chrome (Incognito) with one policy each. Values, registry keys and how to check.", "url": "https://admxguide.com/kb/disable-inprivate-and-incognito-mode.html", "mainEntityOfPage": "https://admxguide.com/kb/disable-inprivate-and-incognito-mode.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Disable InPrivate and Incognito mode with Group Policy", "item": "https://admxguide.com/kb/disable-inprivate-and-incognito-mode.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Disable InPrivate and Incognito mode with Group Policy</h1>
+<p class="article-meta">Published 23 December 2026 · How-to guides · 1 min read</p>
+<div class="article-body">
+<p>Private browsing windows do not keep history and bypass some monitoring. Organisations that need browsing activity to be recorded, or that want a consistent browser, can turn the feature off with a policy. Edge calls it <strong>InPrivate</strong>, Chrome calls it <strong>Incognito</strong>.</p>
+<h2 id="the-policies">The policies</h2>
+<table class="data-table"><thead><tr><th>Browser</th><th>Policy</th><th>Page on this site</th></tr></thead><tbody><tr><td>Microsoft Edge</td><td><code>InPrivateModeAvailability</code></td><td><a href="../policies/edge/InPrivateModeAvailability.html">InPrivateModeAvailability</a></td></tr><tr><td>Google Chrome</td><td><code>IncognitoModeAvailability</code></td><td><a href="../policies/google-chrome/IncognitoModeAvailability.html">IncognitoModeAvailability</a></td></tr></tbody></table>
+<p>Both take a number:</p>
+<table class="data-table"><thead><tr><th>Value</th><th>Meaning</th></tr></thead><tbody><tr><td><code>0</code></td><td>Private browsing is available (default)</td></tr><tr><td><code>1</code></td><td>Private browsing is <strong>disabled</strong></td></tr><tr><td><code>2</code></td><td>Private browsing is <strong>forced</strong>: only private windows can be opened (use with care)</td></tr></tbody></table>
+<h2 id="steps">Steps</h2>
+<p>Install the templates first: <a href="../kb/install-microsoft-edge-admx-templates.html">Edge</a> or <a href="../kb/install-google-chrome-admx-templates.html">Chrome</a>.</p>
+<ol><li>Open the Group Policy editor for the GPO.</li><li><strong>Edge:</strong> Computer Configuration → Administrative Templates → Microsoft Edge → <em>Configure InPrivate mode availability</em>. Set <strong>Enabled</strong> and choose <em>InPrivate mode disabled</em>.</li><li><strong>Chrome:</strong> Computer Configuration → Administrative Templates → Google → Google Chrome → <em>Incognito mode availability</em>. Set <strong>Enabled</strong> and choose <em>Incognito mode disabled</em>.</li><li>Run <code>gpupdate /force</code> on a test computer and restart the browser.</li></ol>
+<h2 id="the-registry-result">The registry result</h2>
+<pre><code>HKLM\SOFTWARE\Policies\Microsoft\Edge   InPrivateModeAvailability    = 1  (DWORD)
+HKLM\SOFTWARE\Policies\Google\Chrome    IncognitoModeAvailability    = 1  (DWORD)</code></pre>
+<h2 id="verify">Verify</h2>
+<ul><li>The private window command is greyed out or missing in the menu, and the keyboard shortcut does nothing.</li><li><code>edge://policy</code> or <code>chrome://policy</code> lists the policy with the value <code>1</code>. See <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</li></ul>
+<h2 id="good-to-know">Good to know</h2>
+<ul><li>The policy affects only that browser. Other installed browsers, and other private modes such as Edge&#x27;s <em>Guest profile</em>, are separate. Search for related policies for the profile type you want to restrict.</li><li>It does not erase history that was already kept.</li><li>A user policy (User Configuration) can set the same value. If both machine and user values exist, check which one the browser reports as the source.</li><li>If the setting does not apply, work through <a href="../blog/why-a-group-policy-setting-does-not-apply.html">Why a Group Policy setting does not apply</a>.</li></ul>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="find-the-registry-key-behind-a-policy.html">How to find the registry key behind a Group Policy setting</a><div class="snip">Look up the exact registry key, value name and data that an Administrative Template setting writes, and check it in the registry.</div></li><li><a href="check-a-policy-reached-a-computer.html">How to check that a Group Policy setting reached a computer</a><div class="snip">Refresh policy, read the Group Policy results report, check the registry and use the browser&#x27;s own policy page.</div></li><li><a href="set-up-the-central-store.html">How to set up the central store for ADMX files</a><div class="snip">Copy ADMX and ADML files to the PolicyDefinitions folder on SYSVOL so every administrator edits Group Policy with the same templates.</div></li><li><a href="set-home-page-and-new-tab-page.html">How to set the home page, new tab page and startup pages with Group Policy</a><div class="snip">Which Edge and Chrome policies control the Home button, the new tab page and what opens at startup, what each one writes, and how they inte…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

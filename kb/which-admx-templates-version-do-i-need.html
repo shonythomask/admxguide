@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Which ADMX templates version do I need? | ADMX Guide</title>
+<meta name="description" content="Windows, Edge, Chrome and Office templates are versioned differently. How to choose a version and what happens if yours is older than your clients.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/which-admx-templates-version-do-i-need.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Which ADMX templates version do I need? | ADMX Guide">
+<meta property="og:description" content="Windows, Edge, Chrome and Office templates are versioned differently. How to choose a version and what happens if yours is older than your clients.">
+<meta property="og:url" content="https://admxguide.com/kb/which-admx-templates-version-do-i-need.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Which ADMX templates version do I need? | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Which ADMX templates version do I need? | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Which ADMX templates version do I need?", "description": "Windows, Edge, Chrome and Office templates are versioned differently. How to choose a version and what happens if yours is older than your clients.", "url": "https://admxguide.com/kb/which-admx-templates-version-do-i-need.html", "mainEntityOfPage": "https://admxguide.com/kb/which-admx-templates-version-do-i-need.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Which ADMX templates version do I need?", "item": "https://admxguide.com/kb/which-admx-templates-version-do-i-need.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Which ADMX templates version do I need?</h1>
+<p class="article-meta">Published 23 December 2026 · Deploying and managing templates · 2 min read</p>
+<div class="article-body">
+<p>There is no single &quot;ADMX version&quot;. Each product ships its own templates on its own schedule, and the question is really: <em>which release of the templates for this product should I keep in the Central Store?</em> The short answer for most products is <strong>the newest one</strong>.</p>
+<h2 id="why-newer-is-normally-safe">Why newer is normally safe</h2>
+<p>Templates describe settings that <em>exist</em> in some version of the product. They are cumulative: a new release adds policies and, for removed policies, usually keeps them marked obsolete. Each policy has a <em>Supported on</em> line that says from which version it works. A newer template does not force anything onto older clients. A policy that an older client does not understand is simply ignored by it. See <a href="../kb/admx-supportedon-explained.html">ADMX supportedOn explained</a>.</p>
+<h2 id="per-product">Per product</h2>
+<table class="data-table"><thead><tr><th>Product</th><th>How versions work</th><th>What to do</th></tr></thead><tbody><tr><td><strong>Windows</strong></td><td>A new template set accompanies each feature update (for example 23H2, 24H2).</td><td>Download the set for the newest Windows version you manage and put it in the Central Store.</td></tr><tr><td><strong>Microsoft Edge</strong></td><td>New templates with every stable release, about every four weeks.</td><td>Update at least when you need a new policy. See <a href="../kb/install-microsoft-edge-admx-templates.html">Install the Edge templates</a>.</td></tr><tr><td><strong>Google Chrome</strong></td><td>New template bundle with every release.</td><td>Same approach. See <a href="../kb/install-google-chrome-admx-templates.html">Install the Chrome templates</a>.</td></tr><tr><td><strong>Microsoft 365 Apps</strong></td><td>Periodic template releases, shared by supported Office versions.</td><td>See <a href="../kb/install-microsoft-365-apps-admx-templates.html">Install the Microsoft 365 Apps templates</a>.</td></tr></tbody></table>
+<h2 id="cases-where-an-older-template-is-better">Cases where an older template is better</h2>
+<ul><li><strong>You manage old clients only.</strong> A newer template still works, but shows policies the clients lack. Check the <em>Supported on</em> text before relying on a setting.</li><li><strong>A newer release changed a policy&#x27;s name or values.</strong> Read the release notes and test with a pilot group. The browser pages <code>edge://policy</code> and <code>chrome://policy</code> show whether the browser accepts a value.</li></ul>
+<h2 id="keep-the-set-consistent">Keep the set consistent</h2>
+<p>Whichever versions you choose, replace <strong>ADMX and ADML together</strong> from the same download, keep a backup of the previous Central Store, and test on one editing computer first. See <a href="../kb/update-admx-templates-safely.html">Update ADMX templates safely</a> and <a href="../kb/compare-two-versions-of-admx-templates.html">Compare two versions of ADMX templates</a> to see what changed.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files: the local folder and the central store</a><div class="snip">The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates y…</div></li><li><a href="update-admx-templates-safely.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="create-and-link-a-gpo-in-gpmc.html">How to create and link a GPO in the Group Policy Management Console</a><div class="snip">Step by step: install the console, create a GPO, set a policy, link it to an OU, limit its scope and test it, with tips on naming and what…</div></li><li><a href="group-policy-powershell-cmdlets.html">Group Policy PowerShell cmdlets: a practical cheat sheet</a><div class="snip">The GroupPolicy PowerShell module in practice: list, create, link, back up and report on GPOs, set a registry-based policy, and refresh rem…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

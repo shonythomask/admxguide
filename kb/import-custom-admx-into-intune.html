@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Import a custom ADMX file into Intune | ADMX Guide</title>
+<meta name="description" content="How ADMX ingestion works in Microsoft Intune: the OMA-URI settings that install an ADMX file and then configure its policies.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/import-custom-admx-into-intune.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Import a custom ADMX file into Intune | ADMX Guide">
+<meta property="og:description" content="How ADMX ingestion works in Microsoft Intune: the OMA-URI settings that install an ADMX file and then configure its policies.">
+<meta property="og:url" content="https://admxguide.com/kb/import-custom-admx-into-intune.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Import a custom ADMX file into Intune | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Import a custom ADMX file into Intune | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Import a custom ADMX file into Intune", "description": "How ADMX ingestion works in Microsoft Intune: the OMA-URI settings that install an ADMX file and then configure its policies.", "url": "https://admxguide.com/kb/import-custom-admx-into-intune.html", "mainEntityOfPage": "https://admxguide.com/kb/import-custom-admx-into-intune.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Import a custom ADMX file into Intune", "item": "https://admxguide.com/kb/import-custom-admx-into-intune.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Import a custom ADMX file into Intune</h1>
+<p class="article-meta">Published 23 December 2026 · Deploying and managing templates · 3 min read</p>
+<div class="article-body">
+<p>Microsoft Intune can configure policies from a third-party ADMX file, even though the devices have no domain and no Central Store. This works through <strong>ADMX ingestion</strong>, a feature of the Windows policy engine (the <code>Policy</code> configuration service provider, or CSP). Instead of copying a file to a folder, you send the <em>content</em> of the ADMX file to the device inside a configuration profile, and then send the policy settings that refer to it.</p>
+<p>This is a general overview. Microsoft changes the Intune interface and its rules from time to time, so confirm details such as size limits and supported elements in the current Intune documentation.</p>
+<h2 id="when-this-is-useful">When this is useful</h2>
+<ul><li>You need a vendor&#x27;s settings (a browser, a PDF reader, a collaboration tool) that Intune&#x27;s built-in catalog does not contain.</li><li>You want the same ADMX-based policy on Entra-joined devices that you already set with Group Policy on domain computers.</li></ul>
+<p>If the vendor&#x27;s settings are already in the Intune <strong>Settings catalog</strong>, use that instead. It is easier and shows readable names.</p>
+<h2 id="the-two-steps">The two steps</h2>
+<p>Both steps are done with a <strong>Custom</strong> profile (Devices → Configuration → Create → Templates → Custom) using <strong>OMA-URI</strong> settings.</p>
+<h3 id="1-install-the-template">1. Install the template</h3>
+<p>One OMA-URI setting of type <strong>String</strong> carries the whole text of the ADMX file:</p>
+<pre><code>./Device/Vendor/MSFT/Policy/ConfigOperations/ADMXInstall/&lt;AppName&gt;/Policy/&lt;UniqueID&gt;</code></pre>
+<p><code>&lt;AppName&gt;</code> is a name you choose for the application. <code>&lt;UniqueID&gt;</code> is a name for this particular file. The value is the complete XML of the ADMX file. Paste it exactly, including the XML declaration.</p>
+<h3 id="2-configure-a-policy-from-it">2. Configure a policy from it</h3>
+<p>Each policy then gets its own OMA-URI setting. The path is built from the template&#x27;s category hierarchy and the policy name:</p>
+<pre><code>./Device/Vendor/MSFT/Policy/Config/&lt;AppName&gt;~Policy~&lt;CategoryName&gt;/&lt;PolicyName&gt;</code></pre>
+<p>The value is a small piece of XML, for example <code>&lt;enabled/&gt;</code> to enable a policy, <code>&lt;disabled/&gt;</code> to disable it, or <code>&lt;enabled/&gt;</code> followed by <code>&lt;data id=&quot;...&quot; value=&quot;...&quot;/&gt;</code> elements for policies that have a text box, number or drop-down. The <code>id</code> of each <code>data</code> element is the <code>id</code> of the element in the ADMX file.</p>
+<h2 id="things-that-commonly-go-wrong">Things that commonly go wrong</h2>
+<ul><li><strong>The template must be installed first.</strong> If the configuration setting reaches the device before the template, it fails. Keep both in one profile, or deploy the template first.</li><li><strong>Wrong category path.</strong> The path must match the category names in the ADMX file exactly, including capitalisation. Open the file and follow the <code>parentCategory</code> chain. See <a href="../kb/how-to-open-and-read-an-admx-file.html">How to open and read an ADMX file</a>.</li><li><strong>Only machine or user policies at the scope you chose.</strong> Device-scope settings use <code>./Device/...</code> and user-scope settings use <code>./User/...</code>.</li><li><strong>Removing a profile does not always undo a setting.</strong> Test removal on a pilot device before relying on it.</li><li><strong>Not every ADMX file is supported.</strong> Templates that depend on other templates, or use unusual elements, can be rejected.</li></ul>
+<h2 id="check-that-it-arrived">Check that it arrived</h2>
+<p>On the device, look at <strong>Settings → Accounts → Access work or school → Info</strong> (sync status) and, if needed, the MDM diagnostic report. For the registry value the policy should have written, see <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</p>
+<p>For a comparison of Intune with traditional Group Policy, read <a href="../kb/group-policy-vs-intune-for-admx-policies.html">Group Policy vs Intune for ADMX policies</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files: the local folder and the central store</a><div class="snip">The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates y…</div></li><li><a href="update-admx-templates-safely.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="create-and-link-a-gpo-in-gpmc.html">How to create and link a GPO in the Group Policy Management Console</a><div class="snip">Step by step: install the console, create a GPO, set a policy, link it to an OU, limit its scope and test it, with tips on naming and what…</div></li><li><a href="group-policy-powershell-cmdlets.html">Group Policy PowerShell cmdlets: a practical cheat sheet</a><div class="snip">The GroupPolicy PowerShell module in practice: list, create, link, back up and report on GPOs, set a registry-based policy, and refresh rem…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

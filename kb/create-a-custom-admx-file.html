@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create a custom ADMX file from scratch | ADMX Guide</title>
+<meta name="description" content="A step-by-step example of writing your own ADMX and ADML file for one registry-based policy, and installing it so it appears in the editor.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/create-a-custom-admx-file.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Create a custom ADMX file from scratch | ADMX Guide">
+<meta property="og:description" content="A step-by-step example of writing your own ADMX and ADML file for one registry-based policy, and installing it so it appears in the editor.">
+<meta property="og:url" content="https://admxguide.com/kb/create-a-custom-admx-file.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Create a custom ADMX file from scratch | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Create a custom ADMX file from scratch | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Create a custom ADMX file from scratch", "description": "A step-by-step example of writing your own ADMX and ADML file for one registry-based policy, and installing it so it appears in the editor.", "url": "https://admxguide.com/kb/create-a-custom-admx-file.html", "mainEntityOfPage": "https://admxguide.com/kb/create-a-custom-admx-file.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Create a custom ADMX file from scratch", "item": "https://admxguide.com/kb/create-a-custom-admx-file.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Create a custom ADMX file from scratch</h1>
+<p class="article-meta">Published 23 December 2026 · Understanding ADMX and ADML files · 2 min read</p>
+<div class="article-body">
+<p>You can write your own Administrative Template to make an application&#x27;s registry setting configurable from Group Policy. This is useful for an in-house application or for a vendor setting that has no official template. The example below creates a single policy that writes a registry value.</p>
+<p>Test everything on a lab computer first. Do not put an unfinished template into a production Central Store.</p>
+<h2 id="what-the-policy-will-do">What the policy will do</h2>
+<p>A fictional application, <em>Contoso Notes</em>, reads <code>HKLM\Software\Policies\Contoso\Notes\DisableSync</code> (DWORD). <code>1</code> turns synchronisation off.</p>
+<h2 id="1-the-admx-file-contosonotes-admx">1. The ADMX file: <code>ContosoNotes.admx</code></h2>
+<pre><code>&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;
+&lt;policyDefinitions revision=&quot;1.0&quot; schemaVersion=&quot;1.0&quot;&gt;
+  &lt;policyNamespaces&gt;
+    &lt;target prefix=&quot;contosonotes&quot; namespace=&quot;Contoso.Policies.Notes&quot; /&gt;
+  &lt;/policyNamespaces&gt;
+  &lt;resources minRequiredRevision=&quot;1.0&quot; /&gt;
+  &lt;categories&gt;
+    &lt;category name=&quot;ContosoNotes&quot; displayName=&quot;$(string.ContosoNotes)&quot; /&gt;
+  &lt;/categories&gt;
+  &lt;policies&gt;
+    &lt;policy name=&quot;DisableSync&quot; class=&quot;Machine&quot;
+            displayName=&quot;$(string.DisableSync)&quot;
+            explainText=&quot;$(string.DisableSync_Explain)&quot;
+            key=&quot;Software\Policies\Contoso\Notes&quot; valueName=&quot;DisableSync&quot;&gt;
+      &lt;parentCategory ref=&quot;ContosoNotes&quot; /&gt;
+      &lt;supportedOn ref=&quot;windows:SUPPORTED_Windows7&quot; /&gt;
+      &lt;enabledValue&gt;&lt;decimal value=&quot;1&quot; /&gt;&lt;/enabledValue&gt;
+      &lt;disabledValue&gt;&lt;decimal value=&quot;0&quot; /&gt;&lt;/disabledValue&gt;
+    &lt;/policy&gt;
+  &lt;/policies&gt;
+&lt;/policyDefinitions&gt;</code></pre>
+<p>To reuse Microsoft&#x27;s <em>Supported on</em> definitions, add this inside <code>policyNamespaces</code>, directly after <code>target</code>:</p>
+<pre><code>&lt;using prefix=&quot;windows&quot; namespace=&quot;Microsoft.Policies.Windows&quot; /&gt;</code></pre>
+<p>If you prefer not to depend on <code>windows.admx</code>, leave out <code>supportedOn</code>, which is optional.</p>
+<h2 id="2-the-adml-file-en-us-contosonotes-adml">2. The ADML file: <code>en-US\ContosoNotes.adml</code></h2>
+<pre><code>&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;
+&lt;policyDefinitionResources revision=&quot;1.0&quot; schemaVersion=&quot;1.0&quot;&gt;
+  &lt;displayName&gt;Contoso Notes&lt;/displayName&gt;
+  &lt;description&gt;Policies for Contoso Notes&lt;/description&gt;
+  &lt;resources&gt;
+    &lt;stringTable&gt;
+      &lt;string id=&quot;ContosoNotes&quot;&gt;Contoso Notes&lt;/string&gt;
+      &lt;string id=&quot;DisableSync&quot;&gt;Turn off synchronisation&lt;/string&gt;
+      &lt;string id=&quot;DisableSync_Explain&quot;&gt;Stops Contoso Notes from synchronising notes. If you disable or do not configure this setting, synchronisation is available.&lt;/string&gt;
+    &lt;/stringTable&gt;
+  &lt;/resources&gt;
+&lt;/policyDefinitionResources&gt;</code></pre>
+<p>Every <code>$(string.X)</code> in the ADMX file needs a matching <code>&lt;string id=&quot;X&quot;&gt;</code> here. See <a href="../kb/admx-vs-adml-whats-the-difference.html">ADMX vs ADML</a>.</p>
+<h2 id="3-install-and-test">3. Install and test</h2>
+<ol><li>Copy <code>ContosoNotes.admx</code> to <code>C:\Windows\PolicyDefinitions</code> on a test machine and <code>ContosoNotes.adml</code> to <code>C:\Windows\PolicyDefinitions\en-US</code>.</li><li>Open <code>gpedit.msc</code>. <strong>Computer Configuration → Administrative Templates → Contoso Notes</strong> should show the policy.</li><li>Enable it and look at the registry. It should contain <code>DisableSync = 1</code>. See <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</li></ol>
+<h2 id="rules-worth-following">Rules worth following</h2>
+<ul><li><strong>Make the namespace unique</strong> (a company or product name). Two templates that declare the same namespace conflict. See <a href="../kb/common-admx-errors-in-the-group-policy-editor.html">common ADMX errors</a>.</li><li><strong>Use a policy key.</strong> Writing under <code>Software\Policies</code> means Windows removes the value when the policy no longer applies. See <a href="../kb/policy-keys-and-tattooing.html">Policy keys and tattooing</a>.</li><li><strong>Check the file</strong> before deploying it: <a href="../kb/validate-an-admx-file.html">Validate an ADMX file</a>.</li><li>For other kinds of controls, such as text boxes and drop-down lists, see <a href="../kb/admx-element-types-and-registry-types.html">ADMX element types and registry types</a>.</li></ul>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="anatomy-of-an-admx-file.html">Anatomy of an ADMX file: namespaces, categories, policies and elements</a><div class="snip">A guided tour of a real ADMX policy definition, line by line: what each attribute and element means and where its registry value comes from.</div></li><li><a href="admx-vs-adml-whats-the-difference.html">ADMX vs ADML: what is the difference?</a><div class="snip">ADMX files hold a policy&#x27;s logic, ADML files hold its text. What each one does, why they come in pairs and where to put them.</div></li><li><a href="anatomy-of-an-adml-file.html">Anatomy of an ADML file: strings, presentations and language folders</a><div class="snip">How the language file that goes with an ADMX file is built: the string table, the presentation table and how the two files refer to each ot…</div></li><li><a href="admx-element-types-and-registry-types.html">ADMX element types and the registry types they write</a><div class="snip">A reference to the input types an ADMX policy can offer (text, number, drop-down, list, multi-line text, checkbox) and which registry type…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

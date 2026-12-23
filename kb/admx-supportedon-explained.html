@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADMX supportedOn explained: the &#x27;Supported on&#x27; line of a policy | ADMX Guide</title>
+<meta name="description" content="What the Supported on text means, how it is defined in ADMX files, and why it is informational and not enforced.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/admx-supportedon-explained.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="ADMX supportedOn explained: the &#x27;Supported on&#x27; line of a policy | ADMX Guide">
+<meta property="og:description" content="What the Supported on text means, how it is defined in ADMX files, and why it is informational and not enforced.">
+<meta property="og:url" content="https://admxguide.com/kb/admx-supportedon-explained.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ADMX supportedOn explained: the &#x27;Supported on&#x27; line of a policy | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="ADMX supportedOn explained: the &#x27;Supported on&#x27; line of a policy | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "ADMX supportedOn explained: the 'Supported on' line of a policy", "description": "What the Supported on text means, how it is defined in ADMX files, and why it is informational and not enforced.", "url": "https://admxguide.com/kb/admx-supportedon-explained.html", "mainEntityOfPage": "https://admxguide.com/kb/admx-supportedon-explained.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "ADMX supportedOn explained: the 'Supported on' line of a policy", "item": "https://admxguide.com/kb/admx-supportedon-explained.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>ADMX supportedOn explained: the &#x27;Supported on&#x27; line of a policy</h1>
+<p class="article-meta">Published 23 December 2026 · Understanding ADMX and ADML files · 2 min read</p>
+<div class="article-body">
+<p>Open any policy in the Group Policy editor and the lower part of the window shows <strong>Supported on</strong>, for example <em>Microsoft Edge version 90, Windows 7 or later</em>. It tells you which product versions understand the policy. It is <strong>information, not a rule</strong>: the editor does not stop you from setting it.</p>
+<h2 id="how-it-is-defined">How it is defined</h2>
+<p>A policy points to a definition by name:</p>
+<pre><code>&lt;policy name=&quot;ShowHomeButton&quot; ...&gt;
+  &lt;supportedOn ref=&quot;SUPPORTED_WIN7_V90&quot; /&gt;
+&lt;/policy&gt;</code></pre>
+<p>The definition lives in a <code>&lt;supportedOn&gt;</code> section of the same file (or one it imports):</p>
+<pre><code>&lt;supportedOn&gt;
+  &lt;definitions&gt;
+    &lt;definition name=&quot;SUPPORTED_WIN7_V90&quot; displayName=&quot;$(string.SUPPORTED_WIN7_V90)&quot; /&gt;
+  &lt;/definitions&gt;
+&lt;/supportedOn&gt;</code></pre>
+<p>and the displayed text is in the ADML file: <code>&lt;string id=&quot;SUPPORTED_WIN7_V90&quot;&gt;Microsoft Edge version 90, Windows 7 or later&lt;/string&gt;</code>. See <a href="../kb/anatomy-of-an-admx-file.html">Anatomy of an ADMX file</a> and <a href="../kb/anatomy-of-an-adml-file.html">Anatomy of an ADML file</a>.</p>
+<p>Microsoft&#x27;s <code>windows.admx</code> defines common entries such as &quot;At least Windows 7&quot;. Other files use them through a namespace prefix like <code>windows:</code>.</p>
+<h2 id="combining-conditions">Combining conditions</h2>
+<p>Definitions can combine others with <code>&lt;and&gt;</code> and <code>&lt;or&gt;</code> so a policy can be &quot;Windows 10 or later, and Edge version 100&quot;. This is still text for readers.</p>
+<h2 id="what-it-does-not-do">What it does not do</h2>
+<ul><li><strong>It does not block anything.</strong> If a computer does not meet the condition, the registry value is still written. The program reads it or ignores it.</li><li><strong>It does not check the real versions.</strong> The text is written by the template&#x27;s author.</li><li><strong>It can be wrong or out of date.</strong> A policy may keep working in newer versions, or be removed from the program while the template still lists it. See <a href="../kb/audit-obsolete-and-deprecated-browser-policies.html">Audit obsolete and deprecated browser policies</a>.</li></ul>
+<h2 id="how-to-use-it">How to use it</h2>
+<p>Check it before you rely on a policy. If your clients are older than the stated version, they ignore it. If the text mentions <em>Obsolete</em>, plan to replace it. To find which template release introduced a policy, compare releases: <a href="../kb/compare-two-versions-of-admx-templates.html">Compare two versions of ADMX templates</a>. Version planning is covered in <a href="../kb/which-admx-templates-version-do-i-need.html">Which ADMX templates version do I need?</a>.</p>
+<h2 id="related">Related</h2>
+<ul><li><a href="../kb/admx-class-machine-user-both.html">The ADMX class attribute: Machine, User and Both</a>: where a policy appears and which hive it writes.</li><li><a href="../kb/admx-categories-and-parentcategory.html">ADMX categories and parentCategory</a>: how the policy tree is built.</li><li><a href="../kb/anatomy-of-an-admx-file.html">Anatomy of an ADMX file</a>: the whole file structure in one place.</li></ul>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="anatomy-of-an-admx-file.html">Anatomy of an ADMX file: namespaces, categories, policies and elements</a><div class="snip">A guided tour of a real ADMX policy definition, line by line: what each attribute and element means and where its registry value comes from.</div></li><li><a href="admx-vs-adml-whats-the-difference.html">ADMX vs ADML: what is the difference?</a><div class="snip">ADMX files hold a policy&#x27;s logic, ADML files hold its text. What each one does, why they come in pairs and where to put them.</div></li><li><a href="anatomy-of-an-adml-file.html">Anatomy of an ADML file: strings, presentations and language folders</a><div class="snip">How the language file that goes with an ADMX file is built: the string table, the presentation table and how the two files refer to each ot…</div></li><li><a href="admx-element-types-and-registry-types.html">ADMX element types and the registry types they write</a><div class="snip">A reference to the input types an ADMX policy can offer (text, number, drop-down, list, multi-line text, checkbox) and which registry type…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

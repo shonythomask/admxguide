@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADMX categories and parentCategory: how the policy tree is built | ADMX Guide</title>
+<meta name="description" content="How an ADMX file defines categories and attaches policies to them, and how to read the Group Policy path of any setting.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/admx-categories-and-parentcategory.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="ADMX categories and parentCategory: how the policy tree is built | ADMX Guide">
+<meta property="og:description" content="How an ADMX file defines categories and attaches policies to them, and how to read the Group Policy path of any setting.">
+<meta property="og:url" content="https://admxguide.com/kb/admx-categories-and-parentcategory.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ADMX categories and parentCategory: how the policy tree is built | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="ADMX categories and parentCategory: how the policy tree is built | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "ADMX categories and parentCategory: how the policy tree is built", "description": "How an ADMX file defines categories and attaches policies to them, and how to read the Group Policy path of any setting.", "url": "https://admxguide.com/kb/admx-categories-and-parentcategory.html", "mainEntityOfPage": "https://admxguide.com/kb/admx-categories-and-parentcategory.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "ADMX categories and parentCategory: how the policy tree is built", "item": "https://admxguide.com/kb/admx-categories-and-parentcategory.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>ADMX categories and parentCategory: how the policy tree is built</h1>
+<p class="article-meta">Published 23 December 2026 · Understanding ADMX and ADML files · 2 min read</p>
+<div class="article-body">
+<p>The folders you open in the Group Policy editor, such as <em>Windows Components → File Explorer</em>, are not stored anywhere as folders. They are built at run time from <strong>categories</strong> that ADMX files define.</p>
+<h2 id="defining-a-category">Defining a category</h2>
+<pre><code>&lt;categories&gt;
+  &lt;category name=&quot;Microsoft_Edge&quot; displayName=&quot;$(string.Microsoft_Edge)&quot;&gt;
+    &lt;parentCategory ref=&quot;windows:WindowsComponents&quot; /&gt;
+  &lt;/category&gt;
+  &lt;category name=&quot;Startup&quot; displayName=&quot;$(string.Startup)&quot;&gt;
+    &lt;parentCategory ref=&quot;Microsoft_Edge&quot; /&gt;
+  &lt;/category&gt;
+&lt;/categories&gt;</code></pre>
+<ul><li><code>name</code> is the internal identifier. <code>displayName</code> is the text shown, looked up in the ADML file.</li><li><code>parentCategory</code> names the category it sits under. Without one, the category is <strong>top-level</strong>, directly under <em>Administrative Templates</em>.</li><li>The prefix <code>windows:</code> refers to a category defined in another file, here <code>windows.admx</code>. The file must declare that namespace with a <code>using</code> entry, and the other file has to be installed.</li></ul>
+<h2 id="attaching-a-policy">Attaching a policy</h2>
+<p>A policy chooses where it appears with its own <code>parentCategory</code>:</p>
+<pre><code>&lt;policy name=&quot;HomepageLocation&quot; ...&gt;
+  &lt;parentCategory ref=&quot;Startup&quot; /&gt;
+&lt;/policy&gt;</code></pre>
+<p>Chained together, the policy&#x27;s location is <em>Administrative Templates → Windows Components → Microsoft Edge → Startup</em>. That is the <strong>Group Policy path</strong> shown on each policy page here.</p>
+<h2 id="why-this-matters">Why this matters</h2>
+<ul><li><strong>Different files, same folder.</strong> Categories from several ADMX files merge. That is why a vendor can add its policies under an existing category such as <em>Windows Components</em>.</li><li><strong>A missing parent breaks the tree.</strong> If the file that defines the parent category is not installed, the editor reports an error and the policies may not show. See <a href="../kb/common-admx-errors-in-the-group-policy-editor.html">common ADMX errors</a>.</li><li><strong>The path is not the registry key.</strong> The category path is only for navigation. The registry location is in the policy&#x27;s <code>key</code> attribute. See <a href="../kb/find-the-registry-key-behind-a-policy.html">Find the registry key behind a policy</a>.</li><li><strong>Writing your own template.</strong> Define one top-level category named after the product and place everything under it. See <a href="../kb/create-a-custom-admx-file.html">Create a custom ADMX file</a>.</li><li><strong>Intune ingestion</strong> refers to categories by name when it builds setting paths. See <a href="../kb/import-custom-admx-into-intune.html">Import a custom ADMX file into Intune</a>.</li></ul>
+<h2 id="related">Related</h2>
+<ul><li><a href="../kb/admx-class-machine-user-both.html">The ADMX class attribute: Machine, User and Both</a>: which node a policy appears under.</li><li><a href="../kb/admx-supportedon-explained.html">ADMX supportedOn explained</a>: the <em>Supported on</em> line of a policy.</li><li><a href="../kb/anatomy-of-an-admx-file.html">Anatomy of an ADMX file</a>: the whole file structure in one place.</li></ul>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="anatomy-of-an-admx-file.html">Anatomy of an ADMX file: namespaces, categories, policies and elements</a><div class="snip">A guided tour of a real ADMX policy definition, line by line: what each attribute and element means and where its registry value comes from.</div></li><li><a href="admx-vs-adml-whats-the-difference.html">ADMX vs ADML: what is the difference?</a><div class="snip">ADMX files hold a policy&#x27;s logic, ADML files hold its text. What each one does, why they come in pairs and where to put them.</div></li><li><a href="anatomy-of-an-adml-file.html">Anatomy of an ADML file: strings, presentations and language folders</a><div class="snip">How the language file that goes with an ADMX file is built: the string table, the presentation table and how the two files refer to each ot…</div></li><li><a href="admx-element-types-and-registry-types.html">ADMX element types and the registry types they write</a><div class="snip">A reference to the input types an ADMX policy can offer (text, number, drop-down, list, multi-line text, checkbox) and which registry type…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

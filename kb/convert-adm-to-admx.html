@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Convert an ADM file to ADMX | ADMX Guide</title>
+<meta name="description" content="Old .adm templates cannot be loaded as ADMX. Your options: use the vendor&#x27;s newer template, rebuild the policies by hand, or use a conversion tool.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/convert-adm-to-admx.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Convert an ADM file to ADMX | ADMX Guide">
+<meta property="og:description" content="Old .adm templates cannot be loaded as ADMX. Your options: use the vendor&#x27;s newer template, rebuild the policies by hand, or use a conversion tool.">
+<meta property="og:url" content="https://admxguide.com/kb/convert-adm-to-admx.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Convert an ADM file to ADMX | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Convert an ADM file to ADMX | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Convert an ADM file to ADMX", "description": "Old .adm templates cannot be loaded as ADMX. Your options: use the vendor's newer template, rebuild the policies by hand, or use a conversion tool.", "url": "https://admxguide.com/kb/convert-adm-to-admx.html", "mainEntityOfPage": "https://admxguide.com/kb/convert-adm-to-admx.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Convert an ADM file to ADMX", "item": "https://admxguide.com/kb/convert-adm-to-admx.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Convert an ADM file to ADMX</h1>
+<p class="article-meta">Published 23 December 2026 · Deploying and managing templates · 2 min read</p>
+<div class="article-body">
+<p>Before Windows Vista, Group Policy templates were <code>.adm</code> files: a single text file in a custom format, with the settings and the English text together. They are replaced by <a href="../kb/admx-vs-adml-whats-the-difference.html">ADMX and ADML files</a>. Current versions of the Group Policy editor can still show legacy ADM templates, but only in a special place, and new work should use ADMX. See <a href="../faq.html#what-is-the-difference-between-admx-and-adm">What is the difference between ADMX and ADM?</a></p>
+<p>There is no way to rename an <code>.adm</code> file into an <code>.admx</code> file. The formats are different, so a conversion has to rewrite the content.</p>
+<h2 id="option-1-use-the-vendor-s-admx-template-best">Option 1: use the vendor&#x27;s ADMX template (best)</h2>
+<p>For any product that is still supported, the vendor almost certainly ships ADMX files now. Look in the product&#x27;s download or documentation pages. This is the cleanest route, because the policies, names and descriptions come from the maker and stay up to date.</p>
+<h2 id="option-2-use-a-conversion-tool">Option 2: use a conversion tool</h2>
+<p>Microsoft once released a free tool called <strong>ADMX Migrator</strong> that converts ADM files to ADMX and provides a simple editor. It is old and no longer maintained, so treat it as a starting point. Check the converted files carefully, and run them through <a href="../kb/validate-an-admx-file.html">validation</a> before you trust them.</p>
+<h2 id="option-3-rewrite-the-policies-by-hand">Option 3: rewrite the policies by hand</h2>
+<p>If the template is small or the tool fails, write an ADMX and an ADML file yourself. Each ADM <code>POLICY</code> block maps to one <code>&lt;policy&gt;</code> element:</p>
+<table class="data-table"><thead><tr><th>In the ADM file</th><th>In the ADMX / ADML files</th></tr></thead><tbody><tr><td><code>CLASS MACHINE</code> or <code>CLASS USER</code></td><td><code>class=&quot;Machine&quot;</code> or <code>class=&quot;User&quot;</code></td></tr><tr><td><code>CATEGORY &quot;name&quot;</code></td><td><code>&lt;category&gt;</code> element</td></tr><tr><td><code>POLICY &quot;name&quot;</code></td><td><code>&lt;policy&gt;</code> element, text in the ADML string table</td></tr><tr><td><code>KEYNAME &quot;...&quot;</code></td><td><code>key=&quot;...&quot;</code></td></tr><tr><td><code>VALUENAME &quot;...&quot;</code></td><td><code>valueName=&quot;...&quot;</code></td></tr><tr><td><code>VALUEON</code> / <code>VALUEOFF</code></td><td><code>&lt;enabledValue&gt;</code> / <code>&lt;disabledValue&gt;</code></td></tr><tr><td><code>PART ... EDITTEXT</code>, <code>NUMERIC</code>, <code>DROPDOWNLIST</code> and similar</td><td><code>&lt;elements&gt;</code> such as <code>text</code>, <code>decimal</code>, <code>enum</code></td></tr></tbody></table>
+<p>A worked example is in <a href="../kb/create-a-custom-admx-file.html">Create a custom ADMX file from scratch</a>.</p>
+<h2 id="watch-out-for-tattooing">Watch out for tattooing</h2>
+<p>Many old ADM templates write values <strong>outside</strong> the <code>Policies</code> branches of the registry. Windows only removes values under policy keys when the policy no longer applies, so settings written elsewhere stay on the computer. Moving them to a policy key may mean the application also has to be told to read the new location. See <a href="../kb/policy-keys-and-tattooing.html">Policy keys and tattooing</a>.</p>
+<h2 id="after-converting">After converting</h2>
+<p>Install the new template (see <a href="../kb/set-up-the-central-store.html">Set up the Central Store</a>), then retire the ADM file and any GPO setting that used it. Compare the registry values the old and new policy produce on a test computer, so nothing changes by accident.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files: the local folder and the central store</a><div class="snip">The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates y…</div></li><li><a href="update-admx-templates-safely.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="create-and-link-a-gpo-in-gpmc.html">How to create and link a GPO in the Group Policy Management Console</a><div class="snip">Step by step: install the console, create a GPO, set a policy, link it to an OU, limit its scope and test it, with tips on naming and what…</div></li><li><a href="group-policy-powershell-cmdlets.html">Group Policy PowerShell cmdlets: a practical cheat sheet</a><div class="snip">The GroupPolicy PowerShell module in practice: list, create, link, back up and report on GPOs, set a registry-based policy, and refresh rem…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

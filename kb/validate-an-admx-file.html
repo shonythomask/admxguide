@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Validate an ADMX file before you deploy it | ADMX Guide</title>
+<meta name="description" content="Check that an ADMX and ADML file are well-formed XML, that every string reference resolves, and that the file matches the schema.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/validate-an-admx-file.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Validate an ADMX file before you deploy it | ADMX Guide">
+<meta property="og:description" content="Check that an ADMX and ADML file are well-formed XML, that every string reference resolves, and that the file matches the schema.">
+<meta property="og:url" content="https://admxguide.com/kb/validate-an-admx-file.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Validate an ADMX file before you deploy it | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Validate an ADMX file before you deploy it | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Validate an ADMX file before you deploy it", "description": "Check that an ADMX and ADML file are well-formed XML, that every string reference resolves, and that the file matches the schema.", "url": "https://admxguide.com/kb/validate-an-admx-file.html", "mainEntityOfPage": "https://admxguide.com/kb/validate-an-admx-file.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Validate an ADMX file before you deploy it", "item": "https://admxguide.com/kb/validate-an-admx-file.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Validate an ADMX file before you deploy it</h1>
+<p class="article-meta">Published 23 December 2026 · Troubleshooting · 2 min read</p>
+<div class="article-body">
+<p>A broken template is annoying: the Group Policy editor can show an error on start-up or hide the policies. Checking a file takes a minute and is worth doing on every new or edited template, before it goes into the Central Store.</p>
+<h2 id="1-is-it-well-formed-xml">1. Is it well-formed XML?</h2>
+<p>PowerShell refuses to load XML that is malformed:</p>
+<pre><code>[xml](Get-Content .\ContosoNotes.admx -Raw) | Out-Null</code></pre>
+<p>No output means the file parses. An error names the line and column. Do the same for the ADML file.</p>
+<h2 id="2-does-every-string-reference-have-a-string">2. Does every string reference have a string?</h2>
+<p>Each <code>$(string.X)</code> in the ADMX needs a <code>&lt;string id=&quot;X&quot;&gt;</code> in the ADML. This catches the typical &quot;resource not found&quot; error:</p>
+<pre><code>$admx = Get-Content .\ContosoNotes.admx -Raw
+$ids  = [regex]::Matches($admx, &#x27;\$\(string\.([^)]+)\)&#x27;) | ForEach-Object { $_.Groups[1].Value } | Sort-Object -Unique
+$adml = [xml](Get-Content .\en-US\ContosoNotes.adml -Raw)
+$have = $adml.policyDefinitionResources.resources.stringTable.string | ForEach-Object id
+$ids | Where-Object { $_ -notin $have }</code></pre>
+<p>The list that is printed contains the missing strings. The same idea works for <code>$(presentation.X)</code> against the <code>presentationTable</code>.</p>
+<h2 id="3-does-it-match-the-schema">3. Does it match the schema?</h2>
+<p>Microsoft publishes the XML schema for Administrative Templates (<code>PolicyDefinitions.xsd</code>, and one for the language file). You can validate against it with .NET:</p>
+<pre><code>$set = New-Object System.Xml.Schema.XmlSchemaSet
+[void]$set.Add($null, &#x27;.\PolicyDefinitions.xsd&#x27;)
+$settings = New-Object System.Xml.XmlReaderSettings
+$settings.Schemas = $set
+$settings.ValidationType = &#x27;Schema&#x27;
+$settings.add_ValidationEventHandler({ param($s, $e) Write-Host $e.Message })
+$reader = [System.Xml.XmlReader]::Create((Resolve-Path .\ContosoNotes.admx), $settings)
+while ($reader.Read()) {}
+$reader.Close()</code></pre>
+<p>You need to download the schema file from Microsoft first. Nothing is printed when the file is valid.</p>
+<h2 id="4-does-the-editor-accept-it">4. Does the editor accept it?</h2>
+<p>The real test is the editor itself. On a test computer, copy both files, open <code>gpedit.msc</code>, expand the category and open each policy. Then enable one and confirm the registry value. See <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</p>
+<h2 id="other-things-to-check">Other things to check</h2>
+<ul><li><strong>Namespace and prefix are unique</strong>, so they do not clash with other templates.</li><li><strong>The ADML language folder matches the editor&#x27;s language.</strong></li><li><strong>Referenced files are installed</strong>: every <code>using</code> namespace must exist.</li><li><strong>The encoding is UTF-8</strong> with a proper XML declaration.</li></ul>
+<p>For the errors you may see and their causes, read <a href="../kb/common-admx-errors-in-the-group-policy-editor.html">Common ADMX errors in the Group Policy editor</a>. To write one, see <a href="../kb/create-a-custom-admx-file.html">Create a custom ADMX file</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="common-admx-errors-in-the-group-policy-editor.html">Common ADMX errors in the Group Policy editor and how to fix them</a><div class="snip">The most frequent messages when opening Administrative Templates (resource not found, namespace already defined, file not found) and what e…</div></li><li><a href="group-policy-not-applying-infrastructure-checks.html">Group Policy not applying: infrastructure checks (DNS, time, SYSVOL and logs)</a><div class="snip">When settings never arrive at all, the cause is often not the GPO but the plumbing: DNS, domain controller access, clock skew, SYSVOL repli…</div></li><li><a href="where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files: the local folder and the central store</a><div class="snip">The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates y…</div></li><li><a href="update-admx-templates-safely.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>

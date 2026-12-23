@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Install the Microsoft Edge ADMX templates | ADMX Guide</title>
+<meta name="description" content="Download Microsoft&#x27;s Edge policy templates and copy the ADMX and ADML files to PolicyDefinitions or the Central Store.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://admxguide.com/kb/install-microsoft-edge-admx-templates.html">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADMX Guide">
+<meta property="og:title" content="Install the Microsoft Edge ADMX templates | ADMX Guide">
+<meta property="og:description" content="Download Microsoft&#x27;s Edge policy templates and copy the ADMX and ADML files to PolicyDefinitions or the Central Store.">
+<meta property="og:url" content="https://admxguide.com/kb/install-microsoft-edge-admx-templates.html">
+<meta property="og:image" content="https://admxguide.com/social/kb.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Install the Microsoft Edge ADMX templates | ADMX Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://admxguide.com/social/kb.png">
+<meta name="twitter:image:alt" content="Install the Microsoft Edge ADMX templates | ADMX Guide">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../extra.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Install the Microsoft Edge ADMX templates", "description": "Download Microsoft's Edge policy templates and copy the ADMX and ADML files to PolicyDefinitions or the Central Store.", "url": "https://admxguide.com/kb/install-microsoft-edge-admx-templates.html", "mainEntityOfPage": "https://admxguide.com/kb/install-microsoft-edge-admx-templates.html", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}, "publisher": {"@type": "Organization", "name": "ADMX Guide", "url": "https://admxguide.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://admxguide.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge base", "item": "https://admxguide.com/kb/index.html"}, {"@type": "ListItem", "position": 3, "name": "Install the Microsoft Edge ADMX templates", "item": "https://admxguide.com/kb/install-microsoft-edge-admx-templates.html"}]}</script>
+</head>
+<body>
+<header class="top-bar"><div class="header-left"><a href="../index.html" class="logo">ADMX Guide</a><nav class="main-nav"><a href="../index.html">Home</a><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></div></header>
+<main class="policy-doc doc">
+<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Knowledge base</a></div>
+<article class="article">
+<h1>Install the Microsoft Edge ADMX templates</h1>
+<p class="article-meta">Published 23 December 2026 · Deploying and managing templates · 2 min read</p>
+<div class="article-body">
+<p>Windows does not include policies for Microsoft Edge. To configure the browser with Group Policy you add Microsoft&#x27;s Edge templates to the computer you edit policies on, or to the domain&#x27;s Central Store.</p>
+<h2 id="1-download">1. Download</h2>
+<p>Microsoft publishes the templates on the <strong>Microsoft Edge for Business</strong> download pages, in a section for policy files. Choose the build and the architecture, and download the ZIP, usually named like <code>MicrosoftEdgePolicyTemplates.zip</code>. Use the newest release unless you manage an old browser version (see <a href="../kb/which-admx-templates-version-do-i-need.html">Which ADMX templates version do I need?</a>).</p>
+<h2 id="2-find-the-right-files">2. Find the right files</h2>
+<p>Unzip it. Inside the <code>windows\admx</code> folder you will find:</p>
+<table class="data-table"><thead><tr><th>File</th><th>Purpose</th></tr></thead><tbody><tr><td><code>msedge.admx</code></td><td>Browser policies</td></tr><tr><td><code>msedgeupdate.admx</code></td><td>Edge update policies</td></tr><tr><td><code>msedgewebview2.admx</code></td><td>WebView2 policies</td></tr><tr><td><code>en-US\</code> (and other language folders)</td><td>The matching ADML files</td></tr></tbody></table>
+<p>The ZIP also contains folders for other platforms and sample files, which you do not need for Group Policy.</p>
+<h2 id="3-copy-them">3. Copy them</h2>
+<p><strong>On one computer:</strong></p>
+<ol><li>Copy the <code>.admx</code> files to <code>C:\Windows\PolicyDefinitions</code>.</li><li>Copy the <code>.adml</code> files from the <code>en-US</code> folder to <code>C:\Windows\PolicyDefinitions\en-US</code>.</li></ol>
+<p><strong>In a domain, with a Central Store:</strong> copy the same files to <code>\\&lt;domain&gt;\SYSVOL\&lt;domain&gt;\Policies\PolicyDefinitions</code> and its language folder. Follow <a href="../kb/set-up-the-central-store.html">Set up the Central Store</a> and <a href="../kb/update-admx-templates-safely.html">Update ADMX templates safely</a>. Copy the ADMX and the ADML files from the <strong>same download</strong>, or the editor can report missing resources. See <a href="../kb/common-admx-errors-in-the-group-policy-editor.html">common ADMX errors</a>.</p>
+<h2 id="4-check">4. Check</h2>
+<p>Open the Group Policy Management Editor. You should find <strong>Computer Configuration → Policies → Administrative Templates → Microsoft Edge</strong>, and the same under User Configuration. If you do not, see <a href="../faq.html#why-is-a-policy-missing-from-the-editor">Why is a policy missing from the Group Policy editor?</a>.</p>
+<h2 id="5-verify-on-the-browser">5. Verify on the browser</h2>
+<p>On a computer that received the policy, open <code>edge://policy</code> in Edge. It lists every policy the browser has read, with its source and value, and a <strong>Reload policies</strong> button. A policy that is set but missing there did not reach the browser. See <a href="../kb/check-a-policy-reached-a-computer.html">Check a policy reached a computer</a>.</p>
+<h2 id="browsing-the-policies-here">Browsing the policies here</h2>
+<p>Every Edge policy has a page on this site with its registry key, value type and allowed values, for example <a href="../policies/edge/InPrivateModeAvailability.html">InPrivateModeAvailability</a>. To find which policies are obsolete after an update, see <a href="../kb/audit-obsolete-and-deprecated-browser-policies.html">Audit obsolete and deprecated browser policies</a>.</p>
+</div>
+</article>
+<h2>More from the knowledge base</h2><ul class="plist"><li><a href="where-windows-looks-for-admx-files.html">Where Windows looks for ADMX files: the local folder and the central store</a><div class="snip">The Group Policy editor loads templates from one of two places. Which one it uses, why the choice matters, and how to see which templates y…</div></li><li><a href="update-admx-templates-safely.html">How to update ADMX templates safely: a checklist</a><div class="snip">A careful routine for adding new Administrative Templates to a Group Policy environment: test, back up, copy, replicate, verify, and how to…</div></li><li><a href="create-and-link-a-gpo-in-gpmc.html">How to create and link a GPO in the Group Policy Management Console</a><div class="snip">Step by step: install the console, create a GPO, set a policy, link it to an OU, limit its scope and test it, with tips on naming and what…</div></li><li><a href="group-policy-powershell-cmdlets.html">Group Policy PowerShell cmdlets: a practical cheat sheet</a><div class="snip">The GroupPolicy PowerShell module in practice: list, create, link, back up and report on GPOs, set a registry-based policy, and refresh rem…</div></li></ul>
+</main>
+<footer id="footerBar"><span>ADMX Guide – independent administrative template reference. Unofficial community resource, provided for information without warranty.</span><nav class="foot-nav"><a href="../blog/index.html">Blog</a><a href="../kb/index.html">Knowledge base</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy Policy</a></nav></footer>
+</body>
+</html>
